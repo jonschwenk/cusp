@@ -6,8 +6,9 @@ independent observations, when you want to reduce the influence of dense local
 sampling, or when you plan to join CUSP to environmental layers that are much
 coarser than individual field points.
 
-The CUSP aggregation tool puts observations into projected grid cells, then
-links dates within each cell and calendar year. The default settings are
+The CUSP aggregation tool assigns observations to generated square cells or
+to cells in a user-supplied polygon layer, then links dates within each cell
+and calendar year. The default settings are
 `30 m` cells and a maximum `31`-day gap between consecutive observations, but
 you can choose values appropriate for your analysis.
 
@@ -95,7 +96,10 @@ Common options:
 | `--excluded-output` | Rows skipped by the aggregation workflow. |
 | `--gpkg-output` | GeoPackage export of aggregated points. |
 | `--manifest-output` | Parameters, row counts, hashes, and run metadata. |
-| `--distance-m` | Spatial grouping threshold in meters. The default is `30`. |
+| `--distance-m` | Projected square cell side length in meters. The default is `30`. |
+| `--grid` | Polygon grid file with a declared CRS and unique cell IDs. |
+| `--grid-layer` | Layer to read from a multilayer vector file. |
+| `--grid-id-column` | Cell ID attribute in the supplied grid. The default is `grid_id`. |
 | `--temporal-link-days` | Temporal linkage threshold in days. The default is `31`. |
 
 The output `date` is the latest member date in each group. Because grouping is
@@ -119,6 +123,79 @@ python -m cusp.aggregate \
 
 If you publish or share a custom aggregation, name it clearly so other users can
 distinguish it from the original CUSP release table.
+
+## Aggregate Within A Supplied Grid
+
+Prepare a GeoPackage, GeoJSON, or Shapefile containing Polygon or MultiPolygon
+features with a defined CRS and a unique string or integer ID for each cell.
+String identifiers retain leading zeros. Supply Shapefile companion files
+together with the `.shp` file. Use `--grid-layer` when the file has multiple
+spatial layers. The default ID attribute is `grid_id`; select a different
+attribute with `--grid-id-column`.
+
+From a repository checkout, this example uses the small irregular MPAS mesh
+fixture provided for issue #49. Replace the grid path and ID attribute with
+your own layer for analysis.
+
+```bash
+python -m cusp.aggregate \
+  --input exports/latest/cusp_v1.3.csv \
+  --grid tests/fixtures/grids/mpas_arctic_subset.geojson \
+  --grid-id-column cell_id \
+  --data-dir runs/examples/custom-grid
+
+python -m cusp.qc validate-aggregated \
+  --input runs/examples/custom-grid/aggregated_custom_grid.csv \
+  --membership runs/examples/custom-grid/aggregated_custom_grid_membership.csv
+```
+
+CUSP transforms observation points into the grid CRS before assigning them
+to polygons. Supplied cells define the spatial grouping, so `--grid` and an
+explicit `--distance-m` are mutually exclusive. Each cell then uses the same
+calendar-year separation, consecutive-date linkage, field summaries, source
+attribution, and quality-flag union described above. One cell can produce
+several aggregate rows across years or separated date groups.
+
+The assignment rules are deterministic.
+
+| Location | Behavior |
+| --- | --- |
+| Covered by one polygon | Assign to that cell, including its outer boundary. |
+| Strictly inside one polygon and on another's boundary | Assign to the polygon containing the point's interior location. |
+| On a shared boundary with zero interior matches | Assign to the smallest cell ID in lexicographic string order. For example, `"10"` sorts before `"2"`. |
+| Strictly inside multiple polygons | Stop with observation IDs and candidate cell IDs. |
+| Outside all cells, including uncovered polygon holes | Record once in the exclusions CSV with `exclusion_reason = outside_grid`. |
+
+Invalid geometry and missing or duplicate cell IDs produce errors with
+diagnostic identifiers. Overlap checks apply at observation locations. Grid
+geometry follows the planar coordinates encoded in its CRS. Prepare cells
+crossing the antimeridian or projection seams as correctly split polygons or
+multipart features in an appropriate CRS before aggregation.
+
+Custom outputs use the `aggregated_custom_grid` stem. The point table contains
+`cusp_agg_id` and the supplied cell identifier as `grid_id`. Join it back to
+the polygon layer using `grid_id`. The membership table links `cusp_obs_id`
+to `cusp_agg_id`; the flags table uses the same aggregate ID. Custom IDs depend
+on the cell ID and the sorted member observation IDs. Cell and observation
+row ordering have no effect on output membership or IDs.
+
+The exported WGS84 coordinates identify the observed member nearest to the
+group's mean location in grid coordinates, breaking ties by observation ID.
+This representative location lies inside or on the assigned cell, including
+concave and multipart polygons. Subsequent feature sampling evaluates this
+point location. Polygon-wide environmental summaries can be computed
+separately using the supplied polygons and `grid_id`.
+
+The manifest records grid and observation input checksums, layer selection,
+CRS, matching rules, row accounting, boundary-tie counts, and artifact hashes.
+Zero-coverage runs write empty aggregate tables and an empty point layer with
+every input observation accounted for in the exclusions table. Outputs are
+staged before publication, and the manifest is published last. A failed
+publication can be retried using the same output paths.
+
+For Python use, pass a GeoDataFrame through `grid` and its identifier through
+`grid_id_column` to `build_aggregation_tables`. The existing
+`temporal_link_days` argument applies to both spatial assignment methods.
 
 ## When To Use Custom Aggregation
 

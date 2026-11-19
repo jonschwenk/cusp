@@ -27,7 +27,7 @@ classifiers = [
     "Topic :: Scientific/Engineering :: GIS",
 ]
 dependencies = [
-    "geopandas",
+    "geopandas>=1.0",
     "numpy",
     "pandas",
     "pyproj",

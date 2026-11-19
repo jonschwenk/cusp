@@ -55,9 +55,15 @@ The sampler can read any point-like CUSP table that includes:
 - a canonical join ID:
     - `cusp_obs_id` for observation-level tables such as `cusp_vX.Y.csv`
     - `cusp_30m_id` for aggregated tables such as `aggregated_30m.csv`
+    - `cusp_agg_id` for custom-grid tables such as `aggregated_custom_grid.csv`
 - `lat`
 - `lon`
 - either `date` or `year`
+
+For custom-grid aggregates, feature sampling uses the representative member
+location exported by the [aggregation tool](aggregation-guide.md#aggregate-within-a-supplied-grid).
+Use `grid_id` to join the result to the supplied polygon layer when computing
+polygon-wide summaries.
 
 Use the observation-level CUSP release as input so the derived result remains
 keyed to `cusp_obs_id`. Feature tables are not part of the canonical CUSP

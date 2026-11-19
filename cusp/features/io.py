@@ -12,7 +12,7 @@ from .models import SamplingTable
 
 TABULAR_SUFFIXES = {".csv", ".tsv"}
 GEOSPATIAL_SUFFIXES = {".gpkg", ".geojson", ".json", ".shp"}
-DEFAULT_ID_CANDIDATES = ("cusp_obs_id", "cusp_30m_id")
+DEFAULT_ID_CANDIDATES = ("cusp_obs_id", "cusp_30m_id", "cusp_agg_id")
 
 
 def detect_id_column(df: pd.DataFrame, id_column: str | None = None) -> str:
@@ -93,7 +93,7 @@ def load_sampling_table(path: str | Path, id_column: str | None = None) -> Sampl
     suffix = path.suffix.lower()
     if suffix in TABULAR_SUFFIXES:
         sep = "\t" if suffix == ".tsv" else ","
-        frame = pd.read_csv(path, sep=sep, low_memory=False)
+        frame = pd.read_csv(path, sep=sep, low_memory=False, converters={"grid_id": str})
     elif suffix in GEOSPATIAL_SUFFIXES:
         frame = gpd.read_file(path)
     else:

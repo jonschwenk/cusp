@@ -39,6 +39,14 @@ data/aggregated_30m_features_smoke_manifest.json
 data/aggregated_30m_manifest.json
 data/aggregated_30m_membership.csv
 data/aggregated_30m_qc_flags.csv
+data/aggregated_custom_grid.csv
+data/aggregated_custom_grid.gpkg
+data/aggregated_custom_grid_excluded_rows.csv
+data/aggregated_custom_grid_membership.csv
+data/aggregated_custom_grid_qc_flags.csv
+data/aggregated_custom_grid_manifest.json
+data/aggregated_custom_grid_features.csv
+data/aggregated_custom_grid_features_manifest.json
 data/site_readwrite_info.csv
 data/Summary_CUSPsources.docx
 data/_write_probe.csv
