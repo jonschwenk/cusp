@@ -29,6 +29,7 @@ manual_steps = [
   "The source observations were transcribed from a Word-document source into holloway_data.xlsx before this script runs.",
 ]
 known_limitations = [
+  "Errington_2024 FS 04 is 1.204 km from Holloway site 41 (1962 and approximate 2017/2018 revisit). Different site support and Brown-site revisit provenance support separate observations; the assigned 2018 year is not an exact date match. No cross-source exclusions; see Errington_2024/overlap_review.csv and .md.",
   "Seven probable repeat-survey frost-table depths and the repeat-survey absence classifications rely on linear extrapolation of instantaneous temperature gradients rather than direct contact with frozen ground.",
   "The repeat-survey table combines observations from 2017 and 2018 without a row-level year field.",
   "The 1962 method is mapped approximately to frost probing from the repeat-study description of Brown's comparable field procedure.",

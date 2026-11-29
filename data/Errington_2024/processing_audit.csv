@@ -1,0 +1,279 @@
+quadratID,site,transesct,yr,tp,type,probe,frostd,probed,peatd,adjfd,lon,lat,decision,decision_reason
+T1.F2.Q1.1,FS 02,1,2007,T1,CS,mineral,na,188.5,188.5,200,-121.40672,61.64141667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F2.Q2.1,FS 02,1,2007,T1,CS,mineral,na,192,192,200,-121.40672,61.64141667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F2.Q3.1,FS 02,1,2007,T1,Trans,mineral,na,185,185,200,-121.40672,61.64141667,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.F2.Q4.1,FS 02,1,2007,T1,PP,ice,29,29,0,29,-121.40672,61.64141667,retained_presence,measured ice endpoint; frostd equals probed
+T1.F2.Q5.1,FS 02,1,2007,T1,PP,ice,34,34,0,34,-121.40672,61.64141667,retained_presence,measured ice endpoint; frostd equals probed
+T1.F3.Q1.1,FS 03,1,2008,T1,CS,mineral,na,354,354,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q2.1,FS 03,1,2008,T1,CS,mineral,na,351,351,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q3.1,FS 03,1,2008,T1,CS,mineral,na,366,366,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q4.1,FS 03,1,2008,T1,CS,mineral,na,349,349,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q5.1,FS 03,1,2008,T1,CS,mineral,na,347,347,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q6.1,FS 03,1,2008,T1,CS,mineral,na,350,350,200,-117.36356,60.94055556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F3.Q7.1,FS 03,1,2008,T1,Trans,mineral,na,370,370,200,-117.36356,60.94055556,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.F3.Q8.1,FS 03,1,2008,T1,PP,ice,110,110,0,110,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T1.F3.Q9.1,FS 03,1,2008,T1,PP,ice,113,113,0,113,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T1.F4.Q1.1,FS 04,1,2008,T1,CS,mineral,na,133,133,200,-116.99175,60.00697222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F4.Q2.1,FS 04,1,2008,T1,CS,mineral,na,131,131,200,-116.99175,60.00697222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F4.Q3.1,FS 04,1,2008,T1,Trans,mineral,na,129,129,200,-116.99175,60.00697222,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.F4.Q4.1,FS 04,1,2008,T1,PP,ice,49,49,0,49,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T1.F4.Q5.1,FS 04,1,2008,T1,PP,ice,51,51,0,51,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T1.F4.Q6.1,FS 04,1,2008,T1,PP,ice,49,49,0,49,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T1.F4.Q7.1,FS 04,1,2008,T1,PP,ice,36,36,0,36,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T1.F5.Q1.1,FS 05,1,2008,T1,CS,mineral,na,236,236,200,-120.47347,60.34841667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F5.Q2.1,FS 05,1,2008,T1,CS,mineral,na,244,244,200,-120.47347,60.34841667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F5.Q3.1,FS 05,1,2008,T1,CS,mineral,na,258,258,200,-120.47347,60.34841667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F5.Q4.1,FS 05,1,2008,T1,CS,mineral,na,263,263,200,-120.47347,60.34841667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F5.Q5.1,FS 05,1,2008,T1,CS,mineral,na,306,306,200,-120.47347,60.34841667,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F5.Q6.1,FS 05,1,2008,T1,Trans,ice,36,36,0,36,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T1.F5.Q7.1,FS 05,1,2008,T1,PP,ice,37,37,0,37,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T1.F6.Q1.1,FS 06,1,2008,T1,CS,mineral,na,277,277,200,-121.90136,60.62277778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F6.Q2.1,FS 06,1,2008,T1,CS,mineral,na,166,166,200,-121.90136,60.62277778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F6.Q3.1,FS 06,1,2008,T1,CS,mineral,na,220,220,200,-121.90136,60.62277778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F6.Q4.1,FS 06,1,2008,T1,CS,mineral,na,225,225,200,-121.90136,60.62277778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F6.Q5.1,FS 06,1,2008,T1,Trans,ice,48,48,0,48,-121.90136,60.62277778,retained_presence,measured ice endpoint; frostd equals probed
+T1.F6.Q6.1,FS 06,1,2008,T1,PP,ice,36,36,0,36,-121.90136,60.62277778,retained_presence,measured ice endpoint; frostd equals probed
+T1.F7.Q1.1,FS 07,1,2008,T1,CS,mineral,na,500,500,200,-120.97475,61.10325,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F7.Q2.1,FS 07,1,2008,T1,CS,mineral,na,500,500,200,-120.97475,61.10325,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F7.Q3.1,FS 07,1,2008,T1,CS,mineral,na,500,500,200,-120.97475,61.10325,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.F7.Q4.1,FS 07,1,2008,T1,Trans,ice,62,62,0,62,-120.97475,61.10325,retained_presence,measured ice endpoint; frostd equals probed
+T1.F7.Q5.1,FS 07,1,2008,T1,PP,ice,69,69,0,69,-120.97475,61.10325,retained_presence,measured ice endpoint; frostd equals probed
+T1.F7.Q6.1,FS 07,1,2008,T1,PP,ice,34,34,0,34,-120.97475,61.10325,retained_presence,measured ice endpoint; frostd equals probed
+T1.N2.Q1.1,NW 02,1,2007,T1,CS,mineral,na,127,127,200,-126.67633,65.87555556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N2.Q2.1,NW 02,1,2007,T1,CS,mineral,na,117,117,200,-126.67633,65.87555556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N2.Q3.1,NW 02,1,2007,T1,CS,mineral,na,126,126,200,-126.67633,65.87555556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N2.Q4.1,NW 02,1,2007,T1,CS,mineral,na,139,139,200,-126.67633,65.87555556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N2.Q5.1,NW 02,1,2007,T1,Trans,mineral,na,174,174,200,-126.67633,65.87555556,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.N2.Q6.1,NW 02,1,2007,T1,PP,ice,52,52,0,52,-126.67633,65.87555556,retained_presence,measured ice endpoint; frostd equals probed
+T1.N3.Q1.1,NW 03,1,2007,T1,CS,mineral,na,137,137,200,-126.75158,65.81730556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N3.Q2.1,NW 03,1,2007,T1,CS,mineral,na,140,140,200,-126.75158,65.81730556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N3.Q3.1,NW 03,1,2007,T1,CS,mineral,na,146,146,200,-126.75158,65.81730556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N3.Q4.1,NW 03,1,2007,T1,CS,mineral,na,147,147,200,-126.75158,65.81730556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N3.Q5.1,NW 03,1,2007,T1,Trans,ice,62,62,0,62,-126.75158,65.81730556,retained_presence,measured ice endpoint; frostd equals probed
+T1.N3.Q6.1,NW 03,1,2007,T1,PP,ice,52,52,0,52,-126.75158,65.81730556,retained_presence,measured ice endpoint; frostd equals probed
+T1.N4.Q1.1,NW 04,1,2008,T1,CS,mineral,na,212,212,200,-127.37758,65.85297222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N4.Q2.1,NW 04,1,2008,T1,CS,mineral,na,186,186,200,-127.37758,65.85297222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N4.Q3.1,NW 04,1,2008,T1,CS,mineral,na,161,161,200,-127.37758,65.85297222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N4.Q4.1,NW 04,1,2008,T1,CS,mineral,na,141,141,200,-127.37758,65.85297222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N4.Q5.1,NW 04,1,2008,T1,CS,mineral,na,121,121,200,-127.37758,65.85297222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.N4.Q6.1,NW 04,1,2008,T1,Trans,mineral,na,135,135,200,-127.37758,65.85297222,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.N4.Q7.1,NW 04,1,2008,T1,PP,ice,50,50,0,50,-127.37758,65.85297222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W1.Q1.1,WR 01,1,2007,T1,CS,mineral,na,312,312,200,-123.20897,63.01075,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W1.Q2.1,WR 01,1,2007,T1,CS,mineral,na,305,305,200,-123.20897,63.01075,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W1.Q3.1,WR 01,1,2007,T1,CS,mineral,na,319,319,200,-123.20897,63.01075,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W1.Q4.1,WR 01,1,2007,T1,PP,ice,43,43,0,43,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T1.W1.Q5.1,WR 01,1,2007,T1,PP,ice,37.5,37.5,0,37.5,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T1.W1.Q6.1,WR 01,1,2007,T1,PP,ice,39,39,0,39,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q1.1,WR 02,1,2008,T1,CS,mineral,na,266,266,200,-122.57131,62.24547222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W2.Q2.1,WR 02,1,2008,T1,CS,mineral,na,274,274,200,-122.57131,62.24547222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W2.Q3.1,WR 02,1,2008,T1,CS,mineral,na,255,255,200,-122.57131,62.24547222,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W2.Q4.1,WR 02,1,2008,T1,Trans,ice,49,49,0,49,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q5.1,WR 02,1,2008,T1,PP,ice,65,65,0,65,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q6.1,WR 02,1,2008,T1,PP,ice,67,67,0,67,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q7.1,WR 02,1,2008,T1,PP,ice,33,33,0,33,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q8.1,WR 02,1,2008,T1,PP,ice,35,35,0,35,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W2.Q9.1,WR 02,1,2008,T1,PP,ice,34,34,0,34,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T1.W3.Q1.1,WR 03,1,2008,T1,CS,mineral,na,172,172,200,-123.03586,62.509,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W3.Q2.1,WR 03,1,2008,T1,CS,mineral,na,142,142,200,-123.03586,62.509,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W3.Q3.1,WR 03,1,2008,T1,CS,mineral,na,144,144,200,-123.03586,62.509,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W3.Q4.1,WR 03,1,2008,T1,CS,mineral,na,215,215,200,-123.03586,62.509,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W3.Q5.1,WR 03,1,2008,T1,Trans,mineral,na,203,203,200,-123.03586,62.509,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.W3.Q6.1,WR 03,1,2008,T1,PP,ice,35,35,0,35,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T1.W4.Q1.1,WR 04,1,2008,T1,CS,mineral,na,203,203,200,-123.19403,62.99505556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W4.Q2.1,WR 04,1,2008,T1,CS,mineral,na,198,198,200,-123.19403,62.99505556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W4.Q3.1,WR 04,1,2008,T1,CS,mineral,na,147,147,200,-123.19403,62.99505556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W4.Q4.1,WR 04,1,2008,T1,Trans,mineral,na,199,199,200,-123.19403,62.99505556,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.W4.Q5.1,WR 04,1,2008,T1,PP,ice,36,36,0,36,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T1.W4.Q6.1,WR 04,1,2008,T1,PP,ice,27,27,0,27,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T1.W5.Q1.1,WR 05,1,2008,T1,CS,mineral,na,418,418,200,-122.59953,62.25355556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W5.Q2.1,WR 05,1,2008,T1,CS,mineral,na,420,420,200,-122.59953,62.25355556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W5.Q3.1,WR 05,1,2008,T1,CS,mineral,na,405,405,200,-122.59953,62.25355556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W5.Q4.1,WR 05,1,2008,T1,CS,mineral,na,401,401,200,-122.59953,62.25355556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W5.Q5.1,WR 05,1,2008,T1,CS,mineral,na,241,241,200,-122.59953,62.25355556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W5.Q6.1,WR 05,1,2008,T1,PP,ice,117,117,0,117,-122.59953,62.25355556,retained_presence,measured ice endpoint; frostd equals probed
+T1.W5.Q7.1,WR 05,1,2008,T1,PP,ice,87,87,0,87,-122.59953,62.25355556,retained_presence,measured ice endpoint; frostd equals probed
+T1.W5.Q8.1,WR 05,1,2008,T1,PP,ice,22,22,0,22,-122.59953,62.25355556,retained_presence,measured ice endpoint; frostd equals probed
+T1.W6.Q1.1,WR 06,1,2008,T1,CS,mineral,na,220,220,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q2.1,WR 06,1,2008,T1,CS,mineral,na,211,211,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q3.1,WR 06,1,2008,T1,CS,mineral,na,198,198,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q4.1,WR 06,1,2008,T1,CS,mineral,na,186,186,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q5.1,WR 06,1,2008,T1,CS,mineral,na,194,194,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q6.1,WR 06,1,2008,T1,CS,mineral,na,221,221,200,-121.35614,62.07502778,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W6.Q7.1,WR 06,1,2008,T1,Trans,ice,81,81,0,81,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T1.W6.Q8.1,WR 06,1,2008,T1,PP,ice,40,40,0,40,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T1.W7.Q1.1,WR 07,1,2008,T1,CS,mineral,na,173,173,200,-121.35719,62.03080556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W7.Q2.1,WR 07,1,2008,T1,CS,mineral,na,180,180,200,-121.35719,62.03080556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W7.Q3.1,WR 07,1,2008,T1,CS,mineral,na,184,184,200,-121.35719,62.03080556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W7.Q4.1,WR 07,1,2008,T1,CS,mineral,na,194,194,200,-121.35719,62.03080556,retained_bounded_absence,T1 measured mineral endpoint in source-classified collapse scar
+T1.W7.Q5.1,WR 07,1,2008,T1,Trans,mineral,na,221,221,200,-121.35719,62.03080556,excluded_mixed_support,point non-detection in spatially mixed transitional quadrat
+T1.W7.Q6.1,WR 07,1,2008,T1,PP,ice,47,47,0,47,-121.35719,62.03080556,retained_presence,measured ice endpoint; frostd equals probed
+T2.F3.Q1.1,FS 03,1,2018,T2,CS,mineral,na,354,354,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q10.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q11.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q12.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q13.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q14.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q15.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q16.1,FS 03,1,2018,T2,Trans,ice,139,139,0,139,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T2.F3.Q17.1,FS 03,1,2018,T2,PP,ice,130,130,0,130,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T2.F3.Q18.1,FS 03,1,2018,T2,PP,ice,125,125,0,125,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T2.F3.Q19.1,FS 03,1,2018,T2,PP,ice,108,108,0,108,-117.36356,60.94055556,retained_presence,measured ice endpoint; frostd equals probed
+T2.F3.Q2.1,FS 03,1,2018,T2,CS,mineral,na,351,351,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q3.1,FS 03,1,2018,T2,CS,mineral,na,366,366,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q4.1,FS 03,1,2018,T2,CS,mineral,na,349,349,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q5.1,FS 03,1,2018,T2,CS,mineral,na,347,347,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q6.1,FS 03,1,2018,T2,CS,mineral,na,350,350,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q7.1,FS 03,1,2018,T2,CS,mineral,na,370,370,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q8.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F3.Q9.1,FS 03,1,2018,T2,CS,mineral,na,355.2857143,355.2857143,200,-117.36356,60.94055556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q1.1,FS 02,1,2017,T2,CS,mineral,na,188.5,188.5,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q2.1,FS 02,1,2017,T2,CS,mineral,na,192,192,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q3.1,FS 02,1,2017,T2,CS,mineral,na,185,185,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q4.1,FS 02,1,2017,T2,CS,mineral,na,188.5,188.5,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q5.1,FS 02,1,2017,T2,CS,mineral,na,188.5,188.5,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q6.1,FS 02,1,2017,T2,Trans,mineral,na,188.5,188.5,200,-121.40672,61.64141667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F2.Q7.1,FS 02,1,2017,T2,PP,ice,35,35,0,35,-121.40672,61.64141667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F2.Q8.1,FS 02,1,2017,T2,PP,ice,29,29,0,29,-121.40672,61.64141667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F4.Q1.1,FS 04,1,2018,T2,CS,mineral,na,127,127,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q10.1,FS 04,1,2018,T2,Trans,ice,102,102,0,102,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T2.F4.Q11.1,FS 04,1,2018,T2,PP,ice,47,47,0,47,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T2.F4.Q12.1,FS 04,1,2018,T2,PP,ice,11.5,11.5,0,11.5,-116.99175,60.00697222,retained_presence,measured ice endpoint; frostd equals probed
+T2.F4.Q2.1,FS 04,1,2018,T2,CS,mineral,na,122,122,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q3.1,FS 04,1,2018,T2,CS,mineral,na,140,140,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q4.1,FS 04,1,2018,T2,CS,mineral,na,129,129,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q5.1,FS 04,1,2018,T2,CS,mineral,na,115,115,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q6.1,FS 04,1,2018,T2,CS,mineral,na,108,108,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q7.1,FS 04,1,2018,T2,CS,mineral,na,105,105,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q8.1,FS 04,1,2018,T2,CS,mineral,na,106,106,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F4.Q9.1,FS 04,1,2018,T2,CS,mineral,na,114,114,200,-116.99175,60.00697222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q1.1,FS 05,1,2018,T2,CS,mineral,na,236,236,200,-120.47347,60.34841667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q10.1,FS 05,1,2018,T2,PP,ice,41.5,41.5,0,41.5,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F5.Q2.1,FS 05,1,2018,T2,CS,mineral,na,244,244,200,-120.47347,60.34841667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q3.1,FS 05,1,2018,T2,CS,mineral,na,258,258,200,-120.47347,60.34841667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q4.1,FS 05,1,2018,T2,CS,mineral,na,263,263,200,-120.47347,60.34841667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q5.1,FS 05,1,2018,T2,CS,mineral,na,306,306,200,-120.47347,60.34841667,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F5.Q6.1,FS 05,1,2018,T2,PP,ice,53.75,53.75,0,53.75,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F5.Q7.1,FS 05,1,2018,T2,CS,ice/ mineral,53,53,261.4,53,-120.47347,60.34841667,excluded_mixed_endpoint,mixed probe endpoint requires interpretation
+T2.F5.Q8.1,FS 05,1,2018,T2,Trans,ice,56,56,0,56,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F5.Q9.1,FS 05,1,2018,T2,PP,ice,40.5,40.5,0,40.5,-120.47347,60.34841667,retained_presence,measured ice endpoint; frostd equals probed
+T2.F6.Q1.1,FS 06,1,2018,T2,CS,mineral,na,277,277,200,-121.90136,60.62277778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F6.Q2.1,FS 06,1,2018,T2,CS,mineral,na,166,166,200,-121.90136,60.62277778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F6.Q3.1,FS 06,1,2018,T2,CS,mineral,na,220,220,200,-121.90136,60.62277778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F6.Q4.1,FS 06,1,2018,T2,CS,mineral,na,225,225,200,-121.90136,60.62277778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F6.Q5.1,FS 06,1,2018,T2,Trans,mineral,na,222,222,200,-121.90136,60.62277778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F6.Q6.1,FS 06,1,2018,T2,PP,ice,31,31,0,31,-121.90136,60.62277778,retained_presence,measured ice endpoint; frostd equals probed
+T2.F6.Q7.1,FS 06,1,2018,T2,PP,ice,26,26,0,26,-121.90136,60.62277778,retained_presence,measured ice endpoint; frostd equals probed
+T2.F7.Q1.1,FS 07,1,2018,T2,CS,mineral,na,500,500,200,-120.97475,61.10325,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F7.Q2.1,FS 07,1,2018,T2,CS,mineral,na,500,500,200,-120.97475,61.10325,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F7.Q3.1,FS 07,1,2018,T2,CS,mineral,na,500,500,200,-120.97475,61.10325,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F7.Q4.1,FS 07,1,2018,T2,CS,mineral,na,500,500,200,-120.97475,61.10325,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F7.Q5.1,FS 07,1,2018,T2,Trans,mineral,na,500,500,200,-120.97475,61.10325,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.F7.Q6.1,FS 07,1,2018,T2,PP,ice,37,37,0,37,-120.97475,61.10325,retained_presence,measured ice endpoint; frostd equals probed
+T2.F7.Q7.1,FS 07,1,2018,T2,PP,ice,43,43,0,43,-120.97475,61.10325,retained_presence,measured ice endpoint; frostd equals probed
+T2.N1.Q1.1,NW 01,1,2017,T2,CS,mineral,na,na,145+,200,-128.34644,66.09547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N1.Q2.1,NW 01,1,2017,T2,CS,mineral,na,na,145+,200,-128.34644,66.09547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N1.Q3.1,NW 01,1,2017,T2,CS,mineral,na,na,145+,200,-128.34644,66.09547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N1.Q4.1,NW 01,1,2017,T2,Trans,mineral,na,na,145+,200,-128.34644,66.09547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N1.Q5.1,NW 01,1,2017,T2,PP,ice,68,68,0,68,-128.34644,66.09547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.N1.Q6.1,NW 01,1,2017,T2,PP,ice,53,53,0,53,-128.34644,66.09547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.N2.Q1.1,NW 02,1,2017,T2,CS,mineral,na,127,127,200,-126.67633,65.87555556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N2.Q2.1,NW 02,1,2017,T2,CS,mineral,na,117,117,200,-126.67633,65.87555556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N2.Q3.1,NW 02,1,2017,T2,CS,mineral,na,126,126,200,-126.67633,65.87555556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N2.Q4.1,NW 02,1,2017,T2,CS,mineral,na,139,139,200,-126.67633,65.87555556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N2.Q5.1,NW 02,1,2017,T2,CS,mineral,na,174,174,200,-126.67633,65.87555556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N2.Q6.1,NW 02,1,2017,T2,Trans,ice,55,55,0,55,-126.67633,65.87555556,retained_presence,measured ice endpoint; frostd equals probed
+T2.N2.Q7.1,NW 02,1,2017,T2,PP,ice,50,50,0,50,-126.67633,65.87555556,retained_presence,measured ice endpoint; frostd equals probed
+T2.N2.Q8.1,NW 02,1,2017,T2,PP,ice,47,47,0,47,-126.67633,65.87555556,retained_presence,measured ice endpoint; frostd equals probed
+T2.N3.Q1.1,NW 03,1,2017,T2,CS,mineral,na,126,126,200,-126.75158,65.81730556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N3.Q2.1,NW 03,1,2017,T2,CS,mineral,na,132,132,200,-126.75158,65.81730556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N3.Q3.1,NW 03,1,2017,T2,CS,mineral,na,143,143,200,-126.75158,65.81730556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N3.Q4.1,NW 03,1,2017,T2,CS,mineral,na,147,147,200,-126.75158,65.81730556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N3.Q5.1,NW 03,1,2017,T2,Trans,mineral,na,104,104,200,-126.75158,65.81730556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N3.Q6.1,NW 03,1,2017,T2,PP,ice,76,76,0,76,-126.75158,65.81730556,retained_presence,measured ice endpoint; frostd equals probed
+T2.N3.Q7.1,NW 03,1,2017,T2,PP,ice,53,53,0,53,-126.75158,65.81730556,retained_presence,measured ice endpoint; frostd equals probed
+T2.N4.Q1.1,NW 04,1,2017,T2,CS,mineral,na,212,212,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q2.1,NW 04,1,2017,T2,CS,mineral,na,186,186,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q3.1,NW 04,1,2017,T2,CS,mineral,na,161,161,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q4.1,NW 04,1,2017,T2,CS,mineral,na,145,145,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q5.1,NW 04,1,2017,T2,CS,mineral,na,145,145,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q6.1,NW 04,1,2017,T2,CS,mineral,na,144,144,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q7.1,NW 04,1,2017,T2,CS,mineral,na,106,106,200,-127.37758,65.85297222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.N4.Q8.1,NW 04,1,2017,T2,PP,ice,109,109,0,109,-127.37758,65.85297222,retained_presence,measured ice endpoint; frostd equals probed
+T2.N4.Q9.1,NW 04,1,2017,T2,PP,ice,48,48,0,48,-127.37758,65.85297222,retained_presence,measured ice endpoint; frostd equals probed
+T2.W1.Q1.1,WR 01,1,2017,T2,CS,mineral,na,312,312,200,-123.20897,63.01075,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W1.Q2.1,WR 01,1,2017,T2,CS,mineral,na,305,305,200,-123.20897,63.01075,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W1.Q3.1,WR 01,1,2017,T2,CS,mineral,na,319,319,200,-123.20897,63.01075,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W1.Q4.1,WR 01,1,2017,T2,CS,mineral,na,312,312,200,-123.20897,63.01075,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W1.Q5.1,WR 01,1,2017,T2,CS,mineral,na,312,312,200,-123.20897,63.01075,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W1.Q6.1,WR 01,1,2017,T2,Trans,ice,43,43,0,43,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T2.W1.Q7.1,WR 01,1,2017,T2,PP,ice,36,36,0,36,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T2.W1.Q8.1,WR 01,1,2017,T2,PP,ice,45,45,0,45,-123.20897,63.01075,retained_presence,measured ice endpoint; frostd equals probed
+T2.W2.Q1.1,WR 02,1,2018,T2,CS,mineral,na,266,266,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q10.1,WR 02,1,2018,T2,PP,ice,46,46,0,46,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.W2.Q11.1,WR 02,1,2018,T2,PP,ice,47,47,0,47,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.W2.Q2.1,WR 02,1,2018,T2,CS,mineral,na,274,274,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q3.1,WR 02,1,2018,T2,CS,mineral,na,255,255,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q4.1,WR 02,1,2018,T2,CS,mineral,na,265,265,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q5.1,WR 02,1,2018,T2,CS,mineral,na,265,265,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q6.1,WR 02,1,2018,T2,CS,mineral,na,265,265,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q7.1,WR 02,1,2018,T2,CS,mineral,na,265,265,200,-122.57131,62.24547222,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W2.Q8.1,WR 02,1,2018,T2,Trans,ice,72,72,0,72,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.W2.Q9.1,WR 02,1,2018,T2,PP,ice,50,50,0,50,-122.57131,62.24547222,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q1.1,WR 03,1,2018,T2,CS,mineral,na,172,172,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q10.1,WR 03,1,2018,T2,PP,ice,58,58,0,58,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q11.1,WR 03,1,2018,T2,PP,ice,59,59,0,59,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q12.1,WR 03,1,2018,T2,PP,ice,65,65,0,65,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q2.1,WR 03,1,2018,T2,CS,mineral,na,142,142,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q3.1,WR 03,1,2018,T2,CS,mineral,na,144,144,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q4.1,WR 03,1,2018,T2,CS,mineral,na,215,215,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q5.1,WR 03,1,2018,T2,PP,ice,62,62,0,62,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q6.1,WR 03,1,2018,T2,PP,ice,45,45,0,45,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q7.1,WR 03,1,2018,T2,PP,ice,42,42,0,42,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q8.1,WR 03,1,2018,T2,CS,mineral,na,175.2,175.2,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q9.1,WR 03,1,2018,T2,Trans,ice,50,50,0,50,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q1.2,WR 03,2,2018,T2,CS,mineral,na,na,144+,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q2.2,WR 03,2,2018,T2,CS,mineral,na,na,144+,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q3.2,WR 03,2,2018,T2,CS,mineral,na,na,144+,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q4.2,WR 03,2,2018,T2,CS,mineral,na,na,144+,200,-123.03586,62.509,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W3.Q5.2,WR 03,2,2018,T2,Trans,ice,63,63,0,63,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q6.2,WR 03,2,2018,T2,PP,ice,42,42,0,42,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W3.Q7.2,WR 03,2,2018,T2,PP,ice,49,49,0,49,-123.03586,62.509,retained_presence,measured ice endpoint; frostd equals probed
+T2.W4.Q1.1,WR 04,1,2018,T2,CS,mineral,na,203,203,200,-123.19403,62.99505556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W4.Q2.1,WR 04,1,2018,T2,CS,mineral,na,198,198,200,-123.19403,62.99505556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W4.Q3.1,WR 04,1,2018,T2,CS,mineral,na,147,147,200,-123.19403,62.99505556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W4.Q4.1,WR 04,1,2018,T2,CS,mineral,na,199,199,200,-123.19403,62.99505556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W4.Q5.1,WR 04,1,2018,T2,Trans,ice,56,56,0,56,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W4.Q6.1,WR 04,1,2018,T2,PP,ice,48,48,0,48,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W4.Q7.1,WR 04,1,2018,T2,PP,ice,46,46,0,46,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W4.Q8.1,WR 04,1,2018,T2,PP,ice,45,45,0,45,-123.19403,62.99505556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W5.Q1.1,WR 05,1,2018,T2,CS,mineral,na,418,418,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q10.1,WR 05,1,2018,T2,PP,ice,45,45,0,45,-122.59953,62.25355556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W5.Q2.1,WR 05,1,2018,T2,CS,mineral,na,420,420,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q3.1,WR 05,1,2018,T2,CS,mineral,na,405,405,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q4.1,WR 05,1,2018,T2,CS,mineral,na,401,401,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q5.1,WR 05,1,2018,T2,CS,mineral,na,241,241,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q6.1,WR 05,1,2018,T2,CS,mineral,na,377,377,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q7.1,WR 05,1,2018,T2,CS,mineral,na,377,377,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q8.1,WR 05,1,2018,T2,CS,mineral,na,377,377,200,-122.59953,62.25355556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W5.Q9.1,WR 05,1,2018,T2,Trans,ice,122,122,0,122,-122.59953,62.25355556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W6.Q1.1,WR 06,1,2018,T2,CS,mineral,na,220,220,200,-121.35614,62.07502778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W6.Q10.1,WR 06,1,2018,T2,PP,ice,127,127,0,127,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T2.W6.Q2.1,WR 06,1,2018,T2,CS,mineral,na,211,211,200,-121.35614,62.07502778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W6.Q3.1,WR 06,1,2018,T2,CS,mineral,na,198,198,200,-121.35614,62.07502778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W6.Q4.1,WR 06,1,2018,T2,CS,mineral,na,186,186,200,-121.35614,62.07502778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W6.Q5.1,WR 06,1,2018,T2,CS,mineral,na,194,194,200,-121.35614,62.07502778,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W6.Q6.1,WR 06,1,2018,T2,Trans,ice,44,44,0,44,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T2.W6.Q7.1,WR 06,1,2018,T2,PP,ice,42,42,0,42,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T2.W6.Q8.1,WR 06,1,2018,T2,PP,ice,39,39,0,39,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T2.W6.Q9.1,WR 06,1,2018,T2,PP,ice,38,38,0,38,-121.35614,62.07502778,retained_presence,measured ice endpoint; frostd equals probed
+T2.W7.Q1.1,WR 07,1,2018,T2,PP,ice/ mineral,49,173,173,49,-121.35719,62.03080556,excluded_mixed_endpoint,mixed probe endpoint requires interpretation
+T2.W7.Q10.1,WR 07,1,2018,T2,PP,ice,47,47,0,47,-121.35719,62.03080556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W7.Q11.1,WR 07,1,2018,T2,Trans,mineral,na,190.4,190.4,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q2.1,WR 07,1,2018,T2,PP,ice/ mineral,43.5,180,180,43.5,-121.35719,62.03080556,excluded_mixed_endpoint,mixed probe endpoint requires interpretation
+T2.W7.Q3.1,WR 07,1,2018,T2,CS,mineral,na,184,184,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q4.1,WR 07,1,2018,T2,CS,mineral,na,194,194,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q5.1,WR 07,1,2018,T2,CS,mineral,na,221,221,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q6.1,WR 07,1,2018,T2,CS,mineral,na,190.4,190.4,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q7.1,WR 07,1,2018,T2,CS,mineral,na,190.4,190.4,200,-121.35719,62.03080556,excluded_inferred_limit,T2 penetration limit missing or inherited from carried-forward or inferred peatd
+T2.W7.Q8.1,WR 07,1,2018,T2,Trans,ice,52,52,0,52,-121.35719,62.03080556,retained_presence,measured ice endpoint; frostd equals probed
+T2.W7.Q9.1,WR 07,1,2018,T2,PP,ice,51,51,0,51,-121.35719,62.03080556,retained_presence,measured ice endpoint; frostd equals probed

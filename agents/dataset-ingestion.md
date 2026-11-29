@@ -92,6 +92,32 @@ Read the source landing page, paper, supplement, repository metadata, README,
 data dictionary, and license or terms before writing a processor. Inspect the
 actual downloadable files rather than relying only on an abstract.
 
+### Finding files when an access route fails
+
+A failed download route does not establish that a dataset is unavailable.
+Distinguish files that have not been located from files whose known download
+route is blocked or failing for the agent.
+
+- If a filename is known, search Google for the literal filename in quotation
+  marks, for example `"env_quadrat.csv"`. Inspect relevant results for the
+  original archive or provider landing page and follow its download controls.
+  Verify a recovered file against the provider's version, size and checksum
+  when available; a matching filename alone does not establish provenance.
+- Try the provider's normal landing-page and individual-file downloads as well
+  as its documented API when appropriate. Record which routes failed and why.
+  Do not describe an agent-specific access failure as general unavailability.
+- If the needed files still cannot be found or retrieved, explicitly flag the
+  access problem for user review in the tracking issue and the user-facing
+  handoff. Name the missing files, link the source, summarize the searches and
+  failed routes, and explain what work is blocked. Ask whether the user can
+  obtain the files through their browser or provide an existing download.
+  Do not silently leave the candidate deferred in a batch assessment.
+
+For example, issue #48's `env_quadrat.csv` was downloadable by the maintainer
+from Dryad even though the agent's requests failed. The maintainer found the
+archive by searching Google for the quoted filename. A downloaded copy was
+subsequently verified against Dryad's published checksum.
+
 Answer these questions in a candidate assessment:
 
 1. Are these direct, geolocated near-surface permafrost observations rather
