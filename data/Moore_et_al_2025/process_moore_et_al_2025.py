@@ -59,6 +59,7 @@ manual_steps = [
   "Download ABoVE_Soil_ThawDepth_Moisture_Validation_V2.csv into data/Moore_et_al_2025 before running the script.",
 ]
 known_limitations = [
+  "Errington_2024 screening found 13 Moore rows within 4 km of FS 03. The one same-year 2008 row is 2.192 km away and attributed to Bourgeau-Chavez with separate site and observer identifiers. No copied Errington quadrats were established; retain both campaigns without proximity filtering. See Errington_2024/overlap_review.csv and .md.",
   "The source file labels the measurement ALT rather than supplying a separate binary permafrost field, so conversion from numeric ALT to presence is flagged as a source-context state assignment.",
   "The Jafarov source-specific filter is guarded by expected match counts (57,294 GPR and 1,297 probe rows) so a changed input cannot silently alter deduplication.",
   "The Natali filter is guarded at 1,962 valid synthesis rows; Moore assigns all of them the implausible date 2013-08-11, while the direct source records their 2016-2018 campaign dates.",

@@ -29,6 +29,7 @@ spatial_handling = [
 ]
 manual_steps = []
 known_limitations = [
+  "Errington_2024 screening found 41 FireALT rows within 4 km of three Mackenzie Valley transects (44 transect-row pairs), including 16 same-year 2018 rows. Provider identifiers and later measurement dates support distinct campaigns: Dieleman/Baltzer/Turetsky versus Errington/Macdonald/Bhatti. Retain both sources without proximity filtering; see Errington_2024/overlap_review.csv and .md.",
   "The main processed thaw_depth field is based on estimated rather than measured depth for multi-observation groups.",
   "Unburned control rows have no numeric time-since-fire value, so timeSinceFire is blank after ingestion.",
   "method is exported as unknown because the source combines modeled and measured information without one clean field that maps to the CUSP method vocabulary.",
