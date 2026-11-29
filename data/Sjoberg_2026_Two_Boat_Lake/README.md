@@ -1,7 +1,11 @@
 # Two-Boat Lake spring thaw depths
 
 [Tracking issue #47](https://github.com/jonschwenk/cusp/issues/47).
-Release clearance is `needs_review`.
+Release clearance is `approved`.
+
+Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/47#issuecomment-7262276638) for the documented
+retained subset, exclusions and limitations. Publication is deferred until
+the separate code PR is complete; no new CUSP version is created here.
 
 ## Source and reproduction
 

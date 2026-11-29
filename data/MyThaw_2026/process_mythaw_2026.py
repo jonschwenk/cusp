@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "MyThaw_2026"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-24"
+last_substantive_update = "2026-11-29"
 source_dataset = '''
 Boike et al. (2024), Circumarctic seasonal measurements of permafrost parameters.
 PANGAEA collection https://doi.org/10.1594/PANGAEA.971787.
@@ -33,7 +33,7 @@ known_limitations = [
   "Source notes sometimes apply to specific points within a whole protocol. Unmeasured points described as completely thawed lack a numeric observation limit and remain unresolved.",
 ]
 external_dependencies = ["Python standard library; pinned raw source archive; existing CALM and Veremeeva_etal_2025 processed files for overlap review."]
-notes = "Issue #44. All four public annual files retrieved 2026-11-24. The 2024 child record was published on 2026-11-09 and is now publicly downloadable. Individual annual and provider citations remain in the raw metadata and per-row accession."
+notes = "Issue #44. All four public annual files retrieved 2026-11-24. The 2024 child record was published on 2026-11-09 and is now publicly downloadable. Individual annual and provider citations remain in the raw metadata and per-row accession. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/44#issuecomment-7262274212. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
 """
 
 from collections import Counter

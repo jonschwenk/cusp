@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Zastruzny_2024"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-16"
+last_substantive_update = "2026-11-29"
 source_dataset = '''
 Zastruzny, Sebastian; Elberling, Bo; Jensen, Karsten Høgh; Sjöberg, Ylva;
 Liu, Yijing (2024): Field data from Disko Island for thermal-hydrological
@@ -30,7 +30,7 @@ known_limitations = [
   "The earlier campaign report (https://doi.org/10.5194/tc-2017-97) describes thaw deeper than 120 cm at the site, but does not resolve the exact 120 cm rows in this export.",
 ]
 external_dependencies = ["Python standard library and the checked-in event subset."]
-notes = "CC BY 4.0 per the PANGAEA dataset record, retrieved 2026-11-16. CUSP tracking issue #46. Related paper: https://doi.org/10.1029/2023WR036147."
+notes = "CC BY 4.0 per the PANGAEA dataset record, retrieved 2026-11-16. CUSP tracking issue #46. Related paper: https://doi.org/10.1029/2023WR036147. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/46#issuecomment-7262275814. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
 """
 
 import argparse

@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Sjoberg_2026_Two_Boat_Lake"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-16"
+last_substantive_update = "2026-11-29"
 source_dataset = '''
 Sjöberg, Ylva; Rydberg, Johan; Lindborg, Emma (2026): Thaw depth measurements
 along transects A and B near Kangerlussuaq, West Greenland (May 2017).
@@ -28,7 +28,7 @@ known_limitations = [
   "Petrone_etal_2016 overlaps spatially in the same catchment. Its 76 retained steel-rod and 590 GPR observations date to August 2011, whereas the added steel-rod surveys date to May 2017. Retain both campaigns and all seven spring dates. No cross-source deletions, spatial thinning or aggregation are applied by this processor.",
 ]
 external_dependencies = ["pyproj (WGS84 geodesic); pinned PANGAEA text exports in pangaea_transects.zip."]
-notes = "Both child datasets are CC BY 4.0. Retrieved 2026-11-16. CUSP issue #47. Related methods: https://doi.org/10.5194/tc-20-47-2026."
+notes = "Both child datasets are CC BY 4.0. Retrieved 2026-11-16. CUSP issue #47. Related methods: https://doi.org/10.5194/tc-20-47-2026. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/47#issuecomment-7262276638. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
 """
 
 from collections import Counter

@@ -1,7 +1,11 @@
 # Tavvavuoma peatland observations
 
 Prepared for [issue #45](https://github.com/jonschwenk/cusp/issues/45).
-Clearance remains `needs_review`.
+Clearance is `approved`.
+
+Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/45#issuecomment-7262275144) for the documented
+retained subset, exclusions and limitations. Publication is deferred until
+the separate code PR is complete; no new CUSP version is created here.
 
 The [Bolin Centre version 1 dataset](https://doi.org/10.17043/sannel-2020-temperature-1)
 is CC BY 4.0. The checked workbook is an unchanged member of the provider's

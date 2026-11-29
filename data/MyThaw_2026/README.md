@@ -1,7 +1,11 @@
 # myThaw seasonal probe observations
 
 [Issue #44](https://github.com/jonschwenk/cusp/issues/44).
-Release clearance is `needs_review`.
+Release clearance is `approved`.
+
+Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/44#issuecomment-7262274212) for the documented
+retained subset, exclusions and limitations. Publication is deferred until
+the separate code PR is complete; no new CUSP version is created here.
 
 The [myThaw collection](https://doi.pangaea.de/10.1594/PANGAEA.971787)
 contains four public annual releases. The

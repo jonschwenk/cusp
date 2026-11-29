@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Sannel_2020"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-24"
+last_substantive_update = "2026-11-29"
 source_dataset = '''
 Sannel, Britta (2020): Ground temperature, thaw depth and snow depth in a
 permafrost peatland in Tavvavuoma, northern Sweden. Version 1. Bolin Centre
@@ -29,7 +29,7 @@ known_limitations = [
   "Processed-source screening found no existing observations within 4 km of the station complex; no cross-source rows are removed. All repeated dates are retained.",
 ]
 external_dependencies = ["Python standard library; pinned XLSX workbook."]
-notes = "CC BY 4.0 per Bolin Centre record, checked 2026-11-24. Related methods https://doi.org/10.1002/ppp.2045. CUSP issue #45."
+notes = "CC BY 4.0 per Bolin Centre record, checked 2026-11-24. Related methods https://doi.org/10.1002/ppp.2045. CUSP issue #45. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/45#issuecomment-7262275144. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
 """
 
 from collections import Counter

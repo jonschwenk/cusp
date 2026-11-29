@@ -1,7 +1,7 @@
 """
 metadata_schema_version = 1
 source_key = "Errington_2024"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
 last_substantive_update = "2026-11-29"
@@ -22,7 +22,7 @@ spatial_handling = ["Join quadrats to env_transect.csv by exact source site and 
 manual_steps = ["Download Dryad version 2 files env_quadrat.csv, env_transect.csv, and README.md from https://doi.org/10.5061/dryad.g4f4qrfz5; the README snapshot is stored as upstream_README.md. Replace pinned source snapshots only after updating checksum assertions and reviewing row accounting."]
 known_limitations = ["110 T2 mineral records lack verified numeric penetration limits: 102 have probed equal to carried-forward or inferred peatd, and eight lack numeric probed. Eight T1 mineral/Trans absences and three mixed endpoint records are retained in audit only. Coordinates are site/transect level with unspecified datum. Exact measurement dates are absent. These interpretation choices require maintainer review.", "Cross-source screen compared 87,009 existing processed rows (39 without usable coordinates omitted) against all 18 transects and found 62 pairs within 4 km; no demonstrated copies were removed. Nearby FireALT/Talucci and Moore rows have distinct provider or campaign evidence. One nearby 2018 FireALT Holloway-attributed row has broad seasonal overlap but no demonstrated row identity. See overlap_review.md and overlap_review.csv.", "Source frost depths are seasonal frost-table observations, not necessarily maximum active-layer depths."]
 external_dependencies = ["Python standard library; matplotlib for review map."]
-notes = "Dryad version 2 metadata reports CC0-1.0, checked 2026-11-29. CUSP tracking issue #48. Associated paper https://doi.org/10.1111/1365-2745.14339."
+notes = "Dryad version 2 metadata reports CC0-1.0, checked 2026-11-29. CUSP tracking issue #48. Associated paper https://doi.org/10.1111/1365-2745.14339. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/48#issuecomment-7262277328. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
 """
 
 from collections import Counter

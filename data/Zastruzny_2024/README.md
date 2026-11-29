@@ -1,7 +1,11 @@
 # Disko Island frost-table probes
 
 [Tracking issue #46](https://github.com/jonschwenk/cusp/issues/46).
-Release clearance is `needs_review`.
+Release clearance is `approved`.
+
+Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/46#issuecomment-7262275814) for the documented
+retained subset, exclusions and limitations. Publication is deferred until
+the separate code PR is complete; no new CUSP version is created here.
 
 ## Source and reproduction
 

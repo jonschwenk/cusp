@@ -1,8 +1,11 @@
 # Mackenzie Valley peatland permafrost observations
 
 Prepared for [CUSP issue #48](https://github.com/jonschwenk/cusp/issues/48).
-This is an initial ingestion for maintainer review; release clearance is
-`needs_review`.
+Release clearance is `approved`.
+
+Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/48#issuecomment-7262277328) for the documented
+retained subset, exclusions and limitations. Publication is deferred until
+the separate code PR is complete; no new CUSP version is created here.
 
 The observations are from Errington, Macdonald and Bhatti's Dryad version 2
 dataset, [Data from: Rate of permafrost thaw and associated plant community
@@ -83,10 +86,10 @@ campaigns or distinct later field programs. No records were removed by
 proximity. See `overlap_review.md` and the complete pair table in
 `overlap_review.csv`.
 
-Seasonal depth meaning, coordinate datum and location precision, and the
-excluded mixed cases remain for maintainer review. No publication clearance is
-implied by the Dryad CC0 license or by user authorization to stage this
-ingestion.
+The seasonal depth interpretation, coordinate datum and precision flags, and
+excluded mixed cases remain documented limitations of the approved subset.
+Approval is based on the explicit maintainer decision linked above; the Dryad
+CC0 license independently supplies the upstream reuse basis.
 
 ![Overview map of transect coordinates and audited observations](errington_2024_review.png)
 
