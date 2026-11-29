@@ -1,0 +1,22 @@
+root = true
+
+[*.{py,md,yml,yaml,toml,sh,ps1}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[{.gitattributes,.gitignore,.editorconfig,PROCESS_SCRIPT_METADATA.csv}]
+charset = utf-8
+end_of_line = lf
+insert_final_newline = true
+
+[data/cusp_sources_bibtex.csv]
+end_of_line = lf
+
+[tests/fixtures/grids/*.geojson]
+end_of_line = lf
+
+[exports/archived/v1.{0,1}/*]
+charset = unset
+end_of_line = unset
+insert_final_newline = unset

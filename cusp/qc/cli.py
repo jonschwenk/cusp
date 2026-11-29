@@ -11,7 +11,7 @@ from typing import Any
 
 import pandas as pd
 
-from cusp.aggregate import AGGREGATED_COLUMNS
+from cusp.aggregate import AGGREGATED_COLUMNS, CUSTOM_AGGREGATED_COLUMNS
 from cusp.schema_contract import (
     ALLOWED_METHODS,
     CANONICAL_COLUMNS,
@@ -20,6 +20,7 @@ from cusp.schema_contract import (
 
 from .aggregate import (
     check_cusp_30m_id,
+    check_group_member_counts,
     check_membership_integrity,
     check_n_grouped,
     check_pf_observed_fraction,
@@ -197,7 +198,7 @@ def run_aggregated_validation(
     membership_path: str | Path,
     out_dir: str | Path | None = None,
 ) -> ValidationRunResult:
-    """Run the supported hard-gate validation on aggregated_30m outputs."""
+    """Run hard-gate validation for either supported aggregation schema."""
 
     aggregated_path = Path(aggregated_path)
     membership_path = Path(membership_path)
@@ -207,30 +208,42 @@ def run_aggregated_validation(
     counts: dict[str, int] = {}
     outputs: list[tuple[str, pd.DataFrame]] = []
 
-    schema_ok = aggregated.columns.tolist() == EXPECTED_AGGREGATED_COLUMNS
+    custom_grid = "cusp_agg_id" in aggregated.columns
+    id_column = "cusp_agg_id" if custom_grid else "cusp_30m_id"
+    expected_columns = ["row_index"] + (CUSTOM_AGGREGATED_COLUMNS if custom_grid else AGGREGATED_COLUMNS)
+    schema_ok = aggregated.columns.tolist() == expected_columns
     counts["schema_mismatch"] = 0 if schema_ok else 1
     if not schema_ok:
-        outputs.append(("schema_mismatch.csv", _schema_details(EXPECTED_AGGREGATED_COLUMNS, aggregated.columns.tolist())))
+        outputs.append(("schema_mismatch.csv", _schema_details(expected_columns, aggregated.columns.tolist())))
 
-    id_res = check_cusp_30m_id(aggregated)
-    counts["invalid_cusp_30m_id"] = id_res.count()
-    outputs.append(("invalid_cusp_30m_id.csv", id_res.details))
+    membership_columns = [id_column, "cusp_obs_id"]
+    membership_ok = set(membership_columns).issubset(membership.columns)
+    counts["membership_schema_mismatch"] = 0 if membership_ok else 1
+    if not membership_ok:
+        outputs.append(("membership_schema_mismatch.csv", _schema_details(membership_columns, membership.columns.tolist())))
 
-    pf_res = check_pf_observed_fraction(aggregated)
-    counts["invalid_pf_observed_fraction"] = pf_res.count()
-    outputs.append(("invalid_pf_observed_fraction.csv", pf_res.details))
-
-    grouped_res = check_n_grouped(aggregated)
-    counts["invalid_n_grouped"] = grouped_res.count()
-    outputs.append(("invalid_n_grouped.csv", grouped_res.details))
-
-    membership_res = check_membership_integrity(aggregated, membership)
-    counts["invalid_membership"] = membership_res.count()
-    outputs.append(("invalid_membership.csv", membership_res.details))
+    if schema_ok:
+        checks = [
+            (f"invalid_{id_column}", check_cusp_30m_id(aggregated, id_column=id_column)),
+            ("invalid_pf_observed_fraction", check_pf_observed_fraction(aggregated, id_column=id_column)),
+            ("invalid_n_grouped", check_n_grouped(aggregated, id_column=id_column)),
+        ]
+        if membership_ok:
+            checks.extend([
+                ("invalid_membership", check_membership_integrity(aggregated, membership, id_column=id_column)),
+                ("invalid_membership_counts", check_group_member_counts(aggregated, membership, id_column=id_column)),
+            ])
+        for name, result in checks:
+            counts[name] = result.count()
+            outputs.append((f"{name}.csv", result.details))
+        if custom_grid:
+            invalid_grid = aggregated["grid_id"].isna() | aggregated["grid_id"].astype("string").str.strip().eq("")
+            counts["invalid_grid_id"] = int(invalid_grid.sum())
+            outputs.append(("invalid_grid_id.csv", aggregated.loc[invalid_grid]))
 
     ok = all(value == 0 for value in counts.values())
     summary = {
-        "validation_scope": "aggregated_30m",
+        "validation_scope": "aggregated_custom_grid" if custom_grid else "aggregated_30m",
         "input_path": str(aggregated_path),
         "membership_path": str(membership_path),
         "ok": ok,
@@ -396,7 +409,7 @@ def build_parser() -> argparse.ArgumentParser:
     legacy_combined.add_argument("--too-old-year", type=int, default=DEFAULT_TOO_OLD_YEAR)
     legacy_combined.add_argument("--future-year-buffer", type=int, default=DEFAULT_FUTURE_YEAR_BUFFER)
 
-    aggregated = subparsers.add_parser("validate-aggregated", help="Run hard-gate validation on aggregated_30m artifacts.")
+    aggregated = subparsers.add_parser("validate-aggregated", help="Validate generated-grid or custom-grid aggregation artifacts.")
     aggregated.add_argument("--input", type=Path, default=Path("data/aggregated_30m.csv"))
     aggregated.add_argument("--membership", type=Path, default=Path("data/aggregated_30m_membership.csv"))
     aggregated.add_argument("--out", type=Path, help="Optional output directory for failure reports.")

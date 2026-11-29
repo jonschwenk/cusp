@@ -110,6 +110,29 @@ python -m cusp.qc validate-aggregated `
   --membership "$OutDir\${Stem}_membership.csv"
 ```
 
+## Use An Irregular Polygon Grid
+
+This repository example uses four cells from the Arctic MPAS mesh supplied
+for issue #49. Set the grid path and ID attribute to match your own vector
+layer. CUSP reads the layer CRS and assigns observations to those cells.
+
+```bash
+python -m cusp.aggregate \
+  --input exports/latest/cusp_v1.3.csv \
+  --grid tests/fixtures/grids/mpas_arctic_subset.geojson \
+  --grid-id-column cell_id \
+  --data-dir runs/examples/custom-grid \
+  --temporal-link-days 31
+
+python -m cusp.qc validate-aggregated \
+  --input runs/examples/custom-grid/aggregated_custom_grid.csv \
+  --membership runs/examples/custom-grid/aggregated_custom_grid_membership.csv
+```
+
+Use `--grid-layer` to select a layer in a multilayer container. The
+[aggregation guide](aggregation-guide.md#aggregate-within-a-supplied-grid)
+describes boundary ties, exclusions, output IDs, and representative points.
+
 ## Sample Features On An Aggregated Table
 
 For a quick live smoke test on the aggregation created above:
@@ -117,7 +140,8 @@ For a quick live smoke test on the aggregation created above:
 The main feature-sampling knobs are:
 
 - `--input`: any point-like CUSP table with `lat`, `lon`, date/year
-  information, and a canonical ID such as `cusp_obs_id` or `cusp_30m_id`.
+  information, and a canonical ID such as `cusp_obs_id`, `cusp_30m_id`, or
+  `cusp_agg_id`.
 - `--output`: feature table CSV. The output keeps the ID, coordinates, date/year
   fields, and sampled feature columns.
 - `--manifest`: metadata for the feature run, including selected feature
