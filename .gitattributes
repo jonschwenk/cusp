@@ -1,3 +1,18 @@
+# Maintained code and documentation use LF on every checkout, including Windows.
+.gitattributes text eol=lf
+.gitignore text eol=lf
+.editorconfig text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.toml text eol=lf
+*.sh text eol=lf
+*.ps1 text eol=lf
+PROCESS_SCRIPT_METADATA.csv text eol=lf
+data/cusp_sources_bibtex.csv text eol=lf
+tests/fixtures/grids/*.geojson text eol=lf
+
 # Preserve release checksums across Windows and Unix checkouts.
 exports/** text eol=lf
 # Do not change checkout behavior for previously published snapshots.

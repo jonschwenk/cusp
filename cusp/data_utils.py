@@ -21,6 +21,20 @@ QUALITY_FLAG_PREFIX = "quality_flag_"
 DEFAULT_GPR_AGGREGATION_SPACING_M = 5.0
 
 
+def read_csv_with_grid_ids(path: str | Path, *, sep: str = ",") -> pd.DataFrame:
+    """Read a CUSP table with literal grid IDs and standard numeric/null parsing."""
+
+    frame = pd.read_csv(path, sep=sep, low_memory=False)
+    if "grid_id" in frame.columns:
+        # Cell names can equal pandas missing-value tokens. Read this column
+        # explicitly with NA inference disabled, preserving leading zeros too.
+        identifiers = pd.read_csv(
+            path, sep=sep, usecols=["grid_id"], dtype={"grid_id": str}, na_filter=False,
+        )
+        frame["grid_id"] = identifiers["grid_id"]
+    return frame
+
+
 def add_quality_flag(df, flag, mask=None):
     """Mark rows with a CUSP observation-quality flag indicator column.
 

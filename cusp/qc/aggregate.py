@@ -8,6 +8,7 @@ from typing import Any
 import pandas as pd
 
 from cusp.aggregate import AGGREGATED_COLUMNS
+from cusp.data_utils import read_csv_with_grid_ids
 
 
 @dataclass
@@ -23,7 +24,7 @@ class AggregateCheckResult:
 def load_aggregated_csv(path: str) -> pd.DataFrame:
     """Load an aggregation CSV with a stable QA row index."""
 
-    df = pd.read_csv(path, low_memory=False, converters={"grid_id": str})
+    df = read_csv_with_grid_ids(path)
     df.insert(0, "row_index", df.index)
     return df
 

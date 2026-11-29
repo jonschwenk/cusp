@@ -186,12 +186,30 @@ class CustomGridTests(unittest.TestCase):
                     self.assertIn("001", table.frame.grid_id.tolist())
 
     def test_grid_id_tokens_survive_csv_round_trip(self) -> None:
-        grid = gpd.GeoDataFrame({"grid_id": ["NA"]}, geometry=[box(0, 0, 2, 2)], crs=4326)
-        outputs = build_aggregation_tables(observation_table([(1, 1)], local=False), grid=grid)
+        tokens = ["NA", "N/A", "NaN", "NULL", "None", "null", "nan", "001", "cell,quoted"]
+        grid = gpd.GeoDataFrame(
+            {"grid_id": tokens}, geometry=[box(3 * i, 0, 3 * i + 2, 2) for i in range(len(tokens))],
+            crs=4326,
+        )
+        data = observation_table([(3 * i + 1, 1) for i in range(len(tokens))], local=False)
+        data.loc[0, ["thaw_depth", "pf_depth"]] = np.nan
+        outputs = build_aggregation_tables(data, grid=grid)
         with tempfile.TemporaryDirectory() as temporary:
             paths = write_bundle(outputs, Path(temporary))
-            self.assertTrue(run_aggregated_validation(paths.aggregated_output, membership_path=paths.membership_output).ok)
-            self.assertEqual(load_sampling_table(paths.aggregated_output).frame.grid_id.tolist(), ["NA"])
+            for ending in ("\n", "\r\n"):
+                with self.subTest(line_ending=repr(ending)):
+                    outputs.aggregated.to_csv(paths.aggregated_output, index=False, lineterminator=ending)
+                    result = run_aggregated_validation(paths.aggregated_output, membership_path=paths.membership_output)
+                    self.assertTrue(result.ok, result.summary)
+                    for suffix, separator in ((".csv", ","), (".tsv", "\t")):
+                        with self.subTest(suffix=suffix):
+                            input_path = Path(temporary) / f"sampling{suffix}"
+                            table = outputs.aggregated.assign(optional_measurement="N/A")
+                            table.to_csv(input_path, sep=separator, index=False, lineterminator=ending)
+                            loaded = load_sampling_table(input_path).frame
+                            self.assertEqual(loaded.grid_id.tolist(), tokens)
+                            self.assertTrue(pd.isna(loaded.thaw_depth.iloc[0]))
+                            self.assertTrue(loaded.optional_measurement.isna().all())
 
     def test_grid_layer_selection_and_shapefile_provenance(self) -> None:
         grid = load_custom_grid(SYNTHETIC)

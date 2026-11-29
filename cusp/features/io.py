@@ -7,6 +7,8 @@ from pathlib import Path
 import geopandas as gpd
 import pandas as pd
 
+from cusp.data_utils import read_csv_with_grid_ids
+
 from .models import SamplingTable
 
 
@@ -93,7 +95,7 @@ def load_sampling_table(path: str | Path, id_column: str | None = None) -> Sampl
     suffix = path.suffix.lower()
     if suffix in TABULAR_SUFFIXES:
         sep = "\t" if suffix == ".tsv" else ","
-        frame = pd.read_csv(path, sep=sep, low_memory=False, converters={"grid_id": str})
+        frame = read_csv_with_grid_ids(path, sep=sep)
     elif suffix in GEOSPATIAL_SUFFIXES:
         frame = gpd.read_file(path)
     else:
