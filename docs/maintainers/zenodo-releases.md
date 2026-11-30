@@ -4,10 +4,10 @@ This page defines the archival model for official CUSP dataset releases. It is
 written for maintainers preparing or depositing a release.
 
 !!! note "Verified archive status"
-    The existing CUSP Zenodo family contains v1.0 through v1.3. Its version
-    chain was checked on 2026-11-05. Every file inside the deposited v1.2 and
-    v1.3 ZIPs matches the corresponding local archived file byte for byte.
-    The v1.3 deposit followed approved public map review in the ingestion issue.
+    The CUSP Zenodo family contains v1.0 through v1.4. Its version chain and
+    v1.4 archive were checked on 2026-11-30. Deposited v1.2, v1.3 and v1.4
+    ZIP members match their corresponding local archives byte for byte.
+    The v1.4 sources received public map review and explicit maintainer approval.
 
 ## Existing Version Chain
 
@@ -19,6 +19,7 @@ Continue this family using **New version** on its latest published record.
 | v1.1 | [10.5281/zenodo.22802827](https://doi.org/10.5281/zenodo.22802827) |
 | v1.2 | [10.5281/zenodo.23171354](https://doi.org/10.5281/zenodo.23171354) |
 | v1.3 | [10.5281/zenodo.23984191](https://doi.org/10.5281/zenodo.23984191) |
+| v1.4 | [10.5281/zenodo.24663319](https://doi.org/10.5281/zenodo.24663319) |
 
 The concept DOI is
 [10.5281/zenodo.22802355](https://doi.org/10.5281/zenodo.22802355).
@@ -31,6 +32,12 @@ inside a `vX.Y/` directory. The v1.3 ZIP has SHA-256
 `448f4d00901642ee2b60cdc467fd099ea61d1363b75f3b8ce1f99a67858918ab`
 and contains the exact files from `exports/archived/v1.3/`. Its public download
 was verified against the local ZIP and every archived member after publication.
+
+The v1.4 archive contains 87,110 observations from 66 sources and preserves
+all v1.3 rows and canonical values. Its ZIP SHA-256 is
+`4624d24764f07a1add2de873cc0dadb2663b06360444f8039229ff0da122f1ac`. Its three members are the exact files in
+`exports/archived/v1.4/`; GitHub mirrors those individual files. Creator and
+contributor metadata and existing backup management access were preserved.
 
 The public record establishes the existing metadata and archive structure.
 Deposits can use an authenticated browser session. Authenticated API access
