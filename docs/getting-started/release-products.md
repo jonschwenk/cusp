@@ -6,24 +6,24 @@ files used inside the repository.
 
 ## Current Release
 
-The current public release is **CUSP v1.3**. Download the observation table and
+The current public release is **CUSP v1.4**. Download the observation table and
 keep its source bibliography and release metadata with your analysis.
 
 <div class="cusp-button-row" markdown="1">
 
-[Download the complete v1.3 Zenodo bundle](https://zenodo.org/records/23984191/files/v1.3.zip?download=1){ .md-button .md-button--primary }
-[Download the v1.3 CSV](https://github.com/jonschwenk/cusp/releases/download/v1.3/cusp_v1.3.csv){ .md-button .md-button--primary }
-[Download the source BibTeX](https://github.com/jonschwenk/cusp/releases/download/v1.3/cusp_sources_v1.3.bib){ .md-button }
-[Download release metadata](https://github.com/jonschwenk/cusp/releases/download/v1.3/RELEASE_INFO.md){ .md-button }
+[Download the complete v1.4 Zenodo bundle](https://zenodo.org/records/24663319/files/v1.4.zip?download=1){ .md-button .md-button--primary }
+[Download the v1.4 CSV](https://github.com/jonschwenk/cusp/releases/download/v1.4/cusp_v1.4.csv){ .md-button .md-button--primary }
+[Download the source BibTeX](https://github.com/jonschwenk/cusp/releases/download/v1.4/cusp_sources_v1.4.bib){ .md-button }
+[Download release metadata](https://github.com/jonschwenk/cusp/releases/download/v1.4/RELEASE_INFO.md){ .md-button }
 
 </div>
 
-The version-specific DOI is [10.5281/zenodo.23984191](https://doi.org/10.5281/zenodo.23984191).
-The [Zenodo record](https://zenodo.org/records/23984191) is part of the
+The version-specific DOI is [10.5281/zenodo.24663319](https://doi.org/10.5281/zenodo.24663319).
+The [Zenodo record](https://zenodo.org/records/24663319) is part of the
 [CUSP dataset concept record](https://doi.org/10.5281/zenodo.22802355). The
 GitHub downloads remain available as flat-file mirrors.
 
-[View v1.3 GitHub release notes and checksums](https://github.com/jonschwenk/cusp/releases/tag/v1.3)
+[View v1.4 GitHub release notes and checksums](https://github.com/jonschwenk/cusp/releases/tag/v1.4)
 
 ## Other Versions And Repository Copy
 

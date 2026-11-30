@@ -61,11 +61,11 @@ python -m cusp.qc validate-aggregated
 The defaults are relative to your current working directory, not to the Python
 installation directory. If you installed the tools and downloaded a versioned
 release CSV, run the following from the directory containing
-`cusp_v1.3.csv`:
+`cusp_v1.4.csv`:
 
 ```bash
 python -m cusp.aggregate \
-  --input cusp_v1.3.csv \
+  --input cusp_v1.4.csv \
   --data-dir cusp_aggregation
 
 python -m cusp.qc validate-aggregated \
@@ -110,7 +110,7 @@ window around that output date and does not impose a hard maximum group span.
 
 ```bash
 python -m cusp.aggregate \
-  --input exports/latest/cusp_v1.3.csv \
+  --input exports/latest/cusp_v1.4.csv \
   --output runs/examples/aggregated_100m_example.csv \
   --membership-output runs/examples/aggregated_100m_example_membership.csv \
   --flags-output runs/examples/aggregated_100m_example_qc_flags.csv \
@@ -139,7 +139,7 @@ your own layer for analysis.
 
 ```bash
 python -m cusp.aggregate \
-  --input exports/latest/cusp_v1.3.csv \
+  --input exports/latest/cusp_v1.4.csv \
   --grid tests/fixtures/grids/mpas_arctic_subset.geojson \
   --grid-id-column cell_id \
   --data-dir runs/examples/custom-grid

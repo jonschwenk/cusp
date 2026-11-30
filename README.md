@@ -18,7 +18,7 @@ the synthesis, and generate a BibTeX bibliography for the sources represented
 in your analysis.
 
 > [!NOTE]
-> CUSP v1.3 is archived on Zenodo as [version 1.3](https://doi.org/10.5281/zenodo.23984191)
+> CUSP v1.4 is archived on Zenodo as [version 1.4](https://doi.org/10.5281/zenodo.24663319)
 > under the [CUSP dataset concept record](https://doi.org/10.5281/zenodo.22802355).
 > Follow the citation displayed on the Zenodo record when citing this release.
 > The [Arctic Data Collaborative (ARDAC)](https://arcticdatascience.org/) is
@@ -40,14 +40,14 @@ in your analysis.
 <!-- CUSP_DATA_TRACKER:START -->
 <table>
   <tr>
-    <td align="center" width="33%"><strong><a href="https://github.com/jonschwenk/cusp/releases/tag/v1.3">v1.3</a></strong><br><sub>Latest release</sub></td>
-    <td align="center" width="33%"><strong>81,237</strong><br><sub>Total observations</sub></td>
-    <td align="center" width="33%"><strong>61</strong><br><sub>Included sources</sub></td>
+    <td align="center" width="33%"><strong><a href="https://github.com/jonschwenk/cusp/releases/tag/v1.4">v1.4</a></strong><br><sub>Latest release</sub></td>
+    <td align="center" width="33%"><strong>87,110</strong><br><sub>Total observations</sub></td>
+    <td align="center" width="33%"><strong>66</strong><br><sub>Included sources</sub></td>
   </tr>
   <tr>
-    <td align="center"><strong>63,817</strong><br><sub>Permafrost presence</sub></td>
-    <td align="center"><strong>17,420</strong><br><sub>Permafrost absence</sub></td>
-    <td align="center"><strong>59,756</strong><br><sub>ALT / thaw-depth measurements</sub></td>
+    <td align="center"><strong>69,593</strong><br><sub>Permafrost presence</sub></td>
+    <td align="center"><strong>17,517</strong><br><sub>Permafrost absence</sub></td>
+    <td align="center"><strong>65,532</strong><br><sub>ALT / thaw-depth measurements</sub></td>
   </tr>
 </table>
 <p><sub><strong>Note:</strong> ALT / thaw-depth measurements also carry a permafrost state, so this count overlaps the presence/absence counts.</sub></p>

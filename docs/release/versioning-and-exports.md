@@ -22,8 +22,8 @@ environmental feature sampling remain supported derived workflows, but their
 outputs are not canonical release artifacts.
 
 Zenodo is the preservation and DOI service for official dataset releases.
-CUSP v1.3 is published in the Zenodo version chain with DOI
-[10.5281/zenodo.23984191](https://doi.org/10.5281/zenodo.23984191) and belongs
+CUSP v1.4 is published in the Zenodo version chain with DOI
+[10.5281/zenodo.24663319](https://doi.org/10.5281/zenodo.24663319) and belongs
 to the [CUSP dataset concept record](https://doi.org/10.5281/zenodo.22802355).
 GitHub provides the development repository and exact release mirrors. ARDAC
 may serve and visualize a release, and should identify the CUSP version and
@@ -82,8 +82,8 @@ Use a real export tree inside the repo workspace:
 ```text
 exports/
   latest/
-    cusp_v1.3.csv
-    cusp_sources_v1.3.bib
+    cusp_v1.4.csv
+    cusp_sources_v1.4.bib
     RELEASE_INFO.md
   archived/
     v1.0/
@@ -99,6 +99,10 @@ exports/
     v1.3/
       cusp_v1.3.csv
       cusp_sources_v1.3.bib
+      RELEASE_INFO.md
+    v1.4/
+      cusp_v1.4.csv
+      cusp_sources_v1.4.bib
       RELEASE_INFO.md
 ```
 
@@ -178,9 +182,9 @@ Supported helper:
 
 ```bash
 python -m cusp.citations \
-  --input exports/latest/cusp_v1.3.csv \
-  --master-bib exports/latest/cusp_sources_v1.3.bib \
-  --output runs/examples/cusp_v1.3_references.bib
+  --input exports/latest/cusp_v1.4.csv \
+  --master-bib exports/latest/cusp_sources_v1.4.bib \
+  --output runs/examples/cusp_v1.4_references.bib
 ```
 
 This works with tables that contain either:
@@ -211,8 +215,8 @@ That means:
    and deterministic observation IDs.
 3. Decide the next dataset version.
 4. Run the scripted release gate, including strict docs validation, with
-   `python -m cusp.release_gate --version 1.3 --skip-feature-export --skip-gee-smoke`.
-5. Package the official bundle with `python -m cusp.export --version 1.3` and
+   `python -m cusp.release_gate --version 1.4 --skip-feature-export --skip-gee-smoke`.
+5. Package the official bundle with `python -m cusp.export --version 1.4` and
    no `--features-input` argument, updating the version for the release being
    prepared. Official exports also refresh the generated release tracker in
    `README.md` from `exports/latest/cusp_vX.Y.csv`.
@@ -226,7 +230,7 @@ That means:
 10. Publish a GitHub Release containing files byte-identical to the Zenodo
     record.
 
-Versions v1.0 through v1.2 are archived in the Zenodo version chain. CUSP v1.3
+Versions v1.0 through v1.3 are archived in the Zenodo version chain. CUSP v1.4
 continues that existing release family, with matching GitHub release files as
 mirrors.
 
