@@ -1,13 +1,14 @@
-# CUSP Dataset Discovery and Ingestion Runbook
+# CUSP Data Ingestion
 
-This runbook preserves the working process for finding candidate datasets,
-assessing whether they belong in CUSP, and carrying a selected source through a
-complete, reviewable ingestion. It is written for coding agents working with a
-CUSP maintainer.
+Use this runbook to evaluate and process a selected source after ingestion is
+authorized. Read the [repository guide](repo-overview.md) first. For finding new
+candidates, use [Data Discovery](data-discovery.md); it owns the search vocabulary,
+catalog strategy, candidate template and access-recovery procedure.
 
-Use this document together with, not instead of, the repository's schema and
-maintainer documentation. Source-specific scientific judgment should always be
-made explicit in code, metadata, and the final handoff.
+Use this document together with the repository's schema and maintainer
+documentation. Source-specific scientific judgment must be explicit in code,
+metadata and the final handoff. These defaults apply to new work; historical
+processor conventions are not blanket authorization to repeat an assumption.
 
 ## Roles and decision boundaries
 
@@ -45,24 +46,11 @@ does not create an upstream license or extend a synthesis license to its inputs.
 
 ### Discovery mode
 
-When asked to find new data, search for primary observational datasets and the
-papers or repository records that document them. Prefer canonical publisher,
-DOI, institutional repository, and data-archive pages over mirrors.
-
-For each plausible candidate, report:
-
-- title, authors, year, DOI, and canonical data URL;
-- geographic and temporal coverage;
-- observation type and measurement method;
-- approximate record count and available file formats;
-- whether coordinates, dates, depths, and detection limits appear usable;
-- license or other reuse basis;
-- likely overlap with existing CUSP sources; and
-- a recommendation with the main reason for or against ingestion.
-
-Unless the maintainer has already authorized end-to-end ingestion, stop after a
-shortlist and let the maintainer select candidates. Do not download or commit a
-large collection merely to determine whether it might be useful.
+Follow [Data Discovery](data-discovery.md) and
+[`$cusp-dataset-search`](../.agents/skills/cusp-dataset-search/SKILL.md).
+Discovery ends with a verified candidate record, overlap assessment and remaining
+questions. It does not authorize processing or release. Carry the evidence record
+into the source audit rather than restarting from an abstract.
 
 ### Candidate handoff mode
 
@@ -91,32 +79,6 @@ can hold the same intake information.
 Read the source landing page, paper, supplement, repository metadata, README,
 data dictionary, and license or terms before writing a processor. Inspect the
 actual downloadable files rather than relying only on an abstract.
-
-### Finding files when an access route fails
-
-A failed download route does not establish that a dataset is unavailable.
-Distinguish files that have not been located from files whose known download
-route is blocked or failing for the agent.
-
-- If a filename is known, search Google for the literal filename in quotation
-  marks, for example `"env_quadrat.csv"`. Inspect relevant results for the
-  original archive or provider landing page and follow its download controls.
-  Verify a recovered file against the provider's version, size and checksum
-  when available; a matching filename alone does not establish provenance.
-- Try the provider's normal landing-page and individual-file downloads as well
-  as its documented API when appropriate. Record which routes failed and why.
-  Do not describe an agent-specific access failure as general unavailability.
-- If the needed files still cannot be found or retrieved, explicitly flag the
-  access problem for user review in the tracking issue and the user-facing
-  handoff. Name the missing files, link the source, summarize the searches and
-  failed routes, and explain what work is blocked. Ask whether the user can
-  obtain the files through their browser or provide an existing download.
-  Do not silently leave the candidate deferred in a batch assessment.
-
-For example, issue #48's `env_quadrat.csv` was downloadable by the maintainer
-from Dryad even though the agent's requests failed. The maintainer found the
-archive by searching Google for the quoted filename. A downloaded copy was
-subsequently verified against Dryad's published checksum.
 
 Answer these questions in a candidate assessment:
 
@@ -180,6 +142,43 @@ not routinely chase every contributing provider for the same observations.
   contact-only records if a public archive appears or a provider offers them;
   do not require an author-contact campaign.
 
+### Scientific interpretation defaults
+
+Apply the current [canonical schema](../docs/user/data-schema.md) and registered
+[quality flags](../data/quality_flag_definitions.csv). Validation checks the
+representation; it cannot establish that a measurement really detected permafrost.
+
+| Source evidence | Default and required documentation |
+|---|---|
+| Explicit detected thaw/permafrost depth | Map to the correct depth quantity and `pf_observed = 1`; verify units, surface reference, method and detection meaning first. There is no universal depth threshold that changes detection to absence. |
+| Explicit non-detection to a measured limit | `pf_observed = 0`, positive `obs_limit`, blank canonical thaw/permafrost depths. This is a bounded no-detection. Apply registered flags as warranted. |
+| No detection, but only a protocol or profile-bottom limit | Use only when the documented protocol or complete observed profile supports that limit. State the source-specific interpretation and apply the corresponding registered flags; never copy a maximum depth from unrelated records. |
+| Rock/gravel refusal, uncompleted probe, blank field, unknown zero or sentinel | Not automatically a thaw boundary, absence, or zero depth. Preserve raw codes; exclude from canonical interpretation unless independent evidence supports a mapping. |
+| Frozen interval or detected frozen layer | Distinguish an interval bound from an exact upper permafrost boundary. Use a supported bound/flag or presence-only representation; do not turn the interval top into an exact depth by convenience. |
+| Seasonal frozen ground, winter negative temperatures or ice | Does not by itself demonstrate permafrost. Check season, material, persistence and source interpretation; distinguish water/snow ice and artificial freezing. |
+| Ground-temperature series | Require a documented thermal interpretation with suitable duration, sampling coverage, gaps and sensor accuracy. A negative annual mean or isolated winter readings is insufficient to establish continuous permafrost over at least two consecutive years. State algorithm, evidence and TI flag; seek review for a new consequential rule. |
+| Thaw-depth measurement versus annual maximum | Keep the measurement date and original quantity. Do not promote an instantaneous depth to annual maximum active-layer thickness. |
+| Visual or mapped classification | Only the schema-supported VI interpretation can omit a point-specific limit for no-detection; report the interpretation and coordinate support. This exception does not apply to ambiguous instrument failures. |
+| Missing or coarse field date | Recover the actual campaign/year/range first. Use only defensible documented representative dates with registered date flags. Retain original precision and fields; no default publication, laboratory or download date. |
+| Site coordinates or reconstructed transect positions | Preserve supplied precision, CRS and native identifiers. Record reconstruction inputs, uncertainty and appropriate flags. Do not give site-level locations the appearance of measured point accuracy. |
+| Missing units, depth reference, contradictory meanings | Resolve against original methods/dictionaries, document a defensible mapping, or hold/exclude the affected records with reasons. Do not guess from numeric magnitude alone. |
+
+A registered assumption flag describes a defensible interpretation; it does not
+license inventing missing evidence. Source-specific, consequential assumptions
+that cannot be resolved from documentation need maintainer review. Keep valid
+unambiguous records moving when they can be processed independently.
+
+### Retrieval and recovery
+
+Use [access recovery](data-discovery.md#recover-access-before-calling-data-unavailable)
+before classifying a known file as unavailable. Search literal filenames in
+quotes and provider download routes; verify version, actual contents and supplied
+checksums. Record failed routes separately from public accessibility. If access
+still fails, explicitly flag the file in the issue and handoff for user review;
+a user browser or existing download may succeed. Do not silently defer an entire
+source or declare it contact-only from an agent's HTTP error. Apply the accessible
+synthesis policy above when the original truly remains contact-only.
+
 ## Phase 2: source audit
 
 Create a concrete inventory before transforming the data:
@@ -207,7 +206,8 @@ Before assigning a new source key, search the current source registry,
 processed files, source metadata, citations, and duplication notes:
 
 - [`../cusp/canonical_observation_schema.json`](../cusp/canonical_observation_schema.json)
-- [`../data/source_metadata.csv`](../data/source_metadata.csv)
+- `data/source_metadata.csv` (generated when available; inspect source processors
+  and schema source keys if it is absent in a clean checkout)
 - [`../data/source_duplication_notes.csv`](../data/source_duplication_notes.csv)
 
 ## Phase 3: overlap and deduplication plan
@@ -309,9 +309,10 @@ data/Example_2026/
 - Normalize depths and observation limits to centimeters.
 - Represent unknown values as nulls, not undocumented numeric sentinels.
 - Populate at least `lon`, `lat`, `date`, `source`, `site_id`, `pf_observed`,
-  `pf_depth`, `thaw_depth`, and `obs_limit`; include `method` whenever possible.
+  `pf_depth`, `thaw_depth`, and `obs_limit`; include a registered `method` (`unknown` if genuinely undocumented).
 - Set `pf_observed = 1` when a numeric thaw or permafrost depth demonstrates a
-  detection.
+  detection. Verify detection semantics first; a numeric profile bottom or refusal
+  depth is not automatically a detected thaw or permafrost depth.
 - Use `pf_observed = 0` only for an explicit non-detection with a positive
   `obs_limit`, except for supported visual interpretations marked with
   `quality_flag_visual_interpretation = True`.
@@ -392,8 +393,10 @@ widest relevant validation after generation.
 ## Phase 6: public spatial review
 
 Before maintainer approval, prepare a reproducible mapping package for the
-source tracking issue. Post the maps and review details in issue comments so maintainers and
-the public can inspect the newly ingested observations.
+source tracking issue. When public issue updates are authorized, post the maps and review details in
+issue comments so maintainers and the public can inspect the newly ingested
+observations. Otherwise prepare the complete review package for posting approval;
+do not treat this runbook alone as authorization to publish comments.
 
 - Include a map of the newly ingested geographic positions. Where the source
   has interpretable numeric values, include maps or panels for active-layer or
@@ -457,6 +460,11 @@ The handoff should give the maintainer enough information to review the source
 without reconstructing the entire investigation from terminal history.
 
 ## Stop and ask the maintainer when
+
+Ask for the unresolved consequential decision, not renewed permission for work
+already authorized. Continue independent audit and implementation where possible;
+report conservative exclusions rather than manufacturing values. Pause dependent
+work when:
 
 - access requires credentials or acceptance of terms not already authorized;
 - redistribution rights or attribution requirements are unclear;

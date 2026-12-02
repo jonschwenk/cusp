@@ -1,0 +1,112 @@
+[
+  {
+    "id": "N01",
+    "title": "[Data]: NPR–A seismic shothole drill-note intervals and geolocated drill cards (1974–1981; 2026 v2)",
+    "status": "Public files retrieved",
+    "priority": "High",
+    "source_url": "https://dggs.alaska.gov/pubs/id/32137",
+    "doi": "10.14509/32137",
+    "issue_number": 52,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/52",
+    "issue_state": "open"
+  },
+  {
+    "id": "N02",
+    "title": "[Data]: ASTAR 2022 field logs distinguish frozen-ground refusal from rock and bedrock",
+    "status": "Public files retrieved",
+    "priority": "High",
+    "source_url": "https://dggs.alaska.gov/pubs/id/31010",
+    "doi": "10.14509/31010",
+    "issue_number": 53,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/53",
+    "issue_state": "open"
+  },
+  {
+    "id": "N03",
+    "title": "[Data]: Palmtag 2022 circumpolar soil-carbon pedons with permafrost-table and thaw-depth fields",
+    "status": "Public files retrieved",
+    "priority": "High",
+    "source_url": "https://bolin.su.se/data/palmtag-2022-pedon-1",
+    "doi": "10.17043/palmtag-2022-pedon-1",
+    "issue_number": 54,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/54",
+    "issue_state": "open"
+  },
+  {
+    "id": "N04",
+    "title": "[Data]: Central Mongolia soil profiles with explicit permafrost presence and excavation depths",
+    "status": "Public files retrieved; field-date gap",
+    "priority": "High, conditional on date recovery",
+    "source_url": "https://soil.copernicus.org/articles/7/563/2021/",
+    "doi": "10.5194/soil-7-563-2021",
+    "issue_number": 55,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/55",
+    "issue_state": "open"
+  },
+  {
+    "id": "N05",
+    "title": "[Data]: Pond Inlet 2025 tower-footprint ecological survey with measured thaw depths",
+    "status": "Public files retrieved",
+    "priority": "High",
+    "source_url": "https://arcticdata.io/catalog/view/doi:10.18739/A2VM4304T",
+    "doi": "10.18739/A2VM4304T",
+    "issue_number": 56,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/56",
+    "issue_state": "open"
+  },
+  {
+    "id": "N06",
+    "title": "[Data]: Council Alaska June 2025 tower-footprint survey with 40 thaw-probe measurements",
+    "status": "Public files retrieved",
+    "priority": "High",
+    "source_url": "https://arcticdata.io/catalog/view/doi:10.18739/A2MW28H0H",
+    "doi": "10.18739/A2MW28H0H",
+    "issue_number": 57,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/57",
+    "issue_state": "open"
+  },
+  {
+    "id": "N07",
+    "title": "[Data]: Russian Yamal 2007–2008 geobotanical relevés with dated thaw-depth measurements",
+    "status": "Public files retrieved",
+    "priority": "High with semantic exclusions",
+    "source_url": "https://doi.pangaea.de/10.1594/PANGAEA.842691",
+    "doi": "10.1594/PANGAEA.842691",
+    "issue_number": 58,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/58",
+    "issue_state": "open"
+  },
+  {
+    "id": "N08",
+    "title": "[Data]: ThinIce drilling-mud-sump borehole temperatures and locations (Mackenzie Delta, 2021–2025)",
+    "status": "Public files retrieved; thermal suitability conditional",
+    "priority": "Medium",
+    "source_url": "https://zenodo.org/records/18154425",
+    "doi": "10.5281/zenodo.18154425",
+    "issue_number": 59,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/59",
+    "issue_state": "open"
+  },
+  {
+    "id": "N09",
+    "title": "[Data]: Svalbard 2021 frost-tube thaw measurements recovered from companion archive",
+    "status": "Public measurements recovered; primary NetCDF mismatch",
+    "priority": "High, after coordinate/license audit",
+    "source_url": "https://archive.sigma2.no/dataset/96F85B01-E00D-4EA5-A250-58A498C36159",
+    "doi": "10.11582/2024.00092",
+    "issue_number": 60,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/60",
+    "issue_state": "open"
+  },
+  {
+    "id": "N10",
+    "title": "[Archive lead]: Golder's Alaska North Slope geotechnical GIS and historical borehole reports",
+    "status": "Database described; public download not located",
+    "priority": "Archive lead",
+    "source_url": "https://ascelibrary.org/doi/10.1061/9780784412978.027",
+    "doi": "10.1061/9780784412978.027",
+    "issue_number": 61,
+    "issue_url": "https://github.com/jonschwenk/cusp/issues/61",
+    "issue_state": "open"
+  }
+]

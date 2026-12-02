@@ -1,0 +1,108 @@
+[
+  {
+    "lane": "ecology",
+    "round": 1,
+    "queries": [
+      "\"thaw depth\" \"Dryad\" permafrost dataset -Errington -FireALT",
+      "\"frost table\" \"PANGAEA\" dataset -Disko -myThaw",
+      "\"active layer\" \"Zenodo\" field measurements dataset peatland -Streletskiy -myThaw",
+      "\"thaw depth\" data \"forest inventory\""
+    ]
+  },
+  {
+    "lane": "global",
+    "round": 1,
+    "queries": [
+      "\"permafrost\" \"borehole logs\" Svalbard data download",
+      "\"глубина протаивания\" \"данные\" PANGAEA",
+      "\"permafrost\" \"airport\" \"geotechnical report\" borehole",
+      "\"permafrost\" \"soil profiles\" \"data\" Mongolia"
+    ]
+  },
+  {
+    "lane": "engineering",
+    "round": 1,
+    "queries": [
+      "\"Husky Drop Zone\" \"borehole\" data",
+      "\"permafrost\" \"geotechnical database\" download Nunavut",
+      "\"shothole\" database permafrost download lithology",
+      "\"Alaska\" \"geotechnical\" \"database\" boreholes download"
+    ]
+  },
+  {
+    "lane": "targeted",
+    "round": 2,
+    "queries": [
+      "\"Husky Drop Zone\" \"HDZ1.pdf\"",
+      "\"21508754\" drilling sumps",
+      "\"26,162\" \"shot\" database download",
+      "\"Palmtag\" \"2022\" \"pedon\" permafrost"
+    ]
+  },
+  {
+    "lane": "access-recovery",
+    "round": 3,
+    "queries": [
+      "\"Shothole Documentation.pdf\" download 4490",
+      "\"6833\" \"288754\" database download",
+      "\"temperature_permafrost_paper.csv\" download",
+      "\"Husky Drop Zone\" \"HDZ1.pdf\" zenodo data"
+    ]
+  },
+  {
+    "lane": "new-campaigns",
+    "round": 3,
+    "queries": [
+      "site:doi.pangaea.de \"thaw depth\" \"vegetation\" -myThaw -ALLena -Boike -Veremeeva -Sjöberg",
+      "site:bolin.su.se/data \"active layer\" -sannel -spatial -palmtag",
+      "site:zenodo.org \"thaw depth\" \"CSV\" -myThaw -CUSP -FireALT",
+      "\"Sixty-year legacy\" \"active layer\" Dryad data coordinates"
+    ]
+  },
+  {
+    "lane": "catalog-followup",
+    "round": 4,
+    "queries": [
+      "\"10.18739/A2VM4304T\"",
+      "\"10.18739/A20C4SN0H\"",
+      "\"Soil layer characteristics\" \"2018-2019\"",
+      "\"10.15485/3376634\""
+    ]
+  },
+  {
+    "lane": "targeted-catalog-followup",
+    "round": 2,
+    "queries": [
+      "site:dggs.alaska.gov \"shot-hole\" database download ASTAR",
+      "\"seismic shothole\" \"database\" \"Open File\" 2014 2015 download",
+      "\"Husky Drop Zone\" \"14759121\"",
+      "\"Ground Temperature Data at Drilling Mud Sumps\""
+    ]
+  },
+  {
+    "lane": "file-and-archive-recovery",
+    "round": 3,
+    "queries": [
+      "\"6833\" \"zip\" \"shothole\"",
+      "\"Husky_DropZone\" \"borehole\" data zenodo",
+      "\"temperature_permafrost_paper.csv\"",
+      "\"Tanana\" \"thaw depth\" \"data\" \"Forest Inventory\"",
+      "\"Husky\" \"HDZ1.pdf\" (domain zenodo.org)",
+      "\"permafrost\" \"soil\" \"thaw\" \"Dryad\" Mongolia (domain datadryad.org)"
+    ]
+  },
+  {
+    "lane": "source-verification",
+    "round": 4,
+    "queries": [
+      "\"Soil layer characteristics from the Toolik\" download",
+      "\"GIS Compilation of Alaska North Slope Geotechnical Data\" database download",
+      "\"Pond_Inlet_NU_July2025_Thaw_Depth_ODS.ods\"",
+      "\"Active layer thaw and vegetation data\" Svalbard",
+      "\"HDZ1.pdf\" \"Husky\" -site:zenodo.org",
+      "\"Garrigus\" \"Wilson\" \"geotechnical\" \"database\" Alaska download",
+      "\"Active layer thaw and vegetation data for a study of soil thaw and vegetation relationship in Svalbard.nc\"",
+      "\"Script for High Arctic vegetation communities with a thick moss layer slow active layer thaw\""
+    ]
+  }
+]

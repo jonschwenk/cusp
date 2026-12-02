@@ -1,0 +1,132 @@
+[
+  {
+    "log": "catalog-log-round1.json",
+    "name": "canada-road",
+    "url": "https://open.canada.ca/data/api/action/package_search?q=%22borehole%22+AND+%28%22highway%22+OR+%22pipeline%22%29&rows=20",
+    "retrieved_utc": "2026-11-24T09:21:49.455697-07:00",
+    "status": "ok",
+    "total": 0,
+    "records_received": 0,
+    "error": null
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "datacite-pipeline",
+    "url": "https://api.datacite.org/dois?query=pipeline+AND+%28borehole+OR+geotechnical%29+AND+%28Alaska+OR+Canada%29&page%5Bsize%5D=20",
+    "retrieved_utc": "2026-11-24T09:21:49.456736-07:00",
+    "status": "ok",
+    "total": 23,
+    "records_received": 20,
+    "error": null
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "datacite-archaeology",
+    "url": "https://api.datacite.org/dois?query=%28archaeology+OR+archaeological%29+AND+%28permafrost+OR+Qajaa%29&page%5Bsize%5D=20",
+    "retrieved_utc": "2026-11-24T09:21:49.457487-07:00",
+    "status": "error",
+    "total": null,
+    "records_received": 1,
+    "error": "response exceeds metadata budget"
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "datacite-mining",
+    "url": "https://api.datacite.org/dois?query=%28mine+OR+landfill+OR+remediation%29+AND+permafrost&page%5Bsize%5D=20",
+    "retrieved_utc": "2026-11-24T09:21:49.884268-07:00",
+    "status": "error",
+    "total": null,
+    "records_received": 1,
+    "error": "response exceeds metadata budget"
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "canada-municipal",
+    "url": "https://open.canada.ca/data/api/action/package_search?q=permafrost+AND+%28Iqaluit+OR+Yellowknife+OR+Inuvik%29&rows=20",
+    "retrieved_utc": "2026-11-24T09:21:51.3645-07:00",
+    "status": "ok",
+    "total": 0,
+    "records_received": 0,
+    "error": null
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "datacite-russian",
+    "url": "https://api.datacite.org/dois?query=%28%D0%BC%D0%B5%D1%80%D0%B7%D0%BB%D0%BE%D1%82%D0%B0+OR+%D0%B3%D0%B5%D0%BE%D0%BA%D1%80%D0%B8%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5+OR+%22frozen+ground%22%29+AND+%28%D0%AF%D0%BA%D1%83%D1%82%D1%81%D0%BA+OR+Yakutsk+OR+Norilsk+OR+%D0%AF%D0%BC%D0%B0%D0%BB%29&page%5Bsize%5D=20",
+    "retrieved_utc": "2026-11-24T09:21:51.697463-07:00",
+    "status": "ok",
+    "total": 13,
+    "records_received": 13,
+    "error": null
+  },
+  {
+    "log": "catalog-log-round1.json",
+    "name": "erddap-russia",
+    "url": "https://data.permafrostnet.ca/erddap/search/index.json?searchFor=Russia&itemsPerPage=20&page=1",
+    "retrieved_utc": "2026-11-24T09:21:53.354342-07:00",
+    "status": "error",
+    "total": null,
+    "records_received": 1,
+    "error": "HTTP Error 404: "
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "canada-shothole",
+    "url": "https://open.canada.ca/data/api/action/package_search?q=shothole&rows=20",
+    "retrieved_utc": "2026-11-24T09:22:55.015579-07:00",
+    "status": "ok",
+    "total": 1,
+    "records_received": 1,
+    "error": null
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "datacite-pipeline-page2",
+    "url": "https://api.datacite.org/dois?query=pipeline+AND+%28borehole+OR+geotechnical%29+AND+%28Alaska+OR+Canada%29&page%5Bsize%5D=20&page%5Bnumber%5D=2",
+    "retrieved_utc": "2026-11-24T09:22:55.017349-07:00",
+    "status": "ok",
+    "total": 23,
+    "records_received": 3,
+    "error": null
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "datacite-qajaa",
+    "url": "https://api.datacite.org/dois?query=Qajaa&page%5Bsize%5D=3",
+    "retrieved_utc": "2026-11-24T09:22:55.018402-07:00",
+    "status": "ok",
+    "total": 0,
+    "records_received": 0,
+    "error": null
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "datacite-mine-data",
+    "url": "https://api.datacite.org/dois?query=permafrost+AND+%22mine%22+AND+borehole&page%5Bsize%5D=3",
+    "retrieved_utc": "2026-11-24T09:22:55.450487-07:00",
+    "status": "ok",
+    "total": 2,
+    "records_received": 2,
+    "error": null
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "canada-iqaluit",
+    "url": "https://open.canada.ca/data/api/action/package_search?q=Iqaluit&rows=20",
+    "retrieved_utc": "2026-11-24T09:22:55.779957-07:00",
+    "status": "ok",
+    "total": 21,
+    "records_received": 20,
+    "error": null
+  },
+  {
+    "log": "catalog-log.json",
+    "name": "datacite-norilsk",
+    "url": "https://api.datacite.org/dois?query=Norilsk+AND+borehole&page%5Bsize%5D=3",
+    "retrieved_utc": "2026-11-24T09:22:55.969198-07:00",
+    "status": "ok",
+    "total": 2,
+    "records_received": 2,
+    "error": null
+  }
+]

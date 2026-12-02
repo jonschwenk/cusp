@@ -1,0 +1,122 @@
+[
+  {
+    "lane": "road",
+    "round": 1,
+    "queries": [
+      "site:dot.alaska.gov \"geotechnical\" \"permafrost\" \"boring logs\"",
+      "site:agdc.us \"borehole\" \"geotechnical\"",
+      "site:reviewboard.ca \"Mackenzie\" \"borehole logs\"",
+      "\"Inuvik\" \"Tuktoyaktuk\" \"borehole logs\" geotechnical report"
+    ]
+  },
+  {
+    "lane": "other",
+    "round": 1,
+    "queries": [
+      "permafrost insurance claim foundation subsidence geotechnical court Alaska Canada report",
+      "site:dec.alaska.gov \"permafrost\" \"boring logs\"",
+      "archaeology permafrost excavation stratigraphy field data frozen depth Svalbard Greenland dataset",
+      "mine closure environmental assessment \"permafrost\" \"borehole logs\""
+    ]
+  },
+  {
+    "lane": "local",
+    "round": 1,
+    "queries": [
+      "site:fnsb.gov \"geotechnical\" \"permafrost\"",
+      "site:fairbanksalaska.us \"geotechnical\" \"permafrost\"",
+      "site:yellowknife.ca \"geotechnical\" \"permafrost\"",
+      "site:iqaluit.ca \"geotechnical\" \"borehole\""
+    ]
+  },
+  {
+    "lane": "russian",
+    "round": 1,
+    "queries": [
+      "\"инженерно-геологические\" \"скважин\" \"Якутск\" \"отчет\" pdf",
+      "\"многолетнемерзлых\" \"каталог скважин\" \"координаты\"",
+      "\"Салехард\" \"инженерно-геологические\" \"разрезы\" pdf",
+      "\"геокриологические\" \"скважин\" \"данные\" \"архив\""
+    ]
+  },
+  {
+    "lane": "road",
+    "round": 2,
+    "queries": [
+      "\"Alaska LNG\" \"geotechnical\" \"borehole logs\" public",
+      "site:dot.alaska.gov \"GEOTECHNICAL\" \"frozen\" \"logs\" pdf",
+      "\"Dalton Highway\" \"borehole\" \"geotechnical report\"",
+      "\"Permafrost geotechnical borehole data synthesis\" \"2013\""
+    ]
+  },
+  {
+    "lane": "local",
+    "round": 2,
+    "queries": [
+      "site:fnsb.gov \"geotechnical\"",
+      "site:fairbanksalaska.us \"soil\" \"boring\"",
+      "site:iqaluit.ca \"geotechnical\" \"logs\"",
+      "site:inuvik.ca \"geotechnical\" OR \"borehole\""
+    ]
+  },
+  {
+    "lane": "other",
+    "round": 2,
+    "queries": [
+      "site:dec.alaska.gov \"boring logs\" \"frozen\"",
+      "\"permafrost\" \"insurance\" \"court\" Alaska",
+      "\"permafrost\" \"geotechnical\" \"landfill\" report Iqaluit",
+      "\"permafrost\" \"archaeological\" \"thaw depth\" dataset Greenland"
+    ]
+  },
+  {
+    "lane": "russian",
+    "round": 2,
+    "queries": [
+      "site:cryosphere.ru \"скважин\" \"координаты\"",
+      "site:permafrost.su \"скважин\" \"таблица\"",
+      "\"Якутск\" \"инженерно-геологические\" \"общественные обсуждения\" отчет",
+      "\"Норильск\" \"инженерно-геологические\" \"скважин\" pdf"
+    ]
+  },
+  {
+    "lane": "road",
+    "round": 3,
+    "queries": [
+      "site:dot.alaska.gov \"Geotechnical Investigations for the Dalton\"",
+      "site:agdc.us \"Geotechnical\" \"2015\"",
+      "\"Alaska Pipeline Project\" \"shallow boreholes\" \"data\"",
+      "\"Kiggiak\" \"C22130\" pipeline boreholes"
+    ]
+  },
+  {
+    "lane": "local",
+    "round": 3,
+    "queries": [
+      "\"Fairbanks North Star Borough\" \"geotechnical report\" pdf",
+      "\"City of Fairbanks\" \"geotechnical\" \"report\" pdf",
+      "\"Fairbanks\" \"school\" \"geotechnical\" \"borehole\"",
+      "\"Iqaluit\" \"geotechnical\" \"permafrost\" \"2018\""
+    ]
+  },
+  {
+    "lane": "other",
+    "round": 3,
+    "queries": [
+      "site:law.justia.com \"Alaska Pacific\" \"Collins\" permafrost",
+      "site:dec.alaska.gov \"boring\" \"permafrost\" \"report\"",
+      "\"permafrost\" \"railway\" \"boreholes\" \"data\"",
+      "\"Greenland\" \"archaeological\" \"temperature\" \"dataset\" Qajaa"
+    ]
+  },
+  {
+    "lane": "russian",
+    "round": 3,
+    "queries": [
+      "site:yakutskcity.ru \"мерзлых\" \"скважин\"",
+      "site:ecom.su \"инженерно-геологические\" \"Норильск\"",
+      "\"Криосфера Земли\" \"Якутск\" \"сезонного протаивания\" \"таблица\"",
+      "\"Магадан\" \"инженерно-геологические\" \"каталог\" \"скважин\""
+    ]
+  }
+]
