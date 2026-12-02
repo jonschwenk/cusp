@@ -1,0 +1,4 @@
+lon,lat,date,source,site_id,pf_observed,pf_depth,thaw_depth,obs_limit,method,quality_flag_coord_site_level,quality_flag_lower_bound_absence,quality_flag_source_unit_or_code_recoded,fixture_row,native_id,raw_state,raw_depth_cm,raw_penetration_cm
+-149.5,68.5,2020-08-15,onboarding_fixture,,1,,42.0,,tp,True,False,False,A,,detected,42,
+-149.5,68.5,2020-08-15,onboarding_fixture,,0,,,100.0,tp,True,True,True,C,,NR,,100
+-149.5,68.5,2021-08-15,onboarding_fixture,,1,,51.0,,tp,True,False,False,G,123,detected,51,

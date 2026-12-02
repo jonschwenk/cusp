@@ -6,6 +6,12 @@ source has been reviewed through the
 the canonical processing decisions, quality flags, deduplication, validation,
 and release integration.
 
+For agent-assisted implementation, start with the
+[repository agent guide](https://github.com/jonschwenk/cusp/blob/main/agents/repo-overview.md)
+and [ingestion workflow](https://github.com/jonschwenk/cusp/blob/main/agents/dataset-ingestion.md).
+These distinguish source audit, implementation, scientific review and release;
+they do not require prior chat context or maintainer credentials.
+
 ## What To Add
 
 For a new source called `Example_2026`, create:
@@ -53,7 +59,8 @@ data/Example_2026/processed_example_2026.csv
 The easiest path is to use the helpers in
 [data_utils.py](https://github.com/jonschwenk/cusp/blob/main/cusp/data_utils.py)
 where they fit, then finish with `data_utils.check_columns(df)` before
-writing.
+writing. This helper prints diagnostics; it is not a substitute for assertions,
+canonical validation and QC.
 
 ## Minimum Processed-Table Contract
 
@@ -69,13 +76,12 @@ The processed CSV must include these columns:
 - `thaw_depth`
 - `obs_limit`
 
-It should also include:
+New processors must also include:
 
 - `method`
 
-The build currently fills a missing `method` column if necessary, but new
-contributions should provide it directly whenever possible. If the observation
-tool is truly unknown, set:
+The build can fill a missing `method` column for legacy inputs. New processors
+should not depend on that fallback. If the observation tool is truly unknown, set:
 
 - `method = "unknown"`
 
@@ -171,8 +177,9 @@ python -m cusp.qc validate-aggregated
 
 ## Step 8: Post Public Spatial Review
 
-Before approving a new source, prepare maps and post a review package in the
-source tracking issue. Include stable
+Before approving a new source, prepare maps and a review package for the
+source tracking issue. Post it when issue updates are authorized; otherwise
+deliver the complete package to the supervising user for posting. Include stable
 public image embeds for a map of newly ingested locations and, when numeric
 measurements are interpretable, maps or panels of active-layer or thaw depth
 and permafrost depth. Label units and keep the measurement types distinct.
@@ -185,8 +192,8 @@ the grouping, statistic, and spatial or temporal scale.
 
 Link the exact plotted data and map-generation code or workflow so the review
 can be reproduced. Include units, observation counts, date coverage, omitted
-records and reasons, and material caveats. Post the package in issue comments
-with links reviewers can open without repository credentials.
+records and reasons, and material caveats. For authorized issue posts, use links
+reviewers can open without repository credentials.
 
 The [Yukon review maps and rendering script](https://github.com/jonschwenk/cusp/tree/main/data/Yukon_Permafrost_Database#public-spatial-review)
 provide an example. Derive the plotted quantities and repeat handling from the
@@ -214,7 +221,8 @@ treated as a new dataset version under
 - run the source script
 - rebuild the working observation table
 - run QA
-- post reproducible maps and plot data in the public tracking issue
+- prepare reproducible maps and plot data; post in the tracking issue when
+  authorized, or deliver the package to the supervising user
 - obtain explicit scientific and release approval in that issue before Zenodo staging
 
 Maintainers make final release-clearance decisions. See

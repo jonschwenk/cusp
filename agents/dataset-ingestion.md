@@ -10,6 +10,27 @@ documentation. Source-specific scientific judgment must be explicit in code,
 metadata and the final handoff. These defaults apply to new work; historical
 processor conventions are not blanket authorization to repeat an assumption.
 
+## Start here: one source, one reviewable contribution
+
+1. Read the candidate issue and linked decisions; establish what is authorized
+   and whether another contributor is already processing the source.
+2. Audit the actual versioned files and measurement semantics. Decide whether
+   there is a defensible usable subset before implementing a processor.
+3. Write down field mappings, assumptions, exclusions and overlap rules. Resolve
+   consequential ambiguities, or hold affected rows while processing the clear
+   subset. Do not fill gaps merely to complete all rows.
+4. Implement the source processor, citation and registry/metadata changes; run
+   source-level checks, then integration validation when the ingestion is ready.
+5. Deliver a PR or local handoff with row accounting, reproducibility evidence
+   and review maps. Maintainer approval and a dataset release are later steps.
+
+"Ready for review" means another person can reproduce the represented records
+and understand every material assumption, exclusion and unresolved question.
+It does not mean every raw row was used or that the source is approved. A
+partial audit with a precise blocker is preferable to an invented complete
+ingestion. If no rows can be represented honestly, document that outcome instead
+of adding an empty processor or a new registered source.
+
 ## Roles and decision boundaries
 
 The maintainer owns these decisions:
@@ -19,19 +40,6 @@ The maintainer owns these decisions:
 - which record should be retained when overlap cannot be resolved objectively;
 - whether reuse permissions are adequate; and
 - whether a processed source is approved for a public release.
-
-The agent is expected to:
-
-- investigate the candidate in detail;
-- identify access, provenance, licensing, and citation information;
-- inspect the actual files and measurement semantics;
-- assess overlap with sources already in CUSP;
-- recommend proceeding, deferring, or declining;
-- implement the processor and metadata when the source is suitable;
-- perform source-level deduplication with auditable rules;
-- run validation and tests; and
-- report every material transformation, exclusion, uncertainty, and remaining
-  decision.
 
 Do not force an ingestion merely because a candidate was proposed. A careful
 recommendation that a source is out of scope, inaccessible, redundant, or too
@@ -154,19 +162,29 @@ representation; it cannot establish that a measurement really detected permafros
 | Explicit non-detection to a measured limit | `pf_observed = 0`, positive `obs_limit`, blank canonical thaw/permafrost depths. This is a bounded no-detection. Apply registered flags as warranted. |
 | No detection, but only a protocol or profile-bottom limit | Use only when the documented protocol or complete observed profile supports that limit. State the source-specific interpretation and apply the corresponding registered flags; never copy a maximum depth from unrelated records. |
 | Rock/gravel refusal, uncompleted probe, blank field, unknown zero or sentinel | Not automatically a thaw boundary, absence, or zero depth. Preserve raw codes; exclude from canonical interpretation unless independent evidence supports a mapping. |
-| Frozen interval or detected frozen layer | Distinguish an interval bound from an exact upper permafrost boundary. Use a supported bound/flag or presence-only representation; do not turn the interval top into an exact depth by convenience. |
+| Interval explicitly identified as permafrost | Distinguish an interval bound from an exact upper permafrost boundary. Use a supported bound/flag or presence-only representation; do not turn the interval top into an exact depth by convenience. A merely frozen layer still needs evidence distinguishing seasonal frost. |
 | Seasonal frozen ground, winter negative temperatures or ice | Does not by itself demonstrate permafrost. Check season, material, persistence and source interpretation; distinguish water/snow ice and artificial freezing. |
 | Ground-temperature series | Require a documented thermal interpretation with suitable duration, sampling coverage, gaps and sensor accuracy. A negative annual mean or isolated winter readings is insufficient to establish continuous permafrost over at least two consecutive years. State algorithm, evidence and TI flag; seek review for a new consequential rule. |
 | Thaw-depth measurement versus annual maximum | Keep the measurement date and original quantity. Do not promote an instantaneous depth to annual maximum active-layer thickness. |
 | Visual or mapped classification | Only the schema-supported VI interpretation can omit a point-specific limit for no-detection; report the interpretation and coordinate support. This exception does not apply to ambiguous instrument failures. |
 | Missing or coarse field date | Recover the actual campaign/year/range first. Use only defensible documented representative dates with registered date flags. Retain original precision and fields; no default publication, laboratory or download date. |
-| Site coordinates or reconstructed transect positions | Preserve supplied precision, CRS and native identifiers. Record reconstruction inputs, uncertainty and appropriate flags. Do not give site-level locations the appearance of measured point accuracy. |
+| Site coordinates or reconstructed transect positions | Preserve supplied precision, CRS and native identifiers. Record spatial origin/orientation, reconstruction inputs, uncertainty and flags. Relative offsets alone cannot locate a probe. Site-level representation can be useful when documented, but a coordinate flag does not make an unsupported centroid adequate; seek review when admissibility is unresolved. |
 | Missing units, depth reference, contradictory meanings | Resolve against original methods/dictionaries, document a defensible mapping, or hold/exclude the affected records with reasons. Do not guess from numeric magnitude alone. |
 
 A registered assumption flag describes a defensible interpretation; it does not
 license inventing missing evidence. Source-specific, consequential assumptions
 that cannot be resolved from documentation need maintainer review. Keep valid
 unambiguous records moving when they can be processed independently.
+
+Preserve the reported quantity: fill `thaw_depth` or `pf_depth` according to its
+definition, not both automatically. If source methods establish their
+equivalence, document why both are populated. Keep censored expressions such as
+`>100`, `<20` or an interval in raw/provenance fields; their endpoint is not an
+exact measured boundary. Under the current contract, a confirmed presence row
+with neither numeric depth requires `upper_bound_presence` (UB), including a
+visual presence without depth. Preserve the actual supporting bounds and
+interpretation; never invent a depth to satisfy that relationship. Check the
+current schema validator as well as the flag descriptions for these dependencies.
 
 ### Retrieval and recovery
 
@@ -201,6 +219,15 @@ Preserve the raw source faithfully. Do not silently repair or overwrite source
 files. If redistribution, file size, credentials, or download mechanics prevent
 raw files from being committed, document the exact retrieval and manual steps
 in the processor metadata.
+
+Keep the original filename/version, retrieval URL and checksum for each input
+used. If a raw archive is too large to include, retain permitted compact inputs
+or a deterministic extraction/download procedure, with checksums that connect
+the working inputs to the archive. Do not replace a source file with an edited
+copy under its original name. Preserve a raw row/log identifier so the review
+can trace retained and excluded records back to evidence. Decide what the unit
+of observation is: interval rows, repeated station attributes and sensor
+readings need not each represent an independent CUSP observation.
 
 Before assigning a new source key, search the current source registry,
 processed files, source metadata, citations, and duplication notes:
@@ -240,6 +267,20 @@ information, or documented provenance.
 The exact-duplicate handling in `cusp.build` is only a final safety net. It does
 not replace source-level overlap analysis and must not be expanded into a broad
 cross-source proximity filter.
+
+If independently measured records become identical after date or coordinate
+approximation, quantify that loss of distinguishability and inspect build
+deletions. Use source-supported identifiers or a documented representation
+review; do not alter measured values, invent coordinates/dates, or change the
+canonical ID algorithm just to keep rows unique.
+
+Use mutually exclusive disposition categories for accounting (for example,
+retained, known duplicate, uninterpretable, missing essential metadata, held for
+review). If one row has several problems, assign one primary disposition and
+preserve secondary reasons. Report counts before and after any one-to-many
+extraction or many-to-one aggregation separately; raw rows need not equal final
+observations. Do not count interval rows as independent observations just to
+balance a ledger.
 
 ### Build an auditable comparison
 
@@ -304,6 +345,8 @@ data/Example_2026/
 - Preserve useful raw identifiers and provenance fields in the processed
   all-fields output.
 - Convert coordinates to WGS84 longitude and latitude (`EPSG:4326`).
+- Verify axis order, hemisphere, CRS transformation and plausible placement
+  within the documented campaign footprint, not just global numeric ranges.
 - Normalize dates to `YYYY-MM-DD` while documenting reduced precision or
   imputation.
 - Normalize depths and observation limits to centimeters.
@@ -322,6 +365,23 @@ data/Example_2026/
 - Add the source key and controlled vocabulary additions to
   [`../cusp/canonical_observation_schema.json`](../cusp/canonical_observation_schema.json)
   only when needed. Registry changes should be additive and narrowly scoped.
+
+Choose the source directory name as the exact registered source key. Add the
+data citation to `data/cusp_sources.bib` using that key as its BibTeX entry key;
+the generated source-reference crosswalk joins on this identity. Cite the data
+version actually used and preserve underlying-provider attribution for
+syntheses. Regenerate `data/cusp_sources_bibtex.csv` through the build rather
+than editing it. Inspect the resulting citation/crosswalk, not just the header's
+DOI string. Record investigated overlap in both affected process headers and in
+duplication notes where appropriate.
+
+The [adding-data guide](../docs/maintainers/adding-data.md) recommends
+`data_utils.check_columns(df)`, but that helper prints diagnostics and does not
+raise on all problems. It is not a validator. Use explicit assertions for your
+mapping/accounting rules and run the build and QC checks below. In particular,
+verify the expected row-level flags and trace several retained and excluded
+rows back to the raw evidence. A successful CSV write proves neither semantics
+nor schema validity.
 
 Do not discard a record just to make validation pass. Either represent it
 honestly with a documented flag or limitation, or exclude it for a clear,
@@ -358,7 +418,8 @@ indicate that the upstream data changed.
 
 Useful invariants include:
 
-- raw rows equal retained rows plus exclusions by reported reason;
+- within each processing stage, input records equal retained plus held/excluded
+  records by primary reason; separately account for extraction and aggregation;
 - expected overlap matches are stable;
 - no invalid coordinates or impossible depths remain;
 - presence and absence semantics satisfy the canonical rules; and
@@ -371,29 +432,58 @@ rows. Do not rely only on a successful exit code. Check coordinate ranges,
 dates, depth units, null patterns, methods, state or region labels, source IDs,
 quality flags, and raw-to-processed accounting.
 
-Use the repository's active Python environment and run the relevant commands:
+Use the checkout's Python environment; setup is in the repository guide. Check
+metadata and the processor first, before a full build:
 
-```powershell
+```text
+python -m cusp.generate_process_script_metadata --check --strict data/Example_2026/process_example_2026.py
 python data/Example_2026/process_example_2026.py
+```
+
+Replace `Example_2026` with the actual source and filename. The targeted
+metadata check validates that script without writing a partial metadata summary.
+Do not run a targeted metadata generation into the default
+`PROCESS_SCRIPT_METADATA.csv`: it would replace the complete inventory with
+only your targeted scripts.
+
+For a ready implementation, regenerate the complete metadata inventory and run
+integration checks from the repository root in an isolated checkout:
+
+```text
+python -m cusp.generate_process_script_metadata --strict
 python -m cusp.generate_process_script_metadata --check --strict
 python -m cusp.build
-python -m cusp.qc validate-observations
+python -m cusp.qc validate-observations --input data/cusp_observations.csv
 python -m cusp.aggregate
-python -m cusp.qc validate-aggregated
+python -m cusp.qc validate-aggregated --input data/aggregated_30m.csv --membership data/aggregated_30m_membership.csv
 python -m pytest -q
 python -m cusp.readme_tracker --check
 python -m mkdocs build --strict
 git diff --check
 ```
 
-Some generated metadata may need to be regenerated before its `--check` mode
-can pass; follow the command help and existing maintainer workflow. Run the
-widest relevant validation after generation.
+The build reads processed files; it does not rerun every source processor or
+redownload every source. It creates ignored local observation products and can
+update the tracked derived bibliography. Aggregation creates its own bundle.
+Generate these before tests that depend on them. Inspect changed tracked
+metadata and bibliography, and verify no unrelated source rows were changed.
+Keep new data at `needs_review`: a successful local build is not approval to
+export, upload or release it. Do not bump the version or change published-release
+README counts to make an unreleased contribution appear published.
+
+For an audit or partial implementation, run only the checks meaningful at that
+stage and state which integration checks remain. Native geospatial dependencies
+or a missing interpreter can block execution; preserve code/evidence and report
+the precise environment failure rather than relaxing scientific assertions or
+claiming unrun tests passed. The repository CI workflow is a reproducible
+integration reference, not a requirement to rebuild the full dataset at every
+research step.
 
 ## Phase 6: public spatial review
 
 Before maintainer approval, prepare a reproducible mapping package for the
-source tracking issue. When public issue updates are authorized, post the maps and review details in
+source tracking issue. When public issue updates are authorized, post the maps
+and review details in
 issue comments so maintainers and the public can inspect the newly ingested
 observations. Otherwise prepare the complete review package for posting approval;
 do not treat this runbook alone as authorization to publish comments.
@@ -439,7 +529,9 @@ Finish with a concise ingestion report containing:
 - **Recommendation:** proceed, defer, decline, or ready for maintainer review.
 - **Source and version:** canonical citation, URL, retrieval date, and files.
 - **Coverage:** places, dates, methods, observation types, and final row count.
-- **Row accounting:** raw rows, retained rows, and exclusions grouped by reason.
+- **Row accounting:** input rows, extracted observations, retained records,
+  held/excluded records by primary reason, duplicates and aggregation outputs;
+  explain any change in the unit being counted.
 - **Transformations:** coordinate, date, unit, presence/absence, and identifier
   handling.
 - **Deduplication:** compared CUSP sources, matching rule, tolerance, counts,

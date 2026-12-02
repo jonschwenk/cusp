@@ -8,6 +8,33 @@ collected for purposes other than permafrost research. Read the
 for search mechanics. This document supplies CUSP's scientific criteria and
 search branches. Discovery normally ends with a shortlist, not processing.
 
+## A useful first pass
+
+1. Establish the requested scope and checked CUSP baseline. Search current
+   issues and local source identities before treating a lead as new.
+2. Choose a promising collection context; search it in several ways, including
+   a direct specialist-catalog query and targeted follow-ups learned from hits.
+3. Follow a promising record to its actual measurement file and methods. Check
+   scientific meaning, access, reuse and possible overlap before promising yield.
+4. Return the candidate record below, search coverage and a concrete next step.
+   Keep recoverable evidence so another contributor can resume without your chat.
+
+For local identity checks, useful starting commands from the repository root are:
+
+```text
+rg --files data -g "process_*.py" -g "processed_*.csv"
+rg -ni "distinctive identifier" data/cusp_sources.bib data/source_duplication_notes.csv
+```
+
+Replace `distinctive identifier` with an actual DOI suffix, title, collector or
+site; search alternatives separately. Use file/search equivalents if `rg` is
+unavailable. Generated source metadata and crosswalks can be absent in a clean
+clone; processors, the master bibliography and schema source vocabulary provide
+a baseline without a build. The issue tracker adds prior rejections, unresolved
+leads and work in progress. If network or GitHub access is unavailable, report a
+local-baseline check and leave tracker novelty unresolved; do not claim a
+globally new source.
+
 ## Establish the question and novelty baseline
 
 Record the requested geography, source types, target count, time or access
@@ -41,8 +68,10 @@ Screen measurement meaning before estimating yield:
   ice, or drilling artifacts. Preserve the original words and collection season.
 - Rock or gravel refusal is not a measured thaw boundary. A blank frozen-ground
   entry, missing sensor value, or zero of undocumented meaning is unknown.
-- A logged frozen interval can establish bounded presence without giving an
-  exact permafrost-table depth. Distinguish interval endpoints from boundaries.
+- A logged interval explicitly identified as permafrost can establish bounded
+  presence without an exact permafrost-table depth. A merely frozen interval
+  still needs evidence distinguishing it from seasonal frost; distinguish
+  interval endpoints from actual boundaries.
 - A non-detection needs a documented positive investigation limit, except the
   schema's explicitly supported visual interpretation. Profile-bottom or
   protocol-derived limits need evidence and an explicit interpretation.
@@ -51,6 +80,11 @@ Screen measurement meaning before estimating yield:
   not establish persistent permafrost. Flag thermal candidates for review.
 - Coordinate and date reconstruction must be defensible. Publication year,
   download date or laboratory-analysis date is not a field date by default.
+  Relative transect distances need a documented spatial origin and orientation;
+  a study-area centroid alone does not locate every probe. Site-level coordinates
+  are not universally disallowed, but their support and uncertainty must be clear.
+  Do not override a prior spatial rejection without new evidence or a maintainer
+  decision explaining why the representation is now adequate.
 - A repository license, article license and software license can apply to
   different objects. Record the terms for the actual data files.
 
@@ -90,6 +124,13 @@ been explored and remaining gaps are explicit, or a user constraint is reached.
 Report coverage and omissions; neither a query quota nor an empty API response
 demonstrates that the world's sources are exhausted. Never pad a requested
 source count with mirrors or unverified claims.
+
+With a small contribution budget, narrow the search scope rather than reducing
+verification to abstracts. Report partial coverage honestly and save the next
+query or missing evidence. After a blocked route, use the recovery steps below;
+if materially different routes remain blocked, hand off the exact gap rather
+than spending the whole budget retrying the same request. Metadata-only or
+already-tracked findings can be useful, but do not count as newly verified data.
 
 ## Catalog and archive starting points
 

@@ -1,0 +1,3 @@
+# Keep this synthetic fixture and its recorded checksum reproducible on Windows.
+*.csv text eol=lf
+*.json text eol=lf

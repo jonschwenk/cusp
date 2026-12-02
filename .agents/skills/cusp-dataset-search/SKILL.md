@@ -9,4 +9,7 @@ description: Explore and screen potential near-surface permafrost datasets for C
 2. Apply [Deep Search](../deep-search/SKILL.md) with those criteria: check the current CUSP baseline, run adaptive search rounds, query specialist catalogs directly, follow original files and companion records, and verify actual contents. Include incidental-observation branches and access recovery.
 3. Return the discovery guide's evidence-backed candidate records and coverage log. Distinguish inventory counts from observation yields, verified access from failed routes, and new campaigns from republished copies. Use [Data Ingestion](../../../agents/dataset-ingestion.md) for detailed scientific interpretation and processing rules.
 
-This skill covers discovery and screening. Posting issues, running ingestion, and changing release clearance require separate authorization.
+This skill covers discovery and screening. Post issues or proceed to ingestion
+only when the task authorizes those actions; carry forward authorization already
+given. Release clearance remains a maintainer decision. The Markdown workflow
+can also be used directly by agents without this host's skill-discovery support.

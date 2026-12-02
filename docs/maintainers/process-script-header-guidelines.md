@@ -49,6 +49,11 @@ the process script, then checks whether the expected fields are present.
 
 ## Recommended Template
 
+Dates and assumptions below are examples, not universal processing defaults.
+In particular, a representative August date is not automatically justified for
+every year-only record. Document source-specific evidence and use the registered
+date-assignment flags when a defensible representative date is chosen.
+
 ```python
 """
 metadata_schema_version = 1

@@ -77,6 +77,13 @@ to [suggest or add data](https://jonschwenk.github.io/cusp/contributing/); CUSP
 maintainers handle evaluation and ingestion. For unpublished or nonpublic data,
 contact [cusp.data@gmail.com](mailto:cusp.data@gmail.com).
 
+Invited contributors using coding agents can start with
+[the agent guide](agents/repo-overview.md), then follow
+[Data Discovery](agents/data-discovery.md) or
+[Data Ingestion](agents/dataset-ingestion.md). These workflows cover public-source
+evidence, scientific defaults, reproducibility and review without requiring prior
+project chat history. Suggesting a dataset still requires only a link.
+
 ## License
 
 LANL copyright identifier: **O5078**.

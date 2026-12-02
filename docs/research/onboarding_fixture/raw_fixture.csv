@@ -1,0 +1,13 @@
+row,date,collection_year,publication_year,depth_cm,state,penetration_cm,native_id,notes
+A,2020-08-15,,,42,detected,,,explicit thaw/permafrost-table detection
+B,2020-08-15,,,35,R,,,rock refusal; permafrost field blank
+C,2020-08-15,,,,NR,100,,explicit no permafrost reached
+D,2020-08-15,,,0,,,,no state or zero-code definition
+E,2020-08-15,,,,,,,all depth and state entries blank
+F,2020-08-15,,,51,detected,,123,identical known native CUSP source copy
+G,2021-08-15,,,51,detected,,123,distinct later campaign at same site
+H,,2020,,45,detected,,,no day or season evidence
+I,,,2022,47,detected,,,publication year only; collection date missing
+J,2020-03-15,,,,,,drilling log frozen ground 0-60cm; no permafrost interpretation
+K,2020-08-15,,,,NR,,,no row-specific penetration; protocol maximum 100cm
+L,,2020,,,,,,sensor annual mean -0.2C; crosses +1C in summer; no multi-year evidence

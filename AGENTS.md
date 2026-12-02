@@ -9,6 +9,7 @@ boundaries. Then use the guide for the requested work:
   Search iteratively, query catalogs directly, inspect original evidence and
   report candidates. Include incidental observations collected for other purposes.
 - **Ingestion:** [`agents/dataset-ingestion.md`](agents/dataset-ingestion.md).
+  Skill entry point: [`$cusp-dataset-ingest`](.agents/skills/cusp-dataset-ingest/SKILL.md).
   Audit selected sources, preserve measurement meaning, implement reproducible
   processing and deduplication, validate, and prepare scientific review.
 
@@ -17,6 +18,9 @@ released. Agents may investigate candidates and implement complete ingestions,
 when authorized, but must leave new sources at
 `release_clearance = "needs_review"` until explicit maintainer approval is recorded.
 Discovery alone does not authorize ingestion, issue posting, or publication.
+Honor explicit authorization already given for the task; do not turn these
+boundaries into repeated confirmation requests. If a requested contribution is
+blocked, return the usable partial result and exact next action.
 
 Repository documentation and the canonical schema remain authoritative. Work
 with existing user changes, keep source-specific assumptions explicit, and do
