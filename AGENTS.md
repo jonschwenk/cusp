@@ -12,6 +12,9 @@ boundaries. Then use the guide for the requested work:
   Skill entry point: [`$cusp-dataset-ingest`](.agents/skills/cusp-dataset-ingest/SKILL.md).
   Audit selected sources, preserve measurement meaning, implement reproducible
   processing and deduplication, validate, and prepare scientific review.
+  Keep the tracking issue understandable without chat history: lead with a
+  plain-language recommendation, critical decisions, consequences and evidence.
+  Follow the ingestion guide's issue-update format and posting verification.
 
 The maintainer decides whether a source belongs in CUSP and whether it may be
 released. Agents may investigate candidates and implement complete ingestions,

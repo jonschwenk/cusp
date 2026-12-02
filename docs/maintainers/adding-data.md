@@ -177,6 +177,13 @@ python -m cusp.qc validate-aggregated
 
 ## Step 8: Post Public Spatial Review
 
+Use the [reviewer-facing issue guidance](https://github.com/jonschwenk/cusp/blob/main/agents/dataset-ingestion.md#phase-7-reviewer-facing-issue-record-and-handoff)
+for both material audit findings and the final review package. Assume the human
+reviewer has no dataset context: lead with an ordinary-language recommendation,
+current state, critical decisions and consequences. Separate evidence from
+interpretation and explain what further work could change the outcome. The
+issue must remain understandable without an agent's private chat or PR diff.
+
 Before approving a new source, prepare maps and a review package for the
 source tracking issue. Post it when issue updates are authorized; otherwise
 deliver the complete package to the supervising user for posting. Include stable
@@ -221,6 +228,9 @@ treated as a new dataset version under
 - run the source script
 - rebuild the working observation table
 - run QA
+- record the audit recommendation, material decision changes and final outcome
+  in the tracking issue when authorized; verify posted comments and provide
+  their URLs, or explicitly hand off an unposted draft
 - prepare reproducible maps and plot data; post in the tracking issue when
   authorized, or deliver the package to the supervising user
 - obtain explicit scientific and release approval in that issue before Zenodo staging

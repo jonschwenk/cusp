@@ -522,34 +522,146 @@ metadata, documentation, and aggregate changes are acceptable. Investigate
 unrelated changes rather than reverting user work. Do not publish a release or
 change source clearance unless explicitly asked.
 
-## Phase 7: maintainer handoff
+## Phase 7: reviewer-facing issue record and handoff
 
-Finish with a concise ingestion report containing:
+The source tracking issue is the durable scientific review record. The human
+reviewer may know CUSP but know nothing about this dataset, its terminology,
+your chat, or the work another agent has done. Write for that reader regardless
+of which model, vendor or tools performed the investigation. The PR contains
+the implementation; the issue should explain whether it is worth accepting,
+what still needs work, and what the reviewer must decide.
 
-- **Recommendation:** proceed, defer, decline, or ready for maintainer review.
-- **Source and version:** canonical citation, URL, retrieval date, and files.
-- **Coverage:** places, dates, methods, observation types, and final row count.
-- **Row accounting:** input rows, extracted observations, retained records,
-  held/excluded records by primary reason, duplicates and aggregation outputs;
-  explain any change in the unit being counted.
-- **Transformations:** coordinate, date, unit, presence/absence, and identifier
-  handling.
-- **Deduplication:** compared CUSP sources, matching rule, tolerance, counts,
-  retained representation, assertions, and unresolved overlap.
-- **Limitations:** ambiguities, approximations, quality flags, and records not
-  represented.
-- **Permission:** evidence found, current basis, clearance status, and any explicit
-  maintainer authorization; identify outstanding uncertainty without inventing
-  a license.
-- **Verification:** commands run and their results.
-- **Maintainer decisions:** every question still requiring human scientific or
-  release judgment.
-- **Public spatial review** includes the tracking issue, map links, plot-data
-  and workflow links, measurement types and units shown, repeat or aggregation
-  handling, counts, date coverage, and caveats.
+### Write for a reviewer arriving without context
 
-The handoff should give the maintainer enough information to review the source
-without reconstructing the entire investigation from terminal history.
+- Start with a brief recommendation and current state: investigate further,
+  ready to review a specified subset, defer pending named evidence, or recommend
+  leaving this source out. Distinguish an agent recommendation from a recorded
+  maintainer decision. Say whether work is only audited, processed locally,
+  submitted in a PR, merged, or actually released; these are different states.
+  Keep the opening to a few plain sentences. "Audit only; not yet added to CUSP"
+  is enough stage context there; list build/QC/test details later. Prefer
+  "Are these approximate locations adequate?" to "Determine spatial admissibility."
+- Introduce what was collected, where/when, why it may help CUSP, and what the
+  measurements mean. Use calm, direct language and short paragraphs. Explain
+  unfamiliar terms and acronyms on first use; do not assume technical shorthand
+  such as NR, OA, UB, censoring, or a source key explains the scientific result.
+  Do not make the reader open a paper merely to understand the recommendation.
+- Put **critical decisions and blockers near the top**, outside collapsed
+  details. For each consequential choice, state the unresolved fact, reasonable
+  options, your recommendation and evidence, and what each choice changes in
+  usable records or scientific meaning. State what additional work could resolve
+  it and what will remain held in the meantime. If no decision is needed yet,
+  say so; do not manufacture a choice for the reviewer.
+- Separate **source evidence**, **agent interpretation**, **unknowns**, and
+  **maintainer-approved decisions**. A quality flag, passing test or confident
+  narrative is not evidence of field truth. Express uncertainty as a concrete
+  missing fact or conflict, not an unsupported confidence percentage.
+- Explain retained, held, excluded and copied records in ordinary language.
+  Label counts by their unit and do not call all raw rows observations. A
+  blocked agent download is not an unavailable dataset; a scientifically
+  unusable subset is not necessarily a reason to reject the whole source.
+- Keep the decision summary short. Put commands, matching tolerances, full
+  ledgers and technical audit material below it or behind linked details.
+  Include enough evidence to check the recommendation without reconstructing
+  terminal history. Concision must not bury adverse findings or assumptions.
+
+For example, prefer "The probe stopped on rock at 35 cm, so we do not know the
+thaw depth at that point; I left that record out" to "R rows filtered." Prefer
+"These locations describe the whole study site, not individual probes; accepting
+them would place every measurement at one approximate point" to "CS applied."
+Examples explain the decision; they are not new rules for every source.
+
+### Keep findings in the issue as the work develops
+
+Read the existing issue and latest decisions before updating it. When issue
+updates are authorized, record material milestones: the audit recommendation,
+a newly discovered blocker or changed interpretation, and the final review
+package or reason for deferral/exclusion. An uneventful small task can use one
+complete update. Do not post every command or routine progress message.
+
+Use a dated, clearly labelled update. When new evidence changes earlier counts,
+assumptions or recommendations, identify the superseded finding and explain why;
+do not silently rewrite the history. Link the latest complete summary from the
+handoff and PR. Quote/link the actual maintainer decision when recording an
+approval; never portray an earlier agent's conclusion as human approval.
+Identify the version/subset and interpretation the approval covered; flag
+material changes rather than silently extending that approval to new records.
+Do not close, relabel as ingested, or approve an issue merely because processing
+finished or a PR was opened.
+
+### Review update template
+
+Adapt the length to the source and stage; keep the top-level recommendation
+and consequential decisions visible. Use "not checked yet" or "not applicable"
+where appropriate instead of filling the template with invented certainty.
+
+```text
+Recommendation and current state — [date]
+[One or two sentences: useful subset / more work / defer / leave out, and why.
+State what has actually been done and what has not been approved or released.]
+
+What this dataset contains
+[Plain-language purpose, place, collection dates, measurement method/quantity,
+version and canonical source link. Explain what it could add beyond known data.]
+
+DECISIONS NEEDED / BLOCKERS
+- [Unresolved fact and affected records or coverage.]
+  Options and consequences: [...]
+  Recommended choice and supporting evidence: [...]
+  Next useful work: [...]. Until resolved: [held subset or other safe state].
+[Or: No unresolved decision at this stage; specified subset ready for review.]
+
+What I found and how I treated it
+[Evidence versus interpretation; retained / held / excluded counts and reasons;
+units, date/location approximations, missing codes, bounds and duplicate handling.
+Explain whether counts are input rows, extracted measurements or final records.]
+
+Evidence, checks and review maps
+[Exact source files/version, sheet/field/page/row identifiers and data-specific
+reuse terms. Link processor/PR/commit, row ledger, maps, plotted data and workflow.
+State what each map shows, units, repeats, bounds and omissions.
+List checks actually run and results, separately from unrun/blocked checks.]
+
+Next action and approval status
+[Who should do what next; what would make the source reviewable, or whether no
+further work is recommended and why. Keep release clearance needs_review unless
+explicit maintainer approval is linked. Identify scientific/reuse decisions still
+outstanding. Link a superseded update if this changes an earlier conclusion.]
+```
+
+For a completed ingestion review, ensure the evidence also records retrieval
+information, raw-to-output accounting, coordinate/date/unit/identifier handling,
+compared sources and duplicate matching rules/counts, assumptions and registered
+flags, actual permission basis and remaining uncertainty, and reproducible
+spatial review. These details may be linked rather than repeated in full.
+For a deferred or rejected candidate, explain the decisive evidence, what was
+tried, whether a narrower subset could work, and what new evidence would justify
+reopening the investigation. Do not require a map or a full implementation just
+to document that no interpretable observations have been found.
+
+### Post and verify, or hand off an explicitly unposted draft
+
+Use any authorized GitHub connector, CLI or API; the format does not depend on
+ChatGPT or a particular agent host. Update the correct source issue, not only
+the PR discussion or an agent's final chat. Check for an equivalent recent update
+to avoid duplicate comments. If no tracking issue exists, create one only within
+the task's authorization; otherwise prepare the intake/update as an unposted
+draft. After posting, read the comment back and verify its
+full text, links and rendered maps; verify public review links are accessible
+without the contributor's local files or credentials. Return the issue/comment
+URL in the final handoff. "Posted" requires a confirmed result, not an attempted
+request. If a response is ambiguous, check the issue before retrying.
+
+If authorization, connectivity or permissions prevent posting, save the exact
+ready-to-post Markdown draft in the contribution or another agreed accessible
+location and explicitly report **not posted**, the reason and the next action.
+Do not claim that the issue is up to date. Continue independent work within the
+existing task authorization; do not repeatedly request permission already given.
+A local draft is a useful fallback, not a completed public review record.
+
+The reviewer should be able to decide what to review, what requires more work,
+and what might be left out without access to a private chat or dependence on
+which agent produced the contribution.
 
 ## Stop and ask the maintainer when
 

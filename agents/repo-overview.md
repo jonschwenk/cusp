@@ -164,6 +164,11 @@ Hand off completed work, exact evidence, checks actually run, unresolved choices
 and the next useful action. Separate environment/access blockers from scientific
 ones. Do not rely on private chats or local absolute paths as the only record.
 No qualifying new source is a valid outcome when the evidence supports it.
+For ingestion, the source tracking issue is the reviewer-facing record. Use the
+[issue-update guidance](dataset-ingestion.md#phase-7-reviewer-facing-issue-record-and-handoff)
+so someone unfamiliar with the dataset can understand the recommendation,
+critical choices and their consequences. A PR or chat summary does not replace
+that record; if posting is unavailable, deliver the complete draft explicitly.
 
 When authorized to submit changes, branch from current `main` in a clean
 checkout or GitHub fork and open a PR against `jonschwenk/cusp:main`. Contributors

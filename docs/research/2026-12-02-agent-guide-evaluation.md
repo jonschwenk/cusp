@@ -141,6 +141,32 @@ language. Those references were reconciled, and the same agent confirmed the
 focused fixes read consistently. The retest was a static instruction/code
 exercise, not a second live ingestion or a runtime validation claim.
 
+## Follow-up: reviewer-facing issue writing
+
+A fourth fresh agent tested the issue-update instructions using a fictional
+completed audit with 12 input rows, three provisional measurements, unresolved
+site-level locations, missing public evidence links and no posting authorization.
+This was a requested `economical_worker` role (configured `gpt-6-luna` / high;
+effective runtime settings not independently confirmed). It was given no CUSP
+chat history and wrote only a local draft; no actual issue was posted.
+
+The draft exposed the location decision, choices and consequences, reconciled
+the retained/excluded/held counts, distinguished audit work from accepted data,
+and explicitly reported NOT POSTED rather than implying GitHub was updated.
+It also identified that a missing public source URL and rights-statement link
+prevented independent verification. The first draft's opening was too technical;
+after one requested revision and a matching clarification in the guide, it put
+the plain-language recommendation first and moved validation details below.
+The parent inspected both versions rather than relying on the agent's own
+assessment. This tests the draft's clarity and faithful use of supplied facts,
+not actual GitHub posting or a new scientific interpretation.
+
+The ingestion guide now supplies the canonical issue-update template, milestone
+logging, visible critical decisions, evidence/interpretation/approval distinctions,
+superseded-finding handling and post/read-back verification. The wrapper, root
+instructions and maintainer guide route to that contract. Discovery can still
+use a shorter source suggestion; it does not require a full ingestion report.
+
 ## What changed and what remains uncertain
 
 The three canonical guides now include a first-contribution path, bounded work

@@ -263,4 +263,9 @@ When issue creation is authorized, first check for existing issues, use the
 evidence, distinguish accessible candidates from archive-only leads, and list
 access/semantic/overlap blockers. Update an existing candidate instead of opening
 a duplicate. Otherwise return reviewable candidate records without posting.
+Introduce the dataset in ordinary language and put the reason to investigate
+or defer it before technical details. State what evidence is actually available
+and what is missing; do not assume the reviewer has read this search's chat.
+Discovery suggestions can remain short. Detailed ingestion investigations use
+the [reviewer-facing issue format](dataset-ingestion.md#phase-7-reviewer-facing-issue-record-and-handoff).
 Proceed to [Data Ingestion](dataset-ingestion.md) only within an ingestion request.
