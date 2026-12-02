@@ -1,0 +1,2822 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:82072c3e-2c4d-4301-bc46-117329e982ce" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-90f0eb77-2f0c-4658-ae25-0ce5a47d782b">
+    <title>Ecological Survey of Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and Vegetation Height around an Eddy Covariance Tower at a Council, Alaska Tundra Site (June 2025)</title>
+    <creator id="4619226048566670">
+      <individualName>
+        <givenName>Kelcy</givenName>
+        <surName>Kent</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Post-doctoral Researcher</positionName>
+      <electronicMailAddress>kkent@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4803-1899</userId>
+    </creator>
+    <creator id="1039196999202219">
+      <individualName>
+        <givenName>Danielle</givenName>
+        <surName>Trangmoe</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Assistant</positionName>
+      <electronicMailAddress>dtrangmoe@woodwellclimate.org</electronicMailAddress>
+    </creator>
+    <creator id="8308834184043239">
+      <individualName>
+        <givenName>Kaj</givenName>
+        <surName>Lynoe</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Assistant</positionName>
+      <electronicMailAddress>klynoe@woodwellclimate.org</electronicMailAddress>
+    </creator>
+    <associatedParty id="4334204740608332">
+      <individualName>
+        <givenName>Kyle</givenName>
+        <surName>Arndt</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Scientist</positionName>
+      <electronicMailAddress>karndt@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4158-2054</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="6209666925700749">
+      <individualName>
+        <givenName>Sue</givenName>
+        <surName>Natali</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Senior Scientist, George M. Woodwell Chair in Conservation</positionName>
+      <electronicMailAddress>snatali@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-3010-2994</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="2870194911543277">
+      <individualName>
+        <givenName>Danielle</givenName>
+        <surName>Trangmoe</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Assistant</positionName>
+      <electronicMailAddress>dtrangmoe@woodwellclimate.org</electronicMailAddress>
+      <role>custodianSteward</role>
+    </associatedParty>
+    <associatedParty id="9289788917283602">
+      <individualName>
+        <givenName>Kaj</givenName>
+        <surName>Lynoe</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Assistant</positionName>
+      <electronicMailAddress>klynoe@woodwellclimate.org</electronicMailAddress>
+      <role>custodianSteward</role>
+    </associatedParty>
+    <associatedParty id="5770568195462602">
+      <individualName>
+        <givenName>Patrick</givenName>
+        <surName>Murphy</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Associate</positionName>
+      <electronicMailAddress>pmurphy@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4918-3376</userId>
+      <role>custodianSteward</role>
+    </associatedParty>
+    <pubDate>2026-01-14</pubDate>
+    <abstract>
+      <para>An ecological survey was conducted June 24th - June 30th, 2025 to characterize the landscape around an eddy covariance tower site located in the Seward Peninsula near Council, Alaska (64.8618, -163.7008). The tower was initially established and operated by Next-Generation Ecosystem Experiments (NGEE) - Arctic from 2017 - 2019 (Ameriflux site ID: US-NGC); a new tower was established in 2024 by Woodwell Climate Research Center and is now operated by Woodwell as part of the Permafrost Pathways Arctic Carbon Monitoring program (Ameriflux site ID: CAK). All eddy covariance tower measurements are available on the Ameriflux website. The Council site is described as wet meadow tussock tundra with discontinuous permafrost. Low-lying areas with thaw ponds and thermokarst channels support wet-sedge meadow communities, and the surrounding level plain is comprised of tussock tundra vegetation (Eriophorum vaginatum) with low shrubs (Betula nana, Empetrum nigrum, Arctostaphylos spp., Rubus chamaemoris, Salix arctica, Salix glauca, Vaccinium spp.), bordered by riparian white spruce (Picea glauca) woodlands. Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower and include thaw depth and vegetation surveys of 50 centimeter (cm) x 50 cm plots. Soil organic layer thickness measurements and organic layer soil cores were taken from dominant landscape and vegetation community types near the EC tower.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>Council, Alaska</keyword>
+      <keyword>Landscape survey</keyword>
+      <keyword>tundra</keyword>
+      <keyword>vegetation survey</keyword>
+      <keyword>tussock tundra</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is dedicated to the public domain under the Creative Commons Universal 1.0 Public Domain Dedication. To view a copy of this dedication, visit https://creativecommons.org/publicdomain/zero/1.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Seward Peninsula near Council, Alaska (64.8618, -163.7008); Council Road site mile marker 71. Tussock tundra with discontinuous permafrost, further characterized as a wet meadow tundra adjacent to the tundra-forest ecotone .</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-163.7008</westBoundingCoordinate>
+          <eastBoundingCoordinate>-163.7008</eastBoundingCoordinate>
+          <northBoundingCoordinate>64.8618</northBoundingCoordinate>
+          <southBoundingCoordinate>64.8618</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2024-06-24</calendarDate>
+            <time>12:00:00</time>
+          </beginDate>
+          <endDate>
+            <calendarDate>2024-06-30</calendarDate>
+            <time>14:30:00</time>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <generalTaxonomicCoverage>Vascular plants were sorted into plant functional groups and identified to genus, species level where possible.</generalTaxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>betula</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>vaccinium</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>impetrum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>rhododendron</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>rubus</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>eriophorum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>sphagnum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>Polytrichum</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>cladonia</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>Carex</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>genus</taxonRankName>
+          <taxonRankValue>Pleurozium</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Plant Science">https://purl.dataone.org/odo/ADCAD_00021</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Ecology">https://purl.dataone.org/odo/ADCAD_00023</valueURI>
+    </annotation>
+    <contact id="1175720727909499">
+      <individualName>
+        <givenName>Kelcy</givenName>
+        <surName>Kent</surName>
+      </individualName>
+      <electronicMailAddress>kkent@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4803-1899</userId>
+    </contact>
+    <publisher id="3859158886478471">
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="unknown">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>The data are publicly available and have been collected with appropriate land use permitting from the Council Native Corporation based in Nome, Alaska. Potential hazards were carefully considered and standardized safety procedures were followed to ensure the safety of researchers in the field. Environmental impacts were mitigated by minimizing disruptive sampling and reducing walking traffic along the sampling transects. Preliminary results have been presented at the Council Native Corporation board of directors and shareholders annual meeting; sharing findings with Nome and Council communities will be continued.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower. Photo of delineated transects provided.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Every 10 meters (m) thaw depth was recorded using a thaw depth probe; landscape characteristics from sampling location noted.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Every 20 meters (m) along each transect 50 centimeters (cm) x 50 cm plots were surveyed for vegetation. The plots were divided into four equal quadrants. Plant functional group percentage (%) coverage was recorded for the entire plot; vegetation height was recorded in the center of each quadrant within the plot. Genus, species names within each plot were recorded where possible and photos were taken of each plot.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Soil organic layer thickness measurements were taken in locations representative of dominant landscape and vegetation community types found within the study area. A tulip bulb planter was used to extract ~10 - 15 centimeter (cm) cores; if soil was saturated, a shovel was used to extract soil. Soil cores were bagged and frozen within 6 hours of collection, and transported to Virginia for soil carbon percentage (%C) and nitrogen percentage (%N) (awaiting lab processing). Photos of the sampling locations provided.</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>An ecological survey was conducted June 24 - June 30th, 2025 to characterize the landscape around an eddy covariance tower site located in the Seward Peninsula near Council, Alaska (64.8618, -163.7008). The Council site is described as wet meadow tussock tundra with discontinuous permafrost. Low-lying areas with thaw ponds and thaw-pond channels support wet-sedge meadow communities, and the surrounding level plain is comprised of tussock tundra vegetation (Eriophorum vaginatum) with low shrubs (Betula nana, Empetrum nigrum, Arctostaphylos spp., Rubus chamaemoris, Salix arctica, Salix glauca, Vaccinium spp.), bordered by riparian white spruce (Picea glauca) woodlands. Areas of interest for sampling were identified in the field and comprised of thermokarst/drainage channels to the south of the tower as well as dominant landscape features (upland, lowland, inundated, dry) and vegetation community types (upland lichen-dominated, upland moss-dominated, upland tussock-dominated, wet lowland sedge-dominated (not inundated), wet, lowland sedge dominated (drainage channel).</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower. Every 10 m thaw depth was recorded using a thaw depth probe; landscape characteristics from sampling location noted. Every 20 m along each transect 50 centimeter (cm) x 50 cm plots were surveyed for vegetation. The plots were divided into four equal quadrants. Plant functional group percentage (%) coverage was recorded for the entire plot; vegetation height was recorded in the center of each quadrant within the plot. Genus, species names within each plot were recorded where possible and photos were taken of each plot. Soil organic layer thickness measurements were taken from areas representing dominant landscape and vegetation community types found within the study area (2 - 3 replicate plots were sampled for each of the identified dominant landscape/vegetation community types). A tulip bulb planter was used to extract ~10 - 15 cm soil cores; if soil was saturated, a shovel was used to extract soil. Soil cores were bagged and frozen within 6 hours of collection. Cores will be analyzed for soil carbon percentage (%C ) and nitrogen percentage (%N) (TBD, awaiting processing).  Photos of the soil sampling locations were taken.</para>
+        </samplingDescription>
+      </sampling>
+    </methods>
+    <project>
+      <title>Ecological Survey of Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and Vegetation Height around an Eddy Covariance Tower at a Council, Alaska Tundra Site (June 2025)</title>
+      <personnel id="4670329313126920">
+        <individualName>
+          <givenName>Kelcy</givenName>
+          <surName>Kent</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Post-doctoral Researcher</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel id="6899787249823515">
+        <individualName>
+          <givenName>Danielle</givenName>
+          <surName>Trangmoe</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Research Assistant</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel id="5449036267592540">
+        <individualName>
+          <givenName>Kaj</givenName>
+          <surName>Lynoe</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Research Assistant</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>The Audacious Project (initiative of TED)</funderName>
+        <title>Permafrost Pathways (2021 award)</title>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-43866065-323c-4d77-ba1b-1864787931a1" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_AK_June2025_Veg_Survey_PFT_Coverage_Untidy_species_names.ods</entityName>
+      <entityDescription>Plant functional type percent (%) coverage for each vegetation survey plot. Every 20 meters (m) along the 100 m transects spanning North (N), South (S), East (E), West (W) from the eddy covariance tower were surveyed for proportion plant functional type cover. Includes plant functional type (plant functional group) reference and notes on species IDs within survey plots.</entityDescription>
+      <physical>
+        <objectName>Council_AK_June2025_Veg_Survey_PFT_Coverage_Untidy_species_names.ods</objectName>
+        <size unit="bytes">6869</size>
+        <authentication method="MD5">b688be54b7aeac48617c597ddddda6d0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:43866065-323c-4d77-ba1b-1864787931a1</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="urn-uuid-7eb52a54-5f32-475a-984d-15190114b8db">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID: N, S, E, or W from the eddy covariance tower.</attributeLabel>
+          <attributeDefinition>Each 100 meter (m) transect is identified by the cardinal direction from which it extends from the eddy covariance tower: North (N), South (S), East (E), West (W).</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-29975196-6199-4695-a499-3c30d18a88fe">
+          <attributeName>Plot_Meter</attributeName>
+          <attributeLabel>Plot at certain meter point along the 100 meter (m) transects going N, S, E, W from eddy covariance tower.</attributeLabel>
+          <attributeDefinition>Vegetation survey plots were established every 20 meters (m) along each of the 100 m transects going North (N), South (S), East (E), West (W) from the eddy covariance tower.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-d3c45ed7-fd34-435a-af90-a1615df7048e">
+          <attributeName>Evergreen_Shrub%</attributeName>
+          <attributeLabel>Evergreen shrub coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all evergreen shrubs within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-c52f8220-bde0-4510-9eb2-1a0854bdb30e">
+          <attributeName>Deciduous_Shrub%</attributeName>
+          <attributeLabel>deciduous shrub coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all deciduous shrubs within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-5890c9c3-e245-4a8c-b5b2-6d9e0914bcad">
+          <attributeName>Forb%</attributeName>
+          <attributeLabel>Forb coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all fobs within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="forb cover percentage">http://purl.dataone.org/odo/ECSO_00001611</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-bd5f5d87-5f21-4941-80bd-211a010bd8f7">
+          <attributeName>Graminoid%</attributeName>
+          <attributeLabel>Graminoid coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all graminoids within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="graminoid cover percentage">http://purl.dataone.org/odo/ECSO_00001623</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-a3b28596-6622-4e14-81e9-a0e45e606f0f">
+          <attributeName>Moss%</attributeName>
+          <attributeLabel>Moss coverage - live</attributeLabel>
+          <attributeDefinition>Percent coverage of live moss within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="moss cover percentage">http://purl.dataone.org/odo/ECSO_00001639</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-4dc3f392-8eca-4d75-9e4a-e73e932c6b30">
+          <attributeName>Moss_Thickness_cm</attributeName>
+          <attributeLabel>Thickness of moss layer</attributeLabel>
+          <attributeDefinition>Thickness of the moss layer within the 50 centimeter (cm) x 50 cm plot in cm.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>not measured or not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of moss layer">http://purl.dataone.org/odo/ECSO_00002846</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-9474b091-33cd-43ed-b173-d1ab37731710">
+          <attributeName>Lichen%</attributeName>
+          <attributeDefinition>Percent coverage of all lichen within the 50 centimeter (cm) x 50 cm plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="lichen cover percentage">http://purl.dataone.org/odo/ECSO_00001615</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-331c2fa2-c35c-4ed3-b013-ddd8ea04b451">
+          <attributeName>Lichen_Thickness_cm</attributeName>
+          <attributeLabel>Lichen layer thickness</attributeLabel>
+          <attributeDefinition>Lichen layer thickness in centimeters (cm).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>not measured or not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of lichen layer">http://purl.dataone.org/odo/ECSO_00002871</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-d33a73e7-87ec-44e1-8fae-3eb474369eae">
+          <attributeName>Rock_Stones</attributeName>
+          <attributeLabel>Coverage of rock or stones within survey plot</attributeLabel>
+          <attributeDefinition>Percent coverage of all rocks and stones within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="rock cover percentage">http://purl.dataone.org/odo/ECSO_00001627</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-97accc30-8800-409b-a138-7b88297eda4f">
+          <attributeName>Bare_Soil</attributeName>
+          <attributeLabel>Coverage of bare soil within survey plot.</attributeLabel>
+          <attributeDefinition>Percent coverage of all bare soil within the 50 centimeter (cm) x 50 cm plot. Values with ranges represent the differing assessments of the field researchers.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="bare soil cover percentage">http://purl.dataone.org/odo/ECSO_00001648</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="pMkQkKyF5KpQeMKcQVXiEvp5PsNV4T">
+          <attributeName>Species noted (abbreviated names)</attributeName>
+          <attributeLabel>Field notes on vegetation species ID'd within the survey plot - abbreviated names.</attributeLabel>
+          <attributeDefinition>Abbreviated genus, species names for vegetation IDs within each survey plot.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="species name">http://purl.dataone.org/odo/ECSO_00002735</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-2c83b2bd-fc13-49f6-ac24-f4df7846993c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_AK_June2025_Soil_Organic_Layer.csv</entityName>
+      <entityDescription>Soil organic layer depth measurements from dominant landscape types and dominant vegetation community types found near the eddy covariance tower. Plot types were replicated 2 - 3 times, includes notes on dominant Plant Functional Types (PFTs) and notes on soil depths.</entityDescription>
+      <physical>
+        <objectName>Council_AK_June2025_Soil_Organic_Layer.csv</objectName>
+        <size unit="bytes">1967</size>
+        <authentication method="MD5">8afa230ea1218760236b61c056cf9ca6</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:2c83b2bd-fc13-49f6-ac24-f4df7846993c</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="70zSZfK2Cw8CcCg59IisTiBBJBpUO5">
+          <attributeName>Landscape_Veg_Type</attributeName>
+          <attributeLabel>Brief description of a dominant landscape / vegetation community type found near the eddy covariance tower</attributeLabel>
+          <attributeDefinition>Dominant landscape and vegetation community types were identified near the eddy covariance tower and sampled for soil organic layer depths to obtain representative measurements that capture the variability within the surrounding landscape.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil plot boundary description">http://purl.dataone.org/odo/ECSO_00002448</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lgZCM54xyS0uzOfwbt2wW93gvEQuTv">
+          <attributeName>rep</attributeName>
+          <attributeLabel>replicate of dominant landscape / vegetation community plots, each rep represents a plot in a different location but of the same landscape/vegetation community type</attributeLabel>
+          <attributeDefinition>Two to three replicate plots of dominant landscape / vegetation community plots were sampled; each rep represents a plot in a different location but of the same landscape/vegetation community type.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="73agJ8P8EOvXnW4UmBKtJDzcZCtPsh">
+          <attributeName>Moss_Thickness_cm</attributeName>
+          <attributeLabel>thickness of moss layer</attributeLabel>
+          <attributeDefinition>Thickness of moss layer (if present) above sampling point in centimeters (cm).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>moss not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of moss layer">http://purl.dataone.org/odo/ECSO_00002846</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="O65pGcvTx2w9yTEQGU44CULTMEnHz9">
+          <attributeName>Lichen_Thickness_cm</attributeName>
+          <attributeLabel>Thickness of lichen layer</attributeLabel>
+          <attributeDefinition>Thickness of lichen layer above soil sampling point in centimeters (cm).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>no lichen present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of lichen layer">http://purl.dataone.org/odo/ECSO_00002871</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="OgP1gffhc0eZuNeJy4vOecq2g2MTwT">
+          <attributeName>Peat_Thickness_cm</attributeName>
+          <attributeLabel>Thickness of peat layer within the active layer at the point of measurement</attributeLabel>
+          <attributeDefinition>Active layer peat layer thickness (if present) was measured and distinguished from the organic layer in centimeters (cm).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>peat layer not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="peat active layer depth">http://purl.dataone.org/odo/ECSO_00001554</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="JIMxnhWxJIlCf6r2IH63KAG2qgSrEt">
+          <attributeName>O_Layer_Depth_cm</attributeName>
+          <attributeLabel>Soil organic layer depth in cm</attributeLabel>
+          <attributeDefinition>Soil organic layer depth, measured from the top of the soil surface (excluded peat layers when present); measured to depth of solid / frozen ground. When there is a range of values (13 - 14), this represents uneven delineations between the organic layer and mineral layer (thicker on one side of the sample core or uneven distribution).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>rep not collected</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil organic layer depth">http://purl.dataone.org/odo/ECSO_00001548</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="du51GrJXWsLKwTbKeJHDJJiV9kbWD5">
+          <attributeName>Dominant_Veg</attributeName>
+          <attributeLabel>Brief note on the dominant veg found in this landscape type / vegetation community type. DC = deciduous shrubs, EG = evergreen shrubs, cladonia refers to lichen</attributeLabel>
+          <attributeDefinition>Dominant vegetation was briefly noted at each soil measurement plot. DC = deciduous shrubs, EG = evergreen shrubs, cladonia refers to lichen.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="dominant vegetation">http://purl.dataone.org/odo/ECSO_00003028</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="V4vZWlcnHdUcnT7zRFC1nGW5ol8FED">
+          <attributeName>Soil_Notes</attributeName>
+          <attributeLabel>Brief field notes on measuring soil organic layer depth</attributeLabel>
+          <attributeDefinition>Brief field notes on measuring soil organic layer depth (such as hitting hard ground that may or may not delineate the entire extent of active layer, whether soil was saturated, etc.)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil plot boundary description">http://purl.dataone.org/odo/ECSO_00002448</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-b2155858-2d61-4105-8380-d953cfdb2aca" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_AK_June2025_Veg_Survey_PFT_Coverage_Tidy_xlsx.ods</entityName>
+      <entityDescription>Plant functional type percent (%) coverage for each vegetation survey plot. Every 20 meters (m) along the 100 m transects spanning North (N), South (S), East (E), West (W) from the eddy covariance tower were surveyed for proportion plant functional type cover.</entityDescription>
+      <physical>
+        <objectName>Council_AK_June2025_Veg_Survey_PFT_Coverage_Tidy_xlsx.ods</objectName>
+        <size unit="bytes">5032</size>
+        <authentication method="MD5">70585ff973f52ffbfe288068a2f049d0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b2155858-2d61-4105-8380-d953cfdb2aca</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="ox4OlzCi7oFeQqWEI3i3rwauL02dQn">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID: N, S, E, or W from the eddy covariance tower.</attributeLabel>
+          <attributeDefinition>Each 100 meter (m) transect is identified by the cardinal direction from which it extends from the eddy covariance tower: North (N), South (S), East (E), West (W).</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="EPyN87zqd5gLAKrnKxczqU4a6I2CJG">
+          <attributeName>Plot_Meter</attributeName>
+          <attributeLabel>Plot at certain meter point along the 100 meter (m) transects going North (N), South (S), East (E), West (W) from eddy covariance tower.</attributeLabel>
+          <attributeDefinition>Vegetation survey plots were established every 20 meters (m) along each of the 100 m transects going North (N), South (S), East (E), West (W) from the eddy covariance tower.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="33aAdPqMMKHMLEM959vGhVh2nBvmnc">
+          <attributeName>Evergreen_Shrub%</attributeName>
+          <attributeLabel>Evergreen shrub coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all evergreen shrubs within the 50 centimeter (cm) x 50 cm plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="uFDNdWSa2hFk4lQtM5TEwhTMuDhpJQ">
+          <attributeName>Deciduous_Shrub%</attributeName>
+          <attributeLabel>deciduous shrub coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all deciduous shrubs within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="hFoSCPB0Q2yUseom6SCpP9HLWWtgMc">
+          <attributeName>Forb%</attributeName>
+          <attributeLabel>Forb coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all fobs within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="forb cover percentage">http://purl.dataone.org/odo/ECSO_00001611</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="HafcpWPi9D4itPKxnu3E0oBKxAavTc">
+          <attributeName>Graminoid%</attributeName>
+          <attributeLabel>Graminoid coverage</attributeLabel>
+          <attributeDefinition>Percent coverage of all graminoids within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total Plant Functional Type (PFT) coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="graminoid cover percentage">http://purl.dataone.org/odo/ECSO_00001623</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="GUtERp0yIXUD1P0phyu3sZHQw1qnrU">
+          <attributeName>Moss%</attributeName>
+          <attributeLabel>Moss coverage - live</attributeLabel>
+          <attributeDefinition>Percent coverage of live moss within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total PFT coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="moss cover percentage">http://purl.dataone.org/odo/ECSO_00001639</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ilo9iV7sKr1RZ2S5sdukcp2OLEnatx">
+          <attributeName>Moss_Thickness_cm</attributeName>
+          <attributeLabel>Thickness of moss layer</attributeLabel>
+          <attributeDefinition>Thickness of the moss layer within the 50 centimeter (cm) x 50 cm plot in cm.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>not measured or not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of moss layer">http://purl.dataone.org/odo/ECSO_00002846</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="t4HlTeeWQEhcfa39l0e9idKhBlcAqX">
+          <attributeName>Lichen%</attributeName>
+          <attributeDefinition>Percent coverage of all lichen within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers. Total PFT coverage percentages can exceed 100% if various PFTs grow within matrices of or on top of other PFTs.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="lichen cover percentage">http://purl.dataone.org/odo/ECSO_00001615</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="c6bgUctcHL4gbdg1xiM5R7Lk3oIiDm">
+          <attributeName>Lichen_Thickness_cm</attributeName>
+          <attributeLabel>Lichen layer thickness</attributeLabel>
+          <attributeDefinition>Lichen layer thickness in centimeters (cm).</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>not measured or not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of lichen layer">http://purl.dataone.org/odo/ECSO_00002871</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lIfTsisWstOlJhaiynBCURrCO8QSWz">
+          <attributeName>Rock_Stones</attributeName>
+          <attributeLabel>Coverage of rock or stones within survey plot</attributeLabel>
+          <attributeDefinition>Percent coverage of all rocks and stones within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="rock cover percentage">http://purl.dataone.org/odo/ECSO_00001627</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="oG9E0EDZG9CzedviicH5izc7Axulf1">
+          <attributeName>Bare_Soil</attributeName>
+          <attributeLabel>Coverage of bare soil within survey plot.</attributeLabel>
+          <attributeDefinition>Percent coverage of all bare soil within the 50 centimeter (cm) x 50 cm  plot. Values with ranges represent the differing assessments of the field researchers.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="bare soil cover percentage">http://purl.dataone.org/odo/ECSO_00001648</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-1745eae6-ec1b-4892-9de0-3ffb449238e7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_AK_June2025_Thaw_Depth.csv</entityName>
+      <entityDescription>Council, Alaska: Thaw depth measurements every 10 meters (m) along the 100 m transects going North (N), South (S), East (E), West (W) from base of eddy covariance tower. Sampled June 24 - June 30, 2025.</entityDescription>
+      <physical>
+        <objectName>Council_AK_June2025_Thaw_Depth.csv</objectName>
+        <size unit="bytes">885</size>
+        <authentication method="MD5">524f474d7a4ff4ecc6daa9152ab9490e</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1745eae6-ec1b-4892-9de0-3ffb449238e7</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="wwTPET6EgHxhy0FfUXMFbl1AzwQM2X">
+          <attributeName>Meter_Marker</attributeName>
+          <attributeLabel>Sampling point at every 10 meters (m)</attributeLabel>
+          <attributeDefinition>Identifier for plot each 10 meters (m) along 100 m transect.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="point on transect">http://purl.dataone.org/odo/ECSO_00001686</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Xxr6VnH6t1m6UgMhWrI2TQa9JBhf3T">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Brief note about the sampling location features</attributeLabel>
+          <attributeDefinition>Transects started 10 meters (m) away from the tower and spanned 100 m in each cardinal direction from the eddy covariance tower (North (N), South (S), East (E), West (W))</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="study location identifier">http://purl.dataone.org/odo/ECSO_00002767</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="VbCIsEW7klBkU3bMFM4hRTVJg3sPQv">
+          <attributeName>Landscape_Description</attributeName>
+          <attributeDefinition>Brief note on the qualitative features of the sampling location.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="rvLTln2LPRQQP5tVIw13whg7gks01n">
+          <attributeName>Thaw_Depth_cm</attributeName>
+          <attributeLabel>Thaw Depth in cm</attributeLabel>
+          <attributeDefinition>Thaw depth measured with a thaw depth probe from top of soil surface until hard ground was hit. Probe was tested several times to ensure resistance was non-penetrable surface and not talik or thin frozen ice layer.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Depth of Thaw">http://www.purl.dataone.org/odo/ECSO_00010114</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <otherEntity id="urn-uuid-04df0117-76b0-464d-b9f7-73b58ccd1971" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_eco_sampling_transects_2025_sample_points.png</entityName>
+      <entityDescription>Delineation of the 100 meter (m) transects going North (N), South (S), East (E), West (W) from the eddy covariance tower. The N transect is pictured with pins every 10 meters (m) and 20 m to exemplify the plot sampling structure: thaw depth measurements every 10 m and vegetation surveys every 20 m. This structure was replicated for each transect. Circles outline drainage channels to the south of the tower that were an area of interest for additional soil organic layer sampling. Image from GoogleEarth.</entityDescription>
+      <physical>
+        <objectName>Council_eco_sampling_transects_2025_sample_points.png</objectName>
+        <size unit="bytes">3252693</size>
+        <authentication method="MD5">fea79036c4bda254b655ae38673f37dc</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/png</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:04df0117-76b0-464d-b9f7-73b58ccd1971</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/png</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-18680d0a-d197-4fbc-b43e-d13c457ec87d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2106.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2106.JPG</objectName>
+        <size unit="bytes">13655220</size>
+        <authentication method="SHA-256">35df979cc830df4180acba1a0f73f948d0eddfd5550e125164dada27d9755b67</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:18680d0a-d197-4fbc-b43e-d13c457ec87d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-0dbc248e-67ca-48a5-8590-1520b48dcae5" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2125.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2125.JPG</objectName>
+        <size unit="bytes">12665537</size>
+        <authentication method="SHA-256">32514a0981b55e980adfaf35bf1349c82f15115f69d07d09ed5aa6e036436fc1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:0dbc248e-67ca-48a5-8590-1520b48dcae5</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f30a3256-9e3e-4cb8-be35-96528ee4801d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2127.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2127.JPG</objectName>
+        <size unit="bytes">13864646</size>
+        <authentication method="SHA-256">6478939df478a5a021daf3dd7f00f60bf5c6395cf8403d73d33db18150c556b2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f30a3256-9e3e-4cb8-be35-96528ee4801d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-2be01fa5-4183-4287-b772-e98dbc47313a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2118.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2118.JPG</objectName>
+        <size unit="bytes">11683000</size>
+        <authentication method="SHA-256">ca0f48c78d8415ef891640371633e839cb3cddf74d2a90421f16732d82006a93</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:2be01fa5-4183-4287-b772-e98dbc47313a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-229f15af-ff68-4eac-833b-54298cb68eca" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2119.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2119.JPG</objectName>
+        <size unit="bytes">10854491</size>
+        <authentication method="SHA-256">2d3b3af4c3f94f1425d7bb4e399ef2641bb570894869872b3918918f42c23ba1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:229f15af-ff68-4eac-833b-54298cb68eca</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-aea6d304-222a-4eea-a1b3-0dd5f108b1c2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2126.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2126.JPG</objectName>
+        <size unit="bytes">13017420</size>
+        <authentication method="SHA-256">c0ee81a06dc0e31d1337642bd8446d723f7c696680c5309b3a23d454f103bdc9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:aea6d304-222a-4eea-a1b3-0dd5f108b1c2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ed2b7bf3-4cf5-4a6c-9eb0-fb05d09dcd0d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2115.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2115.JPG</objectName>
+        <size unit="bytes">12465590</size>
+        <authentication method="SHA-256">9177f55d8add9769e25573f5dbc221ea4437e3d99586720f03e5269eb3cca270</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ed2b7bf3-4cf5-4a6c-9eb0-fb05d09dcd0d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-991b3b47-a37a-4fe4-96f1-cea247e17bae" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2120.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2120.JPG</objectName>
+        <size unit="bytes">12078169</size>
+        <authentication method="SHA-256">7d176f966a97dd3bc054a600f02dfcc864e418e4fe9046ac65b78424a16b541e</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:991b3b47-a37a-4fe4-96f1-cea247e17bae</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c37613f2-3a1d-4307-a31d-55f8ecca9429" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2110.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2110.JPG</objectName>
+        <size unit="bytes">14295061</size>
+        <authentication method="SHA-256">f37c768543ecab85617067b6020494fc7898478cc71f3442818eb7ae31af37cd</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c37613f2-3a1d-4307-a31d-55f8ecca9429</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9f4d52b5-c72d-45cd-a746-83458ac3796c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2116.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2116.JPG</objectName>
+        <size unit="bytes">13256139</size>
+        <authentication method="SHA-256">337f08da03d2ad12204fb8b0f0f87f32e9a1f89c0b67cde3fa87fa456cbc07b6</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9f4d52b5-c72d-45cd-a746-83458ac3796c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e729df1f-6905-4daf-b5de-5341c2c758dc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2111.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending E from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2111.JPG</objectName>
+        <size unit="bytes">14193616</size>
+        <authentication method="SHA-256">9078a51611c4c3782cfef3f81c5ba351c88fe5fa32291127695f2dec1e6849d3</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e729df1f-6905-4daf-b5de-5341c2c758dc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-90bf46fa-86bd-4f8a-908d-6c8b6aa46494" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1860.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1860.JPG</objectName>
+        <size unit="bytes">14165733</size>
+        <authentication method="SHA-256">1345d4c56c6d197939a5a639a69c875d65114dbfe46aba594cafb4fe57f0911d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:90bf46fa-86bd-4f8a-908d-6c8b6aa46494</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d8bf222e-4026-4884-9b49-405a1a818404" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1859.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1859.JPG</objectName>
+        <size unit="bytes">14318572</size>
+        <authentication method="SHA-256">0993de4cdb26a6dfd86671f8ff8479304c06e3a4601e135da1416ac96256ed11</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d8bf222e-4026-4884-9b49-405a1a818404</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7f0cb718-af94-4963-b909-d16c75a3318f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1861.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1861.JPG</objectName>
+        <size unit="bytes">15761423</size>
+        <authentication method="SHA-256">1c2047d6e7c0781c8984f118827decef1f4ca3d7cb3b04b69b4cf0f252cadc5b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7f0cb718-af94-4963-b909-d16c75a3318f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-337c65b4-c715-4d99-9213-c998fb24053d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1862.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1862.JPG</objectName>
+        <size unit="bytes">16456277</size>
+        <authentication method="SHA-256">816b5058b8908187fda643d951ce57523318d4166d767e5e7d80791405b04182</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:337c65b4-c715-4d99-9213-c998fb24053d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4a9f3ac3-e90d-41a3-8fea-fcac134afd41" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1812.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1812.JPG</objectName>
+        <size unit="bytes">18350875</size>
+        <authentication method="SHA-256">cdd15cba6fb2b7016225a20e305513009dbaea86cf55dd173b4a50f922c4d066</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4a9f3ac3-e90d-41a3-8fea-fcac134afd41</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-21516240-b86f-4bcb-b57a-4cef62649215" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1813.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1813.JPG</objectName>
+        <size unit="bytes">16829520</size>
+        <authentication method="SHA-256">3065ba8beaaf5418c1d83d99a05d73886ffe92c19cce1b357807875c6944be2a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:21516240-b86f-4bcb-b57a-4cef62649215</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-55aa4373-233c-4025-89f3-0f6b85417164" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1817.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1817.JPG</objectName>
+        <size unit="bytes">12788131</size>
+        <authentication method="SHA-256">1a98c77bb0f900e6c0906834978559e26e0ea486c6d871ae3b2405bf92ec59a9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:55aa4373-233c-4025-89f3-0f6b85417164</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-180aa031-a441-4ed3-91b8-19a061aa84d2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1818.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1818.JPG</objectName>
+        <size unit="bytes">14788676</size>
+        <authentication method="SHA-256">7cacba2bb9d1f737e3c0a0969db9aba521c1dd380230de532eb1b705ecad09e5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:180aa031-a441-4ed3-91b8-19a061aa84d2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-09f95cb8-ae2d-408c-a737-c12aafb01b96" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1820.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1820.JPG</objectName>
+        <size unit="bytes">19710749</size>
+        <authentication method="SHA-256">bf1f182c79c38b993d0b05ff836f774866d06a3829d1fe95bf2b907c42590067</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:09f95cb8-ae2d-408c-a737-c12aafb01b96</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d855ea1d-0403-4e2f-b136-a7d3fc004a2b" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1821.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1821.JPG</objectName>
+        <size unit="bytes">19935247</size>
+        <authentication method="SHA-256">8c201a08fd6389850aee8238670587639d47bf3702471032f4eeee1d12c0e4e6</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d855ea1d-0403-4e2f-b136-a7d3fc004a2b</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-10cdc391-36c7-4d7f-bc2d-431a7c1dbafb" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1827.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1827.JPG</objectName>
+        <size unit="bytes">13848478</size>
+        <authentication method="SHA-256">a11e2595b2f6bada25386a29f13f715170f71f1038bbdff12d79687a866bb672</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:10cdc391-36c7-4d7f-bc2d-431a7c1dbafb</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-54a066c5-99e9-4493-9cba-b5145d6effc2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1863.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1863.JPG</objectName>
+        <size unit="bytes">15722756</size>
+        <authentication method="SHA-256">ed713e89f5bb61344e31e9c23841ba2724f964d97b507d21e8dc1209ad2813b0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:54a066c5-99e9-4493-9cba-b5145d6effc2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-a37ad7c7-9bb6-4042-8b30-1d9fdc685656" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1828.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1828.JPG</objectName>
+        <size unit="bytes">15374312</size>
+        <authentication method="SHA-256">4da2bac8736ffa5f824f6dba68a9cf1270afe020e86e9ae6c784252b61da4d4e</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a37ad7c7-9bb6-4042-8b30-1d9fdc685656</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-719eaae3-4e6d-42dc-a5a7-3c7c950c82ef" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1829.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1829.JPG</objectName>
+        <size unit="bytes">15903756</size>
+        <authentication method="SHA-256">4fba6f2fbef463a235b6b209028debb7fa1c9366c3c382e20278b2506f11f0fb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:719eaae3-4e6d-42dc-a5a7-3c7c950c82ef</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-778367c9-6eaa-48ae-88a8-76f7cd656e8e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1819.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending S from the eddy covariance tower. Plant functional type percentage (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1819.JPG</objectName>
+        <size unit="bytes">16270442</size>
+        <authentication method="SHA-256">7060824d101f2cb9d07e9f9da1156ec1246d4f3d4f3ebc81eed0b5e5e11ee941</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:778367c9-6eaa-48ae-88a8-76f7cd656e8e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c75b749d-0116-47bc-9465-ca7b0486040c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2187.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2187.JPG</objectName>
+        <size unit="bytes">9994736</size>
+        <authentication method="SHA-256">1e5428475e29b1237526b7decd973792eb5f823e535aad264747dabf2fab212d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c75b749d-0116-47bc-9465-ca7b0486040c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6bc855f3-2b36-44a4-a002-3388bba16375" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2309.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2309.JPG</objectName>
+        <size unit="bytes">17044130</size>
+        <authentication method="SHA-256">9243880b0354561a53a25f72d0b16808d849ccc86f75193f09c1c2a4b5dd5e3c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6bc855f3-2b36-44a4-a002-3388bba16375</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f412b97a-4e5b-4d39-9cba-7dfba8d656bc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2186.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2186.JPG</objectName>
+        <size unit="bytes">12016837</size>
+        <authentication method="SHA-256">c5a6e1e8ea5dfaf735cbbe564b764aabf3cac7c8b281994e793fcffd343ce048</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f412b97a-4e5b-4d39-9cba-7dfba8d656bc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-39863b29-e071-425f-9c14-a39e8b494fbe" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2307.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2307.JPG</objectName>
+        <size unit="bytes">10423638</size>
+        <authentication method="SHA-256">c158c6c1be9681a9532afffef1818e8291fd11563887f9f1456fffce801c17bb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:39863b29-e071-425f-9c14-a39e8b494fbe</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f8c406dc-8c46-4ad5-840a-3730cd8f786e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2148.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2148.JPG</objectName>
+        <size unit="bytes">11899173</size>
+        <authentication method="SHA-256">27846e6cd6864f14ecb1b88463f4ca1548d449c4cd3140862cc9568f0c425b8a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f8c406dc-8c46-4ad5-840a-3730cd8f786e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-bf7eef0c-d7c3-4cf4-b8ac-5b9492b0545f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1708.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1708.JPG</objectName>
+        <size unit="bytes">19650033</size>
+        <authentication method="SHA-256">90527d9e8ed70b912ec0d0f654188f45b59959da6623cf5ce001ac04aa6e269b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:bf7eef0c-d7c3-4cf4-b8ac-5b9492b0545f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b186537c-a49a-46a2-a1f1-2cd4ed1491e7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1747.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1747.JPG</objectName>
+        <size unit="bytes">20565166</size>
+        <authentication method="SHA-256">08f491aebd5f8b5c6985eaa3de1eef4eb104e8dabe7ebde578a413cabadbac8c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b186537c-a49a-46a2-a1f1-2cd4ed1491e7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9135d322-59a0-46b8-87f7-d0dbb158654b" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1745.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1745.JPG</objectName>
+        <size unit="bytes">21250135</size>
+        <authentication method="SHA-256">c21ed403b4697f920bdf772f7c0af4c05b199254dc536e5f1c0e58b9298aebf4</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9135d322-59a0-46b8-87f7-d0dbb158654b</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-8f8d6e74-29e9-4fd8-ac50-c2052414b817" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1731.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1731.JPG</objectName>
+        <size unit="bytes">22515766</size>
+        <authentication method="SHA-256">b53f61e78d66fea393aa6e8dfaeb3fe76c56f6c0ecdb1ed665a98ad8183b0744</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8f8d6e74-29e9-4fd8-ac50-c2052414b817</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f415ce73-8dcf-4c49-a181-80f174f943f6" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1717.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1717.JPG</objectName>
+        <size unit="bytes">21678724</size>
+        <authentication method="SHA-256">ce449c16eaf6f9ca8862dec1857e8c39ce268c6b12424a265b9a50e7697a9939</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f415ce73-8dcf-4c49-a181-80f174f943f6</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ff02652f-6cbf-4d7d-898b-79f308d2d070" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1715.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1715.JPG</objectName>
+        <size unit="bytes">20345650</size>
+        <authentication method="SHA-256">de2a6441d3417075089871999cf423fd4cdadb0d5ae4431fb0080c47ba60832a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ff02652f-6cbf-4d7d-898b-79f308d2d070</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-86c5cbf8-cc22-400c-9291-416119d69b3a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1714.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1714.JPG</objectName>
+        <size unit="bytes">21379009</size>
+        <authentication method="SHA-256">45ad3a8c38c25092ee8408c9d8c2434ee798bd085a47c58e97ac57147847274f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:86c5cbf8-cc22-400c-9291-416119d69b3a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e24c9282-2d09-4b59-bbff-780eded2ef6e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1707.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1707.JPG</objectName>
+        <size unit="bytes">20825446</size>
+        <authentication method="SHA-256">6c8aff3d4d65d00b4847f8c48a0636166ce3c3c0018bf202478bf0d0b8bd6f4b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e24c9282-2d09-4b59-bbff-780eded2ef6e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-40bfcdd2-06d8-436e-9f1b-9b3c11cac262" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2139.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2139.JPG</objectName>
+        <size unit="bytes">11627414</size>
+        <authentication method="SHA-256">f586ba2153e3aad94e3c3128605b9a15e33e6ab94bfef78ee08e70c86b72b75b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:40bfcdd2-06d8-436e-9f1b-9b3c11cac262</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9a9c40b8-8fbf-436d-8fd8-494cef5ff921" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1706.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1706.JPG</objectName>
+        <size unit="bytes">19420802</size>
+        <authentication method="SHA-256">0ed1f926af0f6546167a0a1bfb69cdb2f1f9e106168c633ce02f156fd9346ea9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9a9c40b8-8fbf-436d-8fd8-494cef5ff921</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b21d511e-1f82-4cca-a021-ec98d0a78018" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2306.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2306.JPG</objectName>
+        <size unit="bytes">16096055</size>
+        <authentication method="SHA-256">5eb37666bae5d144e04f54246978b397622df1117ffb0c9a3f41c36d94ed9e8a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b21d511e-1f82-4cca-a021-ec98d0a78018</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ece378db-0769-426b-b750-a904b95eb126" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2305.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2305.JPG</objectName>
+        <size unit="bytes">13437646</size>
+        <authentication method="SHA-256">fae9b58723648904b9599df1c4b6da0d446be58c9668577fd96f6f9a31f9ff14</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ece378db-0769-426b-b750-a904b95eb126</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7371660a-f64f-461d-8831-ee3e0ead7421" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2150.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2150.JPG</objectName>
+        <size unit="bytes">9303694</size>
+        <authentication method="SHA-256">5f864e5601a4f1c5aad46052dd38d8e25723d778a041eff71db3cbbbaaafc0c9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7371660a-f64f-461d-8831-ee3e0ead7421</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d3a98dc2-4e84-4c6b-8e34-7785be4f95c0" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2149.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2149.JPG</objectName>
+        <size unit="bytes">9727320</size>
+        <authentication method="SHA-256">8547ec9cde2d26dee2cb94333e3783d5a451ec9391fb867ca4c0deb4780b50ff</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d3a98dc2-4e84-4c6b-8e34-7785be4f95c0</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1125fee4-5f25-49d9-bcfc-0544248f6a17" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2144.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2144.JPG</objectName>
+        <size unit="bytes">12833854</size>
+        <authentication method="SHA-256">0b0d54ee4fd5b7d5890beb4044c15bdaa71a110b4ce42930756fd113e3b2962b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1125fee4-5f25-49d9-bcfc-0544248f6a17</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ef81116c-0aa1-4900-ad89-8b13c9edf7dc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2137.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2137.JPG</objectName>
+        <size unit="bytes">13232384</size>
+        <authentication method="SHA-256">bdf5fdff118a1762896f68adb458faff6d12cbc6ee37d66699a6d3f1a9dd69c2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ef81116c-0aa1-4900-ad89-8b13c9edf7dc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-fda5c912-7089-4b01-a0e0-e53c77666531" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2140.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2140.JPG</objectName>
+        <size unit="bytes">11539202</size>
+        <authentication method="SHA-256">7449cddfeff9844634f386d383c2cdcec4ddd8c0cb6dfc6c13f3db65894d63d4</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:fda5c912-7089-4b01-a0e0-e53c77666531</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e733ba81-6818-485f-a048-5465b702801f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1720.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1720.JPG</objectName>
+        <size unit="bytes">18306390</size>
+        <authentication method="SHA-256">cfa72f64faa2ef01a9f440a23713ef2a3db48b86f963ea181189c6f8705db26f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e733ba81-6818-485f-a048-5465b702801f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ede70f8f-1c16-403e-910c-eda3786511d5" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1722.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1722.JPG</objectName>
+        <size unit="bytes">21675779</size>
+        <authentication method="SHA-256">4fb840f8ef06f42a5acebb2db6e77c919baccd07314dd596556f1b1843e1118d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ede70f8f-1c16-403e-910c-eda3786511d5</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ce9a3778-531e-4967-b645-78aefb11506c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1721.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1721.JPG</objectName>
+        <size unit="bytes">20738912</size>
+        <authentication method="SHA-256">d9c5acc0dfb732490bccf28065d2f867afd2e63b5353b81b6a20dbb20d920d15</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ce9a3778-531e-4967-b645-78aefb11506c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-98b00fa7-732f-427e-ad8f-7608866a49a7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2274.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2274.JPG</objectName>
+        <size unit="bytes">10990469</size>
+        <authentication method="SHA-256">ccb0b84d3dad35d2503f2de02bc49820f947494b490e1cd55ff905ce371a9180</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:98b00fa7-732f-427e-ad8f-7608866a49a7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e0e8335c-84a5-4eea-9532-9e9c62e24d62" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1711.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_1711.JPG</objectName>
+        <size unit="bytes">21102808</size>
+        <authentication method="SHA-256">eab0b461aceb28939e4d058d2591622bd083aa28a131b7e93e471e5e87398c99</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e0e8335c-84a5-4eea-9532-9e9c62e24d62</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e707c6e7-4c40-463f-944f-733e017e9d40" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2308.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2308.JPG</objectName>
+        <size unit="bytes">12050775</size>
+        <authentication method="SHA-256">84c6c6b112ec2cccbc90dddb7758e6af34cf9dbf26cd8825b1c3b4aa253348dd</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e707c6e7-4c40-463f-944f-733e017e9d40</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-af763269-368d-4ed5-94e6-e725bab70a6f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2270.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2270.JPG</objectName>
+        <size unit="bytes">12899857</size>
+        <authentication method="SHA-256">fc183a1a8c6e8af1953295e068f952e5cc3c293545ba7a57dc0706208a851834</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:af763269-368d-4ed5-94e6-e725bab70a6f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e1f5186c-9877-43c3-b1a3-9b08ad3c2589" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2272.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2272.JPG</objectName>
+        <size unit="bytes">10066669</size>
+        <authentication method="SHA-256">7c3e424a13d0672f9aed12fc0faee652863d5ad9ed04b36cf224a55cb20918e7</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e1f5186c-9877-43c3-b1a3-9b08ad3c2589</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6300410a-3306-4b96-b0e3-1a8551e74a48" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2268.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2268.JPG</objectName>
+        <size unit="bytes">7457157</size>
+        <authentication method="SHA-256">7a8dc13fd8b29d27ca028d374c469d9ad240edde4f315d699bc238e7501fb9d7</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6300410a-3306-4b96-b0e3-1a8551e74a48</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-cbe78887-6a21-41e3-aef0-07be6c216923" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2260.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2260.JPG</objectName>
+        <size unit="bytes">10421324</size>
+        <authentication method="SHA-256">ce48a9c334c423efc58600d756cfce198c9b3681d6170275e78dc07ee8b916cd</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:cbe78887-6a21-41e3-aef0-07be6c216923</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1095b710-6c17-4702-b9db-fbffa5c341bc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2259.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2259.JPG</objectName>
+        <size unit="bytes">11353244</size>
+        <authentication method="SHA-256">091f5a8b45d2b4e2021426be049eae321664efda2caf6f47205d62a90f0328ea</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1095b710-6c17-4702-b9db-fbffa5c341bc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c7d8f22b-cb9d-4dc5-be9b-e72b7762ac25" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2257.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2257.JPG</objectName>
+        <size unit="bytes">10370028</size>
+        <authentication method="SHA-256">995850ebadf1fbda75d866b32e14777df88ffe04d09590b7a93856e133194039</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c7d8f22b-cb9d-4dc5-be9b-e72b7762ac25</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-a96af2fd-ae87-4d50-b2f9-40aa29ccd4ac" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2256.JPG</entityName>
+      <entityDescription>Field photos of the identified dominant landscape types / vegetation community types in the area surrounding the eddy covariance tower. Photos sorted into folders named after the landscape types corresponding to the soil organic layer data sheet.</entityDescription>
+      <physical>
+        <objectName>IMG_2256.JPG</objectName>
+        <size unit="bytes">10486396</size>
+        <authentication method="SHA-256">d59fe85d907d8712bfb6c01d62ee454d9bc7a5b3837d7145e6420556312fdcb2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a96af2fd-ae87-4d50-b2f9-40aa29ccd4ac</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1f597872-7112-43b1-97fc-a097a9e75e4c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2082.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2082.JPG</objectName>
+        <size unit="bytes">16001529</size>
+        <authentication method="SHA-256">89d156640bbd40603782892af9b2d4f55efc732a3074c8de8b90c3cd8ea5d30f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1f597872-7112-43b1-97fc-a097a9e75e4c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-35988c4d-92cd-41b7-aec8-ce0b79a11d9f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2081.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2081.JPG</objectName>
+        <size unit="bytes">14085364</size>
+        <authentication method="SHA-256">4cea8bf55cf8cdcab59aebda0d92954fe3f16d68b7d25f9ed0543a752f0171c0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:35988c4d-92cd-41b7-aec8-ce0b79a11d9f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4fd9d933-0d4c-4c2e-8be6-d3fa294c0ec3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2091.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2091.JPG</objectName>
+        <size unit="bytes">15393483</size>
+        <authentication method="SHA-256">2f46acb2d28c6ea0c51a77af90dccc3bc5cc990d733ae73debda164a320d1a0f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4fd9d933-0d4c-4c2e-8be6-d3fa294c0ec3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-39370a3d-add3-4c2a-ad8a-037fd6fb7943" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2090.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2090.JPG</objectName>
+        <size unit="bytes">11114759</size>
+        <authentication method="SHA-256">20bbfaebe9ba4338062040edd1698685e31ed6176b6300b69c853d9aced93a2c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:39370a3d-add3-4c2a-ad8a-037fd6fb7943</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ceed4194-4cee-4c79-8a4d-ef4b98c1ff7f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2093.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2093.JPG</objectName>
+        <size unit="bytes">12141612</size>
+        <authentication method="SHA-256">93e02a4210e136bf4674076c5dff8474f87ffb4254459df5948115c26542f42c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ceed4194-4cee-4c79-8a4d-ef4b98c1ff7f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-0f838b5c-e6a8-451d-a8b1-88dec7f0c636" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2092.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type % cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2092.JPG</objectName>
+        <size unit="bytes">12897233</size>
+        <authentication method="SHA-256">de9abd0edc161312bb91672ca575e2c3f55a5152e7405f420e9a8baefa6bab72</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:0f838b5c-e6a8-451d-a8b1-88dec7f0c636</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-10948811-3888-42b6-9248-a518c99c9972" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2097.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2097.JPG</objectName>
+        <size unit="bytes">14700633</size>
+        <authentication method="SHA-256">dec633dcdd085ba42f540b803e32670e51af05f2a5bf68f9920f51bb82144af2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:10948811-3888-42b6-9248-a518c99c9972</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4f9b35ce-0050-4274-9dd2-cfecfaa082ca" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2096.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2096.JPG</objectName>
+        <size unit="bytes">14028700</size>
+        <authentication method="SHA-256">362f686e7947174da985f4839a364f357a85df2aa6cc0ac2decedccbb2eae8e9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4f9b35ce-0050-4274-9dd2-cfecfaa082ca</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-8d3e0f79-fb4d-4840-87d7-ff7f62a0f271" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2077.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2077.JPG</objectName>
+        <size unit="bytes">13048728</size>
+        <authentication method="SHA-256">c9e9897f05d1f1c4933a8d7d4005f4a981748d27c2a5028508a75745690d8510</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8d3e0f79-fb4d-4840-87d7-ff7f62a0f271</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5f75036d-2593-42c4-8693-4f5374acde01" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_2076.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending W from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_2076.JPG</objectName>
+        <size unit="bytes">15229889</size>
+        <authentication method="SHA-256">a22bb4d2a0e2a4a4c1091e576f5d69d36d1f9234ef964170b6c6b09cea3213fb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5f75036d-2593-42c4-8693-4f5374acde01</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5bc44654-38b0-42c3-8a07-fa7653a0abf3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1777.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1777.JPG</objectName>
+        <size unit="bytes">17473921</size>
+        <authentication method="SHA-256">fac7b2bc05783f143758b04ef9c78c5d8e7e4b6e530f2c4532c20e544a3bbc6d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5bc44654-38b0-42c3-8a07-fa7653a0abf3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5a968e1b-7837-429d-b2c5-6ddd42501df4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1762.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1762.JPG</objectName>
+        <size unit="bytes">15931714</size>
+        <authentication method="SHA-256">8eb8c4cb5b2e1788e1079ca1b679121832ffe3ba38b4b4a7a3a9096320778c17</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5a968e1b-7837-429d-b2c5-6ddd42501df4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e4eed231-181f-41bc-a1fc-2985aff6f296" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1761.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1761.JPG</objectName>
+        <size unit="bytes">16129250</size>
+        <authentication method="SHA-256">503325d5c84631bf79b0b824013087c9590caaa50d1cdf8f1f6aa63387e4aae3</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e4eed231-181f-41bc-a1fc-2985aff6f296</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6213c6a6-d7f2-4d89-9083-68ff50249123" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1784.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1784.JPG</objectName>
+        <size unit="bytes">16999398</size>
+        <authentication method="SHA-256">562b48ec7d7618730a930f51dea410604ace66003963a6434533936236407ec4</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6213c6a6-d7f2-4d89-9083-68ff50249123</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f41647a5-68cd-4229-bdd7-f69b7182060c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1776.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1776.JPG</objectName>
+        <size unit="bytes">17307428</size>
+        <authentication method="SHA-256">3ecc3ecbca26df8aca7733e74f9c25e9dd5222482d71e220bf4771d0b682462f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f41647a5-68cd-4229-bdd7-f69b7182060c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c3f325f4-1264-4e19-ba99-d0095e789221" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1754.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1754.JPG</objectName>
+        <size unit="bytes">15626544</size>
+        <authentication method="SHA-256">adebeb226d6e7365d9085d285d6d4b83b9d1bc1f13c8090086c8e44a289e6024</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c3f325f4-1264-4e19-ba99-d0095e789221</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5cc23c4b-9dd5-4afd-b128-a123dd02ecbc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1783.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1783.JPG</objectName>
+        <size unit="bytes">17706191</size>
+        <authentication method="SHA-256">8c52ab6fe17abb0d6e5040f3edfd6c3bf3eaf7736a570facc7c5a286ae61102a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5cc23c4b-9dd5-4afd-b128-a123dd02ecbc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6836cd51-c111-45c5-88aa-30047677fbed" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1790.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1790.JPG</objectName>
+        <size unit="bytes">15083000</size>
+        <authentication method="SHA-256">19eef04cd95fd341bdf0a7db6e4eeea6f9d158d7ae8f61cf900cf4cc0dd88c06</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6836cd51-c111-45c5-88aa-30047677fbed</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-50d4d799-b600-4375-ad7e-2ad1d3bd6d10" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1789.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1789.JPG</objectName>
+        <size unit="bytes">16571325</size>
+        <authentication method="SHA-256">2a216afc09237b948f2ef64251585f956002361f8e1392bc671945955add2e7c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:50d4d799-b600-4375-ad7e-2ad1d3bd6d10</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b1e9e81b-5950-4ee8-a242-2f0686db2750" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1752.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1752.JPG</objectName>
+        <size unit="bytes">13153085</size>
+        <authentication method="SHA-256">7c95a7afbcb968ceb6363c95a9f4626575b42981c8c830db20dedc9e2755268f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b1e9e81b-5950-4ee8-a242-2f0686db2750</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-785a635f-1f60-4551-b8c1-dce53d8eade3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_1751.JPG</entityName>
+      <entityDescription>Photos of vegetation survey plots at an eddy covariance tower site near Council, AK (surveyed June 24 - June 30, 2025). Vegetation survey plots were established every 20 meters (m) along the 100 m transect extending N from the eddy covariance tower. Plant functional type percent (%) cover, vegetation height, and (where possible) species IDs were recorded.</entityDescription>
+      <physical>
+        <objectName>IMG_1751.JPG</objectName>
+        <size unit="bytes">18543246</size>
+        <authentication method="SHA-256">36fe1851f0b4281cc79790a3267c4fc0248aea7d1f04f4e51de52eb45e8d52e2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:785a635f-1f60-4551-b8c1-dce53d8eade3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-98cbb98f-8707-4d26-be63-3b0d741bc8f7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Council_eco_sampling_transects_2025.png</entityName>
+      <entityDescription>Delineation of the 100 meter (m) transects going North (N), South (S), East (S), West (W) from the eddy covariance tower. Image from GoogleEarth.</entityDescription>
+      <physical>
+        <objectName>Council_eco_sampling_transects_2025.png</objectName>
+        <size unit="bytes">3497842</size>
+        <authentication method="MD5">551d9f0c5934b13fb0f1f124cdad0e65</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/png</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:98cbb98f-8707-4d26-be63-3b0d741bc8f7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/png</entityType>
+    </otherEntity>
+  </dataset>
+</eml:eml>

@@ -1,0 +1,80 @@
+{
+  "baseline_commit": "4c27125",
+  "baseline_version": "v1.4",
+  "review_source_counts": {
+    "Haralson_2023": 27,
+    "Pond_Inlet_2025": 36,
+    "Council_2025": 40,
+    "Yamal_2007_2008": 37,
+    "Schuuring_2024": 275,
+    "Leffler_2025_Old_Chevak": 54,
+    "Ely_2024": 58,
+    "McLaren_2024_Herbivory": 1238,
+    "Kolari_2026": 12,
+    "Voigt_2023": 173
+  },
+  "new_rows": 1950,
+  "total_rows": 89060,
+  "total_sources": 76,
+  "canonical_qc": {
+    "validation_scope": "cusp_observations",
+    "input_path": "data\\cusp_observations.csv",
+    "ok": true,
+    "counts": {
+      "schema_mismatch": 0,
+      "invalid_contract_nullability": 0,
+      "invalid_contract_types": 0,
+      "invalid_contract_formats": 0,
+      "invalid_contract_vocabulary": 0,
+      "invalid_contract_relationships": 0,
+      "invalid_contract_identifiers": 0,
+      "invalid_cusp_obs_id": 0,
+      "invalid_pf_observed": 0,
+      "invalid_method": 0,
+      "invalid_coordinates": 0,
+      "bad_dates": 0,
+      "bad_depths": 0,
+      "zero_obs_limit": 0
+    },
+    "n_rows": 89060,
+    "n_cols": 12
+  },
+  "aggregate_qc": {
+    "validation_scope": "aggregated_30m",
+    "input_path": "data\\aggregated_30m.csv",
+    "membership_path": "data\\aggregated_30m_membership.csv",
+    "ok": true,
+    "counts": {
+      "schema_mismatch": 0,
+      "membership_schema_mismatch": 0,
+      "invalid_cusp_30m_id": 0,
+      "invalid_pf_observed_fraction": 0,
+      "invalid_n_grouped": 0,
+      "invalid_membership": 0,
+      "invalid_membership_counts": 0
+    },
+    "n_rows": 36493,
+    "n_cols": 13
+  },
+  "aggregation_summary": {
+    "aggregated_rows": 36493,
+    "membership_rows": 89060,
+    "excluded_rows": 0,
+    "qc_flag_rows": 1633,
+    "year_min": 1952,
+    "year_max": 2025,
+    "pf_observed_min": 0.0,
+    "pf_observed_max": 1.0
+  },
+  "pytest_summary": "173 passed, 2 skipped, 230 subtests passed in 85.33s (0:01:25)",
+  "strict_metadata": "Validated 76 records against PROCESS_SCRIPT_METADATA.csv without writing files\nstructured_toml=76, validation_errors=0",
+  "strict_docs": "passed",
+  "readme_release_tracker": "README data tracker already current for cusp_v1.4.csv.",
+  "published_exports_changed": false,
+  "environment": {
+    "python": "3.12.14",
+    "pandas": "3.0.1",
+    "numpy": "2.3.5",
+    "pyproj": "3.8.0"
+  }
+}

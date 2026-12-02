@@ -1,0 +1,41 @@
+Meter_Marker,Transect,Landscape_Description,Thaw_Depth_cm
+10,N,flat_by_tussock,22
+20,N,flat_by_tussock,26
+30,N,flat,25
+40,N,flat,23
+50,N,flat,29
+60,N,flat_by_tussock,22
+70,N,flat_by_tussock,19
+80,N,flat_by_tussock,29
+90,N,flat ,29
+100,N,slope ,30
+10,S,flat_tussock,22
+20,S,slope,29
+30,S,flat,29
+40,S,flat,29
+50,S,flat,30
+60,S,flat,34
+70,S,flat,30
+80,S,moss_lowland,31
+90,S,high_dry ,27
+100,S,high_dry ,20
+10,E,sloping_pond_edge,30
+20,E,pond_edge_flat,29
+30,E,moss_bed_pond edge,20
+40,E,lichen_bed,25
+50,E,lichen_bed,22
+60,E,lichen_bed_graminoids,24
+70,E,lichen_bed,20
+80,E,lichen_bed,26
+90,E,flat,30
+100,E,tussocky ,26
+10,W,"flat, wet moss",32
+20,W,"flat, wet moss",30
+30,W,flat_by_tussock,20
+40,W,flat_by_tussock,23
+50,W,flat_by_tussock,25
+60,W,thick_moss_mat,23
+70,W,sloping_pond_edge,26
+80,W,lowland_depression,22
+90,W,flat,20
+100,W,flat,26

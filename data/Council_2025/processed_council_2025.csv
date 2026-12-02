@@ -1,0 +1,41 @@
+site_id,date,lon,lat,source,method,pf_observed,thaw_depth,pf_depth,obs_limit,quality_flag_date_assigned,quality_flag_date_source_approximate,quality_flag_coord_lookup_or_interpolated,quality_flag_coord_source_flagged,quality_flag_pf_state_assumed,upstream_transect,upstream_meter_m,upstream_landscape_description,upstream_thaw_depth_cm,decision
+N_010m,2025-06-27,-163.70080000,64.86188969,Council_2025,tp,1,22.0,,,True,True,True,True,True,N,10,flat_by_tussock,22.0,retained_numeric_thaw_depth
+N_020m,2025-06-27,-163.70080000,64.86197939,Council_2025,tp,1,26.0,,,True,True,True,True,True,N,20,flat_by_tussock,26.0,retained_numeric_thaw_depth
+N_030m,2025-06-27,-163.70080000,64.86206908,Council_2025,tp,1,25.0,,,True,True,True,True,True,N,30,flat,25.0,retained_numeric_thaw_depth
+N_040m,2025-06-27,-163.70080000,64.86215877,Council_2025,tp,1,23.0,,,True,True,True,True,True,N,40,flat,23.0,retained_numeric_thaw_depth
+N_050m,2025-06-27,-163.70080000,64.86224847,Council_2025,tp,1,29.0,,,True,True,True,True,True,N,50,flat,29.0,retained_numeric_thaw_depth
+N_060m,2025-06-27,-163.70080000,64.86233816,Council_2025,tp,1,22.0,,,True,True,True,True,True,N,60,flat_by_tussock,22.0,retained_numeric_thaw_depth
+N_070m,2025-06-27,-163.70080000,64.86242786,Council_2025,tp,1,19.0,,,True,True,True,True,True,N,70,flat_by_tussock,19.0,retained_numeric_thaw_depth
+N_080m,2025-06-27,-163.70080000,64.86251755,Council_2025,tp,1,29.0,,,True,True,True,True,True,N,80,flat_by_tussock,29.0,retained_numeric_thaw_depth
+N_090m,2025-06-27,-163.70080000,64.86260724,Council_2025,tp,1,29.0,,,True,True,True,True,True,N,90,flat,29.0,retained_numeric_thaw_depth
+N_100m,2025-06-27,-163.70080000,64.86269694,Council_2025,tp,1,30.0,,,True,True,True,True,True,N,100,slope,30.0,retained_numeric_thaw_depth
+S_010m,2025-06-27,-163.70080000,64.86171031,Council_2025,tp,1,22.0,,,True,True,True,True,True,S,10,flat_tussock,22.0,retained_numeric_thaw_depth
+S_020m,2025-06-27,-163.70080000,64.86162061,Council_2025,tp,1,29.0,,,True,True,True,True,True,S,20,slope,29.0,retained_numeric_thaw_depth
+S_030m,2025-06-27,-163.70080000,64.86153092,Council_2025,tp,1,29.0,,,True,True,True,True,True,S,30,flat,29.0,retained_numeric_thaw_depth
+S_040m,2025-06-27,-163.70080000,64.86144123,Council_2025,tp,1,29.0,,,True,True,True,True,True,S,40,flat,29.0,retained_numeric_thaw_depth
+S_050m,2025-06-27,-163.70080000,64.86135153,Council_2025,tp,1,30.0,,,True,True,True,True,True,S,50,flat,30.0,retained_numeric_thaw_depth
+S_060m,2025-06-27,-163.70080000,64.86126184,Council_2025,tp,1,34.0,,,True,True,True,True,True,S,60,flat,34.0,retained_numeric_thaw_depth
+S_070m,2025-06-27,-163.70080000,64.86117214,Council_2025,tp,1,30.0,,,True,True,True,True,True,S,70,flat,30.0,retained_numeric_thaw_depth
+S_080m,2025-06-27,-163.70080000,64.86108245,Council_2025,tp,1,31.0,,,True,True,True,True,True,S,80,moss_lowland,31.0,retained_numeric_thaw_depth
+S_090m,2025-06-27,-163.70080000,64.86099276,Council_2025,tp,1,27.0,,,True,True,True,True,True,S,90,high_dry,27.0,retained_numeric_thaw_depth
+S_100m,2025-06-27,-163.70080000,64.86090306,Council_2025,tp,1,20.0,,,True,True,True,True,True,S,100,high_dry,20.0,retained_numeric_thaw_depth
+E_010m,2025-06-27,-163.70058911,64.86180000,Council_2025,tp,1,30.0,,,True,True,True,True,True,E,10,sloping_pond_edge,30.0,retained_numeric_thaw_depth
+E_020m,2025-06-27,-163.70037823,64.86180000,Council_2025,tp,1,29.0,,,True,True,True,True,True,E,20,pond_edge_flat,29.0,retained_numeric_thaw_depth
+E_030m,2025-06-27,-163.70016734,64.86180000,Council_2025,tp,1,20.0,,,True,True,True,True,True,E,30,moss_bed_pond edge,20.0,retained_numeric_thaw_depth
+E_040m,2025-06-27,-163.69995646,64.86180000,Council_2025,tp,1,25.0,,,True,True,True,True,True,E,40,lichen_bed,25.0,retained_numeric_thaw_depth
+E_050m,2025-06-27,-163.69974557,64.86180000,Council_2025,tp,1,22.0,,,True,True,True,True,True,E,50,lichen_bed,22.0,retained_numeric_thaw_depth
+E_060m,2025-06-27,-163.69953469,64.86179999,Council_2025,tp,1,24.0,,,True,True,True,True,True,E,60,lichen_bed_graminoids,24.0,retained_numeric_thaw_depth
+E_070m,2025-06-27,-163.69932380,64.86179999,Council_2025,tp,1,20.0,,,True,True,True,True,True,E,70,lichen_bed,20.0,retained_numeric_thaw_depth
+E_080m,2025-06-27,-163.69911292,64.86179999,Council_2025,tp,1,26.0,,,True,True,True,True,True,E,80,lichen_bed,26.0,retained_numeric_thaw_depth
+E_090m,2025-06-27,-163.69890203,64.86179999,Council_2025,tp,1,30.0,,,True,True,True,True,True,E,90,flat,30.0,retained_numeric_thaw_depth
+E_100m,2025-06-27,-163.69869115,64.86179999,Council_2025,tp,1,26.0,,,True,True,True,True,True,E,100,tussocky,26.0,retained_numeric_thaw_depth
+W_010m,2025-06-27,-163.70101089,64.86180000,Council_2025,tp,1,32.0,,,True,True,True,True,True,W,10,"flat, wet moss",32.0,retained_numeric_thaw_depth
+W_020m,2025-06-27,-163.70122177,64.86180000,Council_2025,tp,1,30.0,,,True,True,True,True,True,W,20,"flat, wet moss",30.0,retained_numeric_thaw_depth
+W_030m,2025-06-27,-163.70143266,64.86180000,Council_2025,tp,1,20.0,,,True,True,True,True,True,W,30,flat_by_tussock,20.0,retained_numeric_thaw_depth
+W_040m,2025-06-27,-163.70164354,64.86180000,Council_2025,tp,1,23.0,,,True,True,True,True,True,W,40,flat_by_tussock,23.0,retained_numeric_thaw_depth
+W_050m,2025-06-27,-163.70185443,64.86180000,Council_2025,tp,1,25.0,,,True,True,True,True,True,W,50,flat_by_tussock,25.0,retained_numeric_thaw_depth
+W_060m,2025-06-27,-163.70206531,64.86179999,Council_2025,tp,1,23.0,,,True,True,True,True,True,W,60,thick_moss_mat,23.0,retained_numeric_thaw_depth
+W_070m,2025-06-27,-163.70227620,64.86179999,Council_2025,tp,1,26.0,,,True,True,True,True,True,W,70,sloping_pond_edge,26.0,retained_numeric_thaw_depth
+W_080m,2025-06-27,-163.70248708,64.86179999,Council_2025,tp,1,22.0,,,True,True,True,True,True,W,80,lowland_depression,22.0,retained_numeric_thaw_depth
+W_090m,2025-06-27,-163.70269797,64.86179999,Council_2025,tp,1,20.0,,,True,True,True,True,True,W,90,flat,20.0,retained_numeric_thaw_depth
+W_100m,2025-06-27,-163.70290885,64.86179999,Council_2025,tp,1,26.0,,,True,True,True,True,True,W,100,flat,26.0,retained_numeric_thaw_depth

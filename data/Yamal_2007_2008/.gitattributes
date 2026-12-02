@@ -1,0 +1,3 @@
+# Preserve pinned provider bytes, including empty trailing TSV fields.
+pangaea_842691.tab -text whitespace=-blank-at-eol,cr-at-eol
+*.csv text eol=lf

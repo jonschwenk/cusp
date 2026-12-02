@@ -1,0 +1,12 @@
+Column_or_Row_Name,Unit,Definition,Data_Type
+SampleID,N/A,Unique identifier of a measured leaf taken from this measured plant. Multiple leaves were sampled from some plants. ,text
+Site,N/A,NGEE-Arctic site identifier,text
+Date,YYYY-MM-DD,Measurement date,date
+dGPS,N/A,Indicates if dGPS location was recorded,text
+Species,N/A,USDA species symbol,text
+ThawDepth_cm,cm,Depth to permafrost layer measured by inserting a metal probe into the ground until the point of resistance. Maximum depth that could be measured was 120 cm. Depths recorded as 120 are all > 120 as the permafrost boundary was not reached.,numeric
+VWC_percent,%,Volumetric soil moisture content measured with a HydroSense II Handheld Soil Moisture Sensor. May be an average of up to 3 measurements. ,numeric
+CanopyDiameter_cm,cm,Canopy diameter measured with a flexible tape measure,numeric
+CanopyHeight_cm,cm,Canopy height measured with a flexible tape measure,numeric
+Co-locatedSamples,N/A,"List of leaf samples taken from the same plant (shrub species), or in close proximity (forbs and graminoid species), where a single measurement of shrub, thaw and soil moisture was recorded. These measurements are duplicated for each sample at that location. ",text
+Notes,N/A,Additional information about ground conditions.,text

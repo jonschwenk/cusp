@@ -1,0 +1,934 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:12b9eeae-5c89-474e-a461-db1755188e04" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-55e6b74f-f260-4bb2-9db0-26634dbeca41">
+    <title>Soil pH, salinity, thaw depth, and respiration during summer 2023 in small plots near Old Chevak, Alaska that were either flooded, not flooded, or contained fine debris deposited by Typhoon Merbok</title>
+    <creator id="7417437866671710">
+      <individualName>
+        <givenName>A.</givenName>
+        <surName>Joshua Leffler</surName>
+      </individualName>
+      <organizationName>South Dakota State University</organizationName>
+      <positionName>Associate Professor</positionName>
+      <electronicMailAddress>joshua.leffler@sdstate.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-3389-2493</userId>
+    </creator>
+    <creator id="1390527842938505">
+      <individualName>
+        <givenName>Karen</givenName>
+        <surName>Beard</surName>
+      </individualName>
+      <organizationName>Utah State University</organizationName>
+      <positionName>Professor</positionName>
+      <electronicMailAddress>karen.beard@usu.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4997-2495</userId>
+    </creator>
+    <creator id="7498594425415408">
+      <individualName>
+        <givenName>Katharine</givenName>
+        <surName>Kelsey</surName>
+      </individualName>
+      <organizationName>University of Colorado-Denver</organizationName>
+      <positionName>Assistant Professor</positionName>
+      <electronicMailAddress>katharine.kelsey@ucdenver.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4631-8538</userId>
+    </creator>
+    <pubDate>2025</pubDate>
+    <abstract>
+      <para>In September 2022, a typhoon struck western Alaska with a storm surge exceeding 4 meters (m). Coastal portions of the Yukon-Kuskokwim (Y-K) Delta, the second largest river delta in North America, were submerged under water from the Bering Sea for many hours. The Y-K Delta is composed of seaward ecosystems characterized by tidal flooding and contain mesohaline soils, and inland permafrost plateaus with oligohaline soils flooded only by storm surge. The highest elevation ecosystems are low Arctic tundra with plant species intolerant of flooding and saltwater intrusion. Fine debris was observed on the permafrost plateau, with tundra vegetation on either side of the debris line suggesting extensive areas of tundra were flooded. At each of six sites near Old Chevak, Alaska, we established plots on flooded and non-flooded tundra, and on the fine debris line as an indication of the high-water mark associated with the typhoon. We measured thaw depth, soil salinity, pH, and soil respiration to quantify flood impacts on soils. We also collected fine debris from these plots and other debris deposits in the region and analyzed the debris for carbon (C) and nitrogen (N) content. Here we share soil data from 9 July 2023, soil respiration and methane emissions data from eight days between the end of June and the beginning of August 2023, and analysis of debris collected at various times during summer 2023.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>Typhoon Merbok</keyword>
+      <keyword>Soil</keyword>
+      <keyword>CO2 flux</keyword>
+      <keyword>Methane flux</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is licensed under the Creative Commons Attribution 4.0 International License. To view a copy of this license, visit http://creativecommons.org/licenses/by/4.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Old Chevak, Alaska</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-165.46</westBoundingCoordinate>
+          <eastBoundingCoordinate>-165.41</eastBoundingCoordinate>
+          <northBoundingCoordinate>61.44</northBoundingCoordinate>
+          <southBoundingCoordinate>61.42</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2023-06-01</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2023-08-15</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Soil Science">https://purl.dataone.org/odo/ADCAD_00031</valueURI>
+    </annotation>
+    <contact id="6048511996452671">
+      <individualName>
+        <givenName>A.</givenName>
+        <surName>Joshua Leffler</surName>
+      </individualName>
+      <organizationName>South Dakota State University</organizationName>
+      <positionName>Associate Professor</positionName>
+      <electronicMailAddress>joshua.leffler@sdstate.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-3389-2493</userId>
+    </contact>
+    <publisher id="6347001572130053">
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="unknown">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>All research was permitted under:U.S. Fish and Wildlife Service Research Special Use Permit 22-­ 02 and 23-06; Institutional Animal Care and Use Committee (IACUC) 12478; Fish Habitat Permit FH22-II-­0024; and Temporary Water Use Authorization Permit (TWUA) A2022-­ 09. Research was determined to not be injurious under Cultural Resources Review 106, Army Corp of Engineer project POA-­ 2022-­ 0003 or under Section 7. The Chevak Traditional Council gave permission to conduct this research.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>SIx locations were selected near Old Chevak, Alaska that contained coarse and fine debris deposited by Typhoon Merbok to assess the impact of this storm on soils. Debris at this location was know to be deposited by this storm in September 2022 because the debris was not present in August 2022 but observed in June 2023. In June 2023 at each of the six locations we established three plot triplicates of 1 square meter (m2). Each triplicate included a plot on the 'river-side' of the debris line that was flooded, another plot that was on the opposite side of the debris line which was not flooded, and a third plot was located on the debris line itself.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>On 9 July 2023 we collected three soil cores from transition between live and dead moss to 15 centimeters (cm) deep from each study plot. The three cores were combined to make a single composite sample from each plot. Within 24 hours, we performed a 2:1 (w/w) water:soil extraction and analyzed the resulting slurry with a multi-parameter meter (model HI98914, Hanna Instruments) which reported pH, and various measurements of conductivity as metrics of salinity. On the same day, a metal rod was driven to depth of resistance twice in each plot as a measure of thaw depth.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Beginning on 17 June and approximately each week until 30 July we collected data on soil respiration and methane emissions. A 20-cm diameter polyvinyl chloride (PVC) collar was installed ca. 5 cm into the soil in each plot to serve as an attachment point for an automated soil respiration chamber connected to a carbon dioxide/methane (CO2/CH4) analyzer (model Li-7810, Licor, Inc). Emissions of both gasses were measured simultaneously during a 2-3 minute closure of the chamber. Each data point was visually examine for appropriate curve fit and poor fit data were eliminated before data release.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Debris samples were collected from the debris-line plots and other various plots near the study site. Debris was collected from the study plots on 9 July 2023 and at various dates during summer 2023 at other sites. Debris was air-dried in the field and oven dried in the lab to constant mass at 60 degrees Celsius (˚C). Debris was ground to a coarse powder using a cutting mill and then ground to a fine powder in a mini-beadbeater. Approximately 2.5 milligrams (mg) of the material was loaded into tin capsules and analyzed for C and N content via combustion in an elemental analyzer by the Stable Isotope Facility at University of California-Davis.</para>
+        </description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>Collaborative Research: RAPID: Typhoon Merbok in coastal western Alaska: Extent of flooding and impacts on plant communities and ecosystem function</title>
+      <personnel>
+        <individualName>
+          <givenName>A</givenName>
+          <surName>Joshua Leffler</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Karen</givenName>
+          <surName>H Beard</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Katharine</givenName>
+          <surName>C Kelsey</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2302105</awardNumber>
+        <title>Collaborative Research: RAPID: Typhoon Merbok in coastal western Alaska: Extent of flooding and impacts on plant communities and ecosystem function</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2302105</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2302106</awardNumber>
+        <title>Collaborative Research: RAPID: Typhoon Merbok in coastal western Alaska: Extent of flooding and impacts on plant communities and ecosystem function</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2302106</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2302107</awardNumber>
+        <title>Collaborative Research: RAPID: Typhoon Merbok in coastal western Alaska: Extent of flooding and impacts on plant communities and ecosystem function</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2302107</awardUrl>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-36fd7d09-ac6f-475b-b9dd-899cfdd96139" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>debris_tissue.csv</entityName>
+      <entityDescription>C and N content of debris tissue collected from the study plots near Old Chevak, AK and additional sites along the Kashunuk river</entityDescription>
+      <physical>
+        <objectName>debris_tissue.csv</objectName>
+        <size unit="bytes">1426</size>
+        <authentication method="MD5">e46f6a843f0e7c9dfa302691f8dcf36c</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:36fd7d09-ac6f-475b-b9dd-899cfdd96139</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="puRCXUuM5FrFZM8bKut2GGZudXQW9W">
+          <attributeName>plot_id</attributeName>
+          <attributeLabel>identification code for the plot. First 1-2 letters indicates debris line (DL) or Kashunuk River (K). Next digits indicate the site and plot triplicate in the case of debris line samples, or just the site in the case of the river samples. Last letter indicates the flooded (F), unflooded (U), or debris plots in the case of debris line samples; or just the debris collection in the case of the river samples</attributeLabel>
+          <attributeDefinition>identification number</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>DL</code>
+                    <definition>Debris line site</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>K</code>
+                    <definition>Kashunuk River site</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="xHN5wsPOocy8Png6d66emDNRIO0hlb">
+          <attributeName>date</attributeName>
+          <attributeLabel>Date of sample collection</attributeLabel>
+          <attributeDefinition>Date mm/dd/yy</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>MM/DD/YY</formatString>
+            </dateTime>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="reS1etoDIRVHsDXV6JgXtewz5nTXMa">
+          <attributeName>C13</attributeName>
+          <attributeLabel>Delta13C of debris sample tissue</attributeLabel>
+          <attributeDefinition>Carbon isotope ratio of debris sample tissue</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>permil</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="carbon isotope ratio">http://purl.dataone.org/odo/ECSO_00001514</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="3HT2kBZNz95n1U5mS5JkUNvQMmOq31">
+          <attributeName>total_c_ug</attributeName>
+          <attributeLabel>total C in the sample in micrograms</attributeLabel>
+          <attributeDefinition>Carbon mass in sample</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>microgram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Carbon Biomass">http://purl.dataone.org/odo/ECSO_00001143</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="qmtamIZ4yvMssgAfbc1lpW4Ex5t22v">
+          <attributeName>N15</attributeName>
+          <attributeLabel>Delta15N of debris tissue</attributeLabel>
+          <attributeDefinition>Nitrogen isotope ratio measured by mass spectrometer at University of California-Davis</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>permil</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="nitrogen isotope ratio">http://purl.dataone.org/odo/ECSO_00001736</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="iUif7puWLNcANVe03QXTGWdbt3ys8i">
+          <attributeName>total_n_ug</attributeName>
+          <attributeLabel>Nitrogen content of debris tissue analyzed</attributeLabel>
+          <attributeDefinition>Total nitrogen in debris sample</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>microgram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="total nitrogen available in soil">http://purl.dataone.org/odo/ECSO_00002226</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="meUbC9EG3rCuL38DgKmESpo9TCTtZG">
+          <attributeName>cn_ratio</attributeName>
+          <attributeLabel>carbon to nitrogen of debris sample tissue</attributeLabel>
+          <attributeDefinition>ratio of total carbon in sample to total nitrogen in sample</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="carbon to nitrogen mass ratio">http://purl.dataone.org/odo/ECSO_00000638</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-d07982ed-c6bc-4e01-8566-2b7334141b96" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>rapid_soils.csv</entityName>
+      <entityDescription>Data from analysis of soil slurry and thaw depth measurements from flooded, not flooded, and debris line plots near Old Chevak, AK.</entityDescription>
+      <physical>
+        <objectName>rapid_soils.csv</objectName>
+        <size unit="bytes">4081</size>
+        <authentication method="MD5">ee107e756a7a6fb85b3b6b7b6118514b</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d07982ed-c6bc-4e01-8566-2b7334141b96</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="n2KsWJUrDSJ651U5PZNFvcwyZSXNMN">
+          <attributeName>plot_id</attributeName>
+          <attributeLabel>Unique identifier for the sample plot</attributeLabel>
+          <attributeDefinition>Unique identifier for the sample plot</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="LDJWkktfdnLNwbdvB4P3nQfs2ZUAWm">
+          <attributeName>site</attributeName>
+          <attributeLabel>identifier of the site of sample collection</attributeLabel>
+          <attributeDefinition>identifier of the site of sample collection</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>A number from 1-6</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="site identifier">http://purl.dataone.org/odo/ECSO_00002997</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="OoScwvDoPWgIFSVohlgDtFGkmpgVcL">
+          <attributeName>plot</attributeName>
+          <attributeLabel>Collection of plots with a site - each site has three collections of plots</attributeLabel>
+          <attributeDefinition>Collection of plots within a site - each site has three collections of plots</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>A number between 1 and 3 indicating the collection of plots within a site</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="mEmTN7sbbzgvyHaZCGGToHaSTQbCvQ">
+          <attributeName>condition</attributeName>
+          <attributeLabel>the flood/no flood/debris condition of the sample plot</attributeLabel>
+          <attributeDefinition>the flood/no flood/debris condition of the sample plot</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>D</code>
+                    <definition>debris line</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F</code>
+                    <definition>flooded</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>U</code>
+                    <definition>unflooded</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="0PWvlAqAGkxBOskchq6LGQxXdKU3Tq">
+          <attributeName>latitude</attributeName>
+          <attributeLabel>latitude of the sample plot</attributeLabel>
+          <attributeDefinition>Latitude of the sample plot</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="latitude coordinate">http://purl.dataone.org/odo/ECSO_00002130</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ITzLheeqARVyK9rc8z4pqfbwfsK0De">
+          <attributeName>longitude</attributeName>
+          <attributeLabel>longitude of the sample plot</attributeLabel>
+          <attributeDefinition>longitude of the sample plot</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="longitude coordinate">http://purl.dataone.org/odo/ECSO_00002132</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="GFgnTKVgz6C9CyTyeD6gi72ZwEwhkm">
+          <attributeName>ele_m</attributeName>
+          <attributeLabel>elevation in meters, derived from LIDAR rather than GPS</attributeLabel>
+          <attributeDefinition>Elevation above sea level</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="elevation">http://purl.dataone.org/odo/ECSO_00001567</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="8oS1XSqQmG0kmZClrTIo8QekkItkfF">
+          <attributeName>ph</attributeName>
+          <attributeLabel>pH of the 2:1 (w/w) soil slurry</attributeLabel>
+          <attributeDefinition>pH measured with a HI98194 Hanna Instruments probe</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="pH">http://purl.dataone.org/odo/ECSO_00001645</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="czDCHf45bhJZcL6aBtnxhSrXhWUtie">
+          <attributeName>salinity_uscm</attributeName>
+          <attributeLabel>Salinity, µS/cm</attributeLabel>
+          <attributeDefinition>Salinity measured with a HI98194 Hanna Instruments probe. Reported in µS/cm</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>microSiemensPerCentimeter</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Water Salinity">http://purl.dataone.org/odo/ECSO_00001164</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="LA4pb4v3fHRq2ruL6gGqh9ga6knT8y">
+          <attributeName>salinity_uscma</attributeName>
+          <attributeLabel>Absolute salinity in µS/cm, this is salinity without correction for sample temperature</attributeLabel>
+          <attributeDefinition>Salinity measured with a HI98194 Hanna Instruments probe without correction for sample temperature</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>microSiemensPerCentimeter</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Water Salinity">http://purl.dataone.org/odo/ECSO_00001164</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="sl5xTMwTlNcflaTNfNFV8UCpJnThrE">
+          <attributeName>resistance_mohm</attributeName>
+          <attributeLabel>resistance of the soil slurry sample in Mohm</attributeLabel>
+          <attributeDefinition>Resistance measured with a HI98194 Hanna Instruments probe</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>megaOhm</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="resistivity">http://purl.dataone.org/odo/ECSO_00003082</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="eSb3EkAVGQr1MMuOe7uwLwFGElqo93">
+          <attributeName>tds_ppm</attributeName>
+          <attributeLabel>Total dissolved solids in parts per million</attributeLabel>
+          <attributeDefinition>total dissolved measured with a HI98194 Hanna Instruments probe</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>partsPerMillion</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="total dissolved organic carbon biomass density in soil">http://purl.dataone.org/odo/ECSO_00002272</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="3fLoGbNXtteGFhOgT2rHkIBno5aVeo">
+          <attributeName>thawdepth1_cm</attributeName>
+          <attributeLabel>depth of unfrozen soil in cm</attributeLabel>
+          <attributeDefinition>depth of thaw in cm measured with a metal rod pounded to resistance</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Depth of Thaw">http://www.purl.dataone.org/odo/ECSO_00010114</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="iZXUKQworT32sIHgvHyfmqzEEfODLa">
+          <attributeName>thawdepth2_cm</attributeName>
+          <attributeLabel>Depth of unfrozen soil in cm</attributeLabel>
+          <attributeDefinition>Depth of thaw measured by pounding a metal rod to resistance in the soil</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Depth of Thaw">http://www.purl.dataone.org/odo/ECSO_00010114</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-18ec29ca-544c-4fda-97cc-e8ab08c2fda0" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>rapid_soil_respiration.csv</entityName>
+      <entityDescription>Emissions of CO2 and CH4 from plots that were flooded, not flooded, or experienced debris deposition during Typhoon Merbok in western Alaska.</entityDescription>
+      <physical>
+        <objectName>rapid_soil_respiration.csv</objectName>
+        <size unit="bytes">28876</size>
+        <authentication method="MD5">3486c9f6c4218300281ab1d19e837072</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>&#13;
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:18ec29ca-544c-4fda-97cc-e8ab08c2fda0</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="FsWXtinWNuTZSVnOIbvlq6cXnn5B0W">
+          <attributeName>doy_frac</attributeName>
+          <attributeLabel>Fractional day of the year, i.e., 169.5 = 12:00 pm on the 169th day of the year (17 June)</attributeLabel>
+          <attributeDefinition>fractional day of year</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalDay</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="fractional day of year">http://purl.dataone.org/odo/ECSO_00002061</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="MnR0kITZPaTyByt9MTlCbLT1o0csw8">
+          <attributeName>doy</attributeName>
+          <attributeLabel>day of year</attributeLabel>
+          <attributeDefinition>day of the year</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>nominalDay</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="day of year">http://purl.dataone.org/odo/ECSO_00002058</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="edH3iVlKGvVdfon4f7oWNMfRwq6akB">
+          <attributeName>plot_id</attributeName>
+          <attributeLabel>unique identifier of the sample plot</attributeLabel>
+          <attributeDefinition>unique identifier of the sample plot</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Zm9wA4Z9saCc9VkrBTpEySSkP8muEv">
+          <attributeName>site</attributeName>
+          <attributeLabel>site of the plots, there are six sites in the data set</attributeLabel>
+          <attributeDefinition>site of the plot from 1 to 6</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>A numeric value between 1 and 6</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="site identifier">http://purl.dataone.org/odo/ECSO_00002997</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="SZCMElXKWJUcvMV1GkNZhiL76IdJWR">
+          <attributeName>plot</attributeName>
+          <attributeLabel>the sample plot within a site. there are three plots per site</attributeLabel>
+          <attributeDefinition>sample plot within a site, a within site replicate</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>A value between 1 and 3</definition>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="subplot identifier">http://purl.dataone.org/odo/ECSO_00002748</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="TEDkVpUGTDekpAo5hNvW7okOAzB9zp">
+          <attributeName>condition</attributeName>
+          <attributeLabel>type of sample within a site/plot combination</attributeLabel>
+          <attributeDefinition>designation of the condition of the plot, flooded, not flooded, or on the debris line from Typhoon Merbok</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>D</code>
+                    <definition>Debris line</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F</code>
+                    <definition>Flooded</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>U</code>
+                    <definition>Unflooded</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="olKyTsMG4fZqA9sSBB3OXIMr6B1JOh">
+          <attributeName>rep</attributeName>
+          <attributeLabel>repeated sample at a sample point</attributeLabel>
+          <attributeDefinition>When necessary, multiple samples were collected at a point. This value indicated which sample was retained since repeated samples were only made when there was a problem with the measurement. Samples with no value for this parameter indicate only one measurement was made.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="number of samples taken">http://purl.dataone.org/odo/ECSO_00002764</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ht2eCPJ4pfgxOPlIITXlsP4bsWXC6x">
+          <attributeName>fch4_nmolm2s</attributeName>
+          <attributeLabel>flux of ch4 gas in nmol m-2 s-1</attributeLabel>
+          <attributeDefinition>Methane flux measured with a LI-7810 analyzer</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>nanomolePerMeterSquaredPerSecond</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Methane Flux">http://purl.dataone.org/odo/ECSO_00000582</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="uhHecK2OrLxoLZIsTOrXLowo87fE28">
+          <attributeName>fch4_r2</attributeName>
+          <attributeLabel>coefficient of determination for CH4 flux, a measure of the fit during the measurement</attributeLabel>
+          <attributeDefinition>R2 provided as a measure of fit during gas analysis with the LI-7810</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="correlation coefficient for exponential fit of soil carbon flux">http://purl.dataone.org/odo/ECSO_00002710</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="8bsypEFdS42qRvQilv590BL1XTqwk0">
+          <attributeName>fch4_cv</attributeName>
+          <attributeLabel>coefficient of variation associated with CH4 flux measurement</attributeLabel>
+          <attributeDefinition>coefficient of variation reported as part of the measurement of CH4 flux by the LI-7810 analyzer</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="coefficient of variation of exponential fit for soil carbon flux">http://purl.dataone.org/odo/ECSO_00002650</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="sygNZlA5HT0aCP7KgC0fU0SSmEvudg">
+          <attributeName>fco2_umolm2s</attributeName>
+          <attributeLabel>flux of CO2 in µmol m-2 s-1</attributeLabel>
+          <attributeDefinition>Flux of CO2 measured with a LI-7810</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>micromolePerMeterSquaredPerSecond</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Carbon Flux">http://purl.dataone.org/odo/ECSO_00001105</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="y6MDiRRzTDcl2vSE0pszSNDvw5VuTr">
+          <attributeName>fco2_r2</attributeName>
+          <attributeLabel>coefficient of determination of CO2 flux as a measure of fit</attributeLabel>
+          <attributeDefinition>Coefficient of determination of CO2 flux as a measure of fit</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="correlation coefficient for exponential fit of soil carbon flux">http://purl.dataone.org/odo/ECSO_00002710</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ELLzNA3HgqbxXz6xs48wFCMTc5FKWh">
+          <attributeName>fco2_cv</attributeName>
+          <attributeLabel>coefficient of variation for CO2 flux</attributeLabel>
+          <attributeDefinition>coefficient of variation in CO2 flux from LI-7810 analyzer</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="coefficient of variation of exponential fit for soil carbon flux">http://purl.dataone.org/odo/ECSO_00002650</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <metadata>
+          <unitList>
+            <unit id="nanomolePerMeterSquaredPerSecond" abbreviation="nmol m-2 s-1" multiplierToSI="1e-9" name="nanomolePerMeterSquaredPerSecond" parentSI="molePerSquareMeterPerSecond" unitType="fluxDensity">
+              <description>nanomoles per square meter per second</description>
+            </unit>
+            <unit id="partsPerMillion" abbreviation="ppm" multiplierToSI="1e-6" name="partsPerMillion" parentSI="dimensionless" unitType="concentration">
+              <description>parts per million</description>
+            </unit>
+            <unit id="megaOhm" abbreviation="Mohm" multiplierToSI="1e6" name="megaOhm" parentSI="ohm" unitType="resistance">
+              <description>megaohm</description>
+            </unit>
+            <unit id="microSiemensPerCentimeter" abbreviation="µS/cm" multiplierToSI="0.0001" name="microSiemensPerCentimeter" parentSI="siemensPerMeter" unitType="conductivity">
+              <description>microsiemens per centimeter</description>
+            </unit>
+          </unitList>
+        </metadata>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

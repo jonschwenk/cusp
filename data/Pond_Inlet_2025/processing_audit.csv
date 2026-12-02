@@ -1,0 +1,41 @@
+site_id,transect,meter_marker_m,landscape_description,thaw_depth_cm,lon_reconstructed,lat_reconstructed,decision,reason
+N_010m,N,10,"elevated area, moist",60.0,-77.99810000,72.66958961,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_020m,N,20,depression,76.0,-77.99810000,72.66967922,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_030m,N,30,"vegetated rocky, hit rock",,-77.99810000,72.66976883,excluded_obstruction,"Provider identifies NA as gravel, rock, or hard ground not believed to be the permafrost table."
+N_040m,N,40,"elevated, lichen and moss",83.0,-77.99810000,72.66985844,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_050m,N,50,"flat, dry, lichen",72.0,-77.99810000,72.66994805,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_060m,N,60,"bare soil, moist",78.0,-77.99810000,72.67003766,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_070m,N,70,"flat, vegetated, dry",65.0,-77.99810000,72.67012727,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_080m,N,80,"bare soil, moist",58.0,-77.99810000,72.67021689,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_090m,N,90,"low area, wet, dead moss",69.0,-77.99810000,72.67030650,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+N_100m,N,100,"dry, lichen, rocky",66.0,-77.99810000,72.67039611,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_010m,S,10,"rocks, didn't hit soil",,-77.99810000,72.66941039,excluded_obstruction,"Provider identifies NA as gravel, rock, or hard ground not believed to be the permafrost table."
+S_020m,S,20,"muddy, wet, mossy",70.0,-77.99810000,72.66932078,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_030m,S,30,"muddy, wet, mossy",63.0,-77.99810000,72.66923117,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_040m,S,40,"muddy depression, dead moss",35.0,-77.99810000,72.66914156,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_050m,S,50,"dry, in between tussocks",50.0,-77.99810000,72.66905195,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_060m,S,60,"low, saturated, vegetated",79.0,-77.99810000,72.66896234,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_070m,S,70,"dry, vegetated",60.0,-77.99810000,72.66887273,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_080m,S,80,"moist, vegetated",61.0,-77.99810000,72.66878311,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_090m,S,90,"low and moist, not saturated",49.0,-77.99810000,72.66869350,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+S_100m,S,100,"dry, elevated, dead lichen",70.0,-77.99810000,72.66860389,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_010m,E,10,"vegetated, dry",81.0,-77.99779935,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_020m,E,20,"vegetated, hummock, dry",49.0,-77.99749871,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_030m,E,30,bare soil between vegetation,71.0,-77.99719806,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_040m,E,40,depression with bare soil,93.0,-77.99689742,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_050m,E,50,bare soil between hummocks,53.0,-77.99659677,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_060m,E,60,hummocky wet depression,,-77.99629613,72.66949999,excluded_obstruction,"Provider identifies NA as gravel, rock, or hard ground not believed to be the permafrost table."
+E_070m,E,70,wet depression between vegetation,57.0,-77.99599548,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_080m,E,80,"hummocky, rocky",,-77.99569484,72.66949999,excluded_obstruction,"Provider identifies NA as gravel, rock, or hard ground not believed to be the permafrost table."
+E_090m,E,90,"rocky, bare soil",46.0,-77.99539419,72.66949998,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+E_100m,E,100,"dry, vegetated, rocky",87.0,-77.99509355,72.66949998,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_010m,W,10,"vegetated, hummocky",66.0,-77.99840065,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_020m,W,20,hummocky vegetation,83.5,-77.99870129,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_030m,W,30,bare soil depression,81.0,-77.99900194,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_040m,W,40,hummocky,76.0,-77.99930258,72.66950000,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_050m,W,50,bare soil between hummocks,75.0,-77.99960323,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_060m,W,60,"bottom of mound, bare soil",55.0,-77.99990387,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_070m,W,70,"bottom of mound, dry, rocky",89.0,-78.00020452,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_080m,W,80,"bottom of mound, dry",89.0,-78.00050516,72.66949999,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_090m,W,90,"bottom of slope, dry",62.0,-78.00080581,72.66949998,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.
+W_100m,W,100,"inundated, mossy depression",87.0,-78.00110645,72.66949998,retained_numeric_thaw_depth,Numeric thaw depth from provider probe table.

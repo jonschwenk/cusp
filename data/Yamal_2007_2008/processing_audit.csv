@@ -1,0 +1,110 @@
+sample_id,date,depth_field,value_cm,microsite_class,decision,reason
+1,2007-08-06,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+1,2007-08-06,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+1,2007-08-06,both,,,excluded_missing,Both thaw-depth fields are blank.
+2,2007-08-06,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+2,2007-08-06,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+2,2007-08-06,both,,,excluded_missing,Both thaw-depth fields are blank.
+3,2007-08-06,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+3,2007-08-06,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+3,2007-08-06,both,,,excluded_missing,Both thaw-depth fields are blank.
+4,2007-08-06,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+4,2007-08-06,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+4,2007-08-06,both,,,excluded_missing,Both thaw-depth fields are blank.
+5,2007-08-06,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+5,2007-08-06,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+5,2007-08-06,both,,,excluded_missing,Both thaw-depth fields are blank.
+8,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+8,2007-08-08,Thaw depth field 1,40,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+7,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+7,2007-08-08,Thaw depth field 1,36,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+8,2007-08-08,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+8,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+8,2007-08-08,both,,,excluded_missing,Both thaw-depth fields are blank.
+9,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+9,2007-08-08,Thaw depth field 1,50,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+10,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+10,2007-08-08,Thaw depth field 1,60,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+11,2007-08-08,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+11,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+11,2007-08-08,both,,,excluded_missing,Both thaw-depth fields are blank.
+12,2007-08-08,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+12,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+12,2007-08-08,both,,,excluded_missing,Both thaw-depth fields are blank.
+13,2007-08-08,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+13,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+13,2007-08-08,both,,,excluded_missing,Both thaw-depth fields are blank.
+14,2007-08-08,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+14,2007-08-08,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+14,2007-08-08,both,,,excluded_missing,Both thaw-depth fields are blank.
+15,2007-08-15,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+15,2007-08-15,Thaw depth field 1,89,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+16,2007-08-15,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+16,2007-08-15,Thaw depth field 1,70,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+17,2007-08-15,Thaw depth field 1,,,excluded_blank_field,This provider thaw-depth field is blank.
+17,2007-08-15,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+17,2007-08-15,both,,,excluded_missing,Both thaw-depth fields are blank.
+18,2007-08-15,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+18,2007-08-15,Thaw depth field 1,74,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+19,2007-08-15,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+19,2007-08-15,Thaw depth field 1,82,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+20,2007-08-17,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+20,2007-08-17,Thaw depth field 1,116,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+21,2007-08-17,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+21,2007-08-17,Thaw depth field 1,114,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+22,2007-08-17,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+22,2007-08-17,Thaw depth field 1,128,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+23,2007-08-17,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+23,2007-08-17,Thaw depth field 1,109,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+24,2007-08-17,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+24,2007-08-17,Thaw depth field 1,106,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+25,2007-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+25,2007-08-23,Thaw depth field 1,70,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+26,2007-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+26,2007-08-23,Thaw depth field 1,66,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+27,2007-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+27,2007-08-23,Thaw depth field 1,76,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+2B,2007-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+2B,2007-08-23,Thaw depth field 1,66,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+29,2007-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+29,2007-08-23,Thaw depth field 1,79,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+30,2007-08-26,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+30,2007-08-26,Thaw depth field 1,71,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+31,2007-08-26,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+31,2007-08-26,Thaw depth field 1,71,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+32,2007-08-26,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+32,2007-08-26,Thaw depth field 1,76,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+33,2007-08-26,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+33,2007-08-26,Thaw depth field 1,61,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+34,2007-08-26,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+34,2007-08-26,Thaw depth field 1,61,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+35,2007-08-28,Thaw depth [cm],0.0,,excluded_zero_conflicts_with_table_20,Table 20 reports positive thaw-depth means for same relevés; do not infer zero/non-detection.
+35,2007-08-28,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+36,2007-08-28,Thaw depth [cm],0.0,,excluded_zero_conflicts_with_table_20,Table 20 reports positive thaw-depth means for same relevés; do not infer zero/non-detection.
+36,2007-08-28,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+37,2007-08-28,Thaw depth [cm],0.0,,excluded_zero_conflicts_with_table_20,Table 20 reports positive thaw-depth means for same relevés; do not infer zero/non-detection.
+37,2007-08-28,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+38,2007-08-28,Thaw depth [cm],0.0,,excluded_zero_conflicts_with_table_20,Table 20 reports positive thaw-depth means for same relevés; do not infer zero/non-detection.
+38,2007-08-28,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+39,2007-08-28,Thaw depth [cm],0.0,,excluded_zero_conflicts_with_table_20,Table 20 reports positive thaw-depth means for same relevés; do not infer zero/non-detection.
+39,2007-08-28,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+40,2008-08-21,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+40,2008-08-21,Thaw depth field 1,60,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+41,2008-08-21,Thaw depth field 1,67,NSC,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+41,2008-08-21,Thaw depth field 2,52,Inter,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+42,2008-08-21,Thaw depth field 1,59,NSC,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+42,2008-08-21,Thaw depth field 2,50,Inter,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+43,2008-08-21,Thaw depth field 1,56,NSC,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+43,2008-08-21,Thaw depth field 2,52,Inter,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+44,2008-08-21,Thaw depth field 1,64,NSC,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+44,2008-08-21,Thaw depth field 2,46,Inter,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+45,2008-08-22,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+45,2008-08-22,Thaw depth field 1,67,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+46,2008-08-22,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+46,2008-08-22,Thaw depth field 1,77,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+47,2008-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+47,2008-08-23,Thaw depth field 1,74,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+48,2008-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+48,2008-08-23,Thaw depth field 1,70,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.
+49,2008-08-23,Thaw depth field 2,,,excluded_blank_field,This provider thaw-depth field is blank.
+49,2008-08-23,Thaw depth field 1,76.5,,retained_positive_summary,PANGAEA field is a positive thaw-depth summary; paired rows retain separate NSC/Inter means.

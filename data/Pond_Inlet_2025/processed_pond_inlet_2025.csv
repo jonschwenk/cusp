@@ -1,0 +1,37 @@
+site_id,date,lon,lat,source,method,pf_observed,thaw_depth,pf_depth,obs_limit,quality_flag_date_assigned,quality_flag_date_source_approximate,quality_flag_coord_lookup_or_interpolated,quality_flag_coord_source_flagged,quality_flag_pf_state_assumed,upstream_transect,upstream_meter_m,upstream_landscape_description,upstream_thaw_depth_cm,decision
+N_010m,2025-08-02,-77.99810000,72.66958961,Pond_Inlet_2025,tp,1,60.0,,,True,True,True,True,True,N,10,"elevated area, moist",60.0,retained_numeric_thaw_depth
+N_020m,2025-08-02,-77.99810000,72.66967922,Pond_Inlet_2025,tp,1,76.0,,,True,True,True,True,True,N,20,depression,76.0,retained_numeric_thaw_depth
+N_040m,2025-08-02,-77.99810000,72.66985844,Pond_Inlet_2025,tp,1,83.0,,,True,True,True,True,True,N,40,"elevated, lichen and moss",83.0,retained_numeric_thaw_depth
+N_050m,2025-08-02,-77.99810000,72.66994805,Pond_Inlet_2025,tp,1,72.0,,,True,True,True,True,True,N,50,"flat, dry, lichen",72.0,retained_numeric_thaw_depth
+N_060m,2025-08-02,-77.99810000,72.67003766,Pond_Inlet_2025,tp,1,78.0,,,True,True,True,True,True,N,60,"bare soil, moist",78.0,retained_numeric_thaw_depth
+N_070m,2025-08-02,-77.99810000,72.67012727,Pond_Inlet_2025,tp,1,65.0,,,True,True,True,True,True,N,70,"flat, vegetated, dry",65.0,retained_numeric_thaw_depth
+N_080m,2025-08-02,-77.99810000,72.67021689,Pond_Inlet_2025,tp,1,58.0,,,True,True,True,True,True,N,80,"bare soil, moist",58.0,retained_numeric_thaw_depth
+N_090m,2025-08-02,-77.99810000,72.67030650,Pond_Inlet_2025,tp,1,69.0,,,True,True,True,True,True,N,90,"low area, wet, dead moss",69.0,retained_numeric_thaw_depth
+N_100m,2025-08-02,-77.99810000,72.67039611,Pond_Inlet_2025,tp,1,66.0,,,True,True,True,True,True,N,100,"dry, lichen, rocky",66.0,retained_numeric_thaw_depth
+S_020m,2025-08-02,-77.99810000,72.66932078,Pond_Inlet_2025,tp,1,70.0,,,True,True,True,True,True,S,20,"muddy, wet, mossy",70.0,retained_numeric_thaw_depth
+S_030m,2025-08-02,-77.99810000,72.66923117,Pond_Inlet_2025,tp,1,63.0,,,True,True,True,True,True,S,30,"muddy, wet, mossy",63.0,retained_numeric_thaw_depth
+S_040m,2025-08-02,-77.99810000,72.66914156,Pond_Inlet_2025,tp,1,35.0,,,True,True,True,True,True,S,40,"muddy depression, dead moss",35.0,retained_numeric_thaw_depth
+S_050m,2025-08-02,-77.99810000,72.66905195,Pond_Inlet_2025,tp,1,50.0,,,True,True,True,True,True,S,50,"dry, in between tussocks",50.0,retained_numeric_thaw_depth
+S_060m,2025-08-02,-77.99810000,72.66896234,Pond_Inlet_2025,tp,1,79.0,,,True,True,True,True,True,S,60,"low, saturated, vegetated",79.0,retained_numeric_thaw_depth
+S_070m,2025-08-02,-77.99810000,72.66887273,Pond_Inlet_2025,tp,1,60.0,,,True,True,True,True,True,S,70,"dry, vegetated",60.0,retained_numeric_thaw_depth
+S_080m,2025-08-02,-77.99810000,72.66878311,Pond_Inlet_2025,tp,1,61.0,,,True,True,True,True,True,S,80,"moist, vegetated",61.0,retained_numeric_thaw_depth
+S_090m,2025-08-02,-77.99810000,72.66869350,Pond_Inlet_2025,tp,1,49.0,,,True,True,True,True,True,S,90,"low and moist, not saturated",49.0,retained_numeric_thaw_depth
+S_100m,2025-08-02,-77.99810000,72.66860389,Pond_Inlet_2025,tp,1,70.0,,,True,True,True,True,True,S,100,"dry, elevated, dead lichen",70.0,retained_numeric_thaw_depth
+E_010m,2025-08-02,-77.99779935,72.66950000,Pond_Inlet_2025,tp,1,81.0,,,True,True,True,True,True,E,10,"vegetated, dry",81.0,retained_numeric_thaw_depth
+E_020m,2025-08-02,-77.99749871,72.66950000,Pond_Inlet_2025,tp,1,49.0,,,True,True,True,True,True,E,20,"vegetated, hummock, dry",49.0,retained_numeric_thaw_depth
+E_030m,2025-08-02,-77.99719806,72.66950000,Pond_Inlet_2025,tp,1,71.0,,,True,True,True,True,True,E,30,bare soil between vegetation,71.0,retained_numeric_thaw_depth
+E_040m,2025-08-02,-77.99689742,72.66950000,Pond_Inlet_2025,tp,1,93.0,,,True,True,True,True,True,E,40,depression with bare soil,93.0,retained_numeric_thaw_depth
+E_050m,2025-08-02,-77.99659677,72.66949999,Pond_Inlet_2025,tp,1,53.0,,,True,True,True,True,True,E,50,bare soil between hummocks,53.0,retained_numeric_thaw_depth
+E_070m,2025-08-02,-77.99599548,72.66949999,Pond_Inlet_2025,tp,1,57.0,,,True,True,True,True,True,E,70,wet depression between vegetation,57.0,retained_numeric_thaw_depth
+E_090m,2025-08-02,-77.99539419,72.66949998,Pond_Inlet_2025,tp,1,46.0,,,True,True,True,True,True,E,90,"rocky, bare soil",46.0,retained_numeric_thaw_depth
+E_100m,2025-08-02,-77.99509355,72.66949998,Pond_Inlet_2025,tp,1,87.0,,,True,True,True,True,True,E,100,"dry, vegetated, rocky",87.0,retained_numeric_thaw_depth
+W_010m,2025-08-02,-77.99840065,72.66950000,Pond_Inlet_2025,tp,1,66.0,,,True,True,True,True,True,W,10,"vegetated, hummocky",66.0,retained_numeric_thaw_depth
+W_020m,2025-08-02,-77.99870129,72.66950000,Pond_Inlet_2025,tp,1,83.5,,,True,True,True,True,True,W,20,hummocky vegetation,83.5,retained_numeric_thaw_depth
+W_030m,2025-08-02,-77.99900194,72.66950000,Pond_Inlet_2025,tp,1,81.0,,,True,True,True,True,True,W,30,bare soil depression,81.0,retained_numeric_thaw_depth
+W_040m,2025-08-02,-77.99930258,72.66950000,Pond_Inlet_2025,tp,1,76.0,,,True,True,True,True,True,W,40,hummocky,76.0,retained_numeric_thaw_depth
+W_050m,2025-08-02,-77.99960323,72.66949999,Pond_Inlet_2025,tp,1,75.0,,,True,True,True,True,True,W,50,bare soil between hummocks,75.0,retained_numeric_thaw_depth
+W_060m,2025-08-02,-77.99990387,72.66949999,Pond_Inlet_2025,tp,1,55.0,,,True,True,True,True,True,W,60,"bottom of mound, bare soil",55.0,retained_numeric_thaw_depth
+W_070m,2025-08-02,-78.00020452,72.66949999,Pond_Inlet_2025,tp,1,89.0,,,True,True,True,True,True,W,70,"bottom of mound, dry, rocky",89.0,retained_numeric_thaw_depth
+W_080m,2025-08-02,-78.00050516,72.66949999,Pond_Inlet_2025,tp,1,89.0,,,True,True,True,True,True,W,80,"bottom of mound, dry",89.0,retained_numeric_thaw_depth
+W_090m,2025-08-02,-78.00080581,72.66949998,Pond_Inlet_2025,tp,1,62.0,,,True,True,True,True,True,W,90,"bottom of slope, dry",62.0,retained_numeric_thaw_depth
+W_100m,2025-08-02,-78.00110645,72.66949998,Pond_Inlet_2025,tp,1,87.0,,,True,True,True,True,True,W,100,"inundated, mossy depression",87.0,retained_numeric_thaw_depth

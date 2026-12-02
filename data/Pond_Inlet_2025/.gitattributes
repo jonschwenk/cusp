@@ -1,0 +1,4 @@
+*.ods -text
+upstream_EML.xml -text whitespace=cr-at-eol
+upstream_DOI.json -text whitespace=cr-at-eol
+*.csv text eol=lf

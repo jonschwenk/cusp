@@ -1,0 +1,24 @@
+drill_card_notes_id,shothole_id,line_number,shothole_number,latitude_wgs_84_dd,longitude_wgs_84_dd,top_depth_ft,bottom_depth_ft,description,description_remarks,interval_remarks,sample_photo_url
+9556,31514,63-75,14,69.58007272,-153.38415553,40.0,90.0,permafrost,hard to read,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-14.JPG
+9576,31529,63-75,13,69.57943189,-153.37429794,0.0,15.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-13.JPG
+9579,31531,63-75,62,69.6220435,-153.86154156,0.0,15.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-62.JPG
+9600,31546,63-75,43,69.60204134,-153.67595265,0.0,70.0,shale and permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-43.JPG
+9608,31550,63-75,39,69.59863882,-153.63514815,0.0,85.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-39.JPG
+9611,31551,63-75,8,69.57599974,-153.32293391,45.0,90.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-8.JPG
+9619,31557,63-75,22,69.58596139,-153.46408648,40.0,90.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-22.JPG
+9644,31578,63-75,6,69.57476409,-153.30263874,65.0,90.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-6.JPG
+9646,31580,63-75,24,69.58738007,-153.48343568,0.0,75.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-24.JPG
+9656,31589,63-75,40,69.5993557,-153.64512774,25.0,85.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-40.JPG
+9659,31590,63-75,25,69.58824991,-153.49341533,20.0,90.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/63-75-25.JPG
+25049,94246,62-75,134,69.88448861,-156.71979989,0.0,40.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-134.JPG
+25052,94249,62-75,130,69.88744767,-156.75953522,0.0,40.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-130.JPG
+25054,94250,62-75,131,69.88679192,-156.74882291,0.0,40.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-131.JPG
+25056,94251,62-75,129,69.88827144,-156.76963655,0.0,40.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-129.JPG
+25058,94252,62-75,133,69.88526638,-156.72965724,0.0,50.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-133.JPG
+25402,94571,62-75,210,69.83987636,-155.94383047,0.0,25.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-210.JPG
+25409,94578,62-75,202,69.84542847,-156.02638448,0.0,65.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-202.JPG
+25413,94581,62-75,198,69.84701457,-156.06789022,0.0,65.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-198.JPG
+25432,94600,62-75,177,69.8514338,-156.28469464,0.0,65.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-177.JPG
+25449,94619,62-75,153,69.87022645,-156.52451115,0.0,30.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-153.JPG
+25451,94620,62-75,152,69.87094319,-156.53464351,0.0,60.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-152.JPG
+25456,94625,62-75,150,69.87271268,-156.5552433,0.0,30.0,permafrost,,,https://dggs.alaska.gov/webpubs/data/rdf2025_018/62-75-150.JPG

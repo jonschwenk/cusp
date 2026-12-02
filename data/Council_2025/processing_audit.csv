@@ -1,0 +1,41 @@
+site_id,transect,meter_marker_m,landscape_description,thaw_depth_cm,lon_reconstructed,lat_reconstructed,decision,reason
+N_010m,N,10,flat_by_tussock,22.0,-163.70080000,64.86188969,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_020m,N,20,flat_by_tussock,26.0,-163.70080000,64.86197939,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_030m,N,30,flat,25.0,-163.70080000,64.86206908,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_040m,N,40,flat,23.0,-163.70080000,64.86215877,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_050m,N,50,flat,29.0,-163.70080000,64.86224847,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_060m,N,60,flat_by_tussock,22.0,-163.70080000,64.86233816,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_070m,N,70,flat_by_tussock,19.0,-163.70080000,64.86242786,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_080m,N,80,flat_by_tussock,29.0,-163.70080000,64.86251755,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_090m,N,90,flat,29.0,-163.70080000,64.86260724,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+N_100m,N,100,slope,30.0,-163.70080000,64.86269694,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_010m,S,10,flat_tussock,22.0,-163.70080000,64.86171031,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_020m,S,20,slope,29.0,-163.70080000,64.86162061,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_030m,S,30,flat,29.0,-163.70080000,64.86153092,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_040m,S,40,flat,29.0,-163.70080000,64.86144123,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_050m,S,50,flat,30.0,-163.70080000,64.86135153,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_060m,S,60,flat,34.0,-163.70080000,64.86126184,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_070m,S,70,flat,30.0,-163.70080000,64.86117214,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_080m,S,80,moss_lowland,31.0,-163.70080000,64.86108245,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_090m,S,90,high_dry,27.0,-163.70080000,64.86099276,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+S_100m,S,100,high_dry,20.0,-163.70080000,64.86090306,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_010m,E,10,sloping_pond_edge,30.0,-163.70058911,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_020m,E,20,pond_edge_flat,29.0,-163.70037823,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_030m,E,30,moss_bed_pond edge,20.0,-163.70016734,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_040m,E,40,lichen_bed,25.0,-163.69995646,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_050m,E,50,lichen_bed,22.0,-163.69974557,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_060m,E,60,lichen_bed_graminoids,24.0,-163.69953469,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_070m,E,70,lichen_bed,20.0,-163.69932380,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_080m,E,80,lichen_bed,26.0,-163.69911292,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_090m,E,90,flat,30.0,-163.69890203,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+E_100m,E,100,tussocky,26.0,-163.69869115,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_010m,W,10,"flat, wet moss",32.0,-163.70101089,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_020m,W,20,"flat, wet moss",30.0,-163.70122177,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_030m,W,30,flat_by_tussock,20.0,-163.70143266,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_040m,W,40,flat_by_tussock,23.0,-163.70164354,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_050m,W,50,flat_by_tussock,25.0,-163.70185443,64.86180000,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_060m,W,60,thick_moss_mat,23.0,-163.70206531,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_070m,W,70,sloping_pond_edge,26.0,-163.70227620,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_080m,W,80,lowland_depression,22.0,-163.70248708,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_090m,W,90,flat,20.0,-163.70269797,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.
+W_100m,W,100,flat,26.0,-163.70290885,64.86179999,retained_numeric_thaw_depth,Provider reports numeric thaw depth after repeating probe tests to verify non-penetrable endpoint.

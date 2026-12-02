@@ -1,0 +1,14 @@
+Column_or_Row_Name,Unit,Definition,Data_Type
+SampleID,N/A,Unique sample identifier of sample taken at this location,text
+GPS Date,YYYY-MM-DD,"Date of measurement, Alaska local time",date
+Latitude,decimal degrees,Latitude,numeric
+Longitude,decimal degrees,Longitude,numeric
+GNSS Height,meter,GNSS Height,numeric
+Point_ID,N/A,Instrument point identifier,numeric
+GPSTime,YYYY-MM-DD HH:MM:SSam,"Date time of measurement, UTC",date time
+Max PDOP,N/A,Maximum position (3D) dilution of precision,numeric
+Max HDOP,N/A,Maximum horizontal dilution of precision,numeric
+Rcvr Type,N/A,Model of GPS unit,text
+Vert Prec,meter,"Vertical precision, meters",numeric
+Horz Prec,meter,"Horizontal precision, meters",numeric
+Std Dev,meter,"Standard deviation, meters",numeric

@@ -28,6 +28,7 @@ manual_steps = []
 known_limitations = [
   "The output uses one site-level coordinate for all records instead of per-observation positions.",
   "The output represents source summary means rather than the individual probe measurements.",
+  "McLaren_2024_Herbivory has 40 fenced-experiment Imnavait probes on 2022-08-23, also a Kling watershed survey date. None equals the Kling mean of 46.1 cm. Retain the separate watershed summary and dated treatment/replicate points; no copying demonstrated and no proximity deletion. Shared regional sampling support remains possible. Review issue #66 and its overlap_date_candidates.csv.",
 ]
 external_dependencies = []
 notes = ""

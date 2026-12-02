@@ -1,0 +1,38 @@
+site_id,date,lon,lat,source,method,pf_observed,thaw_depth,pf_depth,obs_limit,quality_flag_summary_statistic,quality_flag_coord_site_level,quality_flag_possible_duplicate_or_overlap,upstream_event,upstream_location,upstream_site,upstream_sample_id,upstream_thaw_depth_field,upstream_microsite_class,upstream_thaw_depth_cm,decision
+Yamal_8,2007-08-08,72.861700,65.314700,Yamal_2007_2008,tp,1,40,,,True,True,True,Nadym2,Nadym,CALM-grid. hummock,8,Thaw depth field 1,,40,retained_positive_summary
+Yamal_7,2007-08-08,72.861600,65.314400,Yamal_2007_2008,tp,1,36,,,True,True,True,Nadym2,Nadym,CALM-grid. hummock,7,Thaw depth field 1,,36,retained_positive_summary
+Yamal_9,2007-08-08,72.861700,65.314700,Yamal_2007_2008,tp,1,50,,,True,True,True,Nadym2,Nadym,CALM-gnd. inter-hummock,9,Thaw depth field 1,,50,retained_positive_summary
+Yamal_10,2007-08-08,72.861700,65.314500,Yamal_2007_2008,tp,1,60,,,True,True,True,Nadym2,Nadym,"CALM-grid, inter-hummock",10,Thaw depth field 1,,60,retained_positive_summary
+Yamal_15,2007-08-15,67.999100,67.706600,Yamal_2007_2008,tp,1,89,,,True,True,False,Laborovaya1,Laborovaya,Clay-site,15,Thaw depth field 1,,89,retained_positive_summary
+Yamal_16,2007-08-15,67.999500,67.706400,Yamal_2007_2008,tp,1,70,,,True,True,False,Laborovaya1,Laborovaya,Clay-site,16,Thaw depth field 1,,70,retained_positive_summary
+Yamal_18,2007-08-15,67.999500,67.706800,Yamal_2007_2008,tp,1,74,,,True,True,False,Laborovaya1,Laborovaya,Clay-site,18,Thaw depth field 1,,74,retained_positive_summary
+Yamal_19,2007-08-15,67.999900,67.706600,Yamal_2007_2008,tp,1,82,,,True,True,False,Laborovaya1,Laborovaya,Clay-site,19,Thaw depth field 1,,82,retained_positive_summary
+Yamal_20,2007-08-17,68.037400,67.694800,Yamal_2007_2008,tp,1,116,,,True,True,False,Laborovaya2,Laborovaya,Sand-site,20,Thaw depth field 1,,116,retained_positive_summary
+Yamal_21,2007-08-17,68.038000,67.694700,Yamal_2007_2008,tp,1,114,,,True,True,False,Laborovaya2,Laborovaya,Sand-site,21,Thaw depth field 1,,114,retained_positive_summary
+Yamal_22,2007-08-17,68.037800,67.694900,Yamal_2007_2008,tp,1,128,,,True,True,False,Laborovaya2,Laborovaya,Sand-site,22,Thaw depth field 1,,128,retained_positive_summary
+Yamal_23,2007-08-17,68.038000,67.695000,Yamal_2007_2008,tp,1,109,,,True,True,False,Laborovaya2,Laborovaya,Sand-site,23,Thaw depth field 1,,109,retained_positive_summary
+Yamal_24,2007-08-17,68.038400,67.694900,Yamal_2007_2008,tp,1,106,,,True,True,False,Laborovaya2,Laborovaya,Sand-site,24,Thaw depth field 1,,106,retained_positive_summary
+Yamal_25,2007-08-23,68.890800,70.275700,Yamal_2007_2008,tp,1,70,,,True,True,True,VaskinyDachi1,Vaskiny Dachi,Terrace IV,25,Thaw depth field 1,,70,retained_positive_summary
+Yamal_26,2007-08-23,68.891100,70.275500,Yamal_2007_2008,tp,1,66,,,True,True,True,VaskinyDachi1,Vaskiny Dachi,Terrace IV,26,Thaw depth field 1,,66,retained_positive_summary
+Yamal_27,2007-08-23,68.891200,70.275600,Yamal_2007_2008,tp,1,76,,,True,True,True,VaskinyDachi1,Vaskiny Dachi,Terrace IV,27,Thaw depth field 1,,76,retained_positive_summary
+Yamal_2B,2007-08-23,68.891300,70.275800,Yamal_2007_2008,tp,1,66,,,True,True,True,VaskinyDachi1,Vaskiny Dachi,Terrace IV,2B,Thaw depth field 1,,66,retained_positive_summary
+Yamal_29,2007-08-23,68.891600,70.275600,Yamal_2007_2008,tp,1,79,,,True,True,True,VaskinyDachi1,Vaskiny Dachi,Terrace IV,29,Thaw depth field 1,,79,retained_positive_summary
+Yamal_30,2007-08-26,68.883800,70.295600,Yamal_2007_2008,tp,1,71,,,True,True,True,VaskinyDachi2,Vaskiny Dachi,Terrace III,30,Thaw depth field 1,,71,retained_positive_summary
+Yamal_31,2007-08-26,68.884400,70.295500,Yamal_2007_2008,tp,1,71,,,True,True,True,VaskinyDachi2,Vaskiny Dachi,Terrace III,31,Thaw depth field 1,,71,retained_positive_summary
+Yamal_32,2007-08-26,68.884200,70.295700,Yamal_2007_2008,tp,1,76,,,True,True,True,VaskinyDachi2,Vaskiny Dachi,Terrace III,32,Thaw depth field 1,,76,retained_positive_summary
+Yamal_33,2007-08-26,68.884000,70.295800,Yamal_2007_2008,tp,1,61,,,True,True,True,VaskinyDachi2,Vaskiny Dachi,Terrace III,33,Thaw depth field 1,,61,retained_positive_summary
+Yamal_34,2007-08-26,68.884600,70.295700,Yamal_2007_2008,tp,1,61,,,True,True,True,VaskinyDachi2,Vaskiny Dachi,Terrace III,34,Thaw depth field 1,,61,retained_positive_summary
+Yamal_40,2008-08-21,66.979600,71.178700,Yamal_2007_2008,tp,1,60,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,40,Thaw depth field 1,,60,retained_positive_summary
+Yamal_41_NSC,2008-08-21,66.980300,71.178600,Yamal_2007_2008,tp,1,67,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,41,Thaw depth field 1,NSC,67,retained_positive_summary
+Yamal_41_Inter,2008-08-21,66.980300,71.178600,Yamal_2007_2008,tp,1,52,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,41,Thaw depth field 2,Inter,52,retained_positive_summary
+Yamal_42_NSC,2008-08-21,66.980000,71.178800,Yamal_2007_2008,tp,1,59,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,42,Thaw depth field 1,NSC,59,retained_positive_summary
+Yamal_42_Inter,2008-08-21,66.980000,71.178800,Yamal_2007_2008,tp,1,50,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,42,Thaw depth field 2,Inter,50,retained_positive_summary
+Yamal_43_NSC,2008-08-21,66.979600,71.179000,Yamal_2007_2008,tp,1,56,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,43,Thaw depth field 1,NSC,56,retained_positive_summary
+Yamal_43_Inter,2008-08-21,66.979600,71.179000,Yamal_2007_2008,tp,1,52,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,43,Thaw depth field 2,Inter,52,retained_positive_summary
+Yamal_44_NSC,2008-08-21,66.980500,71.178900,Yamal_2007_2008,tp,1,64,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,44,Thaw depth field 1,NSC,64,retained_positive_summary
+Yamal_44_Inter,2008-08-21,66.980500,71.178900,Yamal_2007_2008,tp,1,46,,,True,True,False,Kharasavey1,Kharasavey,Clay-site,44,Thaw depth field 2,Inter,46,retained_positive_summary
+Yamal_45,2008-08-22,66.889000,71.194400,Yamal_2007_2008,tp,1,67,,,True,True,False,Kharasavey2a,Kharasavey,Sand-site,45,Thaw depth field 1,,67,retained_positive_summary
+Yamal_46,2008-08-22,66.889000,71.194400,Yamal_2007_2008,tp,1,77,,,True,True,False,Kharasavey2a,Kharasavey,Sand-site,46,Thaw depth field 1,,77,retained_positive_summary
+Yamal_47,2008-08-23,66.928600,71.194400,Yamal_2007_2008,tp,1,74,,,True,True,False,Kharasavey2b,Kharasavey,Sand-site,47,Thaw depth field 1,,74,retained_positive_summary
+Yamal_48,2008-08-23,66.928800,71.194400,Yamal_2007_2008,tp,1,70,,,True,True,False,Kharasavey2b,Kharasavey,Sand-site,48,Thaw depth field 1,,70,retained_positive_summary
+Yamal_49,2008-08-23,66.934500,71.193900,Yamal_2007_2008,tp,1,76.5,,,True,True,False,Kharasavey2b,Kharasavey,Sand-site,49,Thaw depth field 1,,76.5,retained_positive_summary

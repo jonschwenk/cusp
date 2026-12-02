@@ -1,0 +1,6 @@
+Council_AK_June2025_Thaw_Depth.csv -text whitespace=cr-at-eol
+upstream_EML.xml -text whitespace=cr-at-eol
+upstream_DOI.json -text whitespace=cr-at-eol
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+review_plot_data.csv text eol=lf

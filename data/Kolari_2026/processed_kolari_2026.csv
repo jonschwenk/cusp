@@ -1,0 +1,13 @@
+source,site_id,date,lat,lon,pf_observed,thaw_depth,pf_depth,obs_limit,method,quality_flag_method_approximate_or_unknown,source_device,quality_flag_coord_site_level,quality_flag_source_unit_or_code_recoded,source_comment,source_penetration_cm
+Kolari_2026,Churchill_WAP27-1B,2023-08-15,57.610471,-93.991276,1,50,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 50 cm,286
+Kolari_2026,Wapusk_1994B-TB,2025-08-13,57.510230,-93.902530,1,40,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 40 cm,263
+Kolari_2026,Wapusk_IW1,2024-07-17,58.288903,-93.473413,1,32,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 32 cm,116
+Kolari_2026,Wapusk_IW4,2024-07-17,58.294493,-93.452422,1,28,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 28 cm,94
+Kolari_2026,Wapusk_LSW9,2025-08-17,57.751970,-92.944020,1,50,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 50 cm,78
+Kolari_2026,Wapusk_LSW10,2024-07-19,57.588435,-92.737215,1,32,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 32 cm,73
+Kolari_2026,Wapusk_OWL_2.1,2023-08-14,57.710350,-93.361020,1,38,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 38 cm,169
+Kolari_2026,Wapusk_PF5,2024-07-18,58.154935,-93.152418,1,43,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 43 cm,59
+Kolari_2026,Wapusk_SBF1,2024-08-19,57.882780,-93.513150,1,43,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 43 cm,145
+Kolari_2026,Wapusk_SLF5,2024-08-21,58.496550,-93.643040,1,29,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 29 cm,76
+Kolari_2026,Wapusk_WAP05B,2023-08-10,58.343073,-93.269232,1,45,,,unknown,True,Metal boxes; SIPRE corer,True,False,Permafrost; thaw depth 45 cm,114
+Kolari_2026,Wapusk_WAP34A,2023-08-12,58.046339,-93.658058,1,43,,,unknown,True,Metal boxes; SIPRE corer,True,True,Permaforst; thaw depth 43 cm,183

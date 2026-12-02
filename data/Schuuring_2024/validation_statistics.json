@@ -1,0 +1,14 @@
+{
+  "retained": 275,
+  "coordinate_pairs": 2,
+  "plots": 39,
+  "date_min": "2021-05-31",
+  "date_max": "2021-08-16",
+  "thaw_depth_n": 275,
+  "thaw_depth_min_cm": 1.0,
+  "thaw_depth_median_cm": 67.0,
+  "thaw_depth_max_cm": 111.5,
+  "bounded_nondetections": 0,
+  "held_numeric_grid_crosswalk": 282,
+  "missing_measurements": 75
+}

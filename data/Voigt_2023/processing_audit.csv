@@ -1,0 +1,200 @@
+source_row,source_site,source_collar,flux_date,soilgas_date,source_depth_cm,decision
+1,Havikpak Creek,HPC_S1,,2018-08-31,53.0,retained_depth
+2,Havikpak Creek,HPC_S2,,2018-08-31,52.0,retained_depth
+3,Havikpak Creek,HPC_S3,,2018-08-31,34.0,retained_depth
+4,Havikpak Creek,HPC_S4,,2018-08-31,30.0,retained_depth
+5,Havikpak Creek,HPC_S5,,2018-08-31,43.0,retained_depth
+6,Havikpak Creek,HPC_L1,,2018-08-31,77.0,retained_depth
+7,Havikpak Creek,HPC_L1,,2018-08-31,85.0,retained_depth
+8,Havikpak Creek,HPC_L1,,2018-08-31,54.0,retained_depth
+9,Havikpak Creek,HPC_L1,,2018-08-31,61.0,retained_depth
+10,Havikpak Creek,HPC_L1,,2018-08-31,68.0,retained_depth
+11,Scotty Creek,SCC_PS1,2018-09-12,2018-09-13,70.0,review_discordant_dates
+12,Scotty Creek,SCC_PL1,2018-09-12,2018-09-13,63.0,review_discordant_dates
+13,Scotty Creek,SCC_PL2,2018-09-12,2018-09-13,59.0,review_discordant_dates
+14,Scotty Creek,SCC_PS2,2018-09-12,2018-09-13,63.0,review_discordant_dates
+15,Scotty Creek,SCC_PL3,2018-09-12,2018-09-13,65.0,review_discordant_dates
+16,Trail Valley,TVC_S1,2019-06-21,2019-06-21,21.3,retained_depth
+17,Trail Valley,TVC_S2,2019-06-21,2019-06-21,18.7,retained_depth
+18,Trail Valley,TVC_S3,2019-06-21,2019-06-21,19.3,retained_depth
+19,Trail Valley,TVC_S4,2019-06-21,2019-06-21,,excluded_missing_depth
+20,Trail Valley,TVC_S5,2019-06-21,2019-06-21,23.3,retained_depth
+21,Trail Valley,TVC_L1,2019-06-21,2019-06-21,31.3,retained_depth
+22,Trail Valley,TVC_L2,2019-06-21,2019-06-21,18.7,retained_depth
+23,Trail Valley,TVC_L3,2019-06-21,2019-06-21,20.7,retained_depth
+24,Trail Valley,TVC_L4,2019-06-21,2019-06-21,26.7,retained_depth
+25,Trail Valley,TVC_L5,2019-06-21,2019-06-21,21.3,retained_depth
+26,Trail Valley,TVC_PR1,2019-06-23,2019-06-23,19.3,retained_depth
+27,Trail Valley,TVC_PR2,2019-06-23,2019-06-23,22.3,retained_depth
+28,Trail Valley,TVC_PR3,2019-06-23,2019-06-23,23.7,retained_depth
+29,Trail Valley,TVC_S1,2019-06-27,,28.3,retained_depth
+30,Trail Valley,TVC_S2,2019-06-27,,21.7,retained_depth
+31,Trail Valley,TVC_S3,2019-06-27,,21.3,retained_depth
+32,Trail Valley,TVC_S4,2019-06-27,,22.3,retained_depth
+33,Trail Valley,TVC_S5,2019-06-27,,23.0,retained_depth
+34,Trail Valley,TVC_L1,2019-06-27,,35.7,retained_depth
+35,Trail Valley,TVC_L2,2019-06-27,,38.0,retained_depth
+36,Trail Valley,TVC_L3,2019-06-27,,33.0,retained_depth
+37,Trail Valley,TVC_L4,2019-06-27,,35.7,retained_depth
+38,Trail Valley,TVC_L5,2019-06-27,,20.3,retained_depth
+39,Trail Valley,TVC_PR1,2019-06-30,,19.7,retained_depth
+40,Trail Valley,TVC_PR2,2019-06-30,,17.7,retained_depth
+41,Trail Valley,TVC_PR3,2019-06-30,,22.0,retained_depth
+42,Trail Valley,TVC_S1,2019-07-02,2019-07-02,40.7,retained_depth
+43,Trail Valley,TVC_S2,2019-07-02,2019-07-02,35.0,retained_depth
+44,Trail Valley,TVC_S3,2019-07-02,2019-07-02,21.0,retained_depth
+45,Trail Valley,TVC_S4,2019-07-02,2019-07-02,35.3,retained_depth
+46,Trail Valley,TVC_S5,2019-07-02,2019-07-02,30.3,retained_depth
+47,Trail Valley,TVC_L1,2019-07-02,2019-07-02,48.3,retained_depth
+48,Trail Valley,TVC_L2,2019-07-02,2019-07-02,45.7,retained_depth
+49,Trail Valley,TVC_L3,2019-07-02,2019-07-02,28.3,retained_depth
+50,Trail Valley,TVC_L4,2019-07-02,2019-07-02,36.7,retained_depth
+51,Trail Valley,TVC_L5,2019-07-02,2019-07-02,27.7,retained_depth
+52,Trail Valley,TVC_PR1,2019-07-06,2019-07-06,19.7,retained_depth
+53,Trail Valley,TVC_PR2,2019-07-06,2019-07-06,22.7,retained_depth
+54,Trail Valley,TVC_PR3,2019-07-06,2019-07-06,29.0,retained_depth
+55,Trail Valley,TVC_S1,2019-07-08,,54.3,retained_depth
+56,Trail Valley,TVC_S2,2019-07-08,,32.7,retained_depth
+57,Trail Valley,TVC_S3,2019-07-08,,27.0,retained_depth
+58,Trail Valley,TVC_S4,2019-07-08,,40.7,retained_depth
+59,Trail Valley,TVC_S5,2019-07-08,,33.0,retained_depth
+60,Trail Valley,TVC_L1,2019-07-08,,43.0,retained_depth
+61,Trail Valley,TVC_L2,2019-07-08,,58.3,retained_depth
+62,Trail Valley,TVC_L3,2019-07-08,,41.7,retained_depth
+63,Trail Valley,TVC_L4,2019-07-08,,50.3,retained_depth
+64,Trail Valley,TVC_L5,2019-07-08,,36.0,retained_depth
+65,Trail Valley,TVC_S1,2019-07-13,2019-07-13,65.7,retained_depth
+66,Trail Valley,TVC_S2,2019-07-13,2019-07-13,42.3,retained_depth
+67,Trail Valley,TVC_S3,2019-07-13,2019-07-13,33.3,retained_depth
+68,Trail Valley,TVC_S4,2019-07-13,2019-07-13,50.3,retained_depth
+69,Trail Valley,TVC_S5,2019-07-13,2019-07-13,43.3,retained_depth
+70,Trail Valley,TVC_L1,2019-07-13,2019-07-13,56.7,retained_depth
+71,Trail Valley,TVC_L2,2019-07-13,2019-07-13,60.7,retained_depth
+72,Trail Valley,TVC_L3,2019-07-13,2019-07-13,57.0,retained_depth
+73,Trail Valley,TVC_L4,2019-07-13,2019-07-13,53.0,retained_depth
+74,Trail Valley,TVC_L5,2019-07-13,2019-07-13,34.7,retained_depth
+75,Trail Valley,TVC_PR1,2019-07-14,2019-07-14,26.7,retained_depth
+76,Trail Valley,TVC_PR2,2019-07-14,2019-07-14,24.7,retained_depth
+77,Trail Valley,TVC_PR3,2019-07-14,2019-07-14,30.7,retained_depth
+78,Trail Valley,TVC_S1,2019-07-17,,68.0,retained_depth
+79,Trail Valley,TVC_S2,2019-07-17,,47.0,retained_depth
+80,Trail Valley,TVC_S3,2019-07-17,,41.7,retained_depth
+81,Trail Valley,TVC_S4,2019-07-17,,39.7,retained_depth
+82,Trail Valley,TVC_S5,2019-07-17,,56.3,retained_depth
+83,Trail Valley,TVC_L1,2019-07-17,,65.0,retained_depth
+84,Trail Valley,TVC_L2,2019-07-17,,74.7,retained_depth
+85,Trail Valley,TVC_L3,2019-07-17,,64.0,retained_depth
+86,Trail Valley,TVC_L4,2019-07-17,,63.0,retained_depth
+87,Trail Valley,TVC_L5,2019-07-17,,49.7,retained_depth
+88,Trail Valley,TVC_S1,2019-07-22,,80.0,retained_depth
+89,Trail Valley,TVC_S2,2019-07-22,,54.3,retained_depth
+90,Trail Valley,TVC_S3,2019-07-22,,38.3,retained_depth
+91,Trail Valley,TVC_S4,2019-07-22,,48.3,retained_depth
+92,Trail Valley,TVC_S5,2019-07-22,,62.7,retained_depth
+93,Trail Valley,TVC_L1,2019-07-22,,81.3,retained_depth
+94,Trail Valley,TVC_L2,2019-07-22,,79.7,retained_depth
+95,Trail Valley,TVC_L3,2019-07-22,,66.0,retained_depth
+96,Trail Valley,TVC_L4,2019-07-22,,67.7,retained_depth
+97,Trail Valley,TVC_L5,2019-07-22,,56.3,retained_depth
+98,Trail Valley,TVC_PR1,2019-07-23,,30.7,retained_depth
+99,Trail Valley,TVC_PR2,2019-07-23,,30.7,retained_depth
+100,Trail Valley,TVC_PR3,2019-07-23,,29.7,retained_depth
+101,Trail Valley,TVC_PR1,2019-08-21,2019-08-21,36.0,retained_depth
+102,Trail Valley,TVC_PR2,2019-08-21,2019-08-21,37.7,retained_depth
+103,Trail Valley,TVC_PR3,2019-08-21,2019-08-21,40.7,retained_depth
+104,Trail Valley,TVC_S1,2019-08-22,2019-08-22,90.7,retained_depth
+105,Trail Valley,TVC_S2,2019-08-22,2019-08-22,83.3,retained_depth
+106,Trail Valley,TVC_S3,2019-08-22,2019-08-22,50.3,retained_depth
+107,Trail Valley,TVC_S4,2019-08-22,2019-08-22,64.7,retained_depth
+108,Trail Valley,TVC_S5,2019-08-22,2019-08-22,69.3,retained_depth
+109,Trail Valley,TVC_L1,2019-08-22,2019-08-22,76.0,retained_depth
+110,Trail Valley,TVC_L2,2019-08-22,2019-08-22,102.3,retained_depth
+111,Trail Valley,TVC_L3,2019-08-22,2019-08-22,77.7,retained_depth
+112,Trail Valley,TVC_L4,2019-08-22,2019-08-22,79.7,retained_depth
+113,Trail Valley,TVC_L5,2019-08-22,2019-08-22,56.0,retained_depth
+114,Havikpak Creek,HPC_S1,,2021-06-09,22.3,retained_depth
+115,Havikpak Creek,HPC_S2,,2021-06-09,17.3,retained_depth
+116,Havikpak Creek,HPC_S3,,2021-06-09,13.0,retained_depth
+117,Havikpak Creek,HPC_S4,,2021-06-09,26.3,retained_depth
+118,Havikpak Creek,HPC_S5,,2021-06-09,25.3,retained_depth
+119,Havikpak Creek,HPC_S6,,2021-06-09,16.0,retained_depth
+120,Havikpak Creek,HPC_L1,,2021-06-09,16.0,retained_depth
+121,Havikpak Creek,HPC_L2,,2021-06-09,17.7,retained_depth
+122,Havikpak Creek,HPC_L3,,2021-06-09,12.0,retained_depth
+123,Havikpak Creek,HPC_L4,,2021-06-09,10.3,retained_depth
+124,Havikpak Creek,HPC_L5,,2021-06-09,14.3,retained_depth
+125,Havikpak Creek,HPC_S1,2021-06-20,2021-06-20,28.0,retained_depth
+126,Havikpak Creek,HPC_S2,2021-06-20,2021-06-20,18.0,retained_depth
+127,Havikpak Creek,HPC_S3,2021-06-20,2021-06-20,18.7,retained_depth
+128,Havikpak Creek,HPC_S4,2021-06-20,2021-06-20,19.7,retained_depth
+129,Havikpak Creek,HPC_S5,2021-06-20,2021-06-20,25.7,retained_depth
+130,Havikpak Creek,HPC_L1,2021-06-20,2021-06-20,22.7,retained_depth
+131,Havikpak Creek,HPC_L2,2021-06-20,2021-06-20,26.3,retained_depth
+132,Havikpak Creek,HPC_L3,2021-06-20,2021-06-20,16.0,retained_depth
+133,Havikpak Creek,HPC_L4,2021-06-20,2021-06-20,18.0,retained_depth
+134,Havikpak Creek,HPC_L5,2021-06-20,2021-06-20,20.7,retained_depth
+135,Havikpak Creek,HPC_S6,2021-06-20,2021-06-20,20.3,retained_depth
+136,Havikpak Creek,HPC_S7,2021-06-20,2021-06-20,26.0,retained_depth
+137,Havikpak Creek,HPC_S8,2021-06-20,2021-06-20,23.0,retained_depth
+138,Havikpak Creek,HPC_S9,2021-06-20,2021-06-20,29.7,retained_depth
+139,Havikpak Creek,HPC_S10,2021-06-20,2021-06-20,19.0,retained_depth
+140,Kilpisjärvi,KPJ_P2_L1,2021-08-17,2021-08-17,69.7,retained_depth
+141,Kilpisjärvi,KPJ_P2_L2,2021-08-17,2021-08-17,40.7,retained_depth
+142,Kilpisjärvi,KPJ_P2_L3,2021-08-17,2021-08-17,37.3,retained_depth
+143,Kilpisjärvi,KPJ_P2_L4,2021-08-17,2021-08-17,58.0,retained_depth
+144,Kilpisjärvi,KPJ_P2_L5,2021-08-17,2021-08-17,62.0,retained_depth
+145,Kilpisjärvi,KPJ_P2_S1,2021-08-17,2021-08-17,55.0,retained_depth
+146,Kilpisjärvi,KPJ_P2_S2,2021-08-17,2021-08-17,43.7,retained_depth
+147,Kilpisjärvi,KPJ_P2_S3,2021-08-17,2021-08-17,41.7,retained_depth
+148,Kilpisjärvi,KPJ_P2_S4,2021-08-17,2021-08-17,51.3,retained_depth
+149,Kilpisjärvi,KPJ_P2_S5,2021-08-17,2021-08-17,45.7,retained_depth
+150,Kilpisjärvi,KPJ_P2_L1,2021-08-20,,70.7,retained_depth
+151,Kilpisjärvi,KPJ_P2_L2,2021-08-20,,42.3,retained_depth
+152,Kilpisjärvi,KPJ_P2_L3,2021-08-20,,38.3,retained_depth
+153,Kilpisjärvi,KPJ_P2_L4,2021-08-20,,57.0,retained_depth
+154,Kilpisjärvi,KPJ_P2_L5,2021-08-20,,60.3,retained_depth
+155,Kilpisjärvi,KPJ_P2_S1,2021-08-20,,57.3,retained_depth
+156,Kilpisjärvi,KPJ_P2_S2,2021-08-20,,42.7,retained_depth
+157,Kilpisjärvi,KPJ_P2_S3,2021-08-20,,41.3,retained_depth
+158,Kilpisjärvi,KPJ_P2_S4,2021-08-20,,55.7,retained_depth
+159,Kilpisjärvi,KPJ_P2_S5,2021-08-20,,45.7,retained_depth
+160,Kilpisjärvi,KPJ_MB_L1,2021-08-21,2021-08-21,,excluded_missing_depth
+161,Kilpisjärvi,KPJ_MB_L2,2021-08-21,2021-08-21,,excluded_missing_depth
+162,Kilpisjärvi,KPJ_MB_L3,2021-08-21,2021-08-21,,excluded_missing_depth
+163,Kilpisjärvi,KPJ_MB_L4,2021-08-21,2021-08-21,,excluded_missing_depth
+164,Kilpisjärvi,KPJ_MB_L5,2021-08-21,2021-08-21,,excluded_missing_depth
+165,Kilpisjärvi,KPJ_MB_S1,2021-08-21,2021-08-21,,excluded_missing_depth
+166,Kilpisjärvi,KPJ_MB_S2,2021-08-21,2021-08-21,,excluded_missing_depth
+167,Kilpisjärvi,KPJ_MB_S3,2021-08-21,2021-08-21,,excluded_missing_depth
+168,Kilpisjärvi,KPJ_MB_S4,2021-08-21,2021-08-21,,excluded_missing_depth
+169,Kilpisjärvi,KPJ_MB_S5,2021-08-21,2021-08-21,,excluded_missing_depth
+170,Kilpisjärvi,KPJ_SK_L1,2021-08-23,2021-08-23,46.0,retained_depth
+171,Kilpisjärvi,KPJ_SK_L2,2021-08-23,2021-08-23,60.7,retained_depth
+172,Kilpisjärvi,KPJ_SK_L3,2021-08-23,2021-08-23,45.0,retained_depth
+173,Kilpisjärvi,KPJ_SK_L4,2021-08-23,2021-08-23,60.3,retained_depth
+174,Kilpisjärvi,KPJ_SK_L5,2021-08-23,2021-08-23,60.3,retained_depth
+175,Kilpisjärvi,KPJ_SK_S1,2021-08-23,2021-08-23,45.0,retained_depth
+176,Kilpisjärvi,KPJ_SK_S2,2021-08-23,2021-08-23,55.3,retained_depth
+177,Kilpisjärvi,KPJ_SK_S3,2021-08-23,2021-08-23,49.3,retained_depth
+178,Kilpisjärvi,KPJ_SK_S4,2021-08-23,2021-08-23,58.7,retained_depth
+179,Kilpisjärvi,KPJ_SK_S5,2021-08-23,2021-08-23,52.0,retained_depth
+180,Kilpisjärvi,KPJ_TF_L1,2021-08-25,2021-08-25,,excluded_missing_depth
+181,Kilpisjärvi,KPJ_TF_L2,2021-08-25,2021-08-25,,excluded_missing_depth
+182,Kilpisjärvi,KPJ_TF_L3,2021-08-25,2021-08-25,,excluded_missing_depth
+183,Kilpisjärvi,KPJ_TF_L4,2021-08-25,2021-08-25,,excluded_missing_depth
+184,Kilpisjärvi,KPJ_TF_L5,2021-08-25,2021-08-25,,excluded_missing_depth
+185,Kilpisjärvi,KPJ_TF_S1,2021-08-25,2021-08-25,,excluded_missing_depth
+186,Kilpisjärvi,KPJ_TF_S2,2021-08-25,2021-08-25,,excluded_missing_depth
+187,Kilpisjärvi,KPJ_TF_S3,2021-08-25,2021-08-25,,excluded_missing_depth
+188,Kilpisjärvi,KPJ_TF_S4,2021-08-25,2021-08-25,,excluded_missing_depth
+189,Kilpisjärvi,KPJ_TF_S5,2021-08-25,2021-08-25,,excluded_missing_depth
+190,Kilpisjärvi,KPJ_P3_L1,2021-08-26,2021-08-26,74.7,retained_depth
+191,Kilpisjärvi,KPJ_P3_L2,2021-08-26,2021-08-26,61.3,retained_depth
+192,Kilpisjärvi,KPJ_P3_L3,2021-08-26,2021-08-26,56.7,retained_depth
+193,Kilpisjärvi,KPJ_P3_L4,2021-08-26,2021-08-26,79.7,retained_depth
+194,Kilpisjärvi,KPJ_P3_L5,2021-08-26,2021-08-26,55.3,retained_depth
+195,Kilpisjärvi,KPJ_P3_S1,2021-08-26,2021-08-26,75.3,retained_depth
+196,Kilpisjärvi,KPJ_P3_S2,2021-08-26,2021-08-26,65.0,retained_depth
+197,Kilpisjärvi,KPJ_P3_S3,2021-08-26,2021-08-26,57.7,retained_depth
+198,Kilpisjärvi,KPJ_P3_S4,2021-08-26,2021-08-26,80.0,retained_depth
+199,Kilpisjärvi,KPJ_P3_S5,2021-08-26,2021-08-26,52.3,retained_depth

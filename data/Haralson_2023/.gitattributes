@@ -1,0 +1,3 @@
+*.zip -text
+*.pdf -text
+*.csv text eol=lf

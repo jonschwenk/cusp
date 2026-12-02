@@ -1,0 +1,611 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:34f53679-5483-4f18-bb16-914bba5f05f3" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-dc7424e5-d58d-4cde-a4ad-20427c53fd95">
+    <title>Thaw depth measurements from a small mammal experiment from summer 2018-2019 near Nome, Alaska</title>
+    <creator id="5121068964933066">
+      <individualName>
+        <givenName>Jennie</givenName>
+        <surName>McLaren</surName>
+      </individualName>
+      <organizationName>University of Texas El Paso</organizationName>
+      <address>
+        <city>El Paso</city>
+        <administrativeArea>TX</administrativeArea>
+        <postalCode>79968</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>jrmclaren@utep.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-2004-4783</userId>
+    </creator>
+    <creator id="3461089318759262">
+      <individualName>
+        <givenName>Andrew</givenName>
+        <surName>Uccello</surName>
+      </individualName>
+      <organizationName>University of Texas El Paso</organizationName>
+      <address>
+        <city>El Paso</city>
+        <administrativeArea>TX</administrativeArea>
+        <postalCode>79968</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>auccello@miners.utep.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0009-0001-3578-2650</userId>
+    </creator>
+    <creator id="8304088579875109">
+      <individualName>
+        <givenName>Natalie</givenName>
+        <surName>Boelman</surName>
+      </individualName>
+      <organizationName>Lamont-Doherty Earth Observatory, Columbia University</organizationName>
+      <address>
+        <city>Palisades</city>
+        <administrativeArea>NY</administrativeArea>
+        <postalCode>10964</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>nboelman@ldeo.columbia.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-3716-2372</userId>
+    </creator>
+    <creator id="6456603487326605">
+      <individualName>
+        <givenName>Kevin</givenName>
+        <surName>Griffin</surName>
+      </individualName>
+      <organizationName>Lamont-Doherty Earth Observatory, Columbia University</organizationName>
+      <address>
+        <city>Palisades</city>
+        <administrativeArea>NY</administrativeArea>
+        <postalCode>10964</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>griff@ldeo.columbia.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4124- 3757</userId>
+    </creator>
+    <creator id="8091832104957891">
+      <individualName>
+        <givenName>Laura</givenName>
+        <surName>Gough</surName>
+      </individualName>
+      <organizationName>Towson University</organizationName>
+      <address>
+        <city>Towson</city>
+        <administrativeArea>MD</administrativeArea>
+        <postalCode>21252</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>lgough@towson.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-9312-7910</userId>
+    </creator>
+    <creator id="1009186376467633">
+      <individualName>
+        <givenName>Edward</givenName>
+        <surName>Rastetter</surName>
+      </individualName>
+      <organizationName>The Ecosystem Center, Marine Biological Laboratory</organizationName>
+      <address>
+        <city>Woods Hole</city>
+        <administrativeArea>MA</administrativeArea>
+        <postalCode>02543</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>erastetter@mbl.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-8620-5431</userId>
+    </creator>
+    <creator id="3815654922902914">
+      <individualName>
+        <givenName>Rebecca</givenName>
+        <surName>Rowe</surName>
+      </individualName>
+      <organizationName>University of New Hampshire</organizationName>
+      <address>
+        <city>Durham</city>
+        <administrativeArea>NH</administrativeArea>
+        <postalCode>03824</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>rebecca.rowe@unh.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-0492-568X</userId>
+    </creator>
+    <creator id="3937118665710876">
+      <individualName>
+        <givenName>Austin</givenName>
+        <surName>Roy</surName>
+      </individualName>
+      <organizationName>University of California, Davis</organizationName>
+      <electronicMailAddress>anroy4@gmail.com</electronicMailAddress>
+    </creator>
+    <associatedParty id="4508417771675336">
+      <individualName>
+        <givenName>Jennie</givenName>
+        <surName>McLaren</surName>
+      </individualName>
+      <organizationName>University of Texas El Paso</organizationName>
+      <address>
+        <city>El Paso</city>
+        <administrativeArea>TX</administrativeArea>
+        <postalCode>79968</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>jrmclaren@utep.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-2004-4783</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="2754023081988171">
+      <individualName>
+        <givenName>Natalie</givenName>
+        <surName>Boelman</surName>
+      </individualName>
+      <organizationName>Lamont-Doherty Earth Observatory, Columbia University</organizationName>
+      <address>
+        <city>Palisades</city>
+        <administrativeArea>NY</administrativeArea>
+        <postalCode>10964</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>nboelman@ldeo.columbia.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-3716-2372</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="4124540731921244">
+      <individualName>
+        <givenName>Kevin</givenName>
+        <surName>Griffin</surName>
+      </individualName>
+      <organizationName>Lamont-Doherty Earth Observatory, Columbia University</organizationName>
+      <address>
+        <city>Palisades</city>
+        <administrativeArea>NY</administrativeArea>
+        <postalCode>10964</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>griff@ldeo.columbia.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4124- 3757</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="5835761277752191">
+      <individualName>
+        <givenName>Laura</givenName>
+        <surName>Gough</surName>
+      </individualName>
+      <organizationName>Towson University</organizationName>
+      <address>
+        <city>Towson</city>
+        <administrativeArea>MD</administrativeArea>
+        <postalCode>21252</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>lgough@towson.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-9312-7910</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="6007495323182478">
+      <individualName>
+        <givenName>Edward</givenName>
+        <surName>Rastetter</surName>
+      </individualName>
+      <organizationName>The Ecosystem Center, Marine Biological Laboratory</organizationName>
+      <address>
+        <city>Woods Hole</city>
+        <administrativeArea>MA</administrativeArea>
+        <postalCode>02543</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>erastetter@mbl.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-8620-5431</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="5846198678058733">
+      <individualName>
+        <givenName>Rebecca</givenName>
+        <surName>Rowe</surName>
+      </individualName>
+      <organizationName>University of New Hampshire</organizationName>
+      <address>
+        <city>Durham</city>
+        <administrativeArea>NH</administrativeArea>
+        <postalCode>03824</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>rebecca.rowe@unh.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-0492-568X</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <abstract>
+      <para>We conducted a manipulative experiment to quantify the impact of small mammal herbivores on the belowground biogeochemistry of the tundra at three sites near Nome, Alaska. At each site we set up grazing fences in July of 2018 to simulate different levels of small mammal herbivore (vole and lemming) activity. Each site had 3 treatment plots and a control plot: 1)Exclosure treatments (EX) were 8 meter (m) x 8m square mesh fences 2) control plots (CT) were 8m x 8m unfenced plots marked with pin flags at corners 3) press treatments (PR) were 20m x 20m square mesh fences stocked with 4 tundra voles (Microtus oeconomus) every summer and 4) pulse treatments (PU) where we stocked the fence with 4 voles in 2018 and then removed and excluded voles in 2019. At each site we collected 10 thaw depth measurements along a transect from each treatment.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>Arctic tundra</keyword>
+      <keyword>Herbivory</keyword>
+      <keyword>Field experiment</keyword>
+      <keyword>Small mammals</keyword>
+      <keyword>Nome, Alaska</keyword>
+      <keyword>Soil biogeochemistry</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is dedicated to the public domain under the Creative Commons Universal 1.0 Public Domain Dedication. To view a copy of this dedication, visit https://creativecommons.org/publicdomain/zero/1.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Farm site (FA)</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-164.670950</westBoundingCoordinate>
+          <eastBoundingCoordinate>-164.670950</eastBoundingCoordinate>
+          <northBoundingCoordinate>65.071690</northBoundingCoordinate>
+          <southBoundingCoordinate>65.071690</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Tractor Dump site (TD)</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-164.677730</westBoundingCoordinate>
+          <eastBoundingCoordinate>-164.677730</eastBoundingCoordinate>
+          <northBoundingCoordinate>65.095150</northBoundingCoordinate>
+          <southBoundingCoordinate>65.095150</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <geographicCoverage>
+        <geographicDescription>Ankle Breaker site (AB)</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-164.707640</westBoundingCoordinate>
+          <eastBoundingCoordinate>-164.707640</eastBoundingCoordinate>
+          <northBoundingCoordinate>65.051840</northBoundingCoordinate>
+          <southBoundingCoordinate>65.051840</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2018</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2019</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+      <taxonomicCoverage>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Lemmus trimucronatus</taxonRankValue>
+        </taxonomicClassification>
+        <taxonomicClassification>
+          <taxonRankName>species</taxonRankName>
+          <taxonRankValue>Microtus oeconomus</taxonRankValue>
+        </taxonomicClassification>
+      </taxonomicCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Zoology">https://purl.dataone.org/odo/ADCAD_00022</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Ecology">https://purl.dataone.org/odo/ADCAD_00023</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <contact id="3605729905409665">
+      <individualName>
+        <givenName>Jennie</givenName>
+        <surName>McLaren</surName>
+      </individualName>
+      <organizationName>University of Texas El Paso</organizationName>
+      <address>
+        <city>El Paso</city>
+        <administrativeArea>TX</administrativeArea>
+        <postalCode>79968</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>jrmclaren@utep.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-2004-4783</userId>
+    </contact>
+    <contact id="7752569572287839">
+      <individualName>
+        <givenName>Andrew</givenName>
+        <surName>Uccello</surName>
+      </individualName>
+      <organizationName>University of Texas El Paso</organizationName>
+      <address>
+        <city>El Paso</city>
+        <administrativeArea>TX</administrativeArea>
+        <postalCode>79968</postalCode>
+        <country>USA</country>
+      </address>
+      <electronicMailAddress>auccello@miners.utep.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0009-0001-3578-2650</userId>
+    </contact>
+    <publisher id="5551869678831490">
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="unknown">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>1. Work involving small mammals was covered under IACUC (institutional animal care and use committee) permit number 160101 issued to Rebecca Rowe at University of New Hampshire.</para>
+            <para>2. Work conducted at these sites was conducted under land use permit #052419 from the Bering Straits Native Corporation issued to Natalie Boelman at Lamont-Doherty Earth Observatory, Columbia University.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Experimental blocks of mammalian herbivore fencing were established at three sites in 2018 near Nome, Alaska. Each fencing treatment listed represents a simulated small mammal population scenario. 1) Control (CT). An 8mx8m unfenced plot marked with pin flags at the corners representing ambient tundra conditions. 2) Exclosure (EX) 8mx8m 0.935 centimeter (cm) square mesh fence preventing any mammalian herbivory. 3) Pulse (PU) 20m x 20m 0.935cm square mesh enclosure stocked with 4 tundra voles in the summer of 2018 and any remaining individuals removed in the summer of 2019. Fences were examined every year after for signs of individuals. 4) Press (PR) 20m x 20m 0.935cm square mesh enclosure stocked with 4 tundra voles every year of the experiment (2018 - 2019) representing an extended peak vole population phase.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Within each treatment at each site, thaw depth measurements were taken along a 10 meter transect at every meter.</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>Within each treatment at each site, thaw depth measurements were taken along a 10 meter transect at every meter. Measurements were taken between mid September</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>A thaw depth probe was inserted until the depth of thaw was found. Depth was recorded as centimeters thawed.</para>
+        </samplingDescription>
+      </sampling>
+    </methods>
+    <project>
+      <title>Collaborative Research: Adding animals to the equation: linking observational, experimental and modeling approaches to assess herbivore impacts on carbon cycling in northern Alaska</title>
+      <title>Collaborative Research: Adding animals to the equation: assessing herbivore impacts on carbon cycling in northern Alaska</title>
+      <title>Collaborative Research: Adding Animals to the Equation: Linking Observational, Experimental and Modeling Approaches to Assess Herbivore Impacts on Carbon Cycling in Northern Alaska</title>
+      <personnel>
+        <individualName>
+          <givenName>Kevin L</givenName>
+          <surName>Griffin</surName>
+        </individualName>
+        <role>coPrincipalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Rebecca</givenName>
+          <surName>Rowe</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Jennie R</givenName>
+          <surName>McLaren</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Natalie T</givenName>
+          <surName>Boelman</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Laura</givenName>
+          <surName>Gough</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Edward B</givenName>
+          <surName>Rastetter</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>1603654</awardNumber>
+        <title>Collaborative Research: Adding animals to the equation: linking observational, experimental and modeling approaches to assess herbivore impacts on carbon cycling in northern Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=1603654</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>1603677</awardNumber>
+        <title>Collaborative Research: Adding animals to the equation: linking observational, experimental and modeling approaches to assess herbivore impacts on carbon cycling in northern Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=1603677</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>1603777</awardNumber>
+        <title>Collaborative Research: Adding animals to the equation: assessing herbivore impacts on carbon cycling in northern Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=1603777</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>1603760</awardNumber>
+        <title>Collaborative Research: Adding animals to the equation: linking observational, experimental and modeling approaches to assess herbivore impacts on carbon cycling in northern Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=1603760</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>1603560</awardNumber>
+        <title>Collaborative Research: Adding Animals to the Equation: Linking Observational, Experimental and Modeling Approaches to Assess Herbivore Impacts on Carbon Cycling in Northern Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=1603560</awardUrl>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-98d48be3-a9ea-4db7-b0bf-07ce4ee1277e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Thaw_depth_Nome.csv</entityName>
+      <entityDescription>Thaw depth measurements from Nome, Alaska in 2018-2019 at all treatments from each site.</entityDescription>
+      <physical>
+        <objectName>Thaw_depth_Nome.csv</objectName>
+        <size unit="bytes">7762</size>
+        <authentication method="MD5">8b052914ca60ec9f0d19e9a8037a797d</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:98d48be3-a9ea-4db7-b0bf-07ce4ee1277e</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="RaT5opRtlJPlGpCOmEh47w1fUuisrn">
+          <attributeName>Year</attributeName>
+          <attributeDefinition>Year of measurement</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY</formatString>
+            </dateTime>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="year of measurement">http://purl.dataone.org/odo/ECSO_00002050</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="khXB3t53KIuEAVI8UsWnF3DKdSUesd">
+          <attributeName>Date</attributeName>
+          <attributeDefinition>Date of measurement</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>MM/DD/YYYY</formatString>
+            </dateTime>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="m1VzizppQls39KIfMWiiK8zhOOqR5C">
+          <attributeName>Region</attributeName>
+          <attributeDefinition>Region of measurement</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="study location identifier">http://purl.dataone.org/odo/ECSO_00002767</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="poJoSiOdexkFx5eW6QDEsCG7Qt061q">
+          <attributeName>Site</attributeName>
+          <attributeDefinition>Site of measurement</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>AB</code>
+                    <definition>Ankle Breaker site</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>TD</code>
+                    <definition>Tractor Dump site</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>FA</code>
+                    <definition>Farm site</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="study location identifier">http://purl.dataone.org/odo/ECSO_00002767</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="I1DLpuzkJNrdHkf1MiSJ8Ag7MxFzPm">
+          <attributeName>Treatment</attributeName>
+          <attributeDefinition>Experimental treatment</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>CT</code>
+                    <definition>Control</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>EX</code>
+                    <definition>Exclosure</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>PR</code>
+                    <definition>Press treatment</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>PU</code>
+                    <definition>Pulse treatment</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="tf1TUmpm1Qromk3p6VKOOt6OKdqAcC">
+          <attributeName>Replicate</attributeName>
+          <attributeDefinition>Replicate measurement</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="replicate identifier">http://purl.dataone.org/odo/ECSO_00002989</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="piXPmSXL6c0xUWZRoC5SLuwK0HVMK1">
+          <attributeName>ThawDepth (cm)</attributeName>
+          <attributeDefinition>Distance in centimeters between the surface and frozen soil layer.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Depth of Thaw">http://www.purl.dataone.org/odo/ECSO_00010114</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+</eml:eml>

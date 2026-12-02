@@ -1,0 +1,100 @@
+/* DATA DESCRIPTION:
+Citation:	Walker, Donald A; Epstein, Howard E; Leibman, Marina O; Moskalenko, Nataliya G; Orekhov, Pavel; Kuss, Patrick; Matyshak, George V; Kaarlejärvi, Elina; Forbes, Bruce C; Barbour, E M; Gobroski, K (2009): (Table 22) Vegetation, soil and site characteristics of all relevés sampled along the Yamal Transect, 2007-2008 [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.842691, 
+	In supplement to: Walker, DA et al. (2009): Data Report of the 2007 and 2008 Yamal Expeditions. Alaska Geobotany Center, Institute of Arctic Biology, University of Alaska Fairbanks, Fairbanks, AK, 121 pp
+Coverage:	MEDIAN LATITUDE: 68.523090 * MEDIAN LONGITUDE: 69.447961 * SOUTH-BOUND LATITUDE: 65.313230 * WEST-BOUND LONGITUDE: 66.888950 * NORTH-BOUND LATITUDE: 71.194450 * EAST-BOUND LONGITUDE: 72.888570
+	DATE/TIME START: 2007-08-06T00:00:00 * DATE/TIME END: 2008-08-23T00:00:00
+	MINIMUM ELEVATION: 2.0 m * MAXIMUM ELEVATION: 84.0 m
+Event(s):	Kharasavey1 (KH) * LATITUDE: 71.178470 * LONGITUDE: 66.979750 * ELEVATION: 17.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Kharasavey2a (KH) * LATITUDE: 71.194390 * LONGITUDE: 66.889140 * ELEVATION: 2.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Kharasavey2b (KH) * LATITUDE: 71.194390 * LONGITUDE: 66.929000 * ELEVATION: 12.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Laborovaya1 (LA) * LATITUDE: 67.706330 * LONGITUDE: 67.999360 * ELEVATION: 84.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Laborovaya2 (LA) * LATITUDE: 67.694750 * LONGITUDE: 68.037580 * ELEVATION: 55.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Nadym1 (ND) * LATITUDE: 65.313330 * LONGITUDE: 72.887940 * ELEVATION: 49.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	Nadym2 (ND) * LATITUDE: 65.314420 * LONGITUDE: 72.861890 * ELEVATION: 35.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	VaskinyDachi1 (VD) * LATITUDE: 70.275670 * LONGITUDE: 68.890220 * ELEVATION: 30.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	VaskinyDachi2 (VD) * LATITUDE: 70.295470 * LONGITUDE: 68.883560 * ELEVATION: 36.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+	VaskinyDachi3 (VD) * LATITUDE: 70.300470 * LONGITUDE: 68.842640 * ELEVATION: 18.0 m * LOCATION: Yamal Peninsula, northwestern Siberia * CAMPAIGN: IPY-4 (International Polar Year 2007-2008) * METHOD/DEVICE: Multiple investigations (MULT)
+Comment:	Mean thaw depths for relevees 40 through 44 are given as NSC/Inter
+Parameter(s):	Event label (Event)
+	Sample ID (Sample ID) * PI: Walker, Donald A * COMMENT: relevee
+	Location (Location) * PI: Walker, Donald A
+	Site (Site) * PI: Walker, Donald A
+	Plant community (Plant com) * PI: Walker, Donald A
+	DATE/TIME (Date/Time) * GEOCODE
+	LATITUDE (Latitude) * GEOCODE
+	LONGITUDE (Longitude) * GEOCODE
+	Tree height [m] (Tree height) * PI: Walker, Donald A
+	Shrub height [cm] (Shrub height) * PI: Walker, Donald A
+	Herbs height [cm] (Herbs height) * PI: Walker, Donald A
+	Moss height [cm] (Moss height) * PI: Walker, Donald A
+	Layer thickness [m] (Thickness) * PI: Walker, Donald A * COMMENT: soil moss horizon
+	Layer thickness [m] (Thickness) * PI: Walker, Donald A * COMMENT: soil organic horizon
+	Layer thickness [m] (Thickness) * PI: Walker, Donald A * COMMENT: soil A-horizon
+	Layer thickness [m] (Thickness) * PI: Walker, Donald A * COMMENT: micro-relief
+	Thaw depth of active layer [cm] (Thaw depth) * PI: Walker, Donald A
+	Thaw depth of active layer [cm] (Thaw depth) * PI: Walker, Donald A
+	Landform (Landform) * PI: Walker, Donald A * COMMENT: 1 = hills, 4 = glaciofluvial and other fluvial terraces, 5 = marine terrace, 14 = stream bluff
+	Geology, comment (Geo comm) * PI: Walker, Donald A * COMMENT: surficial; 5 = stabilized alluvium, 15 = marine sands, 16 = marine clay
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: surficial geomorphology; 1 = frost scars, 3 = turf hummocks, 6 = high or flat centered polygons, 11 = featureless or with less 20% frost, 18 = hill hummock, 19 = wetland
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: micro-site; 1 = frost-scar element, 2 = inter-frost scar element, 3 = strang or hummock, 4 = flark, interstrang or interhummock area
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: site moisture; see dataset comment
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: soil moisture, see dataset comment
+	Topography (Topo) * PI: Walker, Donald A * COMMENT: 1 = hill crest or shoulder, 4 = flat
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: snow bank persistance after melt out; 2 = snow free most of winter, 3 = snow free prior to melt out but with snow most of winter, 4 = snow free immediately after melt out, 5 = snow bank persists 1-2 weeks after melt out, 9 = very short snow free period
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: disturbance degree; 0 = no sign present, 1 = some sign present, no disturbance, 2 = minor disturbance or extensive sign, 3 = moderate disturbance, small dens or light grazing, 5 = very major disturbance, very extensive tunneling or large pit
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: disturbance type; 1 = Ptarmigan scat, 2 = Caribou tracks, 3 = Caribou scat, 6 = Vole tracks & scat, 7 = Vehicle tracks
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: stability; 1 = stable, 3 = subject to prolonged but slow disturbance such as solifluction
+	Characteristic (Characteristic) * PI: Walker, Donald A * COMMENT: exposure; 1 = protected from winds, 2 = moderate exposure to winds, 3 = exposed to winds
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	1200 data points
+*/
+Event	Sample ID (relevee)	Location	Site	Plant com	Date/Time	Latitude	Longitude	Tree height [m]	Shrub height [cm]	Herbs height [cm]	Moss height [cm]	Thickness [m] (soil moss horizon)	Thickness [m] (soil organic horizon)	Thickness [m] (soil A-horizon)	Thickness [m] (micro-relief)	Thaw depth [cm]	Thaw depth [cm]	Landform (1 = hills, 4 = glaciofluvial ...)	Geo comm (surficial; 5 = stabilized all...)	Characteristic (surficial geomorphology; 1 = ...)	Characteristic (micro-site; 1 = frost-scar el...)	Characteristic (site moisture; see dataset co...)	Characteristic (soil moisture, see dataset co...)	Topo (1 = hill crest or shoulder, 4...)	Characteristic (snow bank persistance after m...)	Characteristic (disturbance degree; 0 = no si...)	Characteristic (disturbance type; 1 = Ptarmig...)	Characteristic (stability; 1 = stable, 3 = su...)	Characteristic (exposure; 1 = protected from ...)
+Nadym1	1	Nadym	Forest	Pinsyl, Betpub, Betnan, Ledpal, Vacmyr, Ciaste, Plesch	2007-08-06	65.3135	72.8871	8	50	10	0.0	0.000	0.040	0.000	0.40			4	5	11	0	4	3	4	5	0	0	1	1
+Nadym1	2	Nadym	Forest	Pinsyl, Betpub, Betnan, Ledpal, Vacmyr, Ciaste, Plesch	2007-08-06	65.3132	72.8880	10	50	10	0.0	0.000	0.040	0.000	0.50			4	5	11	0	4	3	4	5	0	0	1	1
+Nadym1	3	Nadym	Forest	Pinsyl, Ledpal, Vacmyr, Ciaste	2007-08-06	65.3135	72.8879	9	60	12	0.0	0.000	0.020	0.000	0.20			4	5	11	0	4	3	4	5	0	0	1	1
+Nadym1	4	Nadym	Forest	Pinsyl, Betnan, Ledpal, Ciaste	2007-08-06	65.3138	72.8877	11	50	10	0.0	0.000	0.030	0.000	0.20			4	5	11	0	4	3	4	5	0	0	1	1
+Nadym1	5	Nadym	Forest	Betpub, Ledpal, Vacmyr, Ciaste	2007-08-06	65.3136	72.8886	11	45	10	0.0	0.005	0.040	0.000	0.30			4	5	11	0	4	3	4	5	0	0	1	1
+Nadym2	8	Nadym	CALM-grid. hummock	Ledpal, Rubcha, Ciaste	2007-08-08	65.3147	72.8617	0	15	0	0.0	0.010	>0.400	0.000	0.30	40.0		4	5	3	3	6	5	4	3	0	0	3	3
+Nadym2	7	Nadym	CALM-grid. hummock	Ledpal, Rubcha, Sphfus	2007-08-08	65.3144	72.8616	0	15	0	1.0	0.270	>0.400	0.000	0.20	36.0		4	5	3	3	6	5	4	3	0	0	3	3
+Nadym2	8	Nadym	CALM-grid. hummock	Betnan, Ledpal, Carglo, Clasty	2007-08-08	65.3148	72.8631	0	15	0	0.0	0.010	0.020	0.010	0.30			4	5	3	3	6	5	4	3	0	0	3	3
+Nadym2	9	Nadym	CALM-gnd. inter-hummock	Ciaste, Clasty	2007-08-08	65.3147	72.8617	0	10	10	0.0	0.000	0.250	0.010	0.05	50.0		4	5	6	4	6	5	4	5	0	0	3	3
+Nadym2	10	Nadym	CALM-grid, inter-hummock	Carglo, Ciaste, Clasty	2007-08-08	65.3145	72.8617	0	10	15	0.0	0.200	>0.200	0.000	0.10	60.0		4	5	6	4	6	5	4	5	0	0	3	3
+Nadym2	11	Nadym	CALM-grid, inter-hummock	Carglo, Ciaste, Clasty	2007-08-08	65.3148	72.8631	0	10	15	0.0	0.000	0.020	0.005	0.10			4	5	6	4	6	5	4	5	0	0	3	3
+Nadym2	12	Nadym	CALM-grid, mire	Carcho, Carrot, Shpmaj	2007-08-08	65.3138	72.8623	0	0	25	0.0	0.000	0.000	0.000	0.00			4		19	0	10	10	4	5	0	0	1	2
+Nadym2	13	Nadym	CALM-grid. mire	Carrot, Sphmaj	2007-08-08	65.3137	72.8634	0	0	25	0.0	0.000	0.000	0.000	0.00			4		19	0	10	10	4	5	0	0	1	2
+Nadym2	14	Nadym	CALM-grid. mire	Carrot, Sphmaj	2007-08-08	65.3138	72.8638	0	0	25	0.0	0.000	0.000	0.000	0.00			4		19	0	10	10	4	5	0	0	1	2
+Laborovaya1	15	Laborovaya	Clay-site	Betnan, Vacvit, Erivag, Dicelo	2007-08-15	67.7066	67.9991	0	30	10	5.0	0.030	0.050	0.060	0.30	89.0		4		11	0	5	6	4	4	2	2,3	1	2
+Laborovaya1	16	Laborovaya	Clay-site	Betnan, Carbig, Dicelo	2007-08-15	67.7064	67.9995	0	20	35	2.0	0.020	0.100	0.030	0.15	70.0		4		11	0	5	6	4	4	2	2,3	1	2
+Laborovaya1	17	Laborovaya	Clay-site	Betnan, Vacvit, Carbig, Dicelo	2007-08-15	67.7066	67.9995	0	15	25	2.0	0.020	0.060	0.005	0.30			4		11	0	5	6	4	4	2	2,3	1	2
+Laborovaya1	18	Laborovaya	Clay-site	Betnan, Carbig, Dicelo	2007-08-15	67.7068	67.9995	0	30	35	2.0	0.020	0.040	0.005	0.20	74.0		4		11	0	5	6	4	4	2	2,3	1	2
+Laborovaya1	19	Laborovaya	Clay-site	Betnan, Salphy, Vacvit, Carbig, Dicelo	2007-08-15	67.7066	67.9999	0	25	30	2.0	0.020	0.030	0.020	0.20	82.0		4		11	0	5	6	4	4	2	2,3	1	2
+Laborovaya2	20	Laborovaya	Sand-site	Betnan, Vaculi, Claarb, Sphglo, Dicelo	2007-08-17	67.6948	68.0374	0	5	15	2.0	0.000	0.010	0.030	0.10	116.0		4	5	18		5	5	4	4	2	3	1	2
+Laborovaya2	21	Laborovaya	Sand-site	Betnan, Vaculi, Sphglo, Dicelo	2007-08-17	67.6947	68.0380	0	5	5	1.0	0.000	0.030	0.020	0.10	114.0		4	5	6,18		5	5	4	4	2	3	1	2
+Laborovaya2	22	Laborovaya	Sand-site	Vaculi, Sphglo, Dicelo	2007-08-17	67.6949	68.0378	0	8	5	1.0	0.000	0.040	0.010	0.05	128.0		4	5	6,18		5	5	4	4	2	3	1	2
+Laborovaya2	23	Laborovaya	Sand-site	Betnan, Vaculi, Carbig, Claarb, Dicelo, Polstr	2007-08-17	67.6950	68.0380	0	10	10	1.0	0.000	0.040	0.020	0.10	109.0		4	5	6,18		5	5	4	4	2	3	1	2
+Laborovaya2	24	Laborovaya	Sand-site	Betnan, Empsub, Vaculi, Carbig, Claarb, Dicelo	2007-08-17	67.6949	68.0384	0	20	3		0.010	0.050	0.030	0.10	106.0		4	5	6,18		S	5	4	4	2	3	1	2
+VaskinyDachi1	25	Vaskiny Dachi	Terrace IV	Salnum, Carbig, Aultur, Hylspl	2007-08-23	70.2757	68.8908	0	10	10	1.0	0.010	0.030	0.010	0.05	70.0		1,5	15	11	0	6	6	1	3	3	1,2	1	3
+VaskinyDachi1	26	Vaskiny Dachi	Terrace IV	Dryoct, Salpol, Carbig, Aultur, Hylspl, Tomnit	2007-08-23	70.2755	68.8911	0	10	15	1.0	0.010	0.040	0.010	0.05	66.0		1,5	15	11	0	6	6	1	3	3	1,2	1	3
+VaskinyDachi1	27	Vaskiny Dachi	Terrace IV	Salnum, Salpol, Carbig, Aultur, Hylspl	2007-08-23	70.2756	68.8912	0	8	10	1.0	0.040	0.035	0.010	0.05	76.0		1,5	15	11	0	6	6	1	3	3	1,2	1	3
+VaskinyDachi1	2B	Vaskiny Dachi	Terrace IV	Salnum, Carbig, Aultur, Hylspl	2007-08-23	70.2758	68.8913	0	10	10	1.0	0.020	0.040	0.010	0.05	66.0		1,5	15	11	0	6	6	1	3	3	1,2	1	3
+VaskinyDachi1	29	Vaskiny Dachi	Terrace IV	Salnum, Carbig, Aultur, Polstr	2007-08-23	70.2756	68.8916	0	2	10	1.0	0.030	0.020	0.010	0.05	79.0		1,5	15	11	0	6	6	1	3	3	1,2	1	3
+VaskinyDachi2	30	Vaskiny Dachi	Terrace III	Betnan, Vacvit, Calhol, Aultur, Hylspl, Dicfle	2007-08-26	70.2956	68.8838	0	5	7	1.0	0.035	0.025	0.020	0.05	71.0		5	16	11	0	5	6	1	4	2	1,2,3	1	3
+VaskinyDachi2	31	Vaskiny Dachi	Terrace III	Betnan, Vacvit, Calhol,Dicfle, Aultur	2007-08-26	70.2955	68.8844	0	5	7	1.0	0.040	0.045	0.010	0.05	71.0		5	16	11	0	5	6	1	4	2	1,2,3	1	3
+VaskinyDachi2	32	Vaskiny Dachi	Terrace III	Betnan, Vacvit, Calhol, Diclae	2007-08-26	70.2957	68.8842	0	5	7	1.0	0.020	0.020	0.000	0.05	76.0		5	16	11	0	5	6	1	4	2	1,2,3	1	3
+VaskinyDachi2	33	Vaskiny Dachi	Terrace III	Vacvit, Calhol ,Carbig, Dicacu	2007-08-26	70.2958	68.8840	0	5	7	1.0	0.030	0.040	0.090	0.05	61.0		5	16	11	0	5	6	1	4	2	1,2,3	1	3
+VaskinyDachi2	34	Vaskiny Dachi	Terrace III	Betnan, Vacvit, Calhol, Diclae, Dicacu	2007-08-26	70.2957	68.8846	0	5	7	1.0	0.030	0.035	0.000	0.05	61.0		5	16	11	0	5	6	1	4	2	1,2,3	1	3
+VaskinyDachi3	35	Vaskiny Dachi	Terrace II	Vacvit, Carbig, Sphglo, Raclan	2007-08-28	70.3015	68.8420	0	1	4	0.5	0.020	0.030	0.020	0.05	0.0		5	15	11	0	3	2	4	3	2	1,2,3	1	3
+VaskinyDachi3	36	Vaskiny Dachi	Terrace II	Ledpal, Vacvit, Carbig, Sphglo, Raclan	2007-08-28	70.3005	68.8431	0	3	4	1.0	0.010	0.010	0.010	0.05	0.0		5	15	11	0	3	2	4	3	2	1,2,3	1	3
+VaskinyDachi3	37	Vaskiny Dachi	Terrace II	Ledpal, Salnum, BlackCrust	2007-08-28	70.3010	68.8430	0	2	2	1.0	0.010	0.020	0.020	0.05	0.0		5	15	11	0	3	2	4	3	2	1,2,3	1	3
+VaskinyDachi3	38	Vaskiny Dachi	Terrace II	Vacvit, Carbig, BlackCrust, Raclan	2007-08-28	70.3016	68.8426	0	2	2	1.0	0.000	0.005	0.050	0.05	0.0		5	15	11	0	3	2	4	3	2	1,2,3	1	3
+VaskinyDachi3	39	Vaskiny Dachi	Terrace II	Ledpal, Salnum, BlackCrust, Raclan	2007-08-28	70.3005	68.8438	0	3	4	1.0	0.010	0.000	0.010	0.05	0.0		5	15	11	0	3	2	4	3	2	1,2,3	1	3
+Kharasavey1	40	Kharasavey	Clay-site	Carbig, Salpol, Calhol, Dicspp, Hylspl, Poljun, Claspp	2008-08-21	71.1787	66.9796	0	2	10	2.0	0.020	0.060	0.040	0.10	60.0		5	16	1(30%)	1,2	6	5	4	9	3,5	1,3	1	2
+Kharasavey1	41	Kharasavey	Clay-site	Carbig, Salpol, Carhol, Dicspp, Claunc, Sphglo	2008-08-21	71.1786	66.9803	0	2	10	2.0	0.020	0.060	0.000	0.13	67.0	52.0	5	16	1(30%)	1,2	6	5	4	9	3,5	1,3	1	2
+Kharasavey1	42	Kharasavey	Clay-site	Carbig, Salpol, Calhol, Dicspp, Poljun	2008-08-21	71.1788	66.9800	0	2	10	2.0	0.020	0.060	0.000	0.10	59.0	50.0	5	16	1(30%)	1,2	6,5	5	4	9	1	3	1	2
+Kharasavey1	43	Kharasavey	Clay-site	Enang, Salpol, Carbig, Calhol, Poljun, Dicspp	2008-08-21	71.1790	66.9796	0	2	10	2.0	0.030	0.080	0.020	0.10	56.0	52.0	5	16	1(10%)	1,2	6	6	4	9	2	1,3	1	2
+Kharasavey1	44	Kharasavey	Clay-site	Carbiq, Salpol, Calhol, Poljun, Dicspp, Ochfri, Claqra	2008-08-21	71.1789	66.9805	0	2	10	2.0	0.030	0.060	0.000	0.12	64.0	46.0	5	16	1(50%)	1,2	6	6	4	9	2	3	1	2
+Kharasavey2a	45	Kharasavey	Sand-site	Salnum, Vacvit, Carbig, Calhol, Claspp, Dicelo, Thaver	2008-08-22	71.1944	66.8890	0	1	3	1.0	0.030	0.020	0.010	0.05	67.0		14	15	11		5	4	4	3	1	3	1	3
+Kharasavey2a	46	Kharasavey	Sand-site	Salnum, Vacvit, Carbiq, Claspp, Dicspp, Thaver	2008-08-22	71.1944	66.8890	0	1	3	1.0	0.020	0.020	0.010	0.10	77.0		14	15	11		5	4	4	3	1	2,3	1	3
+Kharasavey2b	47	Kharasavey	Sand-site	Salnum, Poljun, Thaver, Claspp	2008-08-23	71.1944	66.9286	0	1	5	1.0	0.010	0.005	0.010	0.05	74.0		14	15	11,3		4	4	1	2	1	1,3	1	3
+Kharasavey2b	48	Kharasavey	Sand-site	Salnum, Poljun, Hyispl, Thaver, Claspp	2008-08-23	71.1944	66.9288	0	1	5	1.0	0.010	0.030	0.040	0.05	70.0		14	15	11,3		4	4	1	2	2	1,3,6	1	3
+Kharasavey2b	49	Kharasavey	Sand-site	Salnum, Carbiq, Aultur, Dicspp, Ochfri, Claspp, Thaver	2008-08-23	71.1939	66.9345	0	1	5	1.0	0.010	0.050	0.020	0.05	76.5		14	15	1	1,2	4,5	4	1	2	2	1,3,2,7	1	3

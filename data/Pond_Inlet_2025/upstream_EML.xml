@@ -1,0 +1,3193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:2f12398d-4520-4aa3-87f3-3e7f328c8a90" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-ca8f1d17-813b-42bd-9f17-2f5ba984759f">
+    <title>Ecological Survey of Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and Vegetation Height around an Eddy Covariance Tower near Mittimatalik (Pond Inlet), Nunavut (NU) July-August 2025</title>
+    <creator id="5127993682235706">
+      <individualName>
+        <givenName>Kelcy</givenName>
+        <surName>Kent</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Post-doctoral Researcher</positionName>
+      <electronicMailAddress>kkent@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4803-1899</userId>
+    </creator>
+    <creator id="7266777103773502">
+      <individualName>
+        <givenName>Danielle</givenName>
+        <surName>Trangmoe</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Assistant</positionName>
+      <electronicMailAddress>dtrangmoe@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0009-0007-4267-8820</userId>
+    </creator>
+    <creator id="5245724689758849">
+      <individualName>
+        <givenName>Patrick</givenName>
+        <surName>Murphy</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Associate</positionName>
+      <electronicMailAddress>pmurphy@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4918-3376</userId>
+    </creator>
+    <associatedParty id="4606925650738430">
+      <individualName>
+        <givenName>Sue</givenName>
+        <surName>Natali</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Senior Scientist, George M. Woodwell Chair in Conservation</positionName>
+      <electronicMailAddress>snatali@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-3010-2994</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <associatedParty id="9143321795218876">
+      <individualName>
+        <givenName>Kyle</givenName>
+        <surName>Arndt</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Research Scientist</positionName>
+      <electronicMailAddress>karndt@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4158-2054</userId>
+      <role>principalInvestigator</role>
+    </associatedParty>
+    <pubDate>2025</pubDate>
+    <abstract>
+      <para>An ecological survey was conducted July 30 - August 4th, 2025 to characterize the landscape around an eddy covariance tower site located near Mittimatalik (Pond Inlet), NU (72.6695, -77.9981). The tower was installed in 2024 by Woodwell Climate Research Center and is now operated by Woodwell as part of the Permafrost Pathways Arctic Carbon Monitoring program. All eddy covariance tower measurements will be made available on the Ameriflux website (AMF site ID: CA-Mtk). The site is characterized as a mesic to dry tundra with sandy soils and landscape depressions periodically inundated with shallow standing water. The site features tussock graminoids, wet sedges, dwarf and prostrate shrubs, forbs, lichen, and mosses. Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower. Surveys included thaw depth measurements every 10m, vegetation surveys of 50 centimeter (cm) x 50 cm plots to determine PFT coverage and PFT height, and measurements of soil organic layer in dominant landscape types/features near the EC tower. Photos of vegetation and soil plots included.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>tundra</keyword>
+      <keyword>landscape survey</keyword>
+      <keyword>vegetation survey</keyword>
+      <keyword>Pond Inlet</keyword>
+      <keyword>Mittimatalik</keyword>
+      <keyword>soil organic layer</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is dedicated to the public domain under the Creative Commons Universal 1.0 Public Domain Dedication. To view a copy of this dedication, visit https://creativecommons.org/publicdomain/zero/1.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Mittimatalik (Pond Inlet), NU (72.6695, -77.9981)</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-77.9981</westBoundingCoordinate>
+          <eastBoundingCoordinate>-77.9981</eastBoundingCoordinate>
+          <northBoundingCoordinate>72.6695</northBoundingCoordinate>
+          <southBoundingCoordinate>72.6695</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2025-07-30</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2025-08-04</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Plant Science">https://purl.dataone.org/odo/ADCAD_00021</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Soil Science">https://purl.dataone.org/odo/ADCAD_00031</valueURI>
+    </annotation>
+    <contact id="9658838661352660">
+      <individualName>
+        <givenName>Kelcy</givenName>
+        <surName>Kent</surName>
+      </individualName>
+      <organizationName>Woodwell Climate Research Center</organizationName>
+      <positionName>Post-doctoral Researcher</positionName>
+      <electronicMailAddress>kkent@woodwellclimate.org</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4803-1899</userId>
+    </contact>
+    <publisher>
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="https://www.wikidata.org/">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>The data are publicly available and have been collected with appropriate land use permitting from the local Hamlet Council based in Mittimatalik (Pond Inlet), Nunavut (Canada). Potential hazards were carefully considered and standardized safety procedures were followed to ensure the safety of researchers in the field. Al local bear guide was hired to mitigate wildlife interactions and locals were trained and hired for periodically aiding with tower maintenance. Environmental impacts were mitigated by minimizing disruptive sampling and reducing walking traffic along the sampling transects.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower. Photo of delineated transects provided.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Every 10 meters (m) thaw depth was recorded using a thaw depth probe; landscape characteristics from sampling location noted.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Every 20 meters (m) along each transect 50 centimeters (cm) x 50 cm plots were surveyed for vegetation. The plots were divided into four equal quadrants. Plant functional group percentage (%) coverage was recorded for the entire plot; vegetation height was recorded in the center of each quadrant within the plot. Species IDs were recorded where possible and photos were taken of each plot.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Soil organic layer thickness measurements were taken in locations representative of dominant landscape and vegetation community types found within the study area. Photos of the sampling locations provided.</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>An ecological survey was conducted July 30 - August 4th, 2025, to characterize the landscape around an eddy covariance tower site located near Mittimatalik (Pond Inlet), NU (72.6695, -77.9981). The site is classified as mesic to dry tundra with tussocks, wet sedges, dwarf and prostrate shrubs, forbs, lichen, and mosses. Some shallow depressions were periodically inundated with shallow standing water.  Dominant landscape features / community types identified within the study area for soil organic layer measurements included: bare soil / frost disturbance, dry mossy ground, flat rocky lichen-and-Cassiope-dominated, graminoid mound, shrub mound, and wet lowland depression. The organic layer was relatively thin and soils were sandy.</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>Sampling plots were established every 10 - 20 meters (m) along 100 m transects extending north, east, south, and west from the tower. Every 10 m thaw depth was recorded using a thaw depth probe; landscape characteristics from sampling location noted. Every 20 m along each transect 50 cm x 50 cm plots were surveyed for vegetation. The plots were divided into four equal quadrants. Plant functional group percentage (%) coverage was recorded for the entire plot; vegetation height was recorded in the center of each quadrant within the plot. Genus, species names within each plot were recorded where possible and photos were taken of each plot. Soil organic layer thickness measurements were taken from areas representing dominant landscape and vegetation community types found within the study area (2 - 3 replicate plots were sampled for each of the identified dominant landscape/vegetation community types). Photos of the organic layer measurement locations were taken.</para>
+        </samplingDescription>
+      </sampling>
+    </methods>
+    <project>
+      <title>Ecological Survey of Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and Vegetation Height around an Eddy Covariance Tower near Mittimatalik (Pond Inlet), NU July-August 2025</title>
+      <personnel id="5515693745002842">
+        <individualName>
+          <givenName>Kelcy</givenName>
+          <surName>Kent</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Post-doctoral Researcher</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel id="5887207201936024">
+        <individualName>
+          <givenName>Danielle</givenName>
+          <surName>Trangmoe</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Research Assistant</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel id="8937450436253921">
+        <individualName>
+          <givenName>Patrick</givenName>
+          <surName>Murphy</surName>
+        </individualName>
+        <organizationName>Woodwell Climate Research Center</organizationName>
+        <positionName>Research Associate</positionName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>The Audacious Project (initiative of TED)</funderName>
+        <awardNumber>AC02-05CH11231</awardNumber>
+        <title>Ecological Survey of Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and Vegetation Height around an Eddy Covariance Tower near Mittimatalik (Pond Inlet), Nunavut (NU) July-August 2025</title>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-c3dd5a8b-3849-47e3-b2b7-d1e18fca5bf8" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Height_ods.ods</entityName>
+      <entityDescription>Mean plant functional type (PFT) height. Each vegetation survey plot was divided into 4 quadrants and prevailing plant height (cm) was measured from the center of each quadrant.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Height_ods.ods</objectName>
+        <size unit="bytes">4625</size>
+        <authentication method="MD5">9248e3ef526b6619233f9fb0b7f1a5f6</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/vnd.oasis.opendocument.spreadsheet</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c3dd5a8b-3849-47e3-b2b7-d1e18fca5bf8</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList id="VdH4UrVC3sdlltf3mkiI6w8FmSgiT5">
+        <attribute id="DhM1Q0EiXAkKPFqAHm5c8WugvaoHCF">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID (N, S, E, W)</attributeLabel>
+          <attributeDefinition>Transect ID for N, S, E, W transects spanning 100m from the EC tower</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West direction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lmmLFNdAwrOdDQwIi5PDlggM5L0HI9">
+          <attributeName>Meter_Marker</attributeName>
+          <attributeLabel>Meter marker / plot ID</attributeLabel>
+          <attributeDefinition>Meter marker for each vegetation survey plot every 20m along the 100m transects.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="T4b3CdrczZrXXwF1KmwzgtOGnkc5yt">
+          <attributeName>Plot_Quadrant</attributeName>
+          <attributeLabel>Plot quadrant number, 1 - 4</attributeLabel>
+          <attributeDefinition>Each vegetation survey plot was divided into 4 quadrants and prevailing plant height measurements were taken from the center of each quadrant.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="replicate identifier">http://purl.dataone.org/odo/ECSO_00002989</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="WV0kQPESABbHFwrMlhA6gqiUTSJfWd">
+          <attributeName>Height_cm</attributeName>
+          <attributeLabel>Prevailing height of vegetation (cm)</attributeLabel>
+          <attributeDefinition>Prevailing height of vegetation (cm)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Plant Material Height">http://purl.dataone.org/odo/ECSO_00001222</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-abce3b38-a6b5-404c-8a4a-6d35a4cb174d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Coverage_Untidy_ods.ods</entityName>
+      <entityDescription>Untidy (with author comments, notes) survey of plant functional type (PFT) % coverage of 50cm x 50cm sampling plots established every 20m along the 100m transects extending N, S, E, W from the EC tower at Pond Inlet, NU. This version also includes potential (abbreviated) species IDs of vegetation found during the surveys. *See photos of vegetation survey plots. See "Tidy" version for just PFT % cover.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Coverage_Untidy_ods.ods</objectName>
+        <size unit="bytes">6477</size>
+        <authentication method="MD5">9f1bac08f172d3b6f3698d7b4f1edc4b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/vnd.oasis.opendocument.spreadsheet</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:abce3b38-a6b5-404c-8a4a-6d35a4cb174d</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList id="o7aWPBDZyf4B5QZIvuIXrtZB9ksWF8">
+        <attribute id="urn-uuid-0f3707d8-d9b2-48d6-9b85-690a9c54f75b">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID (N, S, E, W)</attributeLabel>
+          <attributeDefinition>Transect ID for 100m transects spanning N, S, E, W from EC tower.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West direction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-a49753d2-53fb-41c1-88ac-0ade59d93098">
+          <attributeName>Meter</attributeName>
+          <attributeLabel>Plot meter marker (same as Meter_Marker)</attributeLabel>
+          <attributeDefinition>Plot meter marker to ID vegetation survey plots every 20m along the 100m transects.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-2d35fbb5-e05a-4ac1-b5c0-2ba930bd7a26">
+          <attributeName>EG-S</attributeName>
+          <attributeLabel>Evergreen Shrub PFT % Cover</attributeLabel>
+          <attributeDefinition>percent cover for Evergreen Shrub PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-dc33c4b3-2c5f-4498-b128-e359d193d3dd">
+          <attributeName>DC-S</attributeName>
+          <attributeLabel>Deciduous_Shrub PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Deciduous Shrub PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-7410b1f2-0166-4f94-a3ca-2f4242b7a6a7">
+          <attributeName>F</attributeName>
+          <attributeLabel>Forb PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Forb PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="forb cover percentage">http://purl.dataone.org/odo/ECSO_00001611</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-76cd3d5a-4b95-4d88-a7c5-139c93cf7b30">
+          <attributeName>G</attributeName>
+          <attributeLabel>Graminoid PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Graminoid PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="graminoid cover percentage">http://purl.dataone.org/odo/ECSO_00001623</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-e11c94b4-fe15-488b-ae62-ba0bbeccfc50">
+          <attributeName>M</attributeName>
+          <attributeLabel>Moss PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Moss PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="moss cover percentage">http://purl.dataone.org/odo/ECSO_00001639</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-077b4a66-dc38-4d48-ab1a-213394c93703">
+          <attributeName>L</attributeName>
+          <attributeLabel>Lichen PFT % Cover</attributeLabel>
+          <attributeDefinition>Percent cover for Lichen PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="lichen cover percentage">http://purl.dataone.org/odo/ECSO_00001615</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-06572486-1994-490b-9b86-dc1cf884baf2">
+          <attributeName>R/S</attributeName>
+          <attributeLabel>Rock and gravel % cover</attributeLabel>
+          <attributeDefinition>Percent cover of rocks / gravel</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="rock cover percentage">http://purl.dataone.org/odo/ECSO_00001627</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-3aec9e6c-6ecb-4c48-81ed-5ae7abd64cfc">
+          <attributeName>B/S</attributeName>
+          <attributeLabel>Bare soil % cover</attributeLabel>
+          <attributeDefinition>Percent cover of bare soil</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="bare soil cover percentage">http://purl.dataone.org/odo/ECSO_00001648</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="urn-uuid-b2a6f324-11e4-458c-89ca-d9fb6c7cf8a3">
+          <attributeName>Identifiable Species noted</attributeName>
+          <attributeLabel>Potential plant IDs (abbreviated)</attributeLabel>
+          <attributeDefinition>Potential plant IDs (abbreviated) of plants found within the survey plots</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-3e4c2298-58cc-43df-bc4f-42deb9c2950e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Coverage_Tidy_ods.ods</entityName>
+      <entityDescription>Survey of plant functional type (PFT) % coverage of 50cm x 50cm sampling plots established every 20m along the 100m transects extending N, S, E, W from the EC tower at Pond Inlet, NU. Tidy version. See "Untidy" version for list of potential species IDs of vegetation from the vegetation surveys. *See photos of vegetation survey plots.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_July2025_Veg_Survey_PFT_Coverage_Tidy_ods.ods</objectName>
+        <size unit="bytes">4683</size>
+        <authentication method="MD5">aadff5fbbc56b8174e37573c97d5a98a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/vnd.oasis.opendocument.spreadsheet</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3e4c2298-58cc-43df-bc4f-42deb9c2950e</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList id="0EnxVQLwHTbn5W3VT1s4kDrXKA1HV3">
+        <attribute id="JS1PCRLwdVkeCHDV6r2mgTvGlf0vCU">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID (N, S, E, W)</attributeLabel>
+          <attributeDefinition>Transect ID for 100m transects spanning N, S, E, W from EC tower.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West direction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="bA6tgKIGXkIuS8lwbepTtuMFFo5c4C">
+          <attributeName>Plot_Meter</attributeName>
+          <attributeLabel>Plot meter marker (same as Meter_Marker)</attributeLabel>
+          <attributeDefinition>Plot meter marker to ID vegetation survey plots every 20m along the 100m transects.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="bh5OIrzaN95ZbRbZ7QJa7tRsiBiqfE">
+          <attributeName>Evergreen_Shrub</attributeName>
+          <attributeLabel>Evergreen Shrub PFT % Cover</attributeLabel>
+          <attributeDefinition>percent cover for Evergreen Shrub PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="xltarfkQWNR1tONe5DclMprweKHW3G">
+          <attributeName>Deciduous_Shrub</attributeName>
+          <attributeLabel>Deciduous_Shrub PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Deciduous Shrub PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="shrub cover percentage">http://purl.dataone.org/odo/ECSO_00001608</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="6XJ6o549CqDTE0WsBO1qIZJWTTe47g">
+          <attributeName>Forb</attributeName>
+          <attributeLabel>Forb PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Forb PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="forb cover percentage">http://purl.dataone.org/odo/ECSO_00001611</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="DrqaW5Qtr3HIXRUlD9dJN0xEFOqniI">
+          <attributeName>Graminoid</attributeName>
+          <attributeLabel>Graminoid PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Graminoid PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="graminoid cover percentage">http://purl.dataone.org/odo/ECSO_00001623</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="1QV2SlgkIOtamUvz7oKOiSqu3Av93I">
+          <attributeName>Moss</attributeName>
+          <attributeLabel>Moss PFT % cover</attributeLabel>
+          <attributeDefinition>Percent cover for Moss PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="moss cover percentage">http://purl.dataone.org/odo/ECSO_00001639</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="fzuDWRVCdpAoxuIl5DpuyoTcXaPDsf">
+          <attributeName>Lichen</attributeName>
+          <attributeLabel>Lichen PFT % Cover</attributeLabel>
+          <attributeDefinition>Percent cover for Lichen PFT</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="lichen cover percentage">http://purl.dataone.org/odo/ECSO_00001615</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="GfcnH7gb1RV59yTiuqmlGRQkKkdEtB">
+          <attributeName>Rock_Stones</attributeName>
+          <attributeLabel>Rock and gravel % cover</attributeLabel>
+          <attributeDefinition>Percent cover of rocks / gravel</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="rock cover percentage">http://purl.dataone.org/odo/ECSO_00001627</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ykvyxSnZ4pkpRCByORH5kibQAeyVba">
+          <attributeName>Bare_soil</attributeName>
+          <attributeLabel>Bare soil % cover</attributeLabel>
+          <attributeDefinition>Percent cover of bare soil</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="bare soil cover percentage">http://purl.dataone.org/odo/ECSO_00001648</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Vx9LwtGKX8yfLe7IhkNPQHKQCPwuhZ">
+          <attributeName>Notes</attributeName>
+          <attributeLabel>Relevant field notes</attributeLabel>
+          <attributeDefinition>Field notes to note one plot that was inundated.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-c6c82c0d-1386-4872-bcc4-954bc160abfd" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Thaw_Depth_ODS.ods</entityName>
+      <entityDescription>Thaw depth measurements taken with a ~122cm soil probe every 10m along the 100m transects.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_July2025_Thaw_Depth_ODS.ods</objectName>
+        <size unit="bytes">5249</size>
+        <authentication method="MD5">dab3ccfea267d87b66a90a16bfd824b7</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/vnd.oasis.opendocument.spreadsheet</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c6c82c0d-1386-4872-bcc4-954bc160abfd</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList id="azLLd56QTrgt1stMc1hc3Q1wDIJplm">
+        <attribute id="uG2rCiacKcHXapzrTu0cC4LsQDtAbA">
+          <attributeName>Meter_Marker</attributeName>
+          <attributeLabel>Meter marker number, plot number</attributeLabel>
+          <attributeDefinition>Meter marker denoting where thaw depth was measured every 10m along the 100m transect</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="plot identifier">http://purl.dataone.org/odo/ECSO_00002432</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lTQcW4GBaKfvubf17Pmi8SlnsrKBSf">
+          <attributeName>Transect</attributeName>
+          <attributeLabel>Transect ID (N, S, E, W)</attributeLabel>
+          <attributeDefinition>Transect ID denoting 100m transects spanning N, S, E, W from the EC tower.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>N</code>
+                    <definition>North direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>S</code>
+                    <definition>South direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>E</code>
+                    <definition>East direction</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>West direction</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="transect identifier">http://purl.dataone.org/odo/ECSO_00002213</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="EyA8rZucf4pglq0Cx20EbbbsdkKEE7">
+          <attributeName>Landscape_Description</attributeName>
+          <attributeLabel>Description of features where thaw depth was measured</attributeLabel>
+          <attributeDefinition>Description of features where thaw depth was measured</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil plot boundary description">http://purl.dataone.org/odo/ECSO_00002448</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="bSJTMADZeEhOXL6dFx77iqq5lGH3pD">
+          <attributeName>Thaw_Depth_cm</attributeName>
+          <attributeLabel>Thaw Depth (cm)</attributeLabel>
+          <attributeDefinition>Thaw depth (cm) measured every 10m along the 100m transects using a ~122cm soil probe. "NA" denotes when probe hit gravel/rock or hard ground not believed to be top of permafrost table.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>probe hit rock or hard ground not believed to be permafrost table</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Active Layer Thickness MOV">http://purl.dataone.org/odo/ECSO_00000068</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-2abbd5d0-bd01-4a29-b723-c8d09412760b" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Soil_Organic_Layer_ods.ods</entityName>
+      <entityDescription>Soil organic layer measurements taken from dominant landscape features / vegetation communities within the study area. Dominant landscape features / community types included: bare soil / frost disturbance, dry mossy mound, flat rocky dry (lichen-and-Cassiope-dominated), graminoid mound, shrub mound, and wet lowland depression. The organic layer was relatively thin and soils were sandy to loamy.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_July2025_Soil_Organic_Layer_ods.ods</objectName>
+        <size unit="bytes">4774</size>
+        <authentication method="MD5">b77e8e2d4424eea63e7e6c7dae9f7bb2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/vnd.oasis.opendocument.spreadsheet</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:2abbd5d0-bd01-4a29-b723-c8d09412760b</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList id="qgwc2RZsT9rBm3thUfS4SRVeyXdAMI">
+        <attribute id="BeDwFFlPcECanZKU76x1kOURRfclGb">
+          <attributeName>Landscape_Veg_Type</attributeName>
+          <attributeLabel>Dominant landscape feature / community where soil organic layer was measured</attributeLabel>
+          <attributeDefinition>Dominant landscape feature / community where soil organic layer was measured</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil plot boundary description">http://purl.dataone.org/odo/ECSO_00002448</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="kQXyIeKzqVM4HUJ6IUSI2o9X7mTak4">
+          <attributeName>rep</attributeName>
+          <attributeLabel>replicate, 3 plots or replicates per landscape vegetation type</attributeLabel>
+          <attributeDefinition>replicate of dominant landscape feature / community; 3 plots or replicates per landscape vegetation type</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="replicate identifier">http://purl.dataone.org/odo/ECSO_00002989</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lstfduGPCrgtkAzWnIVMkhcLIK3DEl">
+          <attributeName>Moss_Thickness_cm</attributeName>
+          <attributeLabel>Moss layer  thickness (cm)</attributeLabel>
+          <attributeDefinition>Moss layer thickness (cm) (top of moss to top of soil)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>moss not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of moss layer">http://purl.dataone.org/odo/ECSO_00002846</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="SKMhkIeVzF6N7ed3zmUPxiDrAWATBw">
+          <attributeName>Lichen_Thickness_cm</attributeName>
+          <attributeLabel>Lichen layer thickness (cm)</attributeLabel>
+          <attributeDefinition>Thickness of lichen layer (cm) (top of lichen layer to top of soil)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>Lichen not present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="thickness of lichen layer">http://purl.dataone.org/odo/ECSO_00002871</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="AGyKTul1qTRZ47myTw23BQhhpsQkoP">
+          <attributeName>Peat_Thickness_cm</attributeName>
+          <attributeLabel>Thickness of peat layer (cm)</attributeLabel>
+          <attributeDefinition>Thickness of peat layer, if present (cm)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>no peat present</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="peat active layer depth">http://purl.dataone.org/odo/ECSO_00001554</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="A0i6t0uv3r5vVdl9Ws2PTQlUW9N5BL">
+          <attributeName>O_Layer_Depth_cm</attributeName>
+          <attributeLabel>Soil organic layer thickness (cm)</attributeLabel>
+          <attributeDefinition>Soil organic layer thickness (cm) measured from the top of the soil profile to the transition to the mineral layer. If layers were uneven, a range was provided. *See photos.</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil organic layer depth">http://purl.dataone.org/odo/ECSO_00001548</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="DqLkarrOMo2sPxt09vx4pzPyJC9NKK">
+          <attributeName>Dominant_Veg</attributeName>
+          <attributeLabel>Dominant vegetation types</attributeLabel>
+          <attributeDefinition>Dominant vegetation types at the soil organic layer thickness measurement locations.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="dominant vegetation">http://purl.dataone.org/odo/ECSO_00003028</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="R1tBBipwSDrbyVa9bsTDmMPrExosQS">
+          <attributeName>Soil_Notes</attributeName>
+          <attributeLabel>Notes on soil texture</attributeLabel>
+          <attributeDefinition>Notes on texture of soil organic and mineral layers; no texture provided for the landscape feature type that was inundated.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>blank cell</code>
+            <codeExplanation>no soil texture for inundated plots</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="soil texture">http://purl.dataone.org/odo/ECSO_00002703</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <otherEntity id="urn-uuid-912c1d88-c26e-46f2-b739-ce5eab3fcc5c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_EC_Tower_2_png.png</entityName>
+      <entityDescription>GoogleEarth view of EC tower near Pond Inlet, NU.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_EC_Tower_2_png.png</objectName>
+        <size unit="bytes">15978137</size>
+        <authentication method="MD5">bb38ad1a0e0a1212471c78ff2907b672</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/png</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:912c1d88-c26e-46f2-b739-ce5eab3fcc5c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/png</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b3126146-fab1-438d-bb72-df1a5e35157e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_EC_Tower_png.png</entityName>
+      <entityDescription>GoogleEarth view of EC tower near Pond Inlet, NU.</entityDescription>
+      <physical>
+        <objectName>Pond_Inlet_NU_EC_Tower_png.png</objectName>
+        <size unit="bytes">16814556</size>
+        <authentication method="MD5">5d1f0daa2d2aacbcf06a6ca8ff74fa0d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/png</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b3126146-fab1-438d-bb72-df1a5e35157e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/png</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-0a4f0de6-1c01-47ec-a3da-1aa46f7f89e2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8746.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8746.HEIC</objectName>
+        <size unit="bytes">5762252</size>
+        <authentication method="SHA-256">07b748b7f04cc88dcd16fa3aba5682dcb175015c116f030088d8d1e45ef6d4e3</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:0a4f0de6-1c01-47ec-a3da-1aa46f7f89e2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ab9019e3-58cf-4dbd-8967-1ffebdbdea3c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8747.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8747.HEIC</objectName>
+        <size unit="bytes">3934210</size>
+        <authentication method="SHA-256">e9c77f18e7441471f61d995ee1f243a7137a92dd2052952cc22ef8a8a39369de</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ab9019e3-58cf-4dbd-8967-1ffebdbdea3c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-a196f080-a95f-4bb2-ab27-32394fb3d9ed" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Bare_soil_frost disturbance/072025_PondInlet_bare_soil_1/IMG_8748.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8748.HEIC</objectName>
+        <size unit="bytes">2208241</size>
+        <authentication method="SHA-256">a2f4ab081bb30b4c1489d8182b23a3f211d216b5ca07dc31029a2cf2d8c9328c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a196f080-a95f-4bb2-ab27-32394fb3d9ed</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ae261a96-eb73-454a-96ac-18891527d971" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8749.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8749.HEIC</objectName>
+        <size unit="bytes">5268128</size>
+        <authentication method="SHA-256">81db0f6b82f58593825dc4ad3746b3db7399ac955f66db03800d38d8f6bc15d0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ae261a96-eb73-454a-96ac-18891527d971</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5773bd1b-7404-4b09-836c-b3fac342799e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8751.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8751.HEIC</objectName>
+        <size unit="bytes">3753607</size>
+        <authentication method="SHA-256">fa12ecd1ae6311d747d0bbd4ca24bb0861e2b4e806fa51b8c5c787705bc015b9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5773bd1b-7404-4b09-836c-b3fac342799e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d1d45d16-0e91-449b-a4a4-3b579da54133" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8752.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8752.HEIC</objectName>
+        <size unit="bytes">2827257</size>
+        <authentication method="SHA-256">c55517484ebcf9ad70ae39a6b654141d9c810da6ff7dec753e003e3b02b6e654</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d1d45d16-0e91-449b-a4a4-3b579da54133</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-df8e59f6-e3de-4ad7-b47d-0f6fcec32df0" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8753.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8753.HEIC</objectName>
+        <size unit="bytes">5176700</size>
+        <authentication method="SHA-256">18babd340cec0e0d941c49ea12e55a81a5437552c9b6ebefc79c7209ea8b709a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:df8e59f6-e3de-4ad7-b47d-0f6fcec32df0</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-46cea581-1045-4bfd-aea9-94256fc667ec" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8754.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8754.HEIC</objectName>
+        <size unit="bytes">4013807</size>
+        <authentication method="SHA-256">dddcf6fc0326f1fd0a73943cf43fc36bc1dd12b193d9d554b9245130be65cfce</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:46cea581-1045-4bfd-aea9-94256fc667ec</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-0c942c43-6017-4979-96b6-10e496600a2d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8755.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8755.HEIC</objectName>
+        <size unit="bytes">3729250</size>
+        <authentication method="SHA-256">e85bae13d43ee960c1fefe6b15424b03d27719f7dacd58db17e6cf2ebdaf69a1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:0c942c43-6017-4979-96b6-10e496600a2d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5e50a7a2-0592-4669-9090-56f83751224d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Bare_soil_frost disturbance/072025_PondInlet_bare_soil_3/IMG_8756.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare soil / frost disturbance landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8756.HEIC</objectName>
+        <size unit="bytes">2656636</size>
+        <authentication method="SHA-256">dd4d676f5bd2a47f7e6bd13a0163b19cd34fc4734186caf2e21f23c21c42a656</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5e50a7a2-0592-4669-9090-56f83751224d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e0794ac4-472f-4317-b73b-3f8c588e4af3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8768.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8768.HEIC</objectName>
+        <size unit="bytes">2844067</size>
+        <authentication method="SHA-256">b5bbd1bd8a499e70c1ce94cc31a4c4e481e0fb260f3e69fd953bf3e6c147333a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e0794ac4-472f-4317-b73b-3f8c588e4af3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-8f332e77-096e-4233-8523-d6a476c8b9b0" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8769.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8769.HEIC</objectName>
+        <size unit="bytes">2746257</size>
+        <authentication method="SHA-256">592cae2b9fb6c48072efb795ff9e2a03c086474991fac0490545b2ff5d516fe3</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8f332e77-096e-4233-8523-d6a476c8b9b0</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-52166ed4-b3da-4747-bc08-6c8c7922a753" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Dry_mossy_mound/072025_PondInlet_Dry_mossy_mound_2/IMG_8783.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8783.HEIC</objectName>
+        <size unit="bytes">5706426</size>
+        <authentication method="SHA-256">f7e782b41d958e0a446da36be41a46879b30d55b2e73f4bdf0316377090696ac</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:52166ed4-b3da-4747-bc08-6c8c7922a753</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-37fb3430-acee-4700-867f-51f10fcf9dc2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Dry_mossy_mound/072025_PondInlet_Dry_mossy_mound_2/IMG_8784.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8784.HEIC</objectName>
+        <size unit="bytes">5465071</size>
+        <authentication method="SHA-256">7db51cd2a5ecce30e8b4f1a4d9463e5d6498c4ca16e1b43f3bf7182d66ee5cc5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:37fb3430-acee-4700-867f-51f10fcf9dc2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c415dfc2-f88d-4f22-b165-52cd271bbf7d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8785.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8785.HEIC</objectName>
+        <size unit="bytes">3109564</size>
+        <authentication method="SHA-256">1bb8a30b0a4ab700f4b3772c58c9b1f7825e06aac54a1a9ae2ba2566ce9ff247</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c415dfc2-f88d-4f22-b165-52cd271bbf7d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-de01ccb0-dfd1-48cf-a618-3f96ccc6ac5e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Dry_mossy_mound/072025_PondInlet_Dry_mossy_mound_2/IMG_8786.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8786.HEIC</objectName>
+        <size unit="bytes">3111874</size>
+        <authentication method="SHA-256">725474efc8a74eabfdb3791cf6917df49447d2961ee66facdc93b0f72e0e968e</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:de01ccb0-dfd1-48cf-a618-3f96ccc6ac5e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c80aba58-aa80-4511-8511-57dc1b94a70c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8787.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8787.HEIC</objectName>
+        <size unit="bytes">5422222</size>
+        <authentication method="SHA-256">8758f9052c2f0e7953fd5a3fa5fb10a0edefdada67734c076a20c1d9273a2fd9</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c80aba58-aa80-4511-8511-57dc1b94a70c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1fb7e99c-cd8c-445f-aa5b-556d6b8f6d21" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8788.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8788.HEIC</objectName>
+        <size unit="bytes">2680081</size>
+        <authentication method="SHA-256">0b93806ba8b88e1ddef13ac75fa4667e7ce3c5bef4c702d8e5b0bfde3656446d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1fb7e99c-cd8c-445f-aa5b-556d6b8f6d21</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c82d23a3-aac6-42a2-9214-c94f5259a175" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8789.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from bare dry mossy mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8789.HEIC</objectName>
+        <size unit="bytes">2692028</size>
+        <authentication method="SHA-256">e6d210caaa577aa9a7b64615d774a143eaec738e755a1de592d4e8575f2c32d0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c82d23a3-aac6-42a2-9214-c94f5259a175</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-da1fa07f-99d7-4465-91d8-4595de2555ca" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Flat_Rocky_lichen_cassiope/072025_PondInlet_flat_rock_lichen_cassiope_1/IMG_8757.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8757.HEIC</objectName>
+        <size unit="bytes">6189932</size>
+        <authentication method="SHA-256">7142779dd8d5dc2e8fc5cebd5ec9e13eb5772080aee785f7e575ea9c44c943c2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:da1fa07f-99d7-4465-91d8-4595de2555ca</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3b827a0e-c6f7-4fee-a4b2-c5babf89b36d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8758.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8758.HEIC</objectName>
+        <size unit="bytes">3018420</size>
+        <authentication method="SHA-256">e03467e135fd44108863cac3a1673e280bc40300dcdec537dfcb1c21c49478fb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3b827a0e-c6f7-4fee-a4b2-c5babf89b36d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-128422aa-3568-4e83-9be1-3cb708d11023" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8759.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8759.HEIC</objectName>
+        <size unit="bytes">2783886</size>
+        <authentication method="SHA-256">b89824d9592cc1fb9d2bbd4ef7c77df840d7d6be8506ed3aaa7a61f2c1771271</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:128422aa-3568-4e83-9be1-3cb708d11023</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1d1b0a9e-8c98-465c-af4e-b0f8ab1ad464" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8760.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8760.HEIC</objectName>
+        <size unit="bytes">6201970</size>
+        <authentication method="SHA-256">e0acc6d9c1d89355567aa37b8020b9311c9182bc3775abbbde9c754dc4a2e07e</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1d1b0a9e-8c98-465c-af4e-b0f8ab1ad464</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-623b95b9-ff99-43db-829a-2decb8ace092" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Flat_Rocky_lichen_cassiope/072025_PondInlet_flat_rock_lichen_cassiope_2/IMG_8761.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8761.HEIC</objectName>
+        <size unit="bytes">3567015</size>
+        <authentication method="SHA-256">debac431d42fb2ca45cf1c3ec7f078e53d8fc179e54bb423f0602e5452d86982</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:623b95b9-ff99-43db-829a-2decb8ace092</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7038c9bc-4af3-42b1-b8ae-e362a7ed010d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8762.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8762.HEIC</objectName>
+        <size unit="bytes">5980781</size>
+        <authentication method="SHA-256">135c51a458e0a3646c9ad1c1be5f5fc38e1b076ebdbcbc049fcd7f2528463fdf</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7038c9bc-4af3-42b1-b8ae-e362a7ed010d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d6c58596-e086-439c-b96a-1f84907f82d5" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8763.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8763.HEIC</objectName>
+        <size unit="bytes">2648915</size>
+        <authentication method="SHA-256">2ddee75df2b19ac1a16cedb4c6a3de5e3dc89272d1d4e0f1aaab6a8dd77e2d02</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d6c58596-e086-439c-b96a-1f84907f82d5</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-2ede9257-cdac-40b4-bedc-ba193a49c02c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8764.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8764.HEIC</objectName>
+        <size unit="bytes">2781469</size>
+        <authentication method="SHA-256">827fb15895c2111867a7ff5722564cb5f3c0833a08e8d45354d1609e93efd76c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:2ede9257-cdac-40b4-bedc-ba193a49c02c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3f6f19a7-4fc9-482a-994f-6662f90a2bce" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8765.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8765.HEIC</objectName>
+        <size unit="bytes">2834107</size>
+        <authentication method="SHA-256">2f61708dd15d71500a49d29a2e924254de89f817896c561319a1a2282c47d4a5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3f6f19a7-4fc9-482a-994f-6662f90a2bce</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b34904bc-18ec-4b2e-babd-183c5c170b61" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8766.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8766.HEIC</objectName>
+        <size unit="bytes">2893993</size>
+        <authentication method="SHA-256">c061f68681ff617a8be8e797bae9171151993ccab6b1e2a706482c62c5d55b89</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b34904bc-18ec-4b2e-babd-183c5c170b61</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-93414e66-80d0-4a6b-8637-985ed0520544" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8767.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from flat rocky dry (lichen-and-Cassiope-dominated) landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8767.HEIC</objectName>
+        <size unit="bytes">3116668</size>
+        <authentication method="SHA-256">0ccd7e4c704e7b0605252cd8adf685922307e0799c6da5087b0995011948f731</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:93414e66-80d0-4a6b-8637-985ed0520544</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-94c7e608-1d85-406d-bc6a-be261cbc4c17" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8791.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8791.HEIC</objectName>
+        <size unit="bytes">4968035</size>
+        <authentication method="SHA-256">7739bb20d9e666bb42c4b0d0df6d0b7a072d2fa55a01ca19d8cfb1947bbe886f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:94c7e608-1d85-406d-bc6a-be261cbc4c17</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7272d262-ac03-4d2e-98c9-9dbc346133c7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8792.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8792.HEIC</objectName>
+        <size unit="bytes">2481929</size>
+        <authentication method="SHA-256">ab6c563dfda462d614ea568ab3df9d17a649b10eaa670d5394b224cdccf2af49</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7272d262-ac03-4d2e-98c9-9dbc346133c7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-2dd4e9ad-50af-4b90-aeb0-f1b64680f095" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Graminoid_Mound/072025_PondInlet_Graminoid_mound_2/IMG_8793.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8793.HEIC</objectName>
+        <size unit="bytes">5266155</size>
+        <authentication method="SHA-256">9caf889a782701941b753d5e1ad026ae764793221227e8dbf4da870cfc5d0f56</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:2dd4e9ad-50af-4b90-aeb0-f1b64680f095</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-8374ce30-2e3d-4d07-b788-61dc810f633a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Graminoid_Mound/072025_PondInlet_Graminoid_mound_2/IMG_8794.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8794.HEIC</objectName>
+        <size unit="bytes">4169038</size>
+        <authentication method="SHA-256">384ad1d20c5794931875e6b876172bb1460b9b77e5700a02084e3609498dfa03</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8374ce30-2e3d-4d07-b788-61dc810f633a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-69ed1684-1561-44fa-b16b-a5b716be0ecd" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8795.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8795.HEIC</objectName>
+        <size unit="bytes">3335410</size>
+        <authentication method="SHA-256">9f36655a814ac1b67e16225b2f721cfb829e355efe0c0e5c2cecdc0539621670</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:69ed1684-1561-44fa-b16b-a5b716be0ecd</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-dcad2e7c-c0ff-4449-a623-824b9abe0b40" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8796.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8796.HEIC</objectName>
+        <size unit="bytes">5695076</size>
+        <authentication method="SHA-256">0cb04fe0e9acd3e897dd9c3f6b3628a4a386aa6d3236d84a3ee0dffd3bcaabbf</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:dcad2e7c-c0ff-4449-a623-824b9abe0b40</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5388a3c8-ef89-4ef6-883f-b617df0e06f4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8797.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8797.HEIC</objectName>
+        <size unit="bytes">3174523</size>
+        <authentication method="SHA-256">a3598e23358f8ccca3fa966a54685414bf51d808f6f856be6ec10fd59c8a6978</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5388a3c8-ef89-4ef6-883f-b617df0e06f4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f925296c-9d8b-4833-8346-f1a1f5256a1b" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8798.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from graminoid mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8798.HEIC</objectName>
+        <size unit="bytes">3200654</size>
+        <authentication method="SHA-256">a35cfca641f4faa362ccf3fc97a49471769a6a111de8fc147473c9a0296f32e0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f925296c-9d8b-4833-8346-f1a1f5256a1b</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1b2241e4-d5ad-4c96-98a0-c695dfe2fb58" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8808.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8808.HEIC</objectName>
+        <size unit="bytes">5677141</size>
+        <authentication method="SHA-256">faadc385853f8740b86094cecf3a775bda59a5e9d625c39755caa0a79c6a31a2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1b2241e4-d5ad-4c96-98a0-c695dfe2fb58</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-529cab84-6ff0-4013-9a97-ecf946fb0025" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8809.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8809.HEIC</objectName>
+        <size unit="bytes">4336432</size>
+        <authentication method="SHA-256">08330f4a11fc7c3e0e1fca7820aaa250fefc2c5eac0da0618c9db2a6355898b2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:529cab84-6ff0-4013-9a97-ecf946fb0025</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-36b090ab-25ad-440c-9bbb-99400fc815ba" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8810.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8810.HEIC</objectName>
+        <size unit="bytes">5639293</size>
+        <authentication method="SHA-256">4b63c2602181f6190292374ea760e24f147d24480a711e6522150a4967467d61</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:36b090ab-25ad-440c-9bbb-99400fc815ba</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f23f99f9-24b3-4b63-a951-75b3a1405077" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8811.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8811.HEIC</objectName>
+        <size unit="bytes">3357548</size>
+        <authentication method="SHA-256">1d108c796f6a8472ad3d748ed1e46ad2a88a272a2ded4fd5ced8873a1ac088ba</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f23f99f9-24b3-4b63-a951-75b3a1405077</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-16918c91-eed1-43fc-bdbb-3c47d1f1cba3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8812.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8812.HEIC</objectName>
+        <size unit="bytes">4168274</size>
+        <authentication method="SHA-256">5c2675d9e656eba4b3b948f2c7da94725e098b9b3b9da0bc9ec7ced218f15df5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:16918c91-eed1-43fc-bdbb-3c47d1f1cba3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-df362f0e-453c-4997-8bf7-f00a80d461b1" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8813.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8813.HEIC</objectName>
+        <size unit="bytes">3691473</size>
+        <authentication method="SHA-256">31a1645d29a03ce3698cc9ea5c2a315b285a8e9ff4151e49de85bba9143c95e0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:df362f0e-453c-4997-8bf7-f00a80d461b1</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9bed81e0-3824-4329-bdc5-129246115cc3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8814.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8814.HEIC</objectName>
+        <size unit="bytes">5217618</size>
+        <authentication method="SHA-256">3ea1f5d214053d804b290d9a4e27258d36f6287529e622f8c4448194f12d5605</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9bed81e0-3824-4329-bdc5-129246115cc3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-98ebfb91-620c-4073-ac32-a3028802c0fe" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Shrub_Mound/072025_PondInlet_Shrub_mound_3/IMG_8816.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8816.HEIC</objectName>
+        <size unit="bytes">3317428</size>
+        <authentication method="SHA-256">de5c2c4e84ecc0435038b5a6ac5c58188d0a48fe98fb274f51e19fae4346162a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:98ebfb91-620c-4073-ac32-a3028802c0fe</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-bdab0f6c-5bb5-4fa6-b6cb-87f534791cac" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8822.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8822.HEIC</objectName>
+        <size unit="bytes">3377852</size>
+        <authentication method="SHA-256">3daa731d5bd0ee3a6a9f6e755716b4f2d8c9a3f7b895b02be45275a35a32a3eb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:bdab0f6c-5bb5-4fa6-b6cb-87f534791cac</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ccb0fba5-089b-43dc-968e-a7c8f860251f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8823.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8823.HEIC</objectName>
+        <size unit="bytes">2754556</size>
+        <authentication method="SHA-256">c9e35c8218072fe5328b7e5f64793e70de0a83c0804ddcc37e8fba82531eceea</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ccb0fba5-089b-43dc-968e-a7c8f860251f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-1f98d209-d317-4773-a334-4b3c3eb6e7d3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Shrub_Mound/072025_PondInlet_Shrub_mound_3/IMG_8824.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from shrub mound landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8824.HEIC</objectName>
+        <size unit="bytes">2890724</size>
+        <authentication method="SHA-256">b2087b1e3d7b750a07db9e0f2df41d41781b17d26e14e15f92c983ca414813f5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:1f98d209-d317-4773-a334-4b3c3eb6e7d3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-19bf4846-41c1-4bcb-b49a-0e6fcf42944c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8799.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8799.HEIC</objectName>
+        <size unit="bytes">6020772</size>
+        <authentication method="SHA-256">586f64f9e5305bbc3d1884c460d8f5098a7a44d5b3c450becba74048505e0052</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:19bf4846-41c1-4bcb-b49a-0e6fcf42944c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-36b8e4cc-680d-4905-a727-aac5d2d53635" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8800.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8800.HEIC</objectName>
+        <size unit="bytes">2844040</size>
+        <authentication method="SHA-256">bca8f545c22ecad4a78138f68f33c2cb9578cde230826b587025dbfbca580bac</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:36b8e4cc-680d-4905-a727-aac5d2d53635</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6b6f3c77-fc9f-4d63-b61f-c57200e4660f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Organic_Layer_photos/Organic Layer/Wet_Lowland_Depression/072025_PondInlet_wet_lowland_depression_2/IMG_8803.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8803.HEIC</objectName>
+        <size unit="bytes">6042433</size>
+        <authentication method="SHA-256">9de96a9d6936a04fdcd52d39037227af246260d6caaf4a8e88a805c8ba40ea74</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6b6f3c77-fc9f-4d63-b61f-c57200e4660f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-236f0863-37c1-4c00-9425-cb3a7391c62e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8804.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8804.HEIC</objectName>
+        <size unit="bytes">3419015</size>
+        <authentication method="SHA-256">9cced29be17feebaddfcb555851d17d2a954afd295c4e346dbcc71269e9af731</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:236f0863-37c1-4c00-9425-cb3a7391c62e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b11989c9-4bd0-4fac-a404-b6d55aba1f7e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8805.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8805.HEIC</objectName>
+        <size unit="bytes">3107134</size>
+        <authentication method="SHA-256">29778c83bd17e21603e8c3b80c7df3e6675af6aa16515386bab61346b13733ba</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b11989c9-4bd0-4fac-a404-b6d55aba1f7e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7f1bcf78-df21-4507-8b00-b962eeae0e35" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8806.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8806.HEIC</objectName>
+        <size unit="bytes">5684352</size>
+        <authentication method="SHA-256">86b93b7a44f1da15d841ed3cfed91f8eb371f24d6b0a0b9fb3ca1867e77a4fcf</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7f1bcf78-df21-4507-8b00-b962eeae0e35</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-502592d3-c475-4c35-b161-c5a9f3c36f32" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_8807.HEIC</entityName>
+      <entityDescription>Photos of soil organic layer measurements taken from wet lowland depression landscapes near the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_8807.HEIC</objectName>
+        <size unit="bytes">2846066</size>
+        <authentication method="SHA-256">1c2796865c30b00d50abd137d500486f17a5d788256d1b6931374dc6eaa4a65c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/octet-stream</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:502592d3-c475-4c35-b161-c5a9f3c36f32</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/octet-stream</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-91deadc4-8bee-4acc-af3d-67dca298c15c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/E Transect/100m/E_100m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>E_100m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">11408734</size>
+        <authentication method="SHA-256">bf3917df971fe55631b8c037595d7e7af2e224df758ed52096a3d921406b9bd1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:91deadc4-8bee-4acc-af3d-67dca298c15c</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3408072e-7685-47b4-b64d-3ad9ab786caa" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>E_20m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>E_20m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">8229374</size>
+        <authentication method="SHA-256">40167d7605ac17a050208c84a5c4097277abf208cc37aa62de1c86e7546d3c95</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3408072e-7685-47b4-b64d-3ad9ab786caa</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9ea0fb24-6296-4ab0-9e23-08b7e81350bd" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3987.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3987.JPG</objectName>
+        <size unit="bytes">8467199</size>
+        <authentication method="SHA-256">7391b49ccb6d42afe7484e6d21f3580800d4d85cf76722cc7e63b57500046bd0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9ea0fb24-6296-4ab0-9e23-08b7e81350bd</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-30c5ff25-5d78-42bf-ade5-e71fa80304ed" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>E_40m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>E_40m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">8783838</size>
+        <authentication method="SHA-256">f4355b78d89c12ea5cbbb78cbfc638c4390942e8986877b78a257f4c77d19d9c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:30c5ff25-5d78-42bf-ade5-e71fa80304ed</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4d6e446a-eb96-4663-8824-257ea783451e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/E Transect/40m/IMG_3985.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3985.JPG</objectName>
+        <size unit="bytes">9610550</size>
+        <authentication method="SHA-256">2d781104d3658a8d587a1781c9b0daa42cd8ad516dd9a474c03b590ac4d09e58</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4d6e446a-eb96-4663-8824-257ea783451e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e8ce2f61-3964-4aed-8054-fad04486dae4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>E_60m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>E_60m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">8902296</size>
+        <authentication method="SHA-256">403c3b774139fcfa88280830c6a3ac0a7a94e6a9116f1d8f93bafff3d8eb4cca</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e8ce2f61-3964-4aed-8054-fad04486dae4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3ef3b824-cdf8-4cc5-bb2f-62446cc9dad5" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>E_80m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>E_80m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9308876</size>
+        <authentication method="SHA-256">8af56c8836a97e3e9745c36df8eb58bf8222c4b7c0d4861d466917fa1caa63a5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3ef3b824-cdf8-4cc5-bb2f-62446cc9dad5</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-534a1a91-1b13-43cf-908d-6a933e843c6d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/E Transect/80m/IMG_3971.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending East from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3971.JPG</objectName>
+        <size unit="bytes">6795193</size>
+        <authentication method="SHA-256">a20d9652da0cec65710bc15c6e874a949f1d84b83c6bf138514e86e78d006093</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:534a1a91-1b13-43cf-908d-6a933e843c6d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-24d4c464-6397-4088-a1d9-c4ed33aeb0b4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/100m/IMG_3937.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3937.JPG</objectName>
+        <size unit="bytes">9243797</size>
+        <authentication method="SHA-256">ac9b2cbadda92de4c2767b9100ca578e5a84220aeb9d5bdc4b9bf83098ecde18</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:24d4c464-6397-4088-a1d9-c4ed33aeb0b4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f5b0e2ec-cc41-4a50-bfe6-9f9e9466e800" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>N_100m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>N_100m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9407704</size>
+        <authentication method="SHA-256">19117fd11a30526bd4b41ed3efec2522de2993db6befa04595100a8728123866</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f5b0e2ec-cc41-4a50-bfe6-9f9e9466e800</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3aa2a8b8-e492-4bd6-bd74-0632a213177f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/20m/IMG_3915.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3915.JPG</objectName>
+        <size unit="bytes">9811793</size>
+        <authentication method="SHA-256">38243be8b5451d598201af5cc35368410aa245b0368526ec623e90e236a96536</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3aa2a8b8-e492-4bd6-bd74-0632a213177f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-46801f83-3472-4637-83fe-2bb809247ae3" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3917.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3917.JPG</objectName>
+        <size unit="bytes">10234468</size>
+        <authentication method="SHA-256">294a5ac51772326d3ba295a27f6b83be026ed82e2dc6b8ec266eb7c5d9e0758f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:46801f83-3472-4637-83fe-2bb809247ae3</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-59adc3c8-5e14-4b1e-87b1-dadc799d12cf" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/20m/N_20m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>N_20m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9212831</size>
+        <authentication method="SHA-256">609755790a1a5d2fcaf333c5a64cdfa7acea6847a630fb72fed9932ca3c5b486</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:59adc3c8-5e14-4b1e-87b1-dadc799d12cf</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-93da2fe4-fb87-4926-b914-e60560f9d912" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3918.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3918.JPG</objectName>
+        <size unit="bytes">9938957</size>
+        <authentication method="SHA-256">be22e30dc97dda4452b83c08ee5b4690bc8614162818e7abe78d930bb999275e</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:93da2fe4-fb87-4926-b914-e60560f9d912</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c300020a-dd9c-4f70-8bb7-e3ff1ceeddfe" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3920.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3920.JPG</objectName>
+        <size unit="bytes">9594572</size>
+        <authentication method="SHA-256">2c368781f73fa7bd5dbec66fe31423f95850015e690a8d41d497c2fab6d47516</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c300020a-dd9c-4f70-8bb7-e3ff1ceeddfe</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3291484b-5245-4e02-b787-7d7f39cc7b4a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3921.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3921.JPG</objectName>
+        <size unit="bytes">4931984</size>
+        <authentication method="SHA-256">66b06bb5b861ad83c070a360461093724b67229d9927e989ed55edbe88ae2d85</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3291484b-5245-4e02-b787-7d7f39cc7b4a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-6b679502-64f9-4a1e-aff9-b15eb61333bc" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/40m/IMG_3922.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3922.JPG</objectName>
+        <size unit="bytes">4515693</size>
+        <authentication method="SHA-256">9cf86b6628eb9edfac8cd50d776f4fb79565de154825bd49e1cc53b741e10285</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:6b679502-64f9-4a1e-aff9-b15eb61333bc</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ce85fb5f-ca41-424a-86a8-1304eedb4495" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>N_40m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>N_40m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9571334</size>
+        <authentication method="SHA-256">182f40ca3a1b90adab2be6836789dc73d2e0c4fa25b2c01c307b4940d2d590df</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ce85fb5f-ca41-424a-86a8-1304eedb4495</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-60a93277-bc92-42e0-96ea-b6c5cd157470" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/60m/IMG_3924.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3924.JPG</objectName>
+        <size unit="bytes">8880997</size>
+        <authentication method="SHA-256">344c3b4a7eada52d0a2989ba74ad77a8a3db358fd65475470e95391ba9420c30</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:60a93277-bc92-42e0-96ea-b6c5cd157470</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-027c1df5-2565-4210-949b-17adee92fe56" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/N Transect/60m/IMG_3925.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3925.JPG</objectName>
+        <size unit="bytes">9466078</size>
+        <authentication method="SHA-256">7a92d8e7c56131d978abd8cffaf6b2d73ceae04e8d8da52e71ae46351cd6471d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:027c1df5-2565-4210-949b-17adee92fe56</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4ffb8108-4c23-4b4f-9261-9708f0c55534" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>N_60m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>N_60m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9414612</size>
+        <authentication method="SHA-256">64fc2cf8cc24a7cda95f9e47413da11b3204d2b3d58b1b1a6374cedd4857b579</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4ffb8108-4c23-4b4f-9261-9708f0c55534</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-a7f9f074-1768-40a4-951c-3bae952e4de6" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3933.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3933.JPG</objectName>
+        <size unit="bytes">8193568</size>
+        <authentication method="SHA-256">e4220b534940941821c605c37329ac39b9d4a05b71ffe2afb2285a345e061bca</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a7f9f074-1768-40a4-951c-3bae952e4de6</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9ec0fbfd-31b6-48d9-a683-91fb085a29d8" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>N_80m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending North from the EC tower.</entityDescription>
+      <physical>
+        <objectName>N_80m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">7910216</size>
+        <authentication method="SHA-256">4661cce91294dc6fee3f4baebb8a86306deac1d85444d0c6432ea225a8bb8e60</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9ec0fbfd-31b6-48d9-a683-91fb085a29d8</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9aa0fecb-1185-4e19-8082-4b4b087b558a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3884.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3884.JPG</objectName>
+        <size unit="bytes">8483107</size>
+        <authentication method="SHA-256">7f4211c6b6ec51c97e4f9e4924817b6e9b18cc37706e1240805ba328904b5c4f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9aa0fecb-1185-4e19-8082-4b4b087b558a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-ec73203f-270c-44b1-b65c-d1fed27f81bd" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/S Transect/100m/S_100m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>S_100m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9843233</size>
+        <authentication method="SHA-256">44d48c5375b3e5ac7c6253b3f035ce3292d1c9ec31505bc1b110c949f660b280</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:ec73203f-270c-44b1-b65c-d1fed27f81bd</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-60963098-6762-4dbc-9c6e-e7afa37b4276" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3900.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3900.JPG</objectName>
+        <size unit="bytes">9728225</size>
+        <authentication method="SHA-256">abe7c07c1dd72b45af975d7f7d2107307f608ae07e23e30a0ae16cbc6cf65232</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:60963098-6762-4dbc-9c6e-e7afa37b4276</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-deba6d37-9bf6-42fa-bbd5-d988a0908ce1" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3902.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3902.JPG</objectName>
+        <size unit="bytes">10105213</size>
+        <authentication method="SHA-256">76d0b904129e36634f7507272a0ba67befa35ba4bfda821a5aecbbd69d990f96</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:deba6d37-9bf6-42fa-bbd5-d988a0908ce1</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-31f3fd34-64b4-4fdb-985f-a8e8579e94b9" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>S_20m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>S_20m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">11201212</size>
+        <authentication method="SHA-256">6d1e9e38f7b3c24efb6013a67f1bb387d270890384eb903b64f2cf4ce2479d97</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:31f3fd34-64b4-4fdb-985f-a8e8579e94b9</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c9f2e8d9-4051-44fb-823c-d4b730f5f2f2" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3895.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3895.JPG</objectName>
+        <size unit="bytes">8085199</size>
+        <authentication method="SHA-256">9054409d05520cb6f46fe42fc272921b512fe984bbc66a3828c9811c2343135a</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c9f2e8d9-4051-44fb-823c-d4b730f5f2f2</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c71bcfb6-b12f-4d57-8b5a-1f3ea4ac5ce6" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>S_40m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>S_40m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">8298345</size>
+        <authentication method="SHA-256">808dcc94ba513f111b4bdd97d8dbc19c43b613beef4c13197f304ee703bbfba7</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c71bcfb6-b12f-4d57-8b5a-1f3ea4ac5ce6</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-d904aef4-b66f-4322-98e7-62ba39fc60d1" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3893.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3893.JPG</objectName>
+        <size unit="bytes">9720470</size>
+        <authentication method="SHA-256">cdf7ad8e61ab20a7024ab652683d5185e2c6059f14f543b83f6f9e292d928216</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:d904aef4-b66f-4322-98e7-62ba39fc60d1</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-aeeb2e89-76eb-46ed-9515-5fe74fc62ece" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>S_60m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>S_60m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">10067607</size>
+        <authentication method="SHA-256">db0ce82ef2934c920bb70deccc7d51ad4ad5fb4752ec856a7fa43166e44c09b8</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:aeeb2e89-76eb-46ed-9515-5fe74fc62ece</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-fb609fe6-081a-47f7-ab5a-cef4f26c8a1f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/S Transect/80m/IMG_3890.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3890.JPG</objectName>
+        <size unit="bytes">9755892</size>
+        <authentication method="SHA-256">8ca5ddb2703faf3c838026e90a409ec6dd2e5882bed0335dd737c8c36930aec1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:fb609fe6-081a-47f7-ab5a-cef4f26c8a1f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-74bf8257-c3ba-4120-9965-37050e195200" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/S Transect/80m/IMG_3892.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3892.JPG</objectName>
+        <size unit="bytes">10210772</size>
+        <authentication method="SHA-256">39bdaea0a48232c7930c6bc22c7995aeedc82d57e4ccbd959fd4fcc7db70e704</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:74bf8257-c3ba-4120-9965-37050e195200</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-45e8fdba-1b63-4971-9c1e-a0bc4e9a3df4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>S_80m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending South from the EC tower.</entityDescription>
+      <physical>
+        <objectName>S_80m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9167150</size>
+        <authentication method="SHA-256">89b80bbb384b0a28fc3ba66482379b1c45de438ecbf06ec22fdad430d190e8de</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:45e8fdba-1b63-4971-9c1e-a0bc4e9a3df4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4d4ff9c6-7864-4a54-b514-771129314cd8" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3961.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3961.JPG</objectName>
+        <size unit="bytes">8539811</size>
+        <authentication method="SHA-256">3afa50145beb1e1e25ed088c597876d9d276017d764b1f053d62d1e33b7a0d48</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4d4ff9c6-7864-4a54-b514-771129314cd8</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-e6918ade-80a2-49af-b3c3-8642f18df4d7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3962.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3962.JPG</objectName>
+        <size unit="bytes">9046588</size>
+        <authentication method="SHA-256">215405e8b38d195f9f92915d9c6c008f873cd65aab93fba0c377e5c79acccbbb</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e6918ade-80a2-49af-b3c3-8642f18df4d7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b77780b6-5e6a-46f9-8f3c-a6cb4a0ca314" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3963.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3963.JPG</objectName>
+        <size unit="bytes">8540704</size>
+        <authentication method="SHA-256">e6e5257eb4480ef4ed104c2c9118d962bed769ce3acea1cf1f2874685e433441</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b77780b6-5e6a-46f9-8f3c-a6cb4a0ca314</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-01505860-d1b3-4e4a-aed1-d26a0cd4b347" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>W_100m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>W_100m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9014257</size>
+        <authentication method="SHA-256">2fd3a3b59c2446b250be6536159cafb303f81f7d88e4baa280dc33c2e747b7a1</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:01505860-d1b3-4e4a-aed1-d26a0cd4b347</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-5ff8c397-9604-4cb5-a74e-f440e53bd95e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/W Transect/20m/W_20m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>W_20m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9228768</size>
+        <authentication method="SHA-256">83afc9882afd186034234ad394117b3ae2cfde25c50018ae93933bdacbcc0959</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:5ff8c397-9604-4cb5-a74e-f440e53bd95e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-deecd6b5-c3a0-43a6-81bd-e4dc031b5095" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3953.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3953.JPG</objectName>
+        <size unit="bytes">9212296</size>
+        <authentication method="SHA-256">b70b2ed796846c1e153bbb0e053b9a9eb6966b010575a9d6233e338f7a913ebf</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:deecd6b5-c3a0-43a6-81bd-e4dc031b5095</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-8ca025bf-f73d-4725-8f97-62d6a992690e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>W_40m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>W_40m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9637566</size>
+        <authentication method="SHA-256">905fd6911ef08ee9cfc136e8c88b5b1b0955436327393a39c654226e155eee93</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8ca025bf-f73d-4725-8f97-62d6a992690e</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-fe3ce88b-d1c1-4822-aef7-a26dd272e372" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3957.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3957.JPG</objectName>
+        <size unit="bytes">9834759</size>
+        <authentication method="SHA-256">f4a81a5faa506654058c6b129a68667f02ef7a080702fc3cc235b4167055c6b3</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:fe3ce88b-d1c1-4822-aef7-a26dd272e372</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7a85e28f-d157-46ff-b448-0e4fab5b6776" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3958.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3958.JPG</objectName>
+        <size unit="bytes">9927542</size>
+        <authentication method="SHA-256">7291a025b0a616d19524458e8496904f14ed18c8716a854162e868ca153421b2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7a85e28f-d157-46ff-b448-0e4fab5b6776</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-a3fe76c9-52be-4f69-bb40-1f1024f5400a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>W_60m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>W_60m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9300797</size>
+        <authentication method="SHA-256">f6db2916ac093cbb0ecf14229e05ca523ba9a6ab70d4df32c7d27c41c5110bd5</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a3fe76c9-52be-4f69-bb40-1f1024f5400a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b95bc371-ef58-480f-90e6-6454c33eeb06" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>IMG_3959.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>IMG_3959.JPG</objectName>
+        <size unit="bytes">8966267</size>
+        <authentication method="SHA-256">19791de9e10a30ad51e41b4902b55e02f909ccd21860cd1216d1d95808e62c34</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b95bc371-ef58-480f-90e6-6454c33eeb06</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f654c469-bb01-4bb7-92db-9c83e0bba141" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Pond_Inlet_NU_July2025_Veg_Survey_photos/Veg Surveys/W Transect/80m/W_80m_PondInlet_2025.JPG</entityName>
+      <entityDescription>Photos of 50cm x 50cm vegetation survey plots established every 20m along each 100m transect extending West from the EC tower.</entityDescription>
+      <physical>
+        <objectName>W_80m_PondInlet_2025.JPG</objectName>
+        <size unit="bytes">9411915</size>
+        <authentication method="SHA-256">5ec3e65c351489b5a6e78166f627181bdfce6553ce2ca92cb1aca3f11131a1d7</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>image/jpeg</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f654c469-bb01-4bb7-92db-9c83e0bba141</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>image/jpeg</entityType>
+    </otherEntity>
+  </dataset>
+</eml:eml>

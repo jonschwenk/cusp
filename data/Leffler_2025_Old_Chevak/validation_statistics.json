@@ -1,0 +1,11 @@
+{
+  "retained": 54,
+  "coordinate_pairs": 54,
+  "date_min": "2023-07-09",
+  "date_max": "2023-07-09",
+  "thaw_depth_n": 54,
+  "thaw_depth_min_cm": 22.0,
+  "thaw_depth_median_cm": 30.0,
+  "thaw_depth_max_cm": 42.5,
+  "bounded_nondetections": 0
+}
