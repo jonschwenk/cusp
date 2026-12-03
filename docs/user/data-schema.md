@@ -67,6 +67,11 @@ column; integrations should use v1.1 or later as the stable contract.
   point-specific search depth exists.
 - Every no-detection row has blank canonical `pf_depth` and `thaw_depth`
   values.
+- A confirmed presence row without either numeric depth requires the `UB`
+  (upper-bound presence) flag under the machine-readable contract. No numeric
+  bound is required by that validation rule, but preserve the source's actual
+  evidence and any available bounds in provenance fields. The flag does not
+  establish presence when the source evidence is ambiguous.
 - A numeric detected `pf_depth` or `thaw_depth` is represented as
   `pf_observed = 1`, regardless of its depth.
 - Numeric nulls mean that the value was not reported, not measured, or could

@@ -1,0 +1,17 @@
+{
+  "fixture_only": true,
+  "raw": 12,
+  "retain": 3,
+  "exclude": 5,
+  "hold": 4,
+  "duplicate_copies_removed": 1,
+  "retained_rows": [
+    "A",
+    "C",
+    "G"
+  ],
+  "raw_sha256": "cd5be9b068602d648a11facaa946e355e6acefefbdacac40b37dfdd11a196344",
+  "release_clearance": "needs_review",
+  "source_registered": false,
+  "checks": "stdlib accounting, date parsing, selected semantics, live flag/method registries; no dataframe/build validation"
+}

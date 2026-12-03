@@ -1,0 +1,277 @@
+[
+  {
+    "file": "adc-council.xml",
+    "bytes": 166475,
+    "sha256": "48DFEFEB0C8BA09E2C1012082B573BD03F8EF4BBDC47CA1491193428217F7630"
+  },
+  {
+    "file": "adc-pond.xml",
+    "bytes": 167856,
+    "sha256": "097D08E890F7261EF54C64F1BC04A474C68A421B5CB1B4F59ECB76B8599C71F2"
+  },
+  {
+    "file": "adc-resolute.xml",
+    "bytes": 121956,
+    "sha256": "A2957ED48EDB7C2C601186C7115FFFDD8CA7BB56684797B26B592ED34DC5B22E"
+  },
+  {
+    "file": "airstrip-files.json",
+    "bytes": 1889,
+    "sha256": "337A4DC52095C3C1164DC1E142BDF2531729CD8DD35BE4B868CB89BC34F5B37D"
+  },
+  {
+    "file": "airstrip-metadata.json",
+    "bytes": 5258,
+    "sha256": "28D3CB5EE060505D62F88A1AEF8FEAC76BF61EE5E5A522791E96D5D000B75ABB"
+  },
+  {
+    "file": "astar-data-preview.json",
+    "bytes": 111033,
+    "sha256": "06CD997CD4B08EB184065045CC56AE3BE2A0580BB770D3D41D873933C466222E"
+  },
+  {
+    "file": "astar-dictionary-preview.json",
+    "bytes": 8482,
+    "sha256": "E10E3CF07CF4D6238E4F878D6E82B7DE14B754DF114843A7654454C060B0C35D"
+  },
+  {
+    "file": "astar-field-data.json",
+    "bytes": 194379,
+    "sha256": "15B4E5F55E5861E006E20F978E4BE0E0319286BCC9344618C546728D1BE9CFD2"
+  },
+  {
+    "file": "astar-field-dictionary.json",
+    "bytes": 5510,
+    "sha256": "40E85F60C98BDB8793A8D6511A5D8508A9D1E57AB7BFCBB0DCD2851697ED3F2B"
+  },
+  {
+    "file": "astar2022-field.zip",
+    "bytes": 61986,
+    "sha256": "F50AC0909C4B907E2A293715E1A79C0DE0D2CCA3E5D35F6813EDBC449C12B301"
+  },
+  {
+    "file": "astar2022.zip",
+    "bytes": 54596,
+    "sha256": "E95CEC5974D846BAABEDC48BD9FCC340B6780C2313370E2C84E31326E767639B"
+  },
+  {
+    "file": "canada-shothole.json",
+    "bytes": 5786,
+    "sha256": "0CE9A0514A74A1B34C0A1B0676C8ED70877F015E1E790BDAD3CD1A33BBBD0CD1"
+  },
+  {
+    "file": "catalog_probe.py",
+    "bytes": 2991,
+    "sha256": "17CFE40B091787100CF0F47696F9DE70EC73C09735F6154F3AC494240719C18E"
+  },
+  {
+    "file": "catalog-log.json",
+    "bytes": 26778,
+    "sha256": "A9C17D7420BFF733FF573045FE235C7168864CD1D7AA980B83D84E9D92A58C5C"
+  },
+  {
+    "file": "council-thaw.csv",
+    "bytes": 885,
+    "sha256": "7324A9D13F7E322FE8D80D440DE065DC47DAF910EF950400F150027512F35544"
+  },
+  {
+    "file": "dc-ecology-page2.json",
+    "bytes": 146813,
+    "sha256": "15B2C1445C0DF8E24915D44BC24E8ADB1A2CC12F42AE3FEBDBBD0A5FC707C5FA"
+  },
+  {
+    "file": "dc-ecology.json",
+    "bytes": 164109,
+    "sha256": "9C6035517D0C7497CBE32D94770D430C21B2037121FFC66729E2D04581FE1E54"
+  },
+  {
+    "file": "dc-husky.json",
+    "bytes": 16225,
+    "sha256": "1261A13DA7DAE34C712132DEEA1101F4ECAAE06E1495D7CBBEF946AC16977AEC"
+  },
+  {
+    "file": "dc-shothole-page2.json",
+    "bytes": 27017,
+    "sha256": "D0C78E9F9F127EF0F3ED2CBECD19459AEBC3502253F8C0B805345BEBF86EC6FD"
+  },
+  {
+    "file": "dc-shothole.json",
+    "bytes": 143561,
+    "sha256": "C176F51C02C8A3B8234A10DBF162F257EC99E3DE8EA1CFB627DE717996292CA1"
+  },
+  {
+    "file": "dc-sumps.json",
+    "bytes": 55286,
+    "sha256": "A7121FAA3CD1457B748FF3B752274622D035E84689A54A7F2221C7D1EAD35C46"
+  },
+  {
+    "file": "dryad-heim.json",
+    "bytes": 5532,
+    "sha256": "0BB35E851005CCA89D0E7E25B525B27530874ECF22268498FE5D7422D17ECF9D"
+  },
+  {
+    "file": "file-inspection.json",
+    "bytes": 56922,
+    "sha256": "F43AD3139EFAA61DAF86C63A44694668B185B1B93B9206D50FC0E2F25D5F9281"
+  },
+  {
+    "file": "final-shortlist-retrieval-log.json",
+    "bytes": 1362,
+    "sha256": "6D7F57495C4CFBD100EAD4282F9FC6855BBB35FE6FF57EDA41D506C7804B2A09"
+  },
+  {
+    "file": "followup-retrieval-log.json",
+    "bytes": 2890,
+    "sha256": "3022D4F789997C391B8806BDED638BFEBD44A56A9D12AF35F6513099BBA3E22C"
+  },
+  {
+    "file": "heim-file-list.json",
+    "bytes": 5952,
+    "sha256": "F600673371B14AC220691B9EF0967B553AB8C70DCB5556F1A6FEF2CDA0C72648"
+  },
+  {
+    "file": "inspect_files.py",
+    "bytes": 1875,
+    "sha256": "24AF60931844A6CFD2B4D97CC5D7CE2C470459C4F90B92F2B9AF8243823F0183"
+  },
+  {
+    "file": "inspect_svalbard_recovery.py",
+    "bytes": 1333,
+    "sha256": "BCDBE30E7E5C9CA174E1CD89CDDB7013C56E194D768BC4C96467D623C25F9B30"
+  },
+  {
+    "file": "mongolia-profiles.xlsx",
+    "bytes": 11476,
+    "sha256": "E24427EFD673FA4EFDC8AE69644C849BC1405855CD29DD4270E211325021D485"
+  },
+  {
+    "file": "norway-datacite.json",
+    "bytes": 7382,
+    "sha256": "2C9FF0B800170767955C439EE51EB80BD8C0FA5F2A4769E3DC495BD0D79C7002"
+  },
+  {
+    "file": "norway-toc.csv",
+    "bytes": 1212,
+    "sha256": "7E476D2725AA3D1A212B923419ECDC90551E149C9BB9A7BBEE7598CE3068EC40"
+  },
+  {
+    "file": "npra-card-31529.jpg",
+    "bytes": 4733692,
+    "sha256": "D035478BA13EFB3640B8C022FE6BF448BA5CF3D8802C7EB40B8AE81479FD5E80"
+  },
+  {
+    "file": "npra-shothole-catalog.zip",
+    "bytes": 2827075,
+    "sha256": "2BE0BAAB4ED0BB48C5D2522ED1657B54FCF20D41255B562AE6B1CB8B3DAFFA34"
+  },
+  {
+    "file": "palmtag-pedon.zip",
+    "bytes": 721485,
+    "sha256": "4884D17D653ACB1F715E025D02490D3BE1BB4D2967A5B8C2D8F9FA6A468F0C6F"
+  },
+  {
+    "file": "pond-preview.json",
+    "bytes": 3380,
+    "sha256": "07B0E9A121B7C17BBD9C9C8AFD84789CDFF29998D9CBAF9BED3C0F0952C8E17C"
+  },
+  {
+    "file": "pond-thaw.ods",
+    "bytes": 5249,
+    "sha256": "ED4822921CCD9CFCC76E550D06EB5EE4ED3797D3C185568369BBBC33DAF2EF34"
+  },
+  {
+    "file": "retrieval-log.json",
+    "bytes": 3069,
+    "sha256": "3B59A0A327E0325C0B4153822674DCF0B55705CEFE5809A5897E88C53A9F33DC"
+  },
+  {
+    "file": "retrieve_catalog_children.py",
+    "bytes": 1608,
+    "sha256": "95C7C35E14C6D5E17BDFF73D822E30DFD40A235E9BAB9A641DEF6F3FC1E60841"
+  },
+  {
+    "file": "retrieve_evidence.py",
+    "bytes": 1952,
+    "sha256": "CC6DF82858A5AE850074442B8025D528866349C2224D85B4EE30FD11F1F65104"
+  },
+  {
+    "file": "retrieve_final_files.py",
+    "bytes": 1214,
+    "sha256": "0E1B990F0984955418E21F418DBD82AF53233F1DBC45614F043E57B306E215A0"
+  },
+  {
+    "file": "retrieve_followups.py",
+    "bytes": 1916,
+    "sha256": "9622F286F750D8AC08E67776B23862A8E49FD3D6EFF4FC8B44867ED30A4B5C11"
+  },
+  {
+    "file": "retrieve_shortlist.py",
+    "bytes": 1349,
+    "sha256": "23AB0E48ADC1B81B316897EC9D1B8C59E63AB65148A5D77AFA733DC6ED35D926"
+  },
+  {
+    "file": "second-followup-log.json",
+    "bytes": 1668,
+    "sha256": "4AABB50C794CDB158554E3136EB38CBDE2A185FCBB4551FA3846361022D431A5"
+  },
+  {
+    "file": "sumps-kamik.zip",
+    "bytes": 131181,
+    "sha256": "9B8D75EA9E5C3C143F7C51C334F29F4D75855B7C246CC354259940E2E0038ABB"
+  },
+  {
+    "file": "sumps-locations.csv",
+    "bytes": 576,
+    "sha256": "6C9FCB021A53411D5FA77A8AFE14826AE7E53D6F19086817D89E5B9BF0652694"
+  },
+  {
+    "file": "svalbard-code-record.json",
+    "bytes": 4666,
+    "sha256": "396A125594A52CC67148E9EE040BF0511157D6AD9DAE400592D57682B39420CC"
+  },
+  {
+    "file": "svalbard-code.zip",
+    "bytes": 273402,
+    "sha256": "C78766F38044AD315E27775B676ECE76C60865CFCA3DDC24538CCB423B0D49DD"
+  },
+  {
+    "file": "svalbard-primary-file-inspection.txt",
+    "bytes": 4860,
+    "sha256": "7F2F369F4009AFCBF599E501F7AFA85409C8055A8E5DA4361893973FF37C946B"
+  },
+  {
+    "file": "svalbard-raw-preview.json",
+    "bytes": 1131097,
+    "sha256": "184D4DB29A31FFEBA1F039B0BDEF7CF8CAD5DE365004E8D1FE51ACCE78ACCACE"
+  },
+  {
+    "file": "svalbard-thaw.nc",
+    "bytes": 4440,
+    "sha256": "68AF2D77C73672DAA96307D74317B3442AD3848D72955F39A843BCF70D3220B0"
+  },
+  {
+    "file": "third-followup-log.json",
+    "bytes": 1233,
+    "sha256": "0D0F7B464D89A9E57DFFDA94618DEF4E4F8F36DCDCD7A3266FAB0F6BF7DE4F8A"
+  },
+  {
+    "file": "yamal-2007-2008.tab",
+    "bytes": 15740,
+    "sha256": "402AA571C64A8675FFA347020B5AAA86AD4400FC798089306ED4CFC51C0B30EA"
+  },
+  {
+    "file": "yamal-preview.json",
+    "bytes": 3518,
+    "sha256": "BD192402DC815723951898B7237161623E758F8CAF22483920A28E7490F2B673"
+  },
+  {
+    "file": "zenodo-sumps-temperature.json",
+    "bytes": 9443,
+    "sha256": "797D0D8AE65E547E016DB04C55621402E4D13023090B1C0AD1D482E68AAF09CF"
+  },
+  {
+    "file": "zenodo-sumps.json",
+    "bytes": 7649,
+    "sha256": "D2D6DB23952CFF809B5384828C5F4D357144BB1255BBE2F3867B353861EF4B01"
+  }
+]
