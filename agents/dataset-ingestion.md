@@ -395,6 +395,14 @@ Before maintainer approval, prepare a reproducible mapping package for the
 source tracking issue. Post the maps and review details in issue comments so maintainers and
 the public can inspect the newly ingested observations.
 
+Keep each dataset issue self-contained. Put that source's assessment, evidence,
+processing choices, validation statistics, exclusions and unresolved decisions
+directly in its issue; do not require a separate report to understand the decision.
+Link only relevant source files, code, plotted data and upstream evidence. Do not
+add batch indexes, lists of other candidates, or links to unrelated dataset issues.
+Discuss another source only when it is needed to explain an actual overlap or
+deduplication question for this dataset.
+
 - Include a map of the newly ingested geographic positions. Where the source
   has interpretable numeric values, include maps or panels for active-layer or
   thaw depth and permafrost depth. Keep those measurement types distinct and

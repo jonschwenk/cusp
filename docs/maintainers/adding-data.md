@@ -188,6 +188,12 @@ can be reproduced. Include units, observation counts, date coverage, omitted
 records and reasons, and material caveats. Post the package in issue comments
 with links reviewers can open without repository credentials.
 
+Keep every dataset issue self-contained: include its assessment, supporting
+evidence, processing decisions, validation statistics, exclusions and remaining
+questions directly in that issue. Links to its data, code, maps and upstream
+evidence are appropriate. Do not link batch indexes or unrelated candidates;
+mention other sources only when relevant to this dataset's overlap review.
+
 The [Yukon review maps and rendering script](https://github.com/jonschwenk/cusp/tree/main/data/Yukon_Permafrost_Database#public-spatial-review)
 provide an example. Derive the plotted quantities and repeat handling from the
 new source's measurement semantics.
