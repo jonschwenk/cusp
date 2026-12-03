@@ -2,20 +2,29 @@
   "baseline_commit": "4c27125",
   "baseline_version": "v1.4",
   "review_source_counts": {
+    "DGGS_2025_NPRA": 23,
     "Haralson_2023": 27,
+    "Palmtag_2022": 301,
+    "Schneider_2021_Mongolia": 54,
     "Pond_Inlet_2025": 36,
     "Council_2025": 40,
     "Yamal_2007_2008": 37,
-    "Schuuring_2024": 275,
+    "Schuuring_2024": 557,
     "Leffler_2025_Old_Chevak": 54,
-    "Ely_2024": 58,
+    "Ely_2024": 62,
     "McLaren_2024_Herbivory": 1238,
-    "Kolari_2026": 12,
-    "Voigt_2023": 173
+    "Kolari_2026": 20,
+    "Voigt_2023": 178,
+    "Deschamps_2022": 430,
+    "Amec_2018_Inuvik": 10,
+    "Stantec_2023_Iqaluit": 7,
+    "DOWL_2009_Haines": 95,
+    "Loranty_2018": 72
   },
-  "new_rows": 1950,
-  "total_rows": 89060,
-  "total_sources": 76,
+  "new_rows": 3241,
+  "recovered_this_pass": 1291,
+  "total_rows": 90351,
+  "total_sources": 84,
   "canonical_qc": {
     "validation_scope": "cusp_observations",
     "input_path": "data\\cusp_observations.csv",
@@ -36,7 +45,7 @@
       "bad_depths": 0,
       "zero_obs_limit": 0
     },
-    "n_rows": 89060,
+    "n_rows": 90351,
     "n_cols": 12
   },
   "aggregate_qc": {
@@ -53,28 +62,33 @@
       "invalid_membership": 0,
       "invalid_membership_counts": 0
     },
-    "n_rows": 36493,
+    "n_rows": 36853,
     "n_cols": 13
   },
   "aggregation_summary": {
-    "aggregated_rows": 36493,
-    "membership_rows": 89060,
+    "aggregated_rows": 36853,
+    "membership_rows": 90351,
     "excluded_rows": 0,
-    "qc_flag_rows": 1633,
+    "qc_flag_rows": 1650,
     "year_min": 1952,
     "year_max": 2025,
     "pf_observed_min": 0.0,
     "pf_observed_max": 1.0
   },
-  "pytest_summary": "173 passed, 2 skipped, 230 subtests passed in 85.33s (0:01:25)",
-  "strict_metadata": "Validated 76 records against PROCESS_SCRIPT_METADATA.csv without writing files\nstructured_toml=76, validation_errors=0",
+  "pytest_summary": "189 passed, 2 skipped, 230 subtests passed in 85.54s (0:01:25)",
+  "strict_metadata": "Validated 84 records against PROCESS_SCRIPT_METADATA.csv without writing files\nstructured_toml=84, validation_errors=0",
   "strict_docs": "passed",
   "readme_release_tracker": "README data tracker already current for cusp_v1.4.csv.",
   "published_exports_changed": false,
+  "reuse_restrictions_excluded_records": 0,
+  "all_review_sources_clearance": "needs_review",
   "environment": {
     "python": "3.12.14",
     "pandas": "3.0.1",
     "numpy": "2.3.5",
     "pyproj": "3.8.0"
-  }
+  },
+  "source_reproduction_count": 18,
+  "staged_input_manifest_digests_verified": 48,
+  "post_metadata_refresh_canonical_and_aggregation_identical": true
 }

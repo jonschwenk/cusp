@@ -1,0 +1,4 @@
+extracted_boreholes.csv -text whitespace=cr-at-eol
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+validation_plot_data.csv text eol=lf

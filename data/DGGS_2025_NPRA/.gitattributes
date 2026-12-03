@@ -1,0 +1,5 @@
+catalog_permafrost_intervals.csv -text whitespace=cr-at-eol
+card_verification.csv -text
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+validation_plot_data.csv text eol=lf

@@ -1,4 +1,5 @@
 lon,lat,n,date_min,date_max,site_ids,n_thaw_depth,median_thaw_depth_cm,n_pf_depth,median_pf_depth_cm,n_obs_limit,median_obs_limit_cm
+-121.300372,61.308116,5,2018-09-12,2018-09-12,SoilChamber_ScottyCreek_SCC_PL1_Forested peat plateau_Lichen;SoilChamber_ScottyCreek_SCC_PL2_Forested peat plateau_Lichen;SoilChamber_ScottyCreek_SCC_PL3_Forested peat plateau_Lichen;SoilChamber_ScottyCreek_SCC_PS1_Forested peat plateau_Shrub;SoilChamber_ScottyCreek_SCC_PS2_Forested peat plateau_Shrub,5,63.0,0,,0,
 -133.502293,68.746706,8,2019-06-21,2019-08-22,SoilChamber_TrailValley_TVC_S3_Upland tundra_Shrub,8,30.15,0,,0,
 -133.502394,68.746640,8,2019-06-21,2019-08-22,SoilChamber_TrailValley_TVC_S5_Upland tundra_Shrub,8,38.15,0,,0,
 -133.502401,68.746647,7,2019-06-27,2019-08-22,SoilChamber_TrailValley_TVC_S4_Upland tundra_Shrub,7,40.7,0,,0,

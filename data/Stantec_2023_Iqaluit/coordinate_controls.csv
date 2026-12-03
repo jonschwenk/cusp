@@ -1,0 +1,6 @@
+control_id,source_x_px,source_y_px,reference_x_px,reference_y_px,role,feature
+purple_house,690,219,306,212,fit,Purple roof house center north side of Iglulik
+lift_station,249,682,139,393,fit,Small pale blue lift station roof center west edge of plan
+southeast_red_house,1887,1006,731,513,fit,Isolated red roof house center southeast corner
+north_white_house,799,192,347,204,fit,White roof house immediately east of purple house
+north_red_house,912,162,383,201,check,Red roof house immediately east of white house

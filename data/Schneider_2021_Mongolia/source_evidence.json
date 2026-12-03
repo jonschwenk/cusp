@@ -1,0 +1,23 @@
+{
+  "primary_table_url": "https://soil.copernicus.org/articles/7/563/2021/soil-7-563-2021-t01.xlsx",
+  "primary_paper_doi": "10.5194/soil-7-563-2021",
+  "date_evidence_doi": "10.5194/egusphere-egu2020-21125",
+  "date_evidence_url": "https://meetingorganizer.copernicus.org/EGU2020/displays/35034",
+  "date_evidence_title": "Recovery of forest patches in central Mongolia after fire: Which role does soil hydrology play?",
+  "date_evidence_authors": [
+    "Florian Schneider",
+    "Michael Klinge",
+    "Jannik Brodthuhn",
+    "Daniela Sauer"
+  ],
+  "date_evidence_quote": "field campaigns in 2017 and 2018",
+  "date_link_basis": "Original authors report the same four-category soil-hydrology/forest-regrowth study and laboratory workflow before final publication; the conference abstract describes 57 profiles, the final table 54. Individual profile years are unavailable.",
+  "month_evidence_doi": "10.1002/esp.5116",
+  "month_evidence_url": "https://onlinelibrary.wiley.com/doi/full/10.1002/esp.5116",
+  "month_evidence_section": "3.1 Fieldwork; Figure 2 caption",
+  "month_evidence_summary": "The companion investigation by the same field team in the same Tosontsengel project documents soil pits excavated during July and August 2017 and 2018.",
+  "field_date_earliest": "2017-07-01",
+  "field_date_latest": "2018-08-31",
+  "date_representation": "Inclusive July/August campaign bounds; assigned midpoint is only a date index for the unresolved campaign year, not a winter field visit.",
+  "reuse_observation": "SOIL article and its table state CC BY 4.0. The maintainer owns the reuse/release decision; this observation does not constitute release approval."
+}

@@ -7,5 +7,24 @@
   "thaw_depth_min_cm": 22.0,
   "thaw_depth_median_cm": 30.0,
   "thaw_depth_max_cm": 42.5,
-  "bounded_nondetections": 0
+  "bounded_nondetections": 0,
+  "presence_only": 0,
+  "thaw_depth": {
+    "n": 54,
+    "min_cm": 22.0,
+    "median_cm": 30.0,
+    "max_cm": 42.5
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  }
 }

@@ -1,0 +1,26 @@
+{
+  "retained": 72,
+  "coordinate_pairs": 1,
+  "date_min": "2013-07-17",
+  "date_max": "2013-08-03",
+  "bounded_nondetections": 0,
+  "presence_only": 0,
+  "thaw_depth": {
+    "n": 72,
+    "min_cm": 16.5,
+    "median_cm": 47.15,
+    "max_cm": 88.5
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  }
+}

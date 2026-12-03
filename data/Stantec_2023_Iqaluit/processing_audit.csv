@@ -1,0 +1,10 @@
+site_id,profile_id,map_x_px,map_y_px,bottom_m,pf_observed,decision,source_pdf_pages,evidence,lat,lon,estimated_horizontal_uncertainty_m
+BH22-01,BH22-01,652,648,3.4,0,retained,27-28,Report says no frozen ground in eastern holes; no frost in full log,63.745478944784416,-68.52140354019255,25
+BH22-02,BH22-02,1062,494,3.7,0,retained,28-29,Report says no frozen ground in eastern holes; no frost in full log,63.745765612324206,-68.51977634855929,25
+BH22-03,BH22-03,1353,710,2.7,0,retained,29-30,No frozen ground in eastern holes; water at measured bottom,63.74537480176839,-68.518672894865,25
+BH22-04,BH22-04,1896,597,3.4,0,retained,30-31,No frozen ground in eastern holes; water at measured bottom,63.745588300745084,-68.51653224533865,25
+BH22-05,BH22-05-shallow-print,350,710,2.1,,review_duplicate_print,31-32,Shallow printed profile reuses BH22-05 label; not counted as a second absence,63.745361750529334,-68.52259397001826,25
+BH22-05,BH22-05-deep-print,350,710,5.5,1,retained,32-34,Frost explicitly recorded 2.4-3.6 m and at 5.5 m; main report confirms BH22-05 frozen,63.745361750529334,-68.52259397001826,25
+BH22-06,BH22-06,335,755,10.7,,review_uncertain_state,34-36,Possible start of frost 4.3-5.2 m and frost likely 5.2-7.0 m; not a definite detection or non-detection,63.745279346894804,-68.5226597282073,25
+BH22-07,BH22-07,365,628,4.9,1,retained,36-37,Frost and moisture explicitly recorded in 3.8-4.9 m interval; no exact front assigned,63.74551174716254,-68.52252235926596,25
+BH22-08,BH22-08,324,652,11.6,1,retained,37-38,Frost begins within 2.1-4.3 m sample with air track likely melting; main report confirms frozen hole,63.74546736941944,-68.5226864387548,25

@@ -1,5 +1,18 @@
 # Adding New Data To CUSP
 
+## Processing and reuse are separate decisions
+
+For authorized ingestion, complete the scientific extraction and stage usable
+observations even when reuse terms are unclear or restrictive. Report the exact
+terms and evidence; the maintainer makes the final reuse/release decision. Keep
+new-source clearance at `needs_review`. Do not use a reuse question as a reason
+to abandon processing, and do not repost a source report merely to stage its
+factual observations. No release is implied by staging.
+
+Recoverable location, date, format and interpretation work belongs to the
+ingestion task. Complete it and prepare defensible subsets rather than stopping
+because a source is not already a clean table with exact GPS positions.
+
 CUSP maintainers and invited collaborators use this workflow after a candidate
 source has been reviewed through the
 [data-intake process](../contributing/index.md). The CUSP team owns

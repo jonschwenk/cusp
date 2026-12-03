@@ -1,0 +1,11 @@
+site_id,date,easting_m,northing_m,observed_bottom_m,pf_observed,source_log_pdf_page,source_coordinate_pdf_page,refusal,evidence
+BH17-T1-01,2017-06-15,560354.89,7578551.24,8.0,1,88,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-02,2017-06-15,559102.75,7578857.69,8.0,1,89,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-03A,2017-06-15,555994.92,7580193.21,2.9,1,90,70,Yes,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-03C,2017-06-15,556453.82,7579774.64,8.0,1,91,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-04A,2017-06-14,555391.9,7580904.31,3.3,0,92,70,Yes,Entire profile explicitly logged unfrozen; refusal cause unclear
+BH17-T1-04C,2017-06-15,555394.58,7580922.39,8.0,1,93,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-05,2017-06-14,554691.82,7581113.47,4.7,1,94,70,Yes,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-06,2017-06-14,553755.76,7582675.72,8.0,1,95,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-07,2017-06-13,553533.14,7582935.86,8.0,1,96,70,No,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned
+BH17-T1-08,2017-06-13,553276.1,7582959.89,4.4,1,97,70,Yes,Frozen soil/ice logged; report interprets permafrost in June 2017; no exact boundary assigned

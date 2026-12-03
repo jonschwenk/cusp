@@ -1,0 +1,7 @@
+extracted_profiles.csv -text whitespace=cr-at-eol
+digitized_boreholes.csv -text whitespace=cr-at-eol
+plan_coordinate_controls.json -text whitespace=cr-at-eol
+corridor_representative.json -text whitespace=cr-at-eol
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+validation_plot_data.csv text eol=lf

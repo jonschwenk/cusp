@@ -1,0 +1,35 @@
+{
+  "independent_roof_checks": [
+    {
+      "feature": "Northern red roof in same east-bank cluster",
+      "residual_m": 11.650134958562562
+    },
+    {
+      "feature": "Southern small pale roof in east-bank cluster",
+      "residual_m": 15.603645778911842
+    }
+  ],
+  "estimated_horizontal_uncertainty_m": 75,
+  "station_matchline_wgs84": {
+    "1231": [
+      -135.9271561533845,
+      59.413735418675486
+    ],
+    "1256": [
+      -135.94049321106783,
+      59.41286705735555
+    ],
+    "1209": [
+      -135.91774155338837,
+      59.41041347346696
+    ],
+    "1186": [
+      -135.90772314917774,
+      59.40668820690356
+    ],
+    "1162": [
+      -135.89803480303996,
+      59.402332650731566
+    ]
+  }
+}

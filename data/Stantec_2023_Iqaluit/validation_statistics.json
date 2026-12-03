@@ -1,0 +1,26 @@
+{
+  "retained": 7,
+  "coordinate_pairs": 7,
+  "date_min": "2022-09-15",
+  "date_max": "2022-09-15",
+  "bounded_nondetections": 4,
+  "presence_only": 3,
+  "thaw_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 7,
+    "min_cm": 270.0,
+    "median_cm": 370.0,
+    "max_cm": 1160.0
+  }
+}

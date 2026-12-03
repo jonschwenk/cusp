@@ -1,0 +1,7 @@
+met.flux.csv -text whitespace=cr-at-eol
+upstream_record.json -text
+"Thaw depth LT*" -text whitespace=cr-at-eol
+y4_published_sites.csv -text
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+validation_plot_data.csv text eol=lf

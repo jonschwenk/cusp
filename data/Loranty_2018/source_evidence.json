@@ -1,0 +1,42 @@
+{
+  "checked_original_repository_files": [
+    {
+      "path": "data/resitivity/LT1.xyz",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/data/resitivity/LT1.xyz",
+      "sha256": "1200315e4bdec27d392b7097d6e8ca5479147c2dfde00ce970c35438f1150b31"
+    },
+    {
+      "path": "data/resitivity/LT2.xyz",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/data/resitivity/LT2.xyz",
+      "sha256": "ba81975ee99c2b5b81eb86d35dff938e21ca6d8977dc31d46b4cae51513f9fd2"
+    },
+    {
+      "path": "data/resitivity/LT3.xyz",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/data/resitivity/LT3.xyz",
+      "sha256": "918c31125d319522c612b028948bc0b9d837d138df12950487394dd630558bbd"
+    },
+    {
+      "path": "data/resitivity/LT4.xyz",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/data/resitivity/LT4.xyz",
+      "sha256": "3e420f9e80b51f52a7cb1e765250f6194a1756d83f4343789e402660bc189298"
+    },
+    {
+      "path": "pft_data_analyses.R",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/pft_data_analyses.R",
+      "sha256": "75dbf2ab4579da0f9a92a8e6e974faf001b3602c530386ddcc1a732e41efc2a1"
+    },
+    {
+      "path": "pft_Tsoil_soil_analyses.R",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/pft_Tsoil_soil_analyses.R",
+      "sha256": "80e2bb4231d7bb970d5d484f8d1bd89851a467675f15656c4261a4b639205e91"
+    },
+    {
+      "path": "README.md",
+      "url": "https://raw.githubusercontent.com/mloranty/lichen_pft/67fb5286f3e20d983f9a97723fe79b1b963b60f8/README.md",
+      "sha256": "a6ad4da8bc7d401d6e3a0c9d3770bb3a8f83e0df5fac001b320219a8bf3f5c96"
+    }
+  ],
+  "transect_date_check": "All four inversion headers give only LT1-LT4 survey names and model blocks; no acquisition date or year. Relevant analysis scripts and README supply no explicit calendar-year linkage for these separate transects. Paper says mid-July, while flux dates and temperature-record years are explicitly separate measurements.",
+  "geographic_support": "Published Y4 companion-study Table1 coordinate envelope center, not Cherskii town and not a digitized stand GPS",
+  "coordinate_source": "https://doi.org/10.5194/bg-14-4279-2017"
+}

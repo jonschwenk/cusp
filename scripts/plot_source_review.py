@@ -52,12 +52,15 @@ def main():
         scale=max(.1,cos(radians(sum(float(p['lat']) for p in locations)/len(locations))))
         xs=[float(p['lon']) for p in locations];ys=[float(p['lat']) for p in locations]
         xc=(min(xs)+max(xs))/2;yc=(min(ys)+max(ys))/2
-        span=max((max(xs)-min(xs))*scale,max(ys)-min(ys),.0001)*1.15
+        # A single representative site must not appear as a precisely located
+        # few-metre sampling footprint merely because all visits share a point.
+        minimum_span=.1 if len(plot)==1 else .0001
+        span=max((max(xs)-min(xs))*scale,max(ys)-min(ys),minimum_span)*1.15
         ax.set_xlim(xc-span/(2*scale),xc+span/(2*scale));ax.set_ylim(yc-span/2,yc+span/2)
         ax.set_aspect(1/scale)
     fig.suptitle(f'{d.name}: {len(rows):,} retained records at {len(plot):,} source coordinate pairs',fontsize=13)
     fig.text(.035,.035,f"{min(r['date'] for r in rows)} to {max(r['date'] for r in rows)}. Repeats summarized only for display; all retained in ingestion.\nGeographic source support; positions do not imply independently surveyed replicates. Bounds are separate from measured depths.",fontsize=9)
-    fig.tight_layout(rect=(0,.10,1,.92));fig.savefig(d/'validation_map.png',dpi=170);plt.close(fig)
+    fig.tight_layout(rect=(0,.18,1,.92));fig.savefig(d/'validation_map.png',dpi=170);plt.close(fig)
 
 
 if __name__=='__main__': main()

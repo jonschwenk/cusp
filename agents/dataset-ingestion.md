@@ -11,6 +11,26 @@ made explicit in code, metadata, and the final handoff.
 
 ## Roles and decision boundaries
 
+### Maintainer direction: complete processing; report reuse separately
+
+The maintainer decides whether reuse terms allow a source into a public CUSP
+release. Report the actual license, restrictions, attribution requirements and
+any gaps in the evidence, including explicit restrictions when present. Do not
+omit otherwise scientifically usable observations or stop authorized extraction
+and staging because reuse is unclear or restricted. Keep release clearance at
+`needs_review`, preserve the terms for review, and leave the final reuse decision
+to the maintainer. This does not authorize restricted access or republishing
+copyrighted source reports; retain source links/checksums and factual extraction
+where appropriate instead of reposting the full report.
+
+Finish recoverable work. A missing ready-made coordinate CSV, an approximate
+location, an unfamiliar column, or a further paper/map to inspect is a processing
+task, not by itself a reason to defer a dataset. Follow the original evidence,
+recover locations/dates, and implement supported subsets. Hold only records with
+a specific unresolved access or scientific problem after the relevant recovery
+work. Keep a per-source accounting of completed work and real remaining limits;
+do not substitute another preliminary assessment for authorized ingestion.
+
 The maintainer owns these decisions:
 
 - whether a candidate is scientifically appropriate for CUSP;
@@ -135,8 +155,9 @@ Answer these questions in a candidate assessment:
 6. Are units, coordinate reference system, missing-value codes, identifiers,
    and temporal fields documented or recoverable without guesswork?
 7. Is there a stable citation and provenance trail?
-8. Can CUSP legally redistribute the processed observations, or must release
-   remain deferred while permission is clarified?
+8. What reuse terms, restrictions, attribution requirements or evidence gaps
+   should be reported for the maintainer's separate release decision? This
+   check does not decide whether scientifically usable records are processed.
 9. Is the dataset original, a synthesis, or a republished subset of data that
    CUSP may already contain?
 
@@ -146,15 +167,18 @@ Classify the result as one of:
   ingestible.
 - **Proceed with documented limitations:** useful records can be represented
   honestly, but limitations or exclusions must be prominent.
-- **Needs maintainer decision:** a scientific, permission, or overlap choice
+- **Needs maintainer decision:** a scientific or overlap choice
   cannot be resolved from the source material.
-- **Defer:** potentially useful, but files, metadata, permission, or source
+- **Defer:** potentially useful, but files, essential scientific metadata, or source
   clarification are not yet available.
 - **Out of scope:** fundamentally incompatible with CUSP's observational data
   model.
 
 Do not begin a full implementation until the source reaches one of the two
 proceed states, either directly or through a maintainer decision.
+An unresolved or restrictive reuse policy does not prevent a scientific
+proceed state: complete authorized processing and staging with `needs_review`,
+and report reuse evidence for the maintainer's executive decision.
 
 ### Accessible syntheses and contact-only providers
 
@@ -503,7 +527,6 @@ without reconstructing the entire investigation from terminal history.
 ## Stop and ask the maintainer when
 
 - access requires credentials or acceptance of terms not already authorized;
-- redistribution rights or attribution requirements are unclear;
 - an observation cannot be mapped to presence, absence, depth, or observation
   limit without inventing semantics;
 - coordinate or date reconstruction would materially change scientific meaning;

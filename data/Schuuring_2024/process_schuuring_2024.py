@@ -16,9 +16,9 @@ With a Thick Moss Layer Slow Active Layer Thaw, JGR Biogeosciences 129,
 e2023JG007880. https://doi.org/10.1029/2023JG007880.
 '''
 processing_assumptions = [
-  "Retain 275 positive frost-tube thaw measurements at 39 native plots in grids 1 and 2. These are seasonal field depths, not annual maxima. Preserve native plot identifiers, dates and raw values.",
-  "The 75 literal '-' values are missing measurements, not absences. Audit every one of the 632 raw rows. Hold 282 numeric measurements in native grids 5/6 because their coordinate crosswalk to paper grids 3/4 is unresolved.",
-  "Only match native grids 1/2 to identically labelled Table S1 grids after verifying their independently reported vertical ranges agree exactly: 6.51 m and 4.58 m. Do not join native 5/6 to paper 3/4 by sorted order or elimination.",
+  "Retain all 557 positive frost-tube thaw measurements at 79 native plots in four grids. These are seasonal field depths, not annual maxima. Preserve native plot identifiers, dates and raw values.",
+  "The 75 literal '-' values are missing measurements, not absences. Audit every one of the 632 raw rows. Retain 282 numeric native-grid 5/6 measurements at a shared representative position for the two remaining published grids, preserving both candidate positions and unresolved individual-grid identity.",
+  "Only match native grids 1/2 to identically labelled Table S1 grids after verifying their independently reported vertical ranges agree exactly: 6.51 m and 4.58 m. Do not join native 5/6 to individual paper 3/4 IDs by sorted order or elimination. The paper and workbook each cover four grids; after matching 1/2 independently, the two remaining positions jointly locate the remaining site, without identifying either native grid.",
   "Thaw depths were corrected to ground surface by the original observers, subtracting exposed tube length. Frozen-front state is interpreted in the study's permafrost context (PA); no exact persistent permafrost-table depth is assigned.",
 ]
 temporal_handling = ["Preserve each original Excel calendar date in 2021. Do not substitute week-since-snowmelt, publication dates or the installed-in-2020 year."]
@@ -31,7 +31,7 @@ manual_steps = [
   "User downloaded the original paper Supporting Information S1 DOCX into Downloads on 2026-12-02 after two normal publisher routes returned agent HTTP403; copied unchanged as supporting_information.docx. Exact filename, source URL and digest are recorded in README.md/input_sha256.json.",
 ]
 known_limitations = [
-  "Native grid 6 has a 2.24 m vertical range matching paper grid 3, but native grid 5 has 6.28 m, conflicting with paper grid 4's 5.01 m. Neither is mapped pending review; the erratum's corrected grid 3/4 positions/elevations are preserved in the supplement.",
+  "Native grid 6 has a 2.24 m vertical range matching paper grid 3, but native grid 5 has 6.28 m, conflicting with paper grid 4's 5.01 m. Do not assign either native ID to an individual paper grid. Both use the midpoint of the two remaining published grid positions as coarser two-grid site support; the erratum's corrected grid 3/4 positions/elevations are preserved in the supplement.",
   "The nominal NIRD NetCDF is empty/fill-valued with no thaw variable, although its provider MD5 matches. Actual usable bytes are the companion workbook. The author explicitly links these data to NIRD's CC BY 4.0 deposit; software GPL terms are not silently applied to the measurement extraction.",
   "Frost tubes were installed to 100-140 cm below ground, but per-tube limits are not supplied. No observation limit or non-detection is manufactured from that protocol range. Numeric measurements retain their reported meaning; no universal 100 cm censoring threshold is imposed.",
   "The paper acknowledges linear deviation of frost-tube measurements. No undocumented bias correction is applied to the reported field depths.",
@@ -102,23 +102,28 @@ def main():
         else:
             assert r['Date']=='-' and not numeric,(n,r['Date'],value)
             date='-'
-        decision='excluded_missing' if not numeric else 'retained_depth' if grid in [1,2] else 'review_native_grid_crosswalk'
+        decision='excluded_missing' if not numeric else 'retained_depth' if grid in [1,2] else 'retained_depth'
         a=dict(source_row=n,site_id=r['Plot'],native_grid=grid,column=r['Column'],row=r['Row'],date=date,
                source_thaw_depth_cm=value,relative_elevation_m=r['Relative elevation'],decision=decision)
         audit.append(a)
         if decision=='retained_depth':
             assert value<=140
             key=(r['Plot'],date);assert key not in keys;keys.add(key)
-            retained.append(dict(source=SOURCE,site_id=r['Plot'],lat=grids[grid]['lat'],lon=grids[grid]['lon'],date=date,
+            shared=grid in [5,6]
+            position=dict(lat=(grids[3]['lat']+grids[4]['lat'])/2,lon=(grids[3]['lon']+grids[4]['lon'])/2,coordinate_string='shared midpoint of '+grids[3]['coordinate_string']+' and '+grids[4]['coordinate_string'],vertical_range_m='') if shared else grids[grid]
+            retained.append(dict(source=SOURCE,site_id=r['Plot'],lat=position['lat'],lon=position['lon'],date=date,
                 pf_observed=1,thaw_depth=value,pf_depth='',obs_limit='',method='tt',
                 quality_flag_coord_site_level=True,quality_flag_coord_lookup_or_interpolated=True,
                 quality_flag_coord_source_flagged=True,quality_flag_pf_state_assumed=True,
-                source_row=n,native_grid=grid,paper_grid=grid,grid_coordinate=grids[grid]['coordinate_string'],
-                grid_vertical_range_m=grids[grid]['vertical_range_m'],source_column=r['Column'],source_row_in_grid=r['Row'],
+                source_row=n,native_grid=grid,paper_grid='' if shared else grid,grid_coordinate=position['coordinate_string'],
+                coordinate_support='two published grid positions jointly; individual native-grid identity unknown' if shared else 'single identified grid position',
+                candidate_paper_grids='3;4' if shared else str(grid),
+                candidate_coordinates=';'.join(grids[g]['coordinate_string'] for g in [3,4]) if shared else grids[grid]['coordinate_string'],
+                grid_vertical_range_m=position['vertical_range_m'],source_column=r['Column'],source_row_in_grid=r['Row'],
                 days_since_snowmelt=r['Days since snowmelt'],week_of_thaw=r['Week of Thaw']))
-    assert Counter(r['decision'] for r in audit)=={'retained_depth':275,'review_native_grid_crosswalk':282,'excluded_missing':75}
-    assert len({r['site_id'] for r in retained})==39
+    assert Counter(r['decision'] for r in audit)=={'retained_depth':557,'excluded_missing':75}
+    assert len({r['site_id'] for r in retained})==79
     write('processed_schuuring_2024.csv',retained);write('processing_audit.csv',audit)
-    print('Schuuring_2024: 632 rows -> 275 retained; 282 numeric spatial holds; 75 missing. 39 plots at two grid positions.')
+    print('Schuuring_2024: 632 rows -> 557 retained; 75 missing. 79 plots at two individual grid positions plus one shared two-grid site position.')
 
 if __name__=='__main__':main()

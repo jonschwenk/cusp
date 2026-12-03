@@ -1,0 +1,431 @@
+Date,Year,Parcelle,Fertilization,Grazing,Thaw_depth
+0017-06-30,17,ROC7,Control,Ungrazed,14
+0017-06-30,17,ROC7,Control,Grazed,16
+0017-06-30,17,ROC7,High P,Ungrazed,1
+0017-06-30,17,ROC7,High P,Grazed,10
+0017-06-30,17,ROC7,High N+P,Ungrazed,10
+0017-06-30,17,ROC7,High N+P,Grazed,11
+0017-06-30,17,ROC7,High N,Grazed,15
+0017-06-30,17,ROC8,High P,Ungrazed,15
+0017-06-30,17,ROC8,High P,Grazed,19
+0017-06-30,17,ROC8,High N+P,Ungrazed,5
+0017-06-30,17,ROC8,High N+P,Grazed,16
+0017-06-30,17,ROC8,Low N,Ungrazed,16
+0017-06-30,17,ROC8,Low N,Grazed,18
+0017-06-30,17,ROC8,High N,Ungrazed,15
+0017-06-30,17,ROC8,High N,Grazed,16
+0017-07-02,17,ROC6,Control,Ungrazed,17
+0017-07-02,17,ROC6,Control,Grazed,16
+0017-07-02,17,ROC6,High P,Ungrazed,13
+0017-07-02,17,ROC6,High P,Grazed,16
+0017-07-02,17,ROC6,High N+P,Ungrazed,16
+0017-07-02,17,ROC6,High N+P,Grazed,18
+0017-07-02,17,ROC6,Low N,Ungrazed,20
+0017-07-02,17,ROC6,Low N,Grazed,20
+0017-07-02,17,ROC6,High N,Ungrazed,4
+0017-07-02,17,ROC6,High N,Grazed,17
+0017-07-06,17,ROC7,Low N,Ungrazed,21
+0017-07-06,17,ROC7,Low N,Grazed,20
+0017-07-07,17,ROC3,Control,Ungrazed,15
+0017-07-07,17,ROC3,Control,Grazed,18
+0017-07-07,17,ROC3,High P,Ungrazed,27
+0017-07-07,17,ROC3,High P,Grazed,29
+0017-07-07,17,ROC3,High N+P,Ungrazed,1
+0017-07-07,17,ROC3,High N+P,Grazed,2
+0017-07-07,17,ROC3,Low N,Ungrazed,21
+0017-07-07,17,ROC3,Low N,Grazed,17
+0017-07-07,17,ROC3,High N,Ungrazed,27
+0017-07-07,17,ROC3,High N,Grazed,29
+0017-07-11,17,ROC7,High P,Ungrazed,17
+0017-07-11,17,ROC7,High N,Ungrazed,2.5
+0017-07-16,17,ROC3,High N+P,Ungrazed,2
+0017-07-16,17,ROC3,High N+P,Grazed,5
+0017-08-01,17,ROC6,Control,Ungrazed,20
+0017-08-01,17,ROC6,Control,Grazed,30
+0017-08-01,17,ROC6,High P,Ungrazed,23
+0017-08-01,17,ROC6,High P,Grazed,27
+0017-08-01,17,ROC6,High N+P,Ungrazed,15
+0017-08-01,17,ROC6,High N+P,Grazed,27
+0017-08-01,17,ROC6,Low N,Ungrazed,26
+0017-08-01,17,ROC6,Low N,Grazed,27
+0017-08-01,17,ROC6,High N,Ungrazed,15
+0017-08-01,17,ROC6,High N,Grazed,27
+0017-08-01,17,ROC7,Control,Ungrazed,24
+0017-08-01,17,ROC7,Control,Grazed,28
+0017-08-01,17,ROC7,High P,Ungrazed,11
+0017-08-01,17,ROC7,High P,Grazed,23
+0017-08-01,17,ROC7,High N+P,Ungrazed,16
+0017-08-01,17,ROC7,High N+P,Grazed,16
+0017-08-01,17,ROC7,Low N,Ungrazed,16
+0017-08-01,17,ROC7,Low N,Grazed,16
+0017-08-01,17,ROC7,High N,Ungrazed,11
+0017-08-01,17,ROC7,High N,Grazed,25
+0017-08-01,17,ROC8,High P,Ungrazed,25
+0017-08-01,17,ROC8,High P,Grazed,36
+0017-08-01,17,ROC8,High N+P,Ungrazed,15
+0017-08-01,17,ROC8,High N+P,Grazed,27
+0017-08-01,17,ROC8,Low N,Ungrazed,31
+0017-08-01,17,ROC8,Low N,Grazed,33
+0017-08-01,17,ROC8,High N,Ungrazed,31
+0017-08-01,17,ROC8,High N,Grazed,29
+0018-07-13,18,ROC7,Control,Ungrazed,17
+0018-07-13,18,ROC7,Control,Grazed,20
+0018-07-13,18,ROC7,High P,Ungrazed,14
+0018-07-13,18,ROC7,High P,Grazed,9.5
+0018-07-13,18,ROC7,High N+P,Ungrazed,25
+0018-07-13,18,ROC7,High N+P,Grazed,18.5
+0018-07-13,18,ROC7,Low N,Ungrazed,24.5
+0018-07-13,18,ROC7,Low N,Grazed,23.5
+0018-07-13,18,ROC7,High N,Ungrazed,10
+0018-07-13,18,ROC7,High N,Grazed,20.5
+0018-07-14,18,ROC6,Control,Ungrazed,16
+0018-07-14,18,ROC6,Control,Grazed,19.5
+0018-07-14,18,ROC6,High P,Ungrazed,18
+0018-07-14,18,ROC6,High P,Grazed,20
+0018-07-14,18,ROC6,High N+P,Ungrazed,8
+0018-07-14,18,ROC6,High N+P,Grazed,20
+0018-07-14,18,ROC6,Low N,Ungrazed,21
+0018-07-14,18,ROC6,Low N,Grazed,21
+0018-07-14,18,ROC6,High N,Ungrazed,11
+0018-07-14,18,ROC6,High N,Grazed,20
+0018-07-14,18,ROC8,Control,Ungrazed,16
+0018-07-14,18,ROC8,Control,Grazed,19.5
+0018-07-14,18,ROC8,High P,Ungrazed,16
+0018-07-14,18,ROC8,High P,Grazed,23.5
+0018-07-14,18,ROC8,High N+P,Ungrazed,17.5
+0018-07-14,18,ROC8,High N+P,Grazed,18
+0018-07-14,18,ROC8,Low N,Ungrazed,21.5
+0018-07-14,18,ROC8,Low N,Grazed,17.5
+0018-07-14,18,ROC8,High N,Ungrazed,20
+0018-07-14,18,ROC8,High N,Grazed,18.5
+0018-07-16,18,ROC3,Control,Ungrazed,22.5
+0018-07-16,18,ROC3,Control,Grazed,25
+0018-07-16,18,ROC3,High P,Ungrazed,9
+0018-07-16,18,ROC3,High P,Grazed,17.5
+0018-07-16,18,ROC3,High N+P,Ungrazed,1
+0018-07-16,18,ROC3,High N+P,Grazed,5.5
+0018-07-16,18,ROC3,Low N,Ungrazed,14
+0018-07-16,18,ROC3,Low N,Grazed,20
+0018-07-16,18,ROC3,High N,Ungrazed,23.5
+0018-07-16,18,ROC3,High N,Grazed,25.5
+0018-07-17,18,ROC7,Control,Ungrazed,18
+0018-07-17,18,ROC7,Control,Grazed,21
+0018-07-17,18,ROC7,High P,Ungrazed,7
+0018-07-17,18,ROC7,High P,Grazed,14.5
+0018-07-17,18,ROC7,High N+P,Ungrazed,21.5
+0018-07-17,18,ROC7,High N+P,Grazed,18.5
+0018-07-17,18,ROC7,Low N,Ungrazed,23
+0018-07-17,18,ROC7,Low N,Grazed,24.5
+0018-07-17,18,ROC7,High N,Ungrazed,1.5
+0018-07-17,18,ROC7,High N,Grazed,20
+0018-07-17,18,ROC8,Control,Ungrazed,18.5
+0018-07-17,18,ROC8,Control,Grazed,22
+0018-07-17,18,ROC8,High P,Ungrazed,19
+0018-07-17,18,ROC8,High P,Grazed,24
+0018-07-17,18,ROC8,High N+P,Ungrazed,20
+0018-07-17,18,ROC8,High N+P,Grazed,20.5
+0018-07-17,18,ROC8,Low N,Ungrazed,22
+0018-07-17,18,ROC8,Low N,Grazed,23
+0018-07-17,18,ROC8,High N,Ungrazed,22.5
+0018-07-17,18,ROC8,High N,Grazed,22
+0018-07-20,18,ROC6,Control,Ungrazed,20.5
+0018-07-20,18,ROC6,Control,Grazed,23
+0018-07-20,18,ROC6,High P,Ungrazed,20.5
+0018-07-20,18,ROC6,High P,Grazed,22
+0018-07-20,18,ROC6,High N+P,Ungrazed,17.5
+0018-07-20,18,ROC6,High N+P,Grazed,22.5
+0018-07-20,18,ROC6,Low N,Ungrazed,23
+0018-07-20,18,ROC6,Low N,Grazed,23.5
+0018-07-20,18,ROC6,High N,Ungrazed,13
+0018-07-20,18,ROC6,High N,Grazed,24
+0018-07-23,18,ROC8,Control,Ungrazed,23.5
+0018-07-23,18,ROC8,Control,Grazed,25.5
+0018-07-23,18,ROC8,High P,Ungrazed,31
+0018-07-23,18,ROC8,High P,Grazed,32.5
+0018-07-23,18,ROC8,High N+P,Ungrazed,26
+0018-07-23,18,ROC8,Low N,Ungrazed,28.5
+0018-07-23,18,ROC8,Low N,Grazed,31
+0018-07-23,18,ROC8,High N,Ungrazed,29.5
+0018-07-23,18,ROC8,High N,Grazed,30.5
+0018-07-26,18,ROC3,Control,Ungrazed,33
+0018-07-26,18,ROC3,Control,Grazed,23.5
+0018-07-26,18,ROC3,High P,Ungrazed,23
+0018-07-26,18,ROC3,High P,Grazed,15.5
+0018-07-26,18,ROC3,High N+P,Ungrazed,6.5
+0018-07-26,18,ROC3,High N+P,Grazed,12.5
+0018-07-26,18,ROC3,Low N,Ungrazed,18.5
+0018-07-26,18,ROC3,Low N,Grazed,30.5
+0018-07-26,18,ROC3,High N,Ungrazed,32
+0018-07-26,18,ROC3,High N,Grazed,35.5
+0018-07-30,18,ROC7,Control,Ungrazed,27
+0018-07-30,18,ROC7,Control,Grazed,31
+0018-07-30,18,ROC7,High P,Ungrazed,15
+0018-07-30,18,ROC7,High P,Grazed,19
+0018-07-30,18,ROC7,High N+P,Ungrazed,32.5
+0018-07-30,18,ROC7,High N+P,Grazed,29
+0018-07-30,18,ROC7,Low N,Ungrazed,36
+0018-07-30,18,ROC7,Low N,Grazed,33
+0018-07-30,18,ROC7,High N,Ungrazed,14
+0018-07-30,18,ROC7,High N,Grazed,28
+0018-08-01,18,ROC6,Control,Ungrazed,23.5
+0018-08-01,18,ROC6,Control,Grazed,25
+0018-08-01,18,ROC6,High P,Ungrazed,25
+0018-08-01,18,ROC6,High P,Grazed,27.5
+0018-08-01,18,ROC6,High N+P,Ungrazed,8
+0018-08-01,18,ROC6,High N+P,Grazed,26
+0018-08-01,18,ROC6,Low N,Ungrazed,27.5
+0018-08-01,18,ROC6,Low N,Grazed,26.5
+0018-08-01,18,ROC6,High N,Ungrazed,21
+0018-08-01,18,ROC6,High N,Grazed,26
+0019-06-12,19,ROC7,Control,Ungrazed,9
+0019-06-12,19,ROC7,Control,Grazed,9.5
+0019-06-12,19,ROC7,High P,Ungrazed,4
+0019-06-12,19,ROC7,High P,Grazed,6.5
+0019-06-12,19,ROC7,High N+P,Ungrazed,5
+0019-06-12,19,ROC7,High N+P,Grazed,5.5
+0019-06-12,19,ROC7,Low N,Ungrazed,7
+0019-06-12,19,ROC7,Low N,Grazed,9.5
+0019-06-17,19,ROC6,Control,Ungrazed,12
+0019-06-17,19,ROC6,Control,Grazed,13.5
+0019-06-17,19,ROC6,High P,Ungrazed,13
+0019-06-17,19,ROC6,High P,Grazed,14
+0019-06-17,19,ROC6,High N+P,Ungrazed,5.5
+0019-06-17,19,ROC6,High N+P,Grazed,14
+0019-06-17,19,ROC6,Low N,Ungrazed,15.5
+0019-06-17,19,ROC6,Low N,Grazed,15.5
+0019-06-17,19,ROC6,High N,Ungrazed,7.5
+0019-06-17,19,ROC6,High N,Grazed,14.5
+0019-06-22,19,ROC3,Control,Ungrazed,14
+0019-06-22,19,ROC3,Control,Grazed,15
+0019-06-22,19,ROC3,High P,Ungrazed,21
+0019-06-22,19,ROC3,High P,Grazed,11
+0019-06-22,19,ROC3,High N+P,Ungrazed,2.5
+0019-06-22,19,ROC3,High N+P,Grazed,9
+0019-06-22,19,ROC3,Low N,Ungrazed,17
+0019-06-22,19,ROC3,Low N,Grazed,16
+0019-06-22,19,ROC3,High N,Ungrazed,14.5
+0019-06-22,19,ROC3,High N,Grazed,14
+0019-06-25,19,ROC6,Control,Ungrazed,15
+0019-06-25,19,ROC6,Control,Grazed,17
+0019-06-25,19,ROC6,High P,Ungrazed,14
+0019-06-25,19,ROC6,High P,Grazed,17
+0019-06-25,19,ROC6,High N+P,Ungrazed,10
+0019-06-25,19,ROC6,High N+P,Grazed,15
+0019-06-25,19,ROC6,Low N,Ungrazed,18
+0019-06-25,19,ROC6,Low N,Grazed,18
+0019-06-25,19,ROC6,High N,Ungrazed,14
+0019-06-25,19,ROC6,High N,Grazed,17
+0019-06-30,19,ROC3,Control,Ungrazed,19
+0019-06-30,19,ROC3,Control,Grazed,20
+0019-06-30,19,ROC3,High P,Ungrazed,24
+0019-06-30,19,ROC3,High P,Grazed,12
+0019-06-30,19,ROC3,High N+P,Ungrazed,2
+0019-06-30,19,ROC3,High N+P,Grazed,7
+0019-06-30,19,ROC3,Low N,Ungrazed,21
+0019-06-30,19,ROC3,Low N,Grazed,21
+0019-06-30,19,ROC3,High N,Ungrazed,18
+0019-06-30,19,ROC3,High N,Grazed,20
+0019-07-02,19,ROC7,Control,Ungrazed,20
+0019-07-02,19,ROC7,Control,Grazed,21
+0019-07-02,19,ROC7,High P,Ungrazed,10
+0019-07-02,19,ROC7,High P,Grazed,17
+0019-07-02,19,ROC7,High N+P,Ungrazed,22
+0019-07-02,19,ROC7,High N+P,Grazed,16
+0019-07-02,19,ROC7,Low N,Ungrazed,25
+0019-07-02,19,ROC7,Low N,Grazed,21
+0019-07-02,19,ROC7,High N,Ungrazed,10
+0019-07-02,19,ROC7,High N,Grazed,24
+0019-07-04,19,ROC6,Control,Ungrazed,23
+0019-07-04,19,ROC6,Control,Grazed,19
+0019-07-04,19,ROC6,High P,Ungrazed,24
+0019-07-04,19,ROC6,High P,Grazed,24
+0019-07-04,19,ROC6,High N+P,Ungrazed,8
+0019-07-04,19,ROC6,High N+P,Grazed,22
+0019-07-04,19,ROC6,Low N,Ungrazed,24
+0019-07-04,19,ROC6,Low N,Grazed,23
+0019-07-04,19,ROC6,High N,Ungrazed,18
+0019-07-04,19,ROC6,High N,Grazed,25
+0019-07-07,19,ROC8,Control,Ungrazed,25
+0019-07-07,19,ROC8,Control,Grazed,28
+0019-07-07,19,ROC8,High P,Ungrazed,25
+0019-07-07,19,ROC8,High P,Grazed,31
+0019-07-07,19,ROC8,High N+P,Ungrazed,22
+0019-07-07,19,ROC8,High N+P,Grazed,27
+0019-07-07,19,ROC8,Low N,Ungrazed,23
+0019-07-07,19,ROC8,Low N,Grazed,26
+0019-07-07,19,ROC8,High N,Ungrazed,26
+0019-07-07,19,ROC8,High N,Grazed,25.5
+0019-07-09,19,ROC6,Control,Ungrazed,22
+0019-07-09,19,ROC6,Control,Grazed,26
+0019-07-09,19,ROC6,High P,Ungrazed,24
+0019-07-09,19,ROC6,High P,Grazed,26
+0019-07-09,19,ROC6,High N+P,Ungrazed,9
+0019-07-09,19,ROC6,High N+P,Grazed,24
+0019-07-09,19,ROC6,Low N,Ungrazed,24
+0019-07-09,19,ROC6,Low N,Grazed,27
+0019-07-09,19,ROC6,High N,Ungrazed,16
+0019-07-09,19,ROC6,High N,Grazed,25
+0019-07-10,19,ROC3,Control,Ungrazed,30
+0019-07-10,19,ROC3,Control,Grazed,33
+0019-07-10,19,ROC3,High P,Ungrazed,29
+0019-07-10,19,ROC3,High P,Grazed,26
+0019-07-10,19,ROC3,High N+P,Ungrazed,6
+0019-07-10,19,ROC3,High N+P,Grazed,13
+0019-07-10,19,ROC3,Low N,Ungrazed,30
+0019-07-10,19,ROC3,Low N,Grazed,29
+0019-07-10,19,ROC3,High N,Ungrazed,31
+0019-07-10,19,ROC3,High N,Grazed,31
+0019-07-11,19,ROC7,Control,Ungrazed,23
+0019-07-11,19,ROC7,Control,Grazed,24
+0019-07-11,19,ROC7,High P,Ungrazed,13
+0019-07-11,19,ROC7,High P,Grazed,22
+0019-07-11,19,ROC7,High N+P,Ungrazed,27
+0019-07-11,19,ROC7,High N+P,Grazed,17
+0019-07-11,19,ROC7,Low N,Ungrazed,27
+0019-07-11,19,ROC7,Low N,Grazed,25
+0019-07-11,19,ROC7,High N,Ungrazed,10
+0019-07-11,19,ROC7,High N,Grazed,29
+0019-07-11,19,ROC8,Control,Ungrazed,26
+0019-07-11,19,ROC8,Control,Grazed,29
+0019-07-11,19,ROC8,High P,Ungrazed,28
+0019-07-11,19,ROC8,High P,Grazed,33
+0019-07-11,19,ROC8,High N+P,Ungrazed,24
+0019-07-11,19,ROC8,High N+P,Grazed,28
+0019-07-11,19,ROC8,Low N,Ungrazed,27
+0019-07-11,19,ROC8,Low N,Grazed,28
+0019-07-11,19,ROC8,High N,Ungrazed,29
+0019-07-11,19,ROC8,High N,Grazed,26
+0019-07-15,19,ROC7,Control,Ungrazed,25
+0019-07-15,19,ROC7,Control,Grazed,28
+0019-07-15,19,ROC7,High P,Ungrazed,15
+0019-07-15,19,ROC7,High P,Grazed,23
+0019-07-15,19,ROC7,High N+P,Ungrazed,30
+0019-07-15,19,ROC7,High N+P,Grazed,18
+0019-07-15,19,ROC7,Low N,Ungrazed,28
+0019-07-15,19,ROC7,Low N,Grazed,28
+0019-07-15,19,ROC7,High N,Ungrazed,14
+0019-07-15,19,ROC7,High N,Grazed,30
+0019-07-15,19,ROC8,Control,Ungrazed,28
+0019-07-15,19,ROC8,Control,Grazed,32
+0019-07-15,19,ROC8,High P,Ungrazed,30
+0019-07-15,19,ROC8,High P,Grazed,35
+0019-07-15,19,ROC8,High N+P,Ungrazed,30
+0019-07-15,19,ROC8,High N+P,Grazed,30
+0019-07-15,19,ROC8,Low N,Ungrazed,28
+0019-07-15,19,ROC8,Low N,Grazed,30
+0019-07-15,19,ROC8,High N,Ungrazed,32
+0019-07-15,19,ROC8,High N,Grazed,29
+0019-07-16,19,ROC3,Control,Ungrazed,35
+0019-07-16,19,ROC3,Control,Grazed,35
+0019-07-16,19,ROC3,High P,Ungrazed,30
+0019-07-16,19,ROC3,High P,Grazed,28
+0019-07-16,19,ROC3,High N+P,Ungrazed,7
+0019-07-16,19,ROC3,High N+P,Grazed,16
+0019-07-16,19,ROC3,Low N,Ungrazed,32
+0019-07-16,19,ROC3,Low N,Grazed,31
+0019-07-16,19,ROC3,High N,Ungrazed,33
+0019-07-16,19,ROC3,High N,Grazed,33
+0019-07-17,19,ROC6,Control,Ungrazed,25
+0019-07-17,19,ROC6,Control,Grazed,27
+0019-07-17,19,ROC6,High P,Ungrazed,26
+0019-07-17,19,ROC6,High P,Grazed,30
+0019-07-17,19,ROC6,High N+P,Ungrazed,12
+0019-07-17,19,ROC6,High N+P,Grazed,28
+0019-07-17,19,ROC6,Low N,Ungrazed,30
+0019-07-17,19,ROC6,Low N,Grazed,30
+0019-07-17,19,ROC6,High N,Ungrazed,22
+0019-07-17,19,ROC6,High N,Grazed,27
+0019-07-19,19,ROC7,Control,Ungrazed,28
+0019-07-19,19,ROC7,Control,Grazed,29
+0019-07-19,19,ROC7,High P,Ungrazed,17
+0019-07-19,19,ROC7,High P,Grazed,25
+0019-07-19,19,ROC7,High N+P,Ungrazed,32
+0019-07-19,19,ROC7,High N+P,Grazed,18
+0019-07-19,19,ROC7,Low N,Ungrazed,31
+0019-07-19,19,ROC7,Low N,Grazed,30
+0019-07-19,19,ROC7,High N,Ungrazed,15
+0019-07-19,19,ROC7,High N,Grazed,32
+0019-07-19,19,ROC8,Control,Ungrazed,31
+0019-07-19,19,ROC8,Control,Grazed,33
+0019-07-19,19,ROC8,High P,Ungrazed,34
+0019-07-19,19,ROC8,High P,Grazed,35
+0019-07-19,19,ROC8,High N+P,Ungrazed,30
+0019-07-19,19,ROC8,High N+P,Grazed,32
+0019-07-19,19,ROC8,Low N,Ungrazed,30
+0019-07-19,19,ROC8,Low N,Grazed,32
+0019-07-19,19,ROC8,High N,Ungrazed,31
+0019-07-19,19,ROC8,High N,Grazed,31
+0019-07-22,19,ROC6,Control,Ungrazed,27
+0019-07-22,19,ROC6,Control,Grazed,28
+0019-07-22,19,ROC6,High P,Ungrazed,29
+0019-07-22,19,ROC6,High P,Grazed,29
+0019-07-22,19,ROC6,High N+P,Ungrazed,12
+0019-07-22,19,ROC6,High N+P,Grazed,29
+0019-07-22,19,ROC6,Low N,Ungrazed,30
+0019-07-22,19,ROC6,Low N,Grazed,31
+0019-07-22,19,ROC6,High N,Ungrazed,23
+0019-07-22,19,ROC6,High N,Grazed,29
+0019-07-25,19,ROC3,Control,Ungrazed,36
+0019-07-25,19,ROC3,Control,Grazed,36
+0019-07-25,19,ROC3,High N+P,Ungrazed,7
+0019-07-25,19,ROC3,High N+P,Grazed,17
+0019-08-04,19,ROC6,Control,Ungrazed,33
+0019-08-04,19,ROC6,Control,Grazed,34
+0019-08-04,19,ROC6,High P,Ungrazed,38
+0019-08-04,19,ROC6,High P,Grazed,38
+0019-08-04,19,ROC6,High N+P,Ungrazed,30
+0019-08-04,19,ROC6,High N+P,Grazed,36
+0019-08-04,19,ROC6,Low N,Ungrazed,37
+0019-08-04,19,ROC6,Low N,Grazed,38
+0019-08-04,19,ROC6,High N,Ungrazed,34
+0019-08-04,19,ROC6,High N,Grazed,39
+0019-08-06,19,ROC3,Control,Ungrazed,45
+0019-08-06,19,ROC3,Control,Grazed,42
+0019-08-06,19,ROC3,High P,Ungrazed,41
+0019-08-06,19,ROC3,High P,Grazed,37
+0019-08-06,19,ROC3,High N+P,Ungrazed,26
+0019-08-06,19,ROC3,High N+P,Grazed,22
+0019-08-06,19,ROC3,Low N,Ungrazed,40
+0019-08-06,19,ROC3,Low N,Grazed,42
+0019-08-06,19,ROC3,High N,Ungrazed,43
+0019-08-06,19,ROC3,High N,Grazed,41
+0019-08-11,19,ROC6,Control,Ungrazed,40
+0019-08-11,19,ROC6,Control,Grazed,34
+0019-08-11,19,ROC6,High P,Ungrazed,42
+0019-08-11,19,ROC6,High P,Grazed,42
+0019-08-11,19,ROC6,High N+P,Ungrazed,37
+0019-08-11,19,ROC6,High N+P,Grazed,38
+0019-08-11,19,ROC6,Low N,Ungrazed,41
+0019-08-11,19,ROC6,Low N,Grazed,41
+0019-08-11,19,ROC6,High N,Ungrazed,44
+0019-08-11,19,ROC6,High N,Grazed,38
+0019-08-11,19,ROC8,Control,Ungrazed,40
+0019-08-11,19,ROC8,Control,Grazed,43
+0019-08-11,19,ROC8,High P,Ungrazed,50
+0019-08-11,19,ROC8,High P,Grazed,53
+0019-08-11,19,ROC8,High N+P,Ungrazed,43
+0019-08-11,19,ROC8,High N+P,Grazed,42
+0019-08-11,19,ROC8,Low N,Ungrazed,46
+0019-08-11,19,ROC8,Low N,Grazed,46
+0019-08-11,19,ROC8,High N,Ungrazed,45
+0019-08-11,19,ROC8,High N,Grazed,44
+0019-08-13,19,ROC7,Control,Ungrazed,39
+0019-08-13,19,ROC7,Control,Grazed,41
+0019-08-13,19,ROC7,High P,Ungrazed,36
+0019-08-13,19,ROC7,High P,Grazed,39
+0019-08-13,19,ROC7,High N+P,Ungrazed,47
+0019-08-13,19,ROC7,High N+P,Grazed,34
+0019-08-13,19,ROC7,Low N,Ungrazed,37
+0019-08-13,19,ROC7,Low N,Grazed,40
+0019-08-13,19,ROC7,High N,Ungrazed,32
+0019-08-13,19,ROC7,High N,Grazed,40
+0019-08-13,19,ROC8,Control,Ungrazed,41
+0019-08-13,19,ROC8,Control,Grazed,45
+0019-08-13,19,ROC8,High P,Ungrazed,51
+0019-08-13,19,ROC8,High P,Grazed,53
+0019-08-13,19,ROC8,High N+P,Ungrazed,43
+0019-08-13,19,ROC8,High N+P,Grazed,43
+0019-08-13,19,ROC8,Low N,Ungrazed,48
+0019-08-13,19,ROC8,Low N,Grazed,46
+0019-08-13,19,ROC8,High N,Ungrazed,45
+0019-08-13,19,ROC8,High N,Grazed,45

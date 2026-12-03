@@ -1,0 +1,26 @@
+{
+  "retained": 36,
+  "coordinate_pairs": 36,
+  "date_min": "2025-08-02",
+  "date_max": "2025-08-02",
+  "bounded_nondetections": 0,
+  "presence_only": 0,
+  "thaw_depth": {
+    "n": 36,
+    "min_cm": 35.0,
+    "median_cm": 69.5,
+    "max_cm": 93.0
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  }
+}

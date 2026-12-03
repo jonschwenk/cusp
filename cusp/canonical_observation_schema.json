@@ -55,7 +55,10 @@
       "type": "integer",
       "nullable": false,
       "description": "Permafrost presence indicator.",
-      "values": [0, 1]
+      "values": [
+        0,
+        1
+      ]
     },
     {
       "name": "thaw_depth",
@@ -177,7 +180,15 @@
         "Kolari_2026",
         "Voigt_2023",
         "Yamal_2007_2008",
-        "Schuuring_2024"
+        "Schuuring_2024",
+        "DGGS_2025_NPRA",
+        "Palmtag_2022",
+        "Schneider_2021_Mongolia",
+        "Deschamps_2022",
+        "Amec_2018_Inuvik",
+        "Stantec_2023_Iqaluit",
+        "DOWL_2009_Haines",
+        "Loranty_2018"
       ]
     },
     "method": {

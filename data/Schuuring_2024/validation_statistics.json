@@ -1,14 +1,34 @@
 {
-  "retained": 275,
-  "coordinate_pairs": 2,
-  "plots": 39,
+  "retained": 557,
+  "coordinate_pairs": 3,
+  "plots": 79,
   "date_min": "2021-05-31",
   "date_max": "2021-08-16",
-  "thaw_depth_n": 275,
+  "thaw_depth_n": 557,
   "thaw_depth_min_cm": 1.0,
-  "thaw_depth_median_cm": 67.0,
-  "thaw_depth_max_cm": 111.5,
+  "thaw_depth_median_cm": 60.0,
+  "thaw_depth_max_cm": 128.0,
   "bounded_nondetections": 0,
-  "held_numeric_grid_crosswalk": 282,
-  "missing_measurements": 75
+  "held_numeric_grid_crosswalk": 0,
+  "coarse_two_grid_rows": 282,
+  "missing_measurements": 75,
+  "presence_only": 0,
+  "thaw_depth": {
+    "n": 557,
+    "min_cm": 1.0,
+    "median_cm": 60.0,
+    "max_cm": 128.0
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  }
 }

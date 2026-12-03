@@ -1,21 +1,21 @@
 site_id,date,lat,lon,header_lat,header_lon,source_penetration_cm,source_device,source_comment,laboratory_rows,decision
 Churchill_WAP27-1B,2023-08-15,57.610471,-93.991276,57.610470,-93.991280,286,Metal boxes; SIPRE corer,Permafrost; thaw depth 50 cm,286,retained_explicit_thaw
 Wapusk_1994B-TB,2025-08-13,57.510230,-93.902530,57.510230,-93.902530,263,Metal boxes; SIPRE corer,Permafrost; thaw depth 40 cm,89,retained_explicit_thaw
-Wapusk_CF7,2024-07-18,58.134033,-92.864107,58.134030,-92.864110,28,Metal boxes (MBOX),No permafrost,10,review_no_permafrost_limit
-Wapusk_CF8,2024-07-18,58.133262,-92.865413,58.133260,-92.865410,39,Metal boxes (MBOX),No permafrost,13,review_no_permafrost_limit
-Wapusk_HLG-1,2025-03-18,58.623072,-93.813732,58.623070,-93.813730,52,SIPRE corer (SIPREC),No permafrost,18,review_no_permafrost_limit
+Wapusk_CF7,2024-07-18,58.134033,-92.864107,58.134030,-92.864110,28,Metal boxes (MBOX),No permafrost,10,retained_profile_bound
+Wapusk_CF8,2024-07-18,58.133262,-92.865413,58.133260,-92.865410,39,Metal boxes (MBOX),No permafrost,13,retained_profile_bound
+Wapusk_HLG-1,2025-03-18,58.623072,-93.813732,58.623070,-93.813730,52,SIPRE corer (SIPREC),No permafrost,18,retained_profile_bound
 Wapusk_IW1,2024-07-17,58.288903,-93.473413,58.288900,-93.473410,116,Metal boxes; SIPRE corer,Permafrost; thaw depth 32 cm,116,retained_explicit_thaw
 Wapusk_IW4,2024-07-17,58.294493,-93.452422,58.294490,-93.452420,94,Metal boxes; SIPRE corer,Permafrost; thaw depth 28 cm,32,retained_explicit_thaw
-Wapusk_LMF6,2024-07-18,58.169440,-93.144633,58.169440,-93.144630,38,Metal boxes (MBOX),No permafrost,13,review_no_permafrost_limit
+Wapusk_LMF6,2024-07-18,58.169440,-93.144633,58.169440,-93.144630,38,Metal boxes (MBOX),No permafrost,13,retained_profile_bound
 Wapusk_LSW9,2025-08-17,57.751970,-92.944020,57.751970,-92.944020,78,Metal boxes; SIPRE corer,Permafrost; thaw depth 50 cm,26,retained_explicit_thaw
 Wapusk_LSW10,2024-07-19,57.588435,-92.737215,57.588430,-92.737220,73,Metal boxes; SIPRE corer,Permafrost; thaw depth 32 cm,25,retained_explicit_thaw
 Wapusk_OWL_2.1,2023-08-14,57.710350,-93.361020,57.710350,-93.361020,169,Metal boxes; SIPRE corer,Permafrost; thaw depth 38 cm,167,retained_explicit_thaw
 Wapusk_PF5,2024-07-18,58.154935,-93.152418,58.154940,-93.152420,59,Metal boxes; SIPRE corer,Permafrost; thaw depth 43 cm,20,retained_explicit_thaw
-Wapusk_PF12,2024-07-20,58.161156,-93.229280,58.161160,-93.229280,52,Metal boxes (MBOX),No permafrost,18,review_no_permafrost_limit
+Wapusk_PF12,2024-07-20,58.161156,-93.229280,58.161160,-93.229280,52,Metal boxes (MBOX),No permafrost,18,retained_profile_bound
 Wapusk_SBF1,2024-08-19,57.882780,-93.513150,57.882780,-93.513150,145,Metal boxes; SIPRE corer,Permafrost; thaw depth 43 cm,49,retained_explicit_thaw
-Wapusk_SKID1,2025-03-20,57.848140,-93.381710,57.848140,-93.381710,85,SIPRE corer (SIPREC),"Permafrost; collected in winter, thus no thaw depth measurement",29,review_winter_presence
-Wapusk_SLF4,2024-08-19,57.531930,-93.910830,57.531930,-93.910830,40,Metal boxes (MBOX),No permafrost,14,review_no_permafrost_limit
+Wapusk_SKID1,2025-03-20,57.848140,-93.381710,57.848140,-93.381710,85,SIPRE corer (SIPREC),"Permafrost; collected in winter, thus no thaw depth measurement",29,retained_winter_presence
+Wapusk_SLF4,2024-08-19,57.531930,-93.910830,57.531930,-93.910830,40,Metal boxes (MBOX),No permafrost,14,retained_profile_bound
 Wapusk_SLF5,2024-08-21,58.496550,-93.643040,58.496550,-93.643040,76,Metal boxes; SIPRE corer,Permafrost; thaw depth 29 cm,26,retained_explicit_thaw
-Wapusk_SSF11,2024-07-20,58.142019,-93.078173,58.142020,-93.078170,26,Metal boxes (MBOX),No permafrost,9,review_no_permafrost_limit
+Wapusk_SSF11,2024-07-20,58.142019,-93.078173,58.142020,-93.078170,26,Metal boxes (MBOX),No permafrost,9,retained_profile_bound
 Wapusk_WAP05B,2023-08-10,58.343073,-93.269232,58.343070,-93.269230,114,Metal boxes; SIPRE corer,Permafrost; thaw depth 45 cm,114,retained_explicit_thaw
 Wapusk_WAP34A,2023-08-12,58.046339,-93.658058,58.046340,-93.658060,183,Metal boxes; SIPRE corer,Permaforst; thaw depth 43 cm,183,retained_explicit_thaw

@@ -1,0 +1,32 @@
+"""
+metadata_schema_version = 1
+source_key = "DGGS_2025_NPRA"
+release_clearance = "needs_review"
+permission_basis = "public_repository_terms"
+original_author = "Codex"
+last_substantive_update = "2026-12-02"
+source_dataset = "Crawford, N.E.; Montayne, Simone; Stokes, T.B.; Hubbard, T.D. (2026). Catalog of drill log cards and sample images from USGS seismic shothole sites in the National Petroleum Reserve - Alaska (1974-1981). DGGS RDF2025-18 v2. https://doi.org/10.14509/32137. Original catalog ZIP https://dggs.alaska.gov/webpubs/data/rdf2025_018v2_shothole_sample_catalog.zip. Source key retains the report-series year2025; accessed v2 was published2026."
+processing_assumptions = ["Retain 23 original holes with explicit driller permafrost labels, verified visually against every original card. Interpret as source-classified presence bounded by the labelled interval bottom (UB/PA), never exact thaw or persistent permafrost-table depths. The 17 intervals beginning at zero do not establish a summer surface boundary; the six deeper intervals remain explicitly deeper evidence.", "Card interval endpoints are lithological descriptions; no sharp frozen-front depth or non-detection above a permafrost-labelled interval is invented. Method unknown/MU because the drilling equipment is not specified. Catalogue coordinates explicitly WGS84.", "Correct hole177 line62-75 bottom from catalog 65 ft to visually verified original 40 ft, preserving both and RC. Previously hard-to-read hole14 can be read in the full-resolution original: 40-90 ft permafrost."]
+temporal_handling = ["Read month/day from original photos for 20 cards. Recover campaign year1975 from the documented seismic-line convention: NOAA1986 catalog, printed p33, states that the final two line-number digits designate year. Original line suffix75 therefore means1975. Combine that archive-derived year with photographed month/day; those20 dates are not approximate. The year is not printed on the cards themselves.", "Three undated cards (line63 holes39,40,43) use representative July1 of documented campaign year with DA/DS and explicit full-year interval. Other records preserve actual card month/day with the inferred year. Never use catalog publication year2025."]
+spatial_handling = ["Use unchanged catalog WGS84 shot-hole coordinates. Preserve native hole, seismic line and interval IDs; no site centroid or coordinate transformation is needed. CF preserves provider warning of unquantified historical location errors of hundreds of metres or more."]
+manual_steps = ["Audit the full original file geodatabase with engineering/audit_npra.py; extract the 23 explicit permafrost records from 31,357 interval notes. Download and visually inspect all23 linked original card photos. Preserve photo URLs and original SHA256 in card_verification.csv rather than committing large specimen photographs."]
+known_limitations = ["Driller labels are field interpretation, not an independent two-year thermal record. Winter observations have no measured summer thaw depth; both exact depth fields remain blank.", "Three representative within-year dates remain flagged; the campaign year is established by the original archive convention. Raw identifiers, month/day, inference and source URLs make those assignments reversible and visible rather than leaving recoverable observations unprocessed.", "No frozen-looking soil, missing drill description or ordinary rock layer is treated as permafrost presence/absence. Only explicit permafrost-labelled original intervals are used. Baseline overlap uses original-hole identity where available; proximity alone does not remove data."]
+external_dependencies = ["Python standard library and two pinned factual extraction tables. Original geodatabase audit requires pyogrio and pyproj; source card photographs remain publicly linked with hashes."]
+notes = "Issue #52. DGGS requests citation and that modifications be identified; exact upstream terms and citation are reported for maintainer reuse decision. Clearance remains needs_review."
+"""
+from pathlib import Path
+import csv,json,hashlib
+HERE=Path(__file__).resolve().parent
+def main():
+ for n,h in json.loads((HERE/'input_sha256.json').read_text()).items():assert hashlib.sha256((HERE/n).read_bytes()).hexdigest()==h,n
+ raw=list(csv.DictReader((HERE/'catalog_permafrost_intervals.csv').open()));checks={r['shothole_id']:r for r in csv.DictReader((HERE/'card_verification.csv').open())};assert len(raw)==len(checks)==23
+ out=[]
+ for r in raw:
+  c=checks[r['shothole_id']];dated=bool(c['card_day']);date=f"{c['interpreted_year']}-{int(c['card_month']):02d}-{int(c['card_day']):02d}" if dated else f"{c['interpreted_year']}-07-01"
+  bottom=float(c['verified_interval_bottom_ft']);top=float(c['verified_interval_top_ft']);assert 0<=top<bottom
+  out.append(dict(source='DGGS_2025_NPRA',site_id=r['line_number']+'_SP'+r['shothole_number'],lat=r['latitude_wgs_84_dd'],lon=r['longitude_wgs_84_dd'],date=date,pf_observed=1,thaw_depth='',pf_depth='',obs_limit=round(bottom*30.48,6),method='unknown',quality_flag_upper_bound_presence=True,quality_flag_coord_source_flagged=True,quality_flag_pf_state_assumed=True,quality_flag_method_approximate_or_unknown=True,quality_flag_date_assigned=not dated,quality_flag_date_source_approximate=not dated,quality_flag_source_unit_or_code_recoded=True,source_shothole_id=r['shothole_id'],source_drill_card_notes_id=r['drill_card_notes_id'],source_line=r['line_number'],source_hole=r['shothole_number'],source_interval_top_ft=top,source_interval_bottom_ft=bottom,catalog_interval_bottom_ft=r['bottom_depth_ft'],source_description=r['description'],source_card_month=c['card_month'],source_card_day=c['card_day'],source_date_earliest=date if dated else c['interpreted_year']+'-01-01',source_date_latest=date if dated else c['interpreted_year']+'-12-31',source_year_basis=c['year_basis'],source_photo_url=c['photo_url'],source_photo_sha256=c['photo_sha256'],source_verification_note=c['visual_note']))
+ assert len({r['site_id'] for r in out})==23
+ for name in ['processed_dggs_2025_npra.csv','processing_audit.csv']:
+  with (HERE/name).open('w',encoding='utf8',newline='') as f:w=csv.DictWriter(f,list(out[0]),lineterminator='\n');w.writeheader();w.writerows(out)
+ print('DGGS_2025_NPRA:23 visually verified source-classified presences; no exact thaw/table depth; documented archive campaign year;3 undated within-year indices flagged')
+if __name__=='__main__':main()

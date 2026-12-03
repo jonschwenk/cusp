@@ -14,7 +14,7 @@ def rows(source,filename=None):
 
 def test_ely_protocol_limit_is_not_exact_depth_and_leaf_copies_are_removed():
     rr=rows('Ely_2024'); bounds=[r for r in rr if r['source_thaw_cm']=='120.0']
-    assert len(bounds)==2
+    assert len(bounds)==5
     assert all(r['pf_observed']=='0' and r['obs_limit']=='120' and not r['thaw_depth'] and not r['pf_depth'] for r in bounds)
     ids=[(r['source_sample_ids'],r['date']) for r in rr]
     assert len(ids)==len(set(ids))
@@ -24,10 +24,12 @@ def test_ely_protocol_limit_is_not_exact_depth_and_leaf_copies_are_removed():
 
 def test_kolari_laboratory_sections_are_not_independent_permafrost_points():
     rr=rows('Kolari_2026'); audit=rows('Kolari_2026','processing_audit.csv')
-    assert len(rr)==12 and len({r['site_id'] for r in rr})==12
+    assert len(rr)==20 and len({r['site_id'] for r in rr})==20
     assert sum(int(r['laboratory_rows']) for r in audit)==1257
-    assert 'Wapusk_SKID1' not in {r['site_id'] for r in rr}
-    assert sum(r['decision']=='review_no_permafrost_limit' for r in audit)==7
+    winter=next(r for r in rr if r['site_id']=='Wapusk_SKID1')
+    assert winter['pf_observed']=='1' and not winter['thaw_depth'] and not winter['pf_depth'] and not winter['obs_limit']
+    negative=[r for r in rr if r['pf_observed']=='0']
+    assert len(negative)==7 and all(r['obs_limit']==r['source_penetration_cm'] and not r['thaw_depth'] and not r['pf_depth'] for r in negative)
 
 
 def test_mammal_repeats_retained_but_submerged_reference_excluded():
@@ -38,12 +40,14 @@ def test_mammal_repeats_retained_but_submerged_reference_excluded():
     assert len({r['date'] for r in rr if r['site_id']=='toolik_IM_CT_1'})==4
 
 
-def test_voigt_keeps_sole_gas_dates_and_holds_discordant_events():
+def test_voigt_keeps_sole_gas_dates_and_bounds_adjacent_day_indices():
     rr=rows('Voigt_2023')
     gas=[r for r in rr if r['date_basis']=='sole_soilgas_event_date']
     assert len(gas)==21
     assert all(r['date']==r['source_soilgas_date'] and r['quality_flag_date_assigned']=='True' for r in gas)
-    assert all(not (r['source_flux_date'] and r['source_soilgas_date'] and r['source_flux_date']!=r['source_soilgas_date']) for r in rr)
+    uncertain=[r for r in rr if r['date_basis']=='earlier_of_two_adjacent_dates']
+    assert len(uncertain)==5
+    assert all(r['source_date_earliest']==r['date']<r['source_date_latest'] and r['quality_flag_date_assigned']=='True' and r['quality_flag_date_source_approximate']=='True' for r in uncertain)
 
 
 def test_old_chevak_paired_support_is_preserved():
@@ -63,10 +67,30 @@ def test_yamal_conflicting_zeros_are_held_and_microsite_means_are_not_averaged()
     assert {r['upstream_microsite_class'] for r in paired}=={'NSC','Inter'}
 
 
-def test_svalbard_only_resolved_grids_get_coordinates():
+def test_svalbard_preserves_individual_grid_ambiguity_with_coarser_support():
     rr=rows('Schuuring_2024')
-    assert len(rr)==275
-    assert {r['native_grid'] for r in rr}=={'1','2'}
-    assert len({r['site_id'] for r in rr})==39
-    assert len({(r['lat'],r['lon']) for r in rr})==2
+    assert len(rr)==557
+    assert {r['native_grid'] for r in rr}=={'1','2','5','6'}
+    assert len({r['site_id'] for r in rr})==79
+    assert len({(r['lat'],r['lon']) for r in rr})==3
+    ambiguous=[r for r in rr if r['native_grid'] in {'5','6'}]
+    assert len(ambiguous)==282 and all(not r['paper_grid'] and r['candidate_paper_grids']=='3;4' for r in ambiguous)
     assert all(r['date'].startswith('2021-') and r['method']=='tt' and r['quality_flag_coord_site_level']=='True' for r in rr)
+
+
+def test_recovered_npra_card_correction_is_bound_not_exact_front():
+    rr=rows('DGGS_2025_NPRA');assert len(rr)==23
+    hole=next(r for r in rr if r['site_id']=='62-75_SP177')
+    assert hole['catalog_interval_bottom_ft']=='65.0' and float(hole['obs_limit'])==1219.2
+    assert all(not r['thaw_depth'] and not r['pf_depth'] and r['quality_flag_upper_bound_presence']=='True' for r in rr)
+    assert sum(r['quality_flag_date_source_approximate']=='True' for r in rr)==3
+
+
+def test_recovered_ecology_means_preserve_native_identity_and_coarse_support():
+    bylot=rows('Deschamps_2022');assert len(bylot)==430
+    assert {r['source_year'] for r in bylot}=={'17','18','19'}
+    assert all(r['date'].startswith('20'+r['source_year']) for r in bylot)
+    larch=rows('Loranty_2018');assert len(larch)==72
+    assert len({(r['lat'],r['lon']) for r in larch})==1
+    assert all(r['quality_flag_coord_source_flagged']=='True' for r in larch)
+    assert all(abs(float(r['thaw_depth'])-(float(r['source_td1_cm'])+float(r['source_td2_cm']))/2)<=.05000001 for r in larch)

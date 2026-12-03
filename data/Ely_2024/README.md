@@ -1,49 +1,21 @@
-# Ely_2024: ingestion review
+# Ely_2024: completed ingestion review
 
-Issue: 65. Release clearance: **needs_review**.
+Prepared **62 ground-measurement groups from78 leaf-sample rows**. Explicit co-located sample IDs identify repeated copies of one ground reading; these are grouped once per date. There are57 measured depths and5 bounded non-detections. Five rocky running-stream groups remain excluded because the notes leave frozen-ground versus shallow rocky-stream resistance/reference ambiguous; no binary ground state is invented from that ambiguity.
 
-Ely, Kim; Yang, Dedi; Anderson, Jeremiah; Serbin, Shawn; Rogers, Alistair (2024). Plant physiology, shrub size, thaw depth and soil water content, Seward Peninsula, Alaska, 2023. NGEE Arctic / ESS-DIVE. https://doi.org/10.15485/2341585
+Four groups lack an individually surveyed member. They explicitly belong to Teller_M27, so they now use a shared representative position calculated from the median of surveyed sample locations labelled that same site. CS/CI/CF distinguish this fallback from sample GPS. No individual plant coordinate or finite point-error bound is asserted. Other groups retain their own sample GPS and reported precision.
 
-## Source evidence and interpretation
+**Example:** the source dictionary defines120 as **greater than120cm**, rather than an exact frozen front. CUSP keeps permafrost not encountered to120cm, with `obs_limit=120`, LB, and both exact depth fields blank. Three such bounds were previously held solely for missing individual GPS; they now retain the documented Teller_M27 site support.
 
-Group only explicitly listed Co-locatedSamples within each measurement date; these copy one ground measurement across leaf samples. Verify group depths/site/date agree and retain one record.
+Use covariate measurement dates, preserving separate GPS dates. These are2023 field visits, distinct from earlier Seward Peninsula campaigns; no proximity-only removal is made. Original source files and dictionaries remain pinned.
 
-Dictionary defines 120 as greater than 120, not a measured boundary: represented as bounded non-detection with obs_limit=120, LB; exact depths blank.
-
-Exclude all rocky running-stream groups because resistance could be substrate; do not make them permafrost detections or absences.
-
-Do not assign missing GPS groups to unrelated samples or a site centroid. Preserve them in audit for review.
-
-Parse the covariate measurement date, not leaf gas-exchange or GPS observation time. Preserve GPS date separately.
-
-Join sample IDs to the upstream dGPS table, using the first named colocated sample with surveyed coordinates. CS marks groups of colocated leaves/plants supported by one sample GPS. Preserve horizontal precision in metres and GPS date. No geometry is invented for groups lacking a surveyed member.
-
-## Counts and limitations
-
-58 retained records at 58 source coordinate pairs; 2023-07-15 to 2023-07-24. Numeric thaw depths 20–118 cm (median 65); 2 bounded non-detections.
-
-Retained 2023 observations are a different campaign from Hanston 2022 and Moore's through-2022 synthesis; no proximity deduplication. See overlap_review.csv.
-
-Some dictionary-supported 120-cm bounds remain excluded because their group has no usable GPS; this is a position gap, not an ambiguity in 120 semantics.
+Original: [NGEE Arctic/ESS-DIVE dataset](https://doi.org/10.15485/2341585). Package metadata explicitly declares **CC BY4.0**. Reported for the maintainer's reuse decision.
 
 ## Reproduce and review
 
-Run the processor in this folder, then from repository root:
+Release clearance: **needs_review**. Run `python data/Ely_2024/process_ely_2024.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
 
-```sh
-python scripts/audit_source_overlap.py data/Ely_2024
-python scripts/plot_source_review.py data/Ely_2024
-```
+[Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
 
 ![Validation map](validation_map.png)
 
-[Exact plotted data](validation_plot_data.csv); [statistics](validation_statistics.json); [baseline overlap screen](overlap_review.csv); [same-day overlap candidates](overlap_date_candidates.csv). All repeated observations remain in the processed table. Maps show one point per original coordinate pair, colored by median for display only. Observation limits have a separate panel; no unmeasured permafrost depth is plotted.
-
-## Retrieval and reuse
-
-Issue #65. CC BY 4.0 in ESS-DIVE package metadata. All original authors retained; scientific/release review pending. Original-byte SHA-256 checks are pinned in `input_sha256.json` and verified by the processor. Raw upstream text uses `-text` attributes to preserve checksums across checkouts.
-
-- https://api.ess-dive.lbl.gov/packages/doi%3A10.15485%2F2341585
-- https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6ef611ed021a1e3-20240129T193153974
-- https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2527a106b092e88-20240419T234914974
-- https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-292a0c32495a20e-20240129T193153995
+Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.

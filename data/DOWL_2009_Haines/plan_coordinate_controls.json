@@ -1,0 +1,160 @@
+{
+  "render_dpi": 100,
+  "image_dimensions_px": [
+    1700,
+    1100
+  ],
+  "map_scale_metres_per_pixel": 0.6096,
+  "scale_basis": "Original 400 ft scale bar spans 200 rendered pixels; no vertical-profile scale used",
+  "ground_crs": "EPSG:26908",
+  "reference_imagery": {
+    "citation": "Wolken, Wikstrom Jones, Whorton, Gould and Hendricks (2017), Photogrammetric data of the Haines Highway corridor: May 26, 2014, DGGS RDF 2017-6, doi:10.14509/29736",
+    "url": "https://elevation.alaska.gov/arcgis/services/apps/elevation_app_prod/MapServer/WMSServer?SERVICE=WMS&VERSION=1.1.1&REQUEST=GetMap&LAYERS=554&STYLES=&SRS=EPSG:4326&BBOX=-135.95,59.407,-135.917,59.422&WIDTH=1800&HEIGHT=1500&FORMAT=image/png",
+    "bbox_wgs84": [
+      -135.95,
+      59.407,
+      -135.917,
+      59.422
+    ],
+    "dimensions_px": [
+      1800,
+      1500
+    ],
+    "acquired": "2014-05-26",
+    "retrieved": "2026-12-02",
+    "sha256": "85e9ddc170b8a06aef0d14f593047ff1e16c4aefec1826bd34497a0fe58b2365",
+    "sha256_note": "Original unannotated public WMS response bytes, retained outside source package"
+  },
+  "anchor": {
+    "plan_sheet": 41,
+    "source_pdf_page": 107,
+    "source_pixel": [
+      297,
+      435
+    ],
+    "reference_pixel": [
+      1147,
+      748
+    ],
+    "feature": "Center of isolated red roof south of the larger red-roof group on east bank near Wells Bridge"
+  },
+  "sheets": {
+    "41": {
+      "north_axis_delta_px": [
+        -34,
+        174
+      ],
+      "anchors": {
+        "1231": [
+          161,
+          260
+        ],
+        "1256": [
+          1409,
+          360
+        ]
+      }
+    },
+    "40": {
+      "north_axis_delta_px": [
+        89,
+        148
+      ],
+      "anchor_station": "1231",
+      "anchor_pixel": [
+        1186,
+        294
+      ],
+      "anchors": {
+        "1209": [
+          123,
+          211
+        ]
+      }
+    },
+    "42": {
+      "north_axis_delta_px": [
+        -40,
+        170
+      ],
+      "anchor_station": "1256",
+      "anchor_pixel": [
+        123,
+        325
+      ]
+    },
+    "39": {
+      "north_axis_delta_px": [
+        104,
+        165
+      ],
+      "anchor_station": "1209",
+      "anchor_pixel": [
+        1274,
+        347
+      ],
+      "anchors": {
+        "1186": [
+          123,
+          253
+        ]
+      }
+    },
+    "38": {
+      "north_axis_delta_px": [
+        107,
+        166
+      ],
+      "anchor_station": "1186",
+      "anchor_pixel": [
+        1310,
+        331
+      ],
+      "anchors": {
+        "1162": [
+          123,
+          135
+        ]
+      }
+    },
+    "37": {
+      "north_axis_delta_px": [
+        104,
+        156
+      ],
+      "anchor_station": "1162",
+      "anchor_pixel": [
+        1334,
+        75
+      ]
+    }
+  },
+  "independent_roof_checks": [
+    {
+      "feature": "Northern red roof in same east-bank cluster",
+      "plan_sheet": 41,
+      "source_pixel": [
+        280,
+        515
+      ],
+      "reference_pixel": [
+        1136,
+        702
+      ]
+    },
+    {
+      "feature": "Southern small pale roof in east-bank cluster",
+      "plan_sheet": 41,
+      "source_pixel": [
+        320,
+        350
+      ],
+      "reference_pixel": [
+        1158,
+        791
+      ]
+    }
+  ],
+  "analyst_horizontal_uncertainty_m": 75,
+  "uncertainty_note": "Conservative positional support estimate for approximate original holes, manual controls, drawn north/scale and matchline propagation; not surveyed confidence interval. The long thin arrow point indicates north; using the thick tail reverses the map."
+}

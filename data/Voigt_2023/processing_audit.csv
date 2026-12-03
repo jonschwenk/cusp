@@ -9,11 +9,11 @@ source_row,source_site,source_collar,flux_date,soilgas_date,source_depth_cm,deci
 8,Havikpak Creek,HPC_L1,,2018-08-31,54.0,retained_depth
 9,Havikpak Creek,HPC_L1,,2018-08-31,61.0,retained_depth
 10,Havikpak Creek,HPC_L1,,2018-08-31,68.0,retained_depth
-11,Scotty Creek,SCC_PS1,2018-09-12,2018-09-13,70.0,review_discordant_dates
-12,Scotty Creek,SCC_PL1,2018-09-12,2018-09-13,63.0,review_discordant_dates
-13,Scotty Creek,SCC_PL2,2018-09-12,2018-09-13,59.0,review_discordant_dates
-14,Scotty Creek,SCC_PS2,2018-09-12,2018-09-13,63.0,review_discordant_dates
-15,Scotty Creek,SCC_PL3,2018-09-12,2018-09-13,65.0,review_discordant_dates
+11,Scotty Creek,SCC_PS1,2018-09-12,2018-09-13,70.0,retained_depth
+12,Scotty Creek,SCC_PL1,2018-09-12,2018-09-13,63.0,retained_depth
+13,Scotty Creek,SCC_PL2,2018-09-12,2018-09-13,59.0,retained_depth
+14,Scotty Creek,SCC_PS2,2018-09-12,2018-09-13,63.0,retained_depth
+15,Scotty Creek,SCC_PL3,2018-09-12,2018-09-13,65.0,retained_depth
 16,Trail Valley,TVC_S1,2019-06-21,2019-06-21,21.3,retained_depth
 17,Trail Valley,TVC_S2,2019-06-21,2019-06-21,18.7,retained_depth
 18,Trail Valley,TVC_S3,2019-06-21,2019-06-21,19.3,retained_depth

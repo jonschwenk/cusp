@@ -1,0 +1,8 @@
+*.zip -text
+*.xlsx -text
+*.tab -text
+*.csv text eol=lf
+# Original field-note text includes a space before a quoted newline.
+processed_palmtag_2022.csv whitespace=-blank-at-eol,cr-at-eol
+processing_audit.csv whitespace=-blank-at-eol,cr-at-eol
+*.json text eol=lf

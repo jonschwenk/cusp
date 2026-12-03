@@ -1,0 +1,75 @@
+/* DATA DESCRIPTION:
+Citation:	Siewert, Matthias Benjamin (2018): Soil organic carbon storage and organic layer depth for the Stordalen catchment, Abisko, Sweden [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.887418
+Abstract:	Soil organic carbon (SOC) stored in northern peatlands and permafrost-affected soils are key components in the global carbon cycle. This dataset provides SOC storage and organic layer depth for 47 soil pedons located in the Stordalen catchement. Stordalen is a sub-arctic mountainous peatland environment in the discontinuous permafrost zone in Abisko, northern Sweden. The data is provided as total SOC storage (SOCTot) including wetland pedons processed to a reference depth of 1.5 m and non-wetland pedons processed to a reference depth of 1 m. If the pedon did not reach that depth it was extrapolated based on a trend in the pedon or similar pedons or set to zero if the lithic contact was reached. Other extracted depth intervals are the SOC stored in the organic surface layer (SOCOL),in the permafrost layer (SOCPF), the SOC stored for the top 30 cm (SOC0to30) and the SOC for the top 100 cm (SOC0to100). SOC values are in kg C m-2 . The depth of the organic layer (OLdepth) in cm is also provided.
+	The location of each pedon is provided as XY coordinates projected in WGS 84 / UTM zone 33N (EPSG: 32633). Altitude is provided from a GPS reading.
+	More information on how the soil data was collected and processed can be found in the linked article (Open Access).
+Related to:	Siewert, Matthias Benjamin (2018): High-resolution digital mapping of soil organic carbon in permafrost terrain using machine learning: a case study in a sub-Arctic peatland environment. Biogeosciences, 15(6), 1663-1682, https://doi.org/10.5194/bg-15-1663-2018
+Project(s):	Changing Permafrost in the Arctic and its Global Effects in the 21st Century (PAGE21) (URI: https://page21.eu/)
+Funding:	Seventh Framework Programme of the European Commission (FP7), grant/award no. 282700: Changing Permafrost in the Arctic and its Global Effects in the 21st Century (URI: https://cordis.europa.eu/project/id/282700)
+Coverage:	MEDIAN LATITUDE: 68.348164 * MEDIAN LONGITUDE: 19.056796 * SOUTH-BOUND LATITUDE: 68.324690 * WEST-BOUND LONGITUDE: 19.029540 * NORTH-BOUND LATITUDE: 68.368550 * EAST-BOUND LONGITUDE: 19.083740
+	MINIMUM ELEVATION: 347.88 m a.s.l. * MAXIMUM ELEVATION: 730.00 m a.s.l.
+Event(s):	Abisko (ABI) * LATITUDE: 68.333000 * LONGITUDE: 18.833000 * LOCATION: Abisko, Lappland, northern Sweden (URI: https://en.wikipedia.org/wiki/Abisko) * METHOD/DEVICE: Multiple investigations (MULT)
+Parameter(s):	Sample code/label (Sample label) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: Pedon
+	ELEVATION [m a.s.l.] (Elevation) * GEOCODE * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: GPS
+	UTM Easting, Universal Transverse Mercator [m] (UTM east) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680)
+	UTM Northing, Universal Transverse Mercator [m] (UTM north) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680)
+	LATITUDE (Latitude) * GEOCODE * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680)
+	LONGITUDE (Longitude) * GEOCODE * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680)
+	Type (Type) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: pedon_type YEAR
+	Organic layer depth [cm] (OLD) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680)
+	Soil organic carbon storage [kg/m**2] (SOC storage) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: organic layer, soil organic carbon
+	Soil organic carbon storage [kg/m**2] (SOC storage) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: permafrost layer, soil organic carbon
+	Soil organic carbon storage [kg/m**2] (SOC storage) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: 0 to 30 cm, soil organic carbon
+	Soil organic carbon storage [kg/m**2] (SOC storage) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: 0 to 100 cm, soil organic carbon
+	Soil organic carbon storage [kg/m**2] (SOC storage) * PI: Siewert, Matthias Benjamin (https://orcid.org/0000-0003-2890-8873, matthias.siewert@umu.se, http://www.su.se/profiles/msiew-1.190680) * COMMENT: 0 to total soil depth, soil organic carbon
+License:	Creative Commons Attribution 3.0 Unported (CC-BY-3.0) (URI: https://creativecommons.org/licenses/by/3.0/)
+Size:	470 data points
+*/
+Sample label (Pedon)	Elevation [m a.s.l.] (GPS)	UTM east [m]	UTM north [m]	Latitude	Longitude	Type (pedon_type YEAR)	OLD [cm]	SOC storage [kg/m**2] (organic layer, soil organic c...)	SOC storage [kg/m**2] (permafrost layer, soil organi...)	SOC storage [kg/m**2] (0 to 30 cm, soil organic carbon)	SOC storage [kg/m**2] (0 to 100 cm, soil organic carbon)	SOC storage [kg/m**2] (0 to total soil depth, soil o...)
+AB-T1-01	347.88	666630.93	7587915.08	68.35494	19.05047	Soil2013	120.0	36.903	0.000	1.736	26.687	47.972
+AB-T1-02	354.85	666592.21	7587948.05	68.35526	19.04959	Soil2013	63.0	39.172	0.000	12.094	49.649	57.161
+AB-T1-03	352.21	666554.80	7587978.90	68.35555	19.04873	Soil2013	29.0	7.575	0.000	7.807	14.818	28.794
+AB-T1-04	353.41	666506.64	7588020.58	68.35596	19.04763	Soil2013	22.0	7.381	22.183	9.081	15.830	28.867
+AB-T1-05	355.09	666479.00	7588045.00	68.35619	19.04700	Soil2013	50.0	17.682	27.971	6.855	40.404	50.555
+AB-T1-06	364.70	666442.79	7588082.78	68.35655	19.04618	Soil2013	95.0	62.364	31.164	12.943	66.266	75.056
+AB-T1-07	352.93	666408.77	7588117.98	68.35688	19.04541	Soil2013	138.0	32.948	0.000	4.872	18.034	34.610
+AB-T1-08	355.57	666376.39	7588156.51	68.35725	19.04469	Soil2013	5.0	4.616	0.000	7.754	7.754	7.754
+AB-T1-09	355.33	666342.36	7588193.13	68.35760	19.04392	Soil2013	89.0	38.428	0.000	6.887	40.342	48.418
+AB-T1-10	353.17	666306.18	7588231.02	68.35796	19.04311	Soil2013	73.0	29.682	0.000	11.335	39.742	45.140
+AB-T2-01	356.05	666596.03	7589433.96	68.36855	19.05205	Soil2013	4.0	1.013	0.000	2.403	2.403	2.403
+AB-T2-01B	357.97	666710.61	7589356.17	68.36778	19.05470	Soil2013	0.0	0.000	0.000	3.130	7.660	7.660
+AB-T2-02	355.09	666598.46	7589135.26	68.36587	19.05163	Soil2013	7.0	2.070	0.000	8.009	8.613	8.613
+AB-T2-03	369.75	666571.28	7588829.55	68.36315	19.05048	Soil2013	6.0	2.418	0.000	2.418	2.418	2.418
+AB-T2-04	361.34	666592.86	7588526.80	68.36043	19.05052	Soil2013	86.0	49.751	0.000	16.381	54.009	61.935
+AB-T2-05	350.28	666620.72	7588234.47	68.35780	19.05073	Soil2013	44.0	29.507	10.030	17.840	47.282	52.225
+AB-T2-06	352.69	666467.35	7588089.65	68.35660	19.04679	Soil2013	49.0	11.163	17.082	8.404	26.509	33.436
+AB-T2-07	351.00	666247.95	7587900.43	68.35503	19.04117	Soil2013	19.0	5.253	0.000	7.834	30.306	46.252
+AB-T2-08	351.00	666025.86	7587679.83	68.35319	19.03544	Soil2013	84.0	49.035	0.000	13.200	60.689	90.310
+AB-T2-09	368.07	665794.89	7587491.62	68.35164	19.02954	Soil2013	8.0	2.520	0.000	3.405	3.405	3.405
+AB-T3-01	707.17	667237.87	7585428.73	68.33234	19.06120	Soil2013	10.0	4.236	0.000	6.413	6.413	6.413
+AB-T3-01B	707.00	667231.07	7585405.97	68.33214	19.06100	Soil2013	0.1	0.000	0.000	0.000	0.000	0.000
+AB-T3-02	669.92	667154.00	7585550.47	68.33347	19.05937	Soil2013	2.0	0.844	0.000	3.941	5.179	5.179
+AB-T3-03	631.95	667062.02	7585666.95	68.33457	19.05733	Soil2013	3.5	1.211	0.000	1.211	1.211	1.211
+AB-T3-04	600.71	666968.02	7585789.67	68.33572	19.05525	Soil2013	1.5	1.130	0.000	1.130	1.130	1.130
+AB-T3-05	566.82	666874.13	7585908.83	68.33685	19.05316	Soil2013	0.1	0.000	0.000	0.000	0.000	0.000
+AB-T3-06	528.85	666789.78	7586029.08	68.33797	19.05131	Soil2013	8.0	2.863	0.000	5.634	5.634	5.634
+AB-T3-07	485.83	666687.12	7586139.25	68.33902	19.04900	Soil2013	12.0	3.656	0.000	6.693	6.936	6.936
+AB-T3-08	443.53	666598.12	7586260.39	68.34015	19.04704	Soil2013	9.0	3.135	0.000	3.739	3.739	3.739
+AB-T3-09	412.29	666505.48	7586374.00	68.34122	19.04498	Soil2013	17.0	2.186	0.000	3.229	3.229	3.229
+AB-T3-11	379.84	666320.71	7586612.68	68.34347	19.04088	Soil2013	10.0	2.337	0.000	3.083	3.910	3.910
+AB-T5-01	369.00	668041.54	7586795.17	68.34409	19.08285	Soil2015	10.0	3.474	0.000	8.691	16.414	16.414
+AB-T5-02	362.00	668062.30	7586910.49	68.34510	19.08354	Soil2015	16.0	4.162	0.000	8.131	31.514	39.845
+AB-T5-03	360.00	668036.12	7587005.30	68.34597	19.08306	Soil2015	45.0	4.927	0.000	2.490	26.573	43.012
+AB-T5-04	356.00	668032.53	7587103.98	68.34685	19.08313	Soil2015	36.0	3.653	0.000	2.821	30.380	38.346
+AB-T5-06	360.00	668032.23	7587314.07	68.34873	19.08346	Soil2015	3.0	0.549	0.000	0.956	0.956	0.956
+AB-T5-07	363.00	668027.49	7587418.33	68.34967	19.08351	Soil2015	1.0	0.235	0.000	0.235	0.235	0.235
+AB-T5-08	365.00	668025.81	7587506.67	68.35046	19.08362	Soil2015	5.0	0.164	0.000	0.164	0.164	0.164
+AB-T6-08	556.00	667757.33	7585958.55	68.33677	19.07463	Soil2015	4.0	1.007	0.000	1.116	1.116	1.116
+AB-T6-11	595.00	667769.03	7585640.80	68.33392	19.07440	Soil2015	5.0	1.080	0.000	7.509	7.567	7.567
+AB-T7-01	730.00	668221.28	7584639.42	68.32469	19.08374	Soil2015	3.0	0.298	0.000	1.257	1.646	1.646
+AB-T7-02	719.00	668145.14	7584703.21	68.32531	19.08200	Soil2015	9.0	0.898	0.682	8.149	9.154	9.154
+AB-T7-03	705.00	668066.49	7584765.25	68.32591	19.08020	Soil2015	6.0	1.201	0.000	2.596	3.071	3.071
+AB-T10-01	354.00	666451.75	7587840.04	68.35437	19.04601	Soil2015	30.0	7.477	0.000	7.477	10.351	12.617
+AB-T10-02	351.00	666384.88	7587879.71	68.35477	19.04445	Soil2015	45.0	8.646	0.000	6.171	13.119	16.883
+AB-BF-01	358.21	666464.20	7587268.76	68.34925	19.04540	Soil2013	0.1	0.000	0.000	0.000	0.000	0.000
+AB-BF-02	359.18	666397.46	7588100.80	68.35674	19.04511	Soil2013	0.1	0.000	0.000	0.000	0.000	0.000

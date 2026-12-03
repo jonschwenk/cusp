@@ -59,10 +59,10 @@ BNL14323,20230719,Kougarok_MM64,32,1,retained_depth,N/A
 BNL14319,20230719,Kougarok_MM64,34,1,retained_depth,N/A
 BNL14322,20230719,Kougarok_MM64,20,1,retained_depth,N/A
 BNL14324,20230719,Kougarok_MM64,29,1,retained_depth,N/A
-BNL21872;BNL21881,20230724,Teller_M27,110,2,review_missing_group_coordinates,N/A
-BNL21868;BNL21884;BNL21891,20230724,Teller_M27,120,3,review_missing_group_coordinates,N/A
-BNL13439;BNL21887;BNL21888,20230724,Teller_M27,120,3,review_missing_group_coordinates,N/A
+BNL21872;BNL21881,20230724,Teller_M27,110,2,retained_depth,N/A
+BNL21868;BNL21884;BNL21891,20230724,Teller_M27,120,3,retained_bound,N/A
+BNL13439;BNL21887;BNL21888,20230724,Teller_M27,120,3,retained_bound,N/A
 BNL21885,20230724,Teller_M27,120,1,retained_bound,N/A
-BNL21882;BNL21886,20230724,Teller_M27,120,2,review_missing_group_coordinates,N/A
+BNL21882;BNL21886,20230724,Teller_M27,120,2,retained_bound,N/A
 BNL21890,20230724,Teller_M27,118,1,retained_depth,N/A
 BNL21889,20230724,Teller_M27,120,1,retained_bound,N/A

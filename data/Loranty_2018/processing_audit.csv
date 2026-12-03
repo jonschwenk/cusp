@@ -1,0 +1,280 @@
+source_file,source_row,site_id,date,thaw_depth_cm,decision
+met.flux.csv,2,1.1,2013-07-17,69.5,retained_mean
+met.flux.csv,3,1.2,2013-07-17,16.5,retained_mean
+met.flux.csv,4,1.3,2013-07-17,61,retained_mean
+met.flux.csv,5,1.1,2013-07-18,73.5,retained_mean
+met.flux.csv,6,1.2,2013-07-18,22.5,retained_mean
+met.flux.csv,7,1.3,2013-07-18,25,retained_mean
+met.flux.csv,8,2.1,2013-07-18,69.5,retained_mean
+met.flux.csv,9,2.2,2013-07-18,35.5,retained_mean
+met.flux.csv,10,2.3,2013-07-18,16.5,retained_mean
+met.flux.csv,11,3.1,2013-07-18,80,retained_mean
+met.flux.csv,12,3.2,2013-07-18,19.5,retained_mean
+met.flux.csv,13,3.3,2013-07-18,24.5,retained_mean
+met.flux.csv,14,1.1,2013-07-19,75.5,retained_mean
+met.flux.csv,15,1.2,2013-07-19,20,retained_mean
+met.flux.csv,16,1.3,2013-07-19,25,retained_mean
+met.flux.csv,17,2.1,2013-07-19,72.5,retained_mean
+met.flux.csv,18,2.2,2013-07-19,32.5,retained_mean
+met.flux.csv,19,2.3,2013-07-19,16.5,retained_mean
+met.flux.csv,20,3.1,2013-07-19,85,retained_mean
+met.flux.csv,21,3.2,2013-07-19,21.5,retained_mean
+met.flux.csv,22,3.3,2013-07-19,23,retained_mean
+met.flux.csv,23,4.1,2013-07-19,60,retained_mean
+met.flux.csv,24,4.2,2013-07-19,39,retained_mean
+met.flux.csv,25,4.3,2013-07-19,65.5,retained_mean
+met.flux.csv,26,5.1,2013-07-19,66.5,retained_mean
+met.flux.csv,27,5.2,2013-07-19,19,retained_mean
+met.flux.csv,28,5.3,2013-07-19,38.5,retained_mean
+met.flux.csv,29,1.1,2013-07-27,79,retained_mean
+met.flux.csv,30,1.2,2013-07-27,32.5,retained_mean
+met.flux.csv,31,1.3,2013-07-27,23.5,retained_mean
+met.flux.csv,32,2.1,2013-07-27,80,retained_mean
+met.flux.csv,33,2.2,2013-07-27,37.5,retained_mean
+met.flux.csv,34,2.3,2013-07-27,21,retained_mean
+met.flux.csv,35,3.1,2013-07-27,84.5,retained_mean
+met.flux.csv,36,3.2,2013-07-27,33,retained_mean
+met.flux.csv,37,3.3,2013-07-27,22.5,retained_mean
+met.flux.csv,38,4.1,2013-07-27,60,retained_mean
+met.flux.csv,39,4.2,2013-07-27,49,retained_mean
+met.flux.csv,40,4.3,2013-07-27,63,retained_mean
+met.flux.csv,41,5.1,2013-07-27,74,retained_mean
+met.flux.csv,42,5.2,2013-07-27,20.5,retained_mean
+met.flux.csv,43,5.3,2013-07-27,34,retained_mean
+met.flux.csv,44,1.1,2013-08-01,80.8,retained_mean
+met.flux.csv,45,1.2,2013-08-01,33.8,retained_mean
+met.flux.csv,46,1.3,2013-08-01,49.8,retained_mean
+met.flux.csv,47,2.1,2013-08-01,81.3,retained_mean
+met.flux.csv,48,2.2,2013-08-01,47.8,retained_mean
+met.flux.csv,49,2.3,2013-08-01,25.8,retained_mean
+met.flux.csv,50,3.1,2013-08-01,87.8,retained_mean
+met.flux.csv,51,3.2,2013-08-01,33.5,retained_mean
+met.flux.csv,52,3.3,2013-08-01,35.5,retained_mean
+met.flux.csv,53,4.1,2013-08-01,65.3,retained_mean
+met.flux.csv,54,4.2,2013-08-01,60.5,retained_mean
+met.flux.csv,55,4.3,2013-08-01,72.3,retained_mean
+met.flux.csv,56,5.1,2013-08-01,70.8,retained_mean
+met.flux.csv,57,5.2,2013-08-01,31.5,retained_mean
+met.flux.csv,58,5.3,2013-08-01,46.5,retained_mean
+met.flux.csv,59,1.1,2013-08-03,78.5,retained_mean
+met.flux.csv,60,1.2,2013-08-03,30.5,retained_mean
+met.flux.csv,61,1.3,2013-08-03,60,retained_mean
+met.flux.csv,62,2.1,2013-08-03,83,retained_mean
+met.flux.csv,63,2.2,2013-08-03,40,retained_mean
+met.flux.csv,64,2.3,2013-08-03,28,retained_mean
+met.flux.csv,65,3.1,2013-08-03,88.5,retained_mean
+met.flux.csv,66,3.2,2013-08-03,30,retained_mean
+met.flux.csv,67,3.3,2013-08-03,32.5,retained_mean
+met.flux.csv,68,4.1,2013-08-03,69,retained_mean
+met.flux.csv,69,4.2,2013-08-03,58,retained_mean
+met.flux.csv,70,4.3,2013-08-03,69,retained_mean
+met.flux.csv,71,5.1,2013-08-03,73.5,retained_mean
+met.flux.csv,72,5.2,2013-08-03,22.5,retained_mean
+met.flux.csv,73,5.3,2013-08-03,51,retained_mean
+met.flux.csv,74,1.1,2013-08-04,NA,missing_depth
+met.flux.csv,75,1.2,2013-08-04,NA,missing_depth
+met.flux.csv,76,1.3,2013-08-04,NA,missing_depth
+met.flux.csv,77,2.1,2013-08-04,NA,missing_depth
+met.flux.csv,78,2.2,2013-08-04,NA,missing_depth
+met.flux.csv,79,2.3,2013-08-04,NA,missing_depth
+met.flux.csv,80,3.1,2013-08-04,NA,missing_depth
+met.flux.csv,81,3.2,2013-08-04,NA,missing_depth
+met.flux.csv,82,3.3,2013-08-04,NA,missing_depth
+met.flux.csv,83,4.1,2013-08-04,NA,missing_depth
+met.flux.csv,84,4.2,2013-08-04,NA,missing_depth
+met.flux.csv,85,4.3,2013-08-04,NA,missing_depth
+met.flux.csv,86,5.1,2013-08-04,NA,missing_depth
+met.flux.csv,87,5.2,2013-08-04,NA,missing_depth
+met.flux.csv,88,5.3,2013-08-04,NA,missing_depth
+Thaw depth LT1,2,LT1_0,,14,unresolved_separate_survey_year
+Thaw depth LT1,3,LT1_0.2,,12,unresolved_separate_survey_year
+Thaw depth LT1,4,LT1_0.4,,14,unresolved_separate_survey_year
+Thaw depth LT1,5,LT1_0.6,,10,unresolved_separate_survey_year
+Thaw depth LT1,6,LT1_0.8,,10,unresolved_separate_survey_year
+Thaw depth LT1,7,LT1_1,,11,unresolved_separate_survey_year
+Thaw depth LT1,8,LT1_1.2,,10,unresolved_separate_survey_year
+Thaw depth LT1,9,LT1_1.4,,10,unresolved_separate_survey_year
+Thaw depth LT1,10,LT1_1.6,,15,unresolved_separate_survey_year
+Thaw depth LT1,11,LT1_1.8,,13,unresolved_separate_survey_year
+Thaw depth LT1,12,LT1_2,,11,unresolved_separate_survey_year
+Thaw depth LT1,13,LT1_2.2,,11,unresolved_separate_survey_year
+Thaw depth LT1,14,LT1_2.4,,10,unresolved_separate_survey_year
+Thaw depth LT1,15,LT1_2.6,,12,unresolved_separate_survey_year
+Thaw depth LT1,16,LT1_2.8,,15,unresolved_separate_survey_year
+Thaw depth LT1,17,LT1_3,,13,unresolved_separate_survey_year
+Thaw depth LT1,18,LT1_3.2,,24,unresolved_separate_survey_year
+Thaw depth LT1,19,LT1_3.4,,29,unresolved_separate_survey_year
+Thaw depth LT1,20,LT1_3.6,,27,unresolved_separate_survey_year
+Thaw depth LT1,21,LT1_3.8,,20,unresolved_separate_survey_year
+Thaw depth LT1,22,LT1_4,,16,unresolved_separate_survey_year
+Thaw depth LT1,23,LT1_4.2,,9,unresolved_separate_survey_year
+Thaw depth LT1,24,LT1_4.4,,13,unresolved_separate_survey_year
+Thaw depth LT1,25,LT1_4.6,,14,unresolved_separate_survey_year
+Thaw depth LT1,26,LT1_4.8,,12,unresolved_separate_survey_year
+Thaw depth LT1,27,LT1_5,,10,unresolved_separate_survey_year
+Thaw depth LT1,28,LT1_5.2,,11,unresolved_separate_survey_year
+Thaw depth LT1,29,LT1_5.4,,11,unresolved_separate_survey_year
+Thaw depth LT1,30,LT1_5.6,,21,unresolved_separate_survey_year
+Thaw depth LT1,31,LT1_5.8,,26,unresolved_separate_survey_year
+Thaw depth LT1,32,LT1_6,,29,unresolved_separate_survey_year
+Thaw depth LT1,33,LT1_6.2,,24,unresolved_separate_survey_year
+Thaw depth LT1,34,LT1_6.4,,24,unresolved_separate_survey_year
+Thaw depth LT1,35,LT1_6.6,,31,unresolved_separate_survey_year
+Thaw depth LT1,36,LT1_6.8,,26,unresolved_separate_survey_year
+Thaw depth LT1,37,LT1_7,,21,unresolved_separate_survey_year
+Thaw depth LT1,38,LT1_7.2,,15,unresolved_separate_survey_year
+Thaw depth LT1,39,LT1_7.4,,10,unresolved_separate_survey_year
+Thaw depth LT1,40,LT1_7.6,,14,unresolved_separate_survey_year
+Thaw depth LT1,41,LT1_7.8,,10,unresolved_separate_survey_year
+Thaw depth LT1,42,LT1_8,,14,unresolved_separate_survey_year
+Thaw depth LT1,43,LT1_8.2,,22,unresolved_separate_survey_year
+Thaw depth LT1,44,LT1_8.4,,11,unresolved_separate_survey_year
+Thaw depth LT1,45,LT1_8.6,,14,unresolved_separate_survey_year
+Thaw depth LT1,46,LT1_8.8,,13,unresolved_separate_survey_year
+Thaw depth LT1,47,LT1_9,,10,unresolved_separate_survey_year
+Thaw depth LT1,48,LT1_9.2,,14,unresolved_separate_survey_year
+Thaw depth LT1,49,LT1_9.4,,12,unresolved_separate_survey_year
+Thaw depth LT2,2,LT2_0,,25,unresolved_separate_survey_year
+Thaw depth LT2,3,LT2_0.2,,26,unresolved_separate_survey_year
+Thaw depth LT2,4,LT2_0.4,,28,unresolved_separate_survey_year
+Thaw depth LT2,5,LT2_0.6,,25,unresolved_separate_survey_year
+Thaw depth LT2,6,LT2_0.8,,23,unresolved_separate_survey_year
+Thaw depth LT2,7,LT2_1,,20,unresolved_separate_survey_year
+Thaw depth LT2,8,LT2_1.2,,12,unresolved_separate_survey_year
+Thaw depth LT2,9,LT2_1.4,,15,unresolved_separate_survey_year
+Thaw depth LT2,10,LT2_1.6,,20,unresolved_separate_survey_year
+Thaw depth LT2,11,LT2_1.8,,20,unresolved_separate_survey_year
+Thaw depth LT2,12,LT2_2,,20,unresolved_separate_survey_year
+Thaw depth LT2,13,LT2_2.2,,22,unresolved_separate_survey_year
+Thaw depth LT2,14,LT2_2.4,,25,unresolved_separate_survey_year
+Thaw depth LT2,15,LT2_2.6,,30,unresolved_separate_survey_year
+Thaw depth LT2,16,LT2_2.8,,37,unresolved_separate_survey_year
+Thaw depth LT2,17,LT2_3,,39,unresolved_separate_survey_year
+Thaw depth LT2,18,LT2_3.2,,36,unresolved_separate_survey_year
+Thaw depth LT2,19,LT2_3.4,,32,unresolved_separate_survey_year
+Thaw depth LT2,20,LT2_3.6,,27,unresolved_separate_survey_year
+Thaw depth LT2,21,LT2_3.8,,26,unresolved_separate_survey_year
+Thaw depth LT2,22,LT2_4,,26,unresolved_separate_survey_year
+Thaw depth LT2,23,LT2_4.2,,26,unresolved_separate_survey_year
+Thaw depth LT2,24,LT2_4.4,,25,unresolved_separate_survey_year
+Thaw depth LT2,25,LT2_4.6,,23,unresolved_separate_survey_year
+Thaw depth LT2,26,LT2_4.8,,22,unresolved_separate_survey_year
+Thaw depth LT2,27,LT2_5,,23,unresolved_separate_survey_year
+Thaw depth LT2,28,LT2_5.2,,19,unresolved_separate_survey_year
+Thaw depth LT2,29,LT2_5.4,,17,unresolved_separate_survey_year
+Thaw depth LT2,30,LT2_5.6,,17,unresolved_separate_survey_year
+Thaw depth LT2,31,LT2_5.8,,24,unresolved_separate_survey_year
+Thaw depth LT2,32,LT2_6,,18,unresolved_separate_survey_year
+Thaw depth LT2,33,LT2_6.2,,11,unresolved_separate_survey_year
+Thaw depth LT2,34,LT2_6.4,,17,unresolved_separate_survey_year
+Thaw depth LT2,35,LT2_6.6,,17,unresolved_separate_survey_year
+Thaw depth LT2,36,LT2_6.8,,15,unresolved_separate_survey_year
+Thaw depth LT2,37,LT2_7,,19,unresolved_separate_survey_year
+Thaw depth LT2,38,LT2_7.2,,20,unresolved_separate_survey_year
+Thaw depth LT2,39,LT2_7.4,,22,unresolved_separate_survey_year
+Thaw depth LT2,40,LT2_7.6,,18,unresolved_separate_survey_year
+Thaw depth LT2,41,LT2_7.8,,14,unresolved_separate_survey_year
+Thaw depth LT2,42,LT2_8,,14,unresolved_separate_survey_year
+Thaw depth LT2,43,LT2_8.2,,20,unresolved_separate_survey_year
+Thaw depth LT2,44,LT2_8.4,,23,unresolved_separate_survey_year
+Thaw depth LT2,45,LT2_8.6,,18,unresolved_separate_survey_year
+Thaw depth LT2,46,LT2_8.8,,11,unresolved_separate_survey_year
+Thaw depth LT2,47,LT2_9,,15,unresolved_separate_survey_year
+Thaw depth LT2,48,LT2_9.2,,20,unresolved_separate_survey_year
+Thaw depth LT2,49,LT2_9.4,,23,unresolved_separate_survey_year
+Thaw depth LT3,2,LT3_0,,12,unresolved_separate_survey_year
+Thaw depth LT3,3,LT3_0.2,,8,unresolved_separate_survey_year
+Thaw depth LT3,4,LT3_0.4,,13,unresolved_separate_survey_year
+Thaw depth LT3,5,LT3_0.6,,4,unresolved_separate_survey_year
+Thaw depth LT3,6,LT3_0.8,,9,unresolved_separate_survey_year
+Thaw depth LT3,7,LT3_1,,9,unresolved_separate_survey_year
+Thaw depth LT3,8,LT3_1.2,,11,unresolved_separate_survey_year
+Thaw depth LT3,9,LT3_1.4,,12,unresolved_separate_survey_year
+Thaw depth LT3,10,LT3_1.6,,10,unresolved_separate_survey_year
+Thaw depth LT3,11,LT3_1.8,,10,unresolved_separate_survey_year
+Thaw depth LT3,12,LT3_2,,11,unresolved_separate_survey_year
+Thaw depth LT3,13,LT3_2.2,,10,unresolved_separate_survey_year
+Thaw depth LT3,14,LT3_2.4,,19,unresolved_separate_survey_year
+Thaw depth LT3,15,LT3_2.6,,31,unresolved_separate_survey_year
+Thaw depth LT3,16,LT3_2.8,,38,unresolved_separate_survey_year
+Thaw depth LT3,17,LT3_3,,40,unresolved_separate_survey_year
+Thaw depth LT3,18,LT3_3.2,,38,unresolved_separate_survey_year
+Thaw depth LT3,19,LT3_3.4,,37,unresolved_separate_survey_year
+Thaw depth LT3,20,LT3_3.6,,34,unresolved_separate_survey_year
+Thaw depth LT3,21,LT3_3.8,,29,unresolved_separate_survey_year
+Thaw depth LT3,22,LT3_4,,24,unresolved_separate_survey_year
+Thaw depth LT3,23,LT3_4.2,,23,unresolved_separate_survey_year
+Thaw depth LT3,24,LT3_4.4,,24,unresolved_separate_survey_year
+Thaw depth LT3,25,LT3_4.6,,33,unresolved_separate_survey_year
+Thaw depth LT3,26,LT3_4.8,,35,unresolved_separate_survey_year
+Thaw depth LT3,27,LT3_5,,25,unresolved_separate_survey_year
+Thaw depth LT3,28,LT3_5.2,,17,unresolved_separate_survey_year
+Thaw depth LT3,29,LT3_5.4,,11,unresolved_separate_survey_year
+Thaw depth LT3,30,LT3_5.6,,11,unresolved_separate_survey_year
+Thaw depth LT3,31,LT3_5.8,,10,unresolved_separate_survey_year
+Thaw depth LT3,32,LT3_6,,11,unresolved_separate_survey_year
+Thaw depth LT3,33,LT3_6.2,,9,unresolved_separate_survey_year
+Thaw depth LT3,34,LT3_6.4,,14,unresolved_separate_survey_year
+Thaw depth LT3,35,LT3_6.6,,16,unresolved_separate_survey_year
+Thaw depth LT3,36,LT3_6.8,,12,unresolved_separate_survey_year
+Thaw depth LT3,37,LT3_7,,9,unresolved_separate_survey_year
+Thaw depth LT3,38,LT3_7.2,,14,unresolved_separate_survey_year
+Thaw depth LT3,39,LT3_7.4,,8,unresolved_separate_survey_year
+Thaw depth LT3,40,LT3_7.6,,9,unresolved_separate_survey_year
+Thaw depth LT3,41,LT3_7.8,,18,unresolved_separate_survey_year
+Thaw depth LT3,42,LT3_8,,13,unresolved_separate_survey_year
+Thaw depth LT3,43,LT3_8.2,,9,unresolved_separate_survey_year
+Thaw depth LT3,44,LT3_8.4,,9,unresolved_separate_survey_year
+Thaw depth LT3,45,LT3_8.6,,8,unresolved_separate_survey_year
+Thaw depth LT3,46,LT3_8.8,,14,unresolved_separate_survey_year
+Thaw depth LT3,47,LT3_9,,15,unresolved_separate_survey_year
+Thaw depth LT3,48,LT3_9.2,,18,unresolved_separate_survey_year
+Thaw depth LT3,49,LT3_9.4,,13,unresolved_separate_survey_year
+Thaw depth LT4,2,LT4_0,,38,unresolved_separate_survey_year
+Thaw depth LT4,3,LT4_0.2,,38,unresolved_separate_survey_year
+Thaw depth LT4,4,LT4_0.4,,40,unresolved_separate_survey_year
+Thaw depth LT4,5,LT4_0.6,,39,unresolved_separate_survey_year
+Thaw depth LT4,6,LT4_0.8,,38,unresolved_separate_survey_year
+Thaw depth LT4,7,LT4_1,,25,unresolved_separate_survey_year
+Thaw depth LT4,8,LT4_1.2,,18,unresolved_separate_survey_year
+Thaw depth LT4,9,LT4_1.4,,14,unresolved_separate_survey_year
+Thaw depth LT4,10,LT4_1.6,,16,unresolved_separate_survey_year
+Thaw depth LT4,11,LT4_1.8,,17,unresolved_separate_survey_year
+Thaw depth LT4,12,LT4_2,,16,unresolved_separate_survey_year
+Thaw depth LT4,13,LT4_2.2,,21,unresolved_separate_survey_year
+Thaw depth LT4,14,LT4_2.4,,31,unresolved_separate_survey_year
+Thaw depth LT4,15,LT4_2.6,,33,unresolved_separate_survey_year
+Thaw depth LT4,16,LT4_2.8,,28,unresolved_separate_survey_year
+Thaw depth LT4,17,LT4_3,,10,unresolved_separate_survey_year
+Thaw depth LT4,18,LT4_3.2,,16,unresolved_separate_survey_year
+Thaw depth LT4,19,LT4_3.4,,28,unresolved_separate_survey_year
+Thaw depth LT4,20,LT4_3.6,,40,unresolved_separate_survey_year
+Thaw depth LT4,21,LT4_3.8,,48,unresolved_separate_survey_year
+Thaw depth LT4,22,LT4_4,,46,unresolved_separate_survey_year
+Thaw depth LT4,23,LT4_4.2,,39,unresolved_separate_survey_year
+Thaw depth LT4,24,LT4_4.4,,28,unresolved_separate_survey_year
+Thaw depth LT4,25,LT4_4.6,,33,unresolved_separate_survey_year
+Thaw depth LT4,26,LT4_4.8,,29,unresolved_separate_survey_year
+Thaw depth LT4,27,LT4_5,,36,unresolved_separate_survey_year
+Thaw depth LT4,28,LT4_5.2,,36,unresolved_separate_survey_year
+Thaw depth LT4,29,LT4_5.4,,32,unresolved_separate_survey_year
+Thaw depth LT4,30,LT4_5.6,,30,unresolved_separate_survey_year
+Thaw depth LT4,31,LT4_5.8,,39,unresolved_separate_survey_year
+Thaw depth LT4,32,LT4_6,,42,unresolved_separate_survey_year
+Thaw depth LT4,33,LT4_6.2,,42,unresolved_separate_survey_year
+Thaw depth LT4,34,LT4_6.4,,40,unresolved_separate_survey_year
+Thaw depth LT4,35,LT4_6.6,,38,unresolved_separate_survey_year
+Thaw depth LT4,36,LT4_6.8,,39,unresolved_separate_survey_year
+Thaw depth LT4,37,LT4_7,,42,unresolved_separate_survey_year
+Thaw depth LT4,38,LT4_7.2,,42,unresolved_separate_survey_year
+Thaw depth LT4,39,LT4_7.4,,42,unresolved_separate_survey_year
+Thaw depth LT4,40,LT4_7.6,,38,unresolved_separate_survey_year
+Thaw depth LT4,41,LT4_7.8,,37,unresolved_separate_survey_year
+Thaw depth LT4,42,LT4_8,,35,unresolved_separate_survey_year
+Thaw depth LT4,43,LT4_8.2,,41,unresolved_separate_survey_year
+Thaw depth LT4,44,LT4_8.4,,38,unresolved_separate_survey_year
+Thaw depth LT4,45,LT4_8.6,,37,unresolved_separate_survey_year
+Thaw depth LT4,46,LT4_8.8,,36,unresolved_separate_survey_year
+Thaw depth LT4,47,LT4_9,,40,unresolved_separate_survey_year
+Thaw depth LT4,48,LT4_9.2,,40,unresolved_separate_survey_year
+Thaw depth LT4,49,LT4_9.4,,42,unresolved_separate_survey_year

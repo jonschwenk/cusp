@@ -1,0 +1,26 @@
+{
+  "retained": 23,
+  "coordinate_pairs": 23,
+  "date_min": "1975-03-20",
+  "date_max": "1975-07-01",
+  "bounded_nondetections": 0,
+  "presence_only": 23,
+  "thaw_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 23,
+    "min_cm": 457.2,
+    "median_cm": 1828.8,
+    "max_cm": 2743.2
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "issue": 54,
+  "checked_date": "2026-12-02",
+  "archive_doi": "10.17043/palmtag-2022-pedon-1",
+  "archive_url": "https://bolin.su.se/data/palmtag-2022-pedon-1",
+  "paper_doi": "10.5194/essd-14-4095-2022",
+  "paper_sections": ["2.1 Dataset structure", "2.2 Soil sampling", "Table 1 original contributor references"],
+  "units_evidence": "Original additional-data table row 3 explicitly gives cm for original upper/lower sample depth and sample length; pedon collected depth also explicitly cm. Numeric Top Permafrost boundaries line up with those original intervals, for example AM T1-2: top PF 102, first PF sample 102-110 cm. Source paper says active layer measured by graduated steel probe or tape in an excavated pit.",
+  "semantics_caution": "Do not equate Depth frozen AL with Depth Top Permafrost. AD T1-3 explicitly gives 28 versus 80 cm, while harmonized sample PF=1 already occurs at 9-18 cm. That sample flag alone cannot distinguish frozen active layer from permafrost. Original Major Unit separately distinguishes frozen AL, seasonal front and PF.",
+  "herschel_original_doi": "10.1594/PANGAEA.927861",
+  "herschel_original_url": "https://doi.pangaea.de/10.1594/PANGAEA.927861?format=textfile",
+  "herschel_link_basis": "Table 1 explicitly cites Siewert et al. 2021; original PANGAEA exact native pedon IDs match after normalizing numeric leading zeros. Original states field year 2015 and NAD83/UTM 7N EPSG26907. Thirty-eight original pits each have eleven constructed subpedons; use centroid coordinates once per matching pedon, not virtual replicates or their derived carbon values.",
+  "herschel_qualified_depth_recovery": "HE-T3-4 (compilation 3? versus 36) has original within-pit permafrost boundaries 35-38 cm; HE-T3-5 (? versus 39) has original 39 cm throughout. Recover as conservative presence-only bounds by the largest original value, 38/39 cm, with UB, preserving all original values and citation; no forced exact boundary or new virtual replicates.",
+  "abisko_original_checked_doi": "10.1594/PANGAEA.887418",
+  "abisko_original_checked_url": "https://doi.pangaea.de/10.1594/PANGAEA.887418?format=textfile",
+  "abisko_recovery_result": "Original 47-pedon table does not contain the T11/T12 IDs missing coordinates in the compilation. Fourteen usable observations instead retain the archive's explicitly provided Abisko area point, x=18.5,y=68.2, with CS/CI/CF, unquantified uncertainty and no claim of point positioning. The original table also gives SOCPF=0 for AB-T1-02 but the raw Major Unit labels include PF; the actual state conflict remains visible for review.",
+  "zackenberg_missing_dates_checked": [
+    "10.1657/AAAR0014-027 original contributor methods and institutional record (2009 and 2012 field campaigns)",
+    "10.5194/tc-12-1735-2018 methods and site map (2009, 2012 and 2013 field campaigns; deep sites 4B/6B shown)",
+    "Exact site-ID searches for Site 4B / Site 6B and original raw sample fields"
+  ],
+  "zackenberg_missing_dates_result": "Site 4B and Site 6B have usable native coordinates and boundaries but no year or dated source-to-sample crosswalk. Related papers combine multiple campaigns and additional deep cores; no unique actual collection-year linkage for these two compilation records was recovered. Their measurements remain in the audit for review, not assigned a publication year.",
+  "duplicate_original_provider": "10.1594/PANGAEA.862959",
+  "duplicate_existing_source": "Veremeeva_etal_2025",
+  "duplicate_evidence": "50 exact native event matches with same collection date, coordinates within 0.00002 degrees, matching second-column original depth, original PANGAEA.862959 lineage and NOBS=1, averaged=no. See native_duplicate_proof.csv. Retain the existing original-provider measurements, including where the two compilation PF columns conflict.",
+  "reuse_facts": {
+    "Bolin_archive": "Open Data Commons Attribution License (ODC-By), stated on canonical archive page",
+    "ESSD_paper": "CC BY 4.0",
+    "Herschel_original": "CC BY 4.0, stated in original PANGAEA export",
+    "Abisko_original_checked": "CC BY 3.0, stated in original PANGAEA export",
+    "decision_owner": "Maintainer; reuse facts never used to omit scientifically usable records; all staged data needs_review"
+  }
+}

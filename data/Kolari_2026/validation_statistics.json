@@ -1,11 +1,30 @@
 {
-  "retained": 12,
-  "coordinate_pairs": 12,
+  "retained": 20,
+  "coordinate_pairs": 20,
   "date_min": "2023-08-10",
   "date_max": "2025-08-17",
   "thaw_depth_n": 12,
   "thaw_depth_min_cm": 28.0,
   "thaw_depth_median_cm": 41.5,
   "thaw_depth_max_cm": 50.0,
-  "bounded_nondetections": 0
+  "bounded_nondetections": 7,
+  "presence_only": 1,
+  "thaw_depth": {
+    "n": 12,
+    "min_cm": 28.0,
+    "median_cm": 41.5,
+    "max_cm": 50.0
+  },
+  "pf_depth": {
+    "n": 0,
+    "min_cm": null,
+    "median_cm": null,
+    "max_cm": null
+  },
+  "obs_limit": {
+    "n": 7,
+    "min_cm": 26.0,
+    "median_cm": 39.0,
+    "max_cm": 52.0
+  }
 }

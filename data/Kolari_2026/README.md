@@ -1,46 +1,21 @@
-# Kolari_2026: ingestion review
+# Kolari_2026: completed ingestion review
 
-Issue: 67. Release clearance: **needs_review**.
+Prepared **all20 original core events**, rather than treating1257 laboratory sections as independent permafrost observations:12 measured summer thaw depths,7 source-classified non-permafrost cores bounded at their observed penetration, and1 explicit winter permafrost classification with unknown thaw depth.
 
-Kolari, Tiina Hilkka Maria and colleagues (2026). Bulk density and loss-on-ignition data for peat cores collected in 2023-2025 from the northwestern Hudson Bay Lowlands, Canada. PANGAEA. https://doi.org/10.1594/PANGAEA.997772
+The seven non-permafrost labels are retained only for the observed core reach. One is explicitly a winter classification: HLG-1 was collected18March2025 by SIPRE, labelled no permafrost, with52cm penetration. That is the provider classification within the observed reach, not an observed unfrozen summer profile. Where summer box cores end at mineral soil, that ends the observation; it does not make the point worthless or establish absence deeper in mineral ground. LB/PB preserve this limit. These represent the provider's field classification, not an independent two-year temperature test.
 
-## Source evidence and interpretation
+**Example:** CF7 is explicitly labelled no permafrost and was cored to28cm. CUSP records no detection to28cm, leaving exact thaw/permafrost depths blank. It makes no claim about29cm or deeper. SKID1 explicitly says permafrost and winter collection with no thaw measurement: retain presence, but leave both exact depths and observation limit blank. Neither the March core depth nor seasonal freezing becomes a summer thaw boundary.
 
-Extract one observation for each of the 12 events explicitly reporting permafrost and a numeric thaw depth. Laboratory intervals are not permafrost replicates.
+Actual collection dates, core positions and verbatim device/comment fields remain attached. WAP34A's original `Permaforst` typo is explicitly recognized with RC. Laboratory densities/carbon fractions are not transformed into permafrost measurements.
 
-Do not ingest seven no-permafrost labels: coring peat to mineral soil does not document a complete frozen-ground investigation to the penetration depth. Preserve them in the audit for review.
-
-Exclude SKID1 winter presence for now: source permafrost classification is explicit but its March core does not independently establish persistence or thaw depth. No artificial exact depth is assigned.
-
-Recognize the original WAP34A Permaforst typo explicitly; retain raw comment and RC flag.
-
-Preserve each event's actual collection date and verify all its laboratory-row dates agree.
-
-Use the consistent laboratory-row geographic coordinate pair for each event, preserving its precision. Verify rounded header coordinates agree within 0.000006 degree; preserve both in audit. CS marks the event-level core position.
-
-## Counts and limitations
-
-12 retained records at 12 source coordinate pairs; 2023-08-10 to 2025-08-17. Numeric thaw depths 28–50 cm (median 41.5); 0 bounded non-detections.
-
-Summer thaw depths are field observations, not annual maximum ALT. The canonical method is unknown with MU: combined metal-box/SIPRE collection is preserved verbatim but does not map exactly to an existing method code.
-
-The 2023-2025 campaigns postdate Palmtag 2022. No matching source event identity was found among baseline Canadian data; no proximity exclusions. See overlap_review.csv.
+Original: [PANGAEA997772](https://doi.org/10.1594/PANGAEA.997772). The original export explicitly declares **CC BY4.0**. Reported for maintainer reuse decision.
 
 ## Reproduce and review
 
-Run the processor in this folder, then from repository root:
+Release clearance: **needs_review**. Run `python data/Kolari_2026/process_kolari_2026.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
 
-```sh
-python scripts/audit_source_overlap.py data/Kolari_2026
-python scripts/plot_source_review.py data/Kolari_2026
-```
+[Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
 
 ![Validation map](validation_map.png)
 
-[Exact plotted data](validation_plot_data.csv); [statistics](validation_statistics.json); [baseline overlap screen](overlap_review.csv); [same-day overlap candidates](overlap_date_candidates.csv). All repeated observations remain in the processed table. Maps show one point per original coordinate pair, colored by median for display only. Observation limits have a separate panel; no unmeasured permafrost depth is plotted.
-
-## Retrieval and reuse
-
-Issue #67; CC BY 4.0 in the original export. All 20 events audited; twelve retained. Needs scientific and release review. Original-byte SHA-256 checks are pinned in `input_sha256.json` and verified by the processor. Raw upstream text uses `-text` attributes to preserve checksums across checkouts.
-
-- https://doi.pangaea.de/10.1594/PANGAEA.997772?format=textfile
+Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.

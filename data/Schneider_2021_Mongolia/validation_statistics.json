@@ -1,0 +1,32 @@
+{
+  "retained": 54,
+  "detections": 22,
+  "non_detections": 32,
+  "unique_coordinate_pairs": 54,
+  "date_index": "2018-01-30",
+  "actual_campaign_years": [
+    2017,
+    2018
+  ],
+  "actual_campaign_months": [
+    "July",
+    "August"
+  ],
+  "earliest_possible_date": "2017-07-01",
+  "latest_possible_date": "2018-08-31",
+  "pf_depth": {
+    "n": 22,
+    "min_cm": 58.0,
+    "max_cm": 180.0
+  },
+  "thaw_depth": {
+    "n": 22,
+    "min_cm": 58.0,
+    "max_cm": 180.0
+  },
+  "obs_limit": {
+    "n": 32,
+    "min_cm": 52.0,
+    "max_cm": 130.0
+  }
+}

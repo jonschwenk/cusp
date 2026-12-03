@@ -1,0 +1,7 @@
+extracted_profiles.csv -text whitespace=cr-at-eol
+coordinate_controls.csv -text whitespace=cr-at-eol
+imagery_georeference.json -text whitespace=cr-at-eol
+imagery_tile_sha256.json -text whitespace=cr-at-eol
+processed*.csv text eol=lf
+processing_audit.csv text eol=lf
+validation_plot_data.csv text eol=lf

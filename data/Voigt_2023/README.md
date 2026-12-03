@@ -1,45 +1,21 @@
-# Voigt_2023: ingestion review
+# Voigt_2023: completed ingestion review
 
-Issue: 68. Release clearance: **needs_review**.
+Prepared **178 measured thaw-depth records** from manual field campaigns. The remaining21 rows have blank thaw depth and remain missing, not absences. Collar, land-cover and repeat-date identities are preserved; automatic chamber timestamps are not imported as additional thaw observations.
 
-Voigt, Carolina; Sonnentag, Oliver; Virkkala, Anna-Maria; Bennett, Kathryn A; Marushchak, Maija E; Saarela, Taija; Wilcox, Evan James; Chevrier-Dion, Charles; Marquis, Charlotte (2023). Atmospheric methane consumption by upland soils - dataset 2: campaign-based manual chamber measurements. PANGAEA. https://doi.org/10.1594/PANGAEA.953119
+Five records have two supplied field dates one day apart. They no longer need to be discarded: use the earlier date as a representative index with DA/DS, preserving both possible endpoints and saying explicitly that the actual thaw-measurement day is not separately recorded. The21 soil-gas-only records likewise preserve their sole event date and assigned-date flags.
 
-## Source evidence and interpretation
+**Example:** if the flux and soil-gas dates differ by one day, a depth is retained once, with both dates in provenance. The representative date does not assert which campaign task measured thaw depth, and the discrepancy is not silently removed.
 
-Use numeric manual-campaign thaw depths only; blank depths are unknown. Preserve collar and landcover identifiers. Supplementary methods describe concurrent manual-campaign measurements but do not specify the thaw instrument: method unknown with MU. PA identifies permafrost state inferred from field thaw depth and site context.
+The source describes concurrent manual field campaigns but does not identify the thaw instrument, so method remains unknown with MU. Frozen-front state follows the site's thaw-depth context with PA; no annual maximum or exact persistent table depth is assigned. Five separate Havikpak positions sharing one collar label remain separate; no guessed collar renaming or coordinate collapse is applied.
 
-Do not import automatic flux timestamps or summarize away repeat manual visits. No generic 100/120-cm cap threshold is imposed.
-
-Retain 96 rows with identical flux/gas dates and 56 with only flux date. For 21 soil-gas-only rows use the sole supplied local field date, retain its association and flag DA/DS because the archive does not separately date the thaw probe.
-
-Hold five Scotty Creek rows whose flux and gas dates differ by one day; the thaw-date linkage is unresolved. No choice between the two dates is silently made.
-
-Preserve reported collar-level geographic coordinates; CS marks adjacent thaw measurements supported by collar coordinates. Repeated visits remain separate. Five distinct Havikpak lichen positions share native collar ID HPC_L1; preserve their distinct coordinates and replicate fields without collapsing them or guessing corrected collar IDs.
-
-## Counts and limitations
-
-173 retained records at 53 source coordinate pairs; 2018-08-31 to 2021-08-26. Numeric thaw depths 10.3–102.3 cm (median 41.7); 0 bounded non-detections.
-
-These are seasonal campaign observations, not annual maxima; depth to frozen layer does not independently establish two-year thermal persistence.
-
-Overlap compared with Wilcox, Errington, CALM/myThaw and all processed baseline sources by dated coordinate/value and native campaign identifiers. No proven copies removed; shared sites do not establish duplication. See overlap_review.csv.
+Original: [PANGAEA953119](https://doi.org/10.1594/PANGAEA.953119). The original export declares **CC BY4.0**. Reported for maintainer reuse decision.
 
 ## Reproduce and review
 
-Run the processor in this folder, then from repository root:
+Release clearance: **needs_review**. Run `python data/Voigt_2023/process_voigt_2023.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
 
-```sh
-python scripts/audit_source_overlap.py data/Voigt_2023
-python scripts/plot_source_review.py data/Voigt_2023
-```
+[Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
 
 ![Validation map](validation_map.png)
 
-[Exact plotted data](validation_plot_data.csv); [statistics](validation_statistics.json); [baseline overlap screen](overlap_review.csv); [same-day overlap candidates](overlap_date_candidates.csv). All repeated observations remain in the processed table. Maps show one point per original coordinate pair, colored by median for display only. Observation limits have a separate panel; no unmeasured permafrost depth is plotted.
-
-## Retrieval and reuse
-
-Issue #68. CC BY 4.0 explicitly stated in original export. Attribution is to the dataset creators, not just the paper author list. Review pending. Original-byte SHA-256 checks are pinned in `input_sha256.json` and verified by the processor. Raw upstream text uses `-text` attributes to preserve checksums across checkouts.
-
-- https://doi.pangaea.de/10.1594/PANGAEA.953119?format=textfile
-- https://static-content.springer.com/esm/art%3A10.1038%2Fs41558-023-01785-3/MediaObjects/41558_2023_1785_MOESM1_ESM.pdf
+Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.

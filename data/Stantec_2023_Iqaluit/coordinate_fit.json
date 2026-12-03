@@ -1,0 +1,27 @@
+{
+  "affine_source_pixels_to_reference_pixels": [
+    [
+      58.26933034513836,
+      130.99645451811944
+    ],
+    [
+      0.3643775606434374,
+      -0.002741707902081808
+    ],
+    [
+      -0.014743200911393334,
+      0.38492275992023245
+    ]
+  ],
+  "fit_residual_ground_m": [
+    0.7801214326935066,
+    0.09393558598320895,
+    0.030669727824062794,
+    0.7168555745348868
+  ],
+  "independent_check_ground_m": [
+    6.021999342579743
+  ],
+  "analyst_horizontal_uncertainty_m": 25,
+  "uncertainty_note": "Conservative estimate including source imagery alignment, manual feature/symbol centers and approximate plan; not a survey confidence interval."
+}

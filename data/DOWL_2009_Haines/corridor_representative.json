@@ -1,0 +1,26 @@
+{
+  "feature": {
+    "attributes": {
+      "OBJECTID": 3394,
+      "Route_ID": "2021017X000",
+      "Route_Name": "Haines Highway",
+      "Milepost_Number": 14,
+      "MPT": 13.499,
+      "Collection_Source": 13,
+      "Collection_Year": 2023,
+      "LocError": "NO ERROR"
+    },
+    "geometry": {
+      "x": -135.742341830458,
+      "y": 59.327884814491085
+    }
+  },
+  "service": "https://services.arcgis.com/r4A0V7UzH9fcLVvv/ArcGIS/rest/services/AKDOTPF_Route_Data/FeatureServer/9",
+  "query": "Route_Name LIKE '%Haines%'",
+  "retrieved": "2026-12-02",
+  "support_name": "Haines Highway report corridor MP 3.5\u201325.3; representative DOT milepost 14",
+  "support_extent_milepost_start": 3.5,
+  "support_extent_milepost_end": 25.3,
+  "analyst_horizontal_support_radius_m": 20000,
+  "not_an_individual_borehole_coordinate": true
+}
