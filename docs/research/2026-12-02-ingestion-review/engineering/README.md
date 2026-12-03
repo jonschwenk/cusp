@@ -15,7 +15,7 @@ it does not claim that every inventory row is eligible or novel.
 | [69](https://github.com/jonschwenk/cusp/issues/69) | Hold for spatial decision | Sound thaw data, but four blocks at least 500 m apart have only a regional valley position. Original-author companions were checked. |
 | [70](https://github.com/jonschwenk/cusp/issues/70) | Hold for reuse/representation review | Ten geolocated original logs; UTM8 has direct map/table support despite contradictory log headers. Frozen intervals are not exact permafrost depths. |
 | [71](https://github.com/jonschwenk/cusp/issues/71) | Hold | Explicit third-party-use consent clause, original-log identity/depth conflicts and no verified point coordinate table. |
-| [72](https://github.com/jonschwenk/cusp/issues/72) | Hold for positions/reuse review | Explicit bounded non-detections are promising. Approximate unsurveyed positions require plan georeferencing; inventory is not reconciled. |
+| [72](https://github.com/jonschwenk/cusp/issues/72) | Proceed with location extraction | No permafrost found down to a known boring depth is useful, including boulder-stopped holes. Original plans locate the holes; coordinates still need to be recovered and checked. No specific restriction on factual extraction was identified. |
 | [73](https://github.com/jonschwenk/cusp/issues/73) | Hold for positions/reuse review | Numeric seasonal probe measurements exist. Town coordinates cannot substitute for forest plots; generic `other-open` is not a specific data license. |
 
 ## 52: explicit driller classifications
@@ -187,10 +187,22 @@ The statement concerns borings, not automatically all pits. Hole 150 is dated
 22 April 2006 and ends at a 12 ft boulder refusal: a possible bounded
 non-detection to 365.76 cm, not evidence below the boulder. Methods explicitly
 say locations were unsurveyed and approximate on 44 plan/profile sheets, with
-some measured offsets from originally planned positions. Complete plan
-georeferencing, uncertainty, per-hole inventory and overlap audit after review
-of an acceptable factual-data reuse basis. No source-specific open license was
-verified; DGGS terms cannot be transferred to a contractor report by analogy.
+some measured offsets from originally planned positions. This does not make
+the observations unusable. It means the coordinates still need to be recovered
+from the plans and their uncertainty recorded. Plan sheet 40 (PDF page 106)
+clearly marks Hole 150. Its no-permafrost finding to 365.76 cm can be represented
+with that observation limit and blank thaw/permafrost depths. Nothing needs to
+be inferred about the ground below the boulder.
+
+Rechecking found no specific restriction on extracting the factual measurements.
+The previous hold combined unfinished location/inventory work with a missing
+explicit license and made the source sound less usable than the evidence warrants.
+Proceed with recovering Hole 150's approximate position, checking it against the
+original plan, and preparing the record; extend to other verified holes without
+waiting for the full inventory. The road was later realigned, so do not use the
+modern road position without reference to the historical plan. Credit the source
+and keep final release approval separate. The original report PDF need not be
+redistributed.
 
 The engineering audit used original cached PDFs (29 November/2 December discovery
 evidence), relevant full report pages and visual log checks. No current fresh

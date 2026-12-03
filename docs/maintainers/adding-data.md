@@ -194,6 +194,13 @@ questions directly in that issue. Links to its data, code, maps and upstream
 evidence are appropriate. Do not link batch indexes or unrelated candidates;
 mention other sources only when relevant to this dataset's overlap review.
 
+Use plain language: state the decision, useful observations, exclusions and
+reasons, and next action. Explain necessary technical terms. Distinguish data
+that cannot support an interpretation from processing that has not been finished.
+A known drilling or probing limit can support a useful non-detection even when
+an obstruction prevented going deeper; approximate locations should be assessed
+and documented rather than rejected automatically.
+
 The [Yukon review maps and rendering script](https://github.com/jonschwenk/cusp/tree/main/data/Yukon_Permafrost_Database#public-spatial-review)
 provide an example. Derive the plotted quantities and repeat handling from the
 new source's measurement semantics.

@@ -403,6 +403,16 @@ add batch indexes, lists of other candidates, or links to unrelated dataset issu
 Discuss another source only when it is needed to explain an actual overlap or
 deduplication question for this dataset.
 
+Write issue reviews in plain language for a reader who has not followed the
+investigation. Lead with the decision, then say what was found, what was used or
+left out, why, and the next concrete step. Explain necessary technical terms and
+quality flags instead of relying on abbreviations. Separate an unsuitable
+measurement from unfinished extraction work, an approximate location, missing
+information, or a documented reuse restriction. A hole that found no permafrost
+before stopping at a known depth can be useful: record that observation limit;
+do not require evidence about deeper ground. Approximate coordinates are not
+automatically disqualifying when their basis and uncertainty can be recorded.
+
 - Include a map of the newly ingested geographic positions. Where the source
   has interpretable numeric values, include maps or panels for active-layer or
   thaw depth and permafrost depth. Keep those measurement types distinct and

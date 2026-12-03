@@ -1,62 +1,62 @@
 # Review of the twenty December data issues
 
-Baseline: published CUSP v1.4, commit `4c27125`, 87,110 observations from 66
-sources. Work branch: `review/dataset-sources-2026-12-02`. New sources remain
-`needs_review`; this is preparation for maintainer review, not release approval.
-No new version, publication, issue closure or PR is part of this batch.
+**Ten sources are prepared for review, adding 1,950 observations.** The other
+sources have specific work or decisions left before observations can be added.
+Haines has been reassessed: its depth-limited no-permafrost observations are
+useful, and the next step is to finish extracting their locations.
 
-## Staged sources
+Each dataset issue contains its own plain-language explanation, measurements,
+exclusions, remaining questions and relevant files. This summary is not linked
+from those issues as a substitute for their individual reviews.
 
-| Issue | Source | Retained observations | Interpretation and exclusions |
+The work is on `review/dataset-sources-2026-12-02`, starting from published
+CUSP v1.4. No new release or PR has been created. Prepared observations still
+need the maintainer's review before release.
+
+## Prepared observations
+
+| Issue | Dataset | Observations | What was prepared |
 |---|---|---:|---|
-| [53](https://github.com/jonschwenk/cusp/issues/53) | Haralson_2023 / ASTAR | 27 | One frozen-ground probe endpoint per station; 17 are published three-probe means. Exact field dates; no permafrost-depth inference from sediment intervals. Exclude 65 other stations. |
-| [56](https://github.com/jonschwenk/cusp/issues/56) | Pond_Inlet_2025 | 36 | Seasonal probe depths; exclude four obstruction NAs. Documented cardinal offsets, approximate campaign-midpoint date. |
-| [57](https://github.com/jonschwenk/cusp/issues/57) | Council_2025 | 40 | June seasonal probes. Title/abstract/file establish 2025 despite EML coverage field saying 2024; preserve conflict. Documented cardinal offsets and campaign-midpoint date. |
-| [58](https://github.com/jonschwenk/cusp/issues/58) | Yamal_2007_2008 | 37 | Positive source thaw-depth summaries; preserve separate NSC and Inter microsite means at four paired relevés. Exclude five contradictory zeros and eleven rows lacking depths. |
-| [60](https://github.com/jonschwenk/cusp/issues/60) | Schuuring_2024 | 275 | User-supplied original supplement resolves native grids 1/2 using matching labels and independent elevation spans. Retain actual 2021 dates at 39 plots with shared grid coordinates. Hold 282 numeric grid-5/6 records; exclude 75 missing values. |
-| [64](https://github.com/jonschwenk/cusp/issues/64) | Leffler_2025_Old_Chevak | 54 | Mean of two probes per dated plot, preserving both readings and summary flag; 108 original values. |
-| [65](https://github.com/jonschwenk/cusp/issues/65) | Ely_2024 | 58 | 56 depths plus two non-detections bounded at 120 cm. 78 leaf rows represent 67 independent ground groups: hold four groups without coordinates and exclude five rocky-stream groups. Eleven copied leaf rows are not independent measurements. |
-| [66](https://github.com/jonschwenk/cusp/issues/66) | McLaren_2024_Herbivory | 1,238 | Dated treatment/replicate probes at nine source-site coordinates, flagged CS. Exclude 60 unavailable entries; hold 22 submerged measurements with unresolved depth reference. |
-| [67](https://github.com/jonschwenk/cusp/issues/67) | Kolari_2026 | 12 | Extract explicit summer thaw evidence once per event, not per laboratory section. Hold seven negative labels with uncertain investigation limits and one winter presence. |
-| [68](https://github.com/jonschwenk/cusp/issues/68) | Voigt_2023 | 173 | Dated manual-campaign thaw values. Twenty-one sole soil-gas event dates are explicitly assigned/approximate. Hold five discordant flux/gas-date events; exclude 21 blank depths. Method unspecified: unknown/MU. |
+| [#53](https://github.com/jonschwenk/cusp/issues/53) | ASTAR, Alaska | 27 | Summer probe measurements at 27 stations. Other stations do not clearly identify frozen ground. |
+| [#56](https://github.com/jonschwenk/cusp/issues/56) | Pond Inlet | 36 | Four failed probes were excluded. Locations were calculated from the documented transects; the sampling day is approximate. |
+| [#57](https://github.com/jonschwenk/cusp/issues/57) | Council, Alaska | 40 | June 2025 probe measurements. Approximate sample positions and dates are clearly marked; the conflicting 2024 archive date is documented. |
+| [#58](https://github.com/jonschwenk/cusp/issues/58) | Yamal vegetation survey | 37 | Different ground types keep their separate average depths. Five contradictory zeros and eleven plots without depths were excluded. |
+| [#60](https://github.com/jonschwenk/cusp/issues/60) | Svalbard frost tubes | 275 | The downloaded supplement locates two grids. Another 282 measured depths remain out because their grid locations are unclear. |
+| [#64](https://github.com/jonschwenk/cusp/issues/64) | Old Chevak | 54 | One average per plot from two original probe readings, all measured on 9 July 2023. |
+| [#65](https://github.com/jonschwenk/cusp/issues/65) | Seward Peninsula plant study | 58 | 56 measured depths and two cases where the probe did not reach permafrost within 120 cm. Repeated copies were removed; rocky sites and missing positions were left out. |
+| [#66](https://github.com/jonschwenk/cusp/issues/66) | Small-mammal experiment | 1,238 | Original dates and experiment treatments are kept. Positions represent nine sites, rather than individual probes. Underwater and missing measurements were left out. |
+| [#67](https://github.com/jonschwenk/cusp/issues/67) | Hudson Bay peat cores | 12 | One observation for each field event with an explicit thaw depth. Laboratory slices were not counted as extra field observations. |
+| [#68](https://github.com/jonschwenk/cusp/issues/68) | Methane field studies | 173 | Thaw measurements are kept with the best available field date. Some dates are explicitly approximate; five records with conflicting dates remain out. |
 
-The [Palmtag and Yamal audit](issues-54-58-audit.md) records the duplicate-column
-investigation and the original expedition report's microsite definitions. No
-zero or blank thaw depth is promoted to a detection merely to increase the yield.
+## Sources with work or a decision remaining
 
-Each staged source supplies original input evidence, a deterministic processor,
-provenance/interpretation, processed observations, a review map, exact plotted
-data and map code. Maps summarize repeats only for display where stated;
-processed observations retain independent dates and measurement support.
-Numeric limits are shown separately from detections. No exact `pf_depth` is
-invented for seasonal endpoints.
-
-## Sources requiring a decision or additional evidence
-
-| Issue | Decision | What must be resolved |
+| Issue | Dataset | What remains |
 |---|---|---|
-| [52](https://github.com/jonschwenk/cusp/issues/52) | Hold | Only 23 explicit permafrost-labelled drill intervals, not the full shothole inventory. Recover dates and shallow support; decide on presence-only driller evidence. |
-| [54](https://github.com/jonschwenk/cusp/issues/54) | Hold | Duplicate depth-field definitions/units and conflicting values; 50 ALLena coordinate/date/depth matches require native-identity/provenance confirmation before filtering. See the pedon audit. |
-| [55](https://github.com/jonschwenk/cusp/issues/55) | Hold | Profile-specific collection year/range missing despite article and full supplementary workbook review. Publication year is not sampling year. |
-| [59](https://github.com/jonschwenk/cusp/issues/59) | Do not ingest current thermal series | All eight boreholes fail even an optimistic two-year persistence prerequisite; longest nonpositive run is 631.25 days. |
-| [61](https://github.com/jonschwenk/cusp/issues/61) | Archive lead | No verified public row-level GIS bundle or reuse terms recovered. User-access review remains useful. |
-| [69](https://github.com/jonschwenk/cusp/issues/69) | Hold spatial-support decision | 430 sound thaw means, but four blocks have only a coarse valley coordinate; recovered author companions do not identify the block locations. |
-| [70](https://github.com/jonschwenk/cusp/issues/70) | Hold reuse/representation decision | UTM8 conflict resolved using the original map/table. Need acceptable factual-data reuse basis and frozen-interval representation, then full event/overlap audit. |
-| [71](https://github.com/jonschwenk/cusp/issues/71) | Hold | Explicit third-party consent clause, log identity/depth conflicts and coordinate recovery. |
-| [72](https://github.com/jonschwenk/cusp/issues/72) | Hold | Credible bounded non-detections, but approximate unsurveyed plans require georeferencing and inventory reconciliation; reuse basis needs review. |
-| [73](https://github.com/jonschwenk/cusp/issues/73) | Hold | Town coordinates are not forest-plot positions; recover native support and resolve the generic external-file license. |
+| [#52](https://github.com/jonschwenk/cusp/issues/52) | NPR–A drill cards | 23 holes explicitly mention permafrost. Their dates and useful depth intervals still need checking. |
+| [#54](https://github.com/jonschwenk/cusp/issues/54) | Palmtag soil profiles | Two columns have the same depth heading but sometimes disagree. Their meanings and units need to be established before choosing values. |
+| [#55](https://github.com/jonschwenk/cusp/issues/55) | Mongolian soil profiles | Useful locations and depth information are available, but I could not establish when the profiles were measured. |
+| [#59](https://github.com/jonschwenk/cusp/issues/59) | Mud-sump temperature records | The current records do not establish two years of frozen ground. They cannot yet be converted into the proposed permafrost observations. |
+| [#61](https://github.com/jonschwenk/cusp/issues/61) | Golder historical GIS | I found a description of the database, but not a downloadable database or usable collection of its reports. |
+| [#69](https://github.com/jonschwenk/cusp/issues/69) | Bylot Island experiment | 430 useful-looking measurements have only a broad valley location. Decide whether that location is sufficient, or recover positions for the four experimental blocks. |
+| [#70](https://github.com/jonschwenk/cusp/issues/70) | Inuvik boreholes | Locations are available. Extract each hole’s actual ground conditions and depths, check for existing copies, and finish checking reuse terms. |
+| [#71](https://github.com/jonschwenk/cusp/issues/71) | Iqaluit boreholes | The report expressly requires consent for third-party use. Some hole labels, depths and locations also need checking. |
+| [#72](https://github.com/jonschwenk/cusp/issues/72) | Haines Highway | Proceed with extracting locations and preparing supported records. No permafrost found down to a known depth is useful even when a boulder stopped the hole. This was unfinished processing, not a reason to reject the source. |
+| [#73](https://github.com/jonschwenk/cusp/issues/73) | Cherskii forest plots | The published coordinate is for the town, not the plots. Recover a defensible study location and finish checking the measurement files’ reuse terms. |
 
-[Engineering, thermal and spatial evidence](engineering/README.md) includes
-original-report page references, reproducible checks and the compact NPR–A and
-temperature audits. [Mongolia and Cherskii evidence](soil-and-carbon-holds.md)
-records additional companion-file checks. No author contact was made.
+The maps preserve the difference between measured thaw depth and the depth to
+which a hole or probe was checked. Repeat measurements are kept in the data;
+any averaging used just to make the map readable is explained in that issue.
+
+Detailed checking notes remain available for reproducibility:
+[engineering reports and temperature records](engineering/README.md),
+[Palmtag and Yamal](issues-54-58-audit.md), and
+[Mongolia and Cherskii](soil-and-carbon-holds.md).
 
 ## Validation and baseline protection
 
 The ten sources add 1,950 observations. The combined working build has
-89,060 rows and 76 sources. Canonical QC reports zero errors. Default 30 m
-aggregation retains all observations with zero exclusions; aggregate
-QC passes. Strict process metadata has 76 valid headers. Tests: 173 passed,
+89,060 rows and 76 sources. The format and data-consistency checks found no errors. Grouping nearby
+observations into 30 m map cells kept every observation and passed its checks. Strict process metadata has 76 valid headers. Tests: 173 passed,
 two skipped, 230 subtests passed. Strict documentation and the v1.4 README
 release tracker pass. The first test run was started before aggregation existed;
 the complete rerun after aggregation passed.
