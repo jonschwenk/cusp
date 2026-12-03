@@ -413,6 +413,32 @@ before stopping at a known depth can be useful: record that observation limit;
 do not require evidence about deeper ground. Approximate coordinates are not
 automatically disqualifying when their basis and uncertainty can be recorded.
 
+### Worked examples for decisions that need explanation
+
+When an ingestion decision is not straightforward, the issue **must include a
+short worked example from an actual source record**. Explain the decisive case
+in plain language rather than only describing a general rule:
+
+- Identify the record and its source location (hole/sample ID, page or table).
+- Show what the source actually reports, including the relevant values and units.
+- Explain what that observation tells us and what it leaves unknown.
+- Show the proposed CUSP fields, including observation limits and fields left
+  blank. Explain any date, location or quality-flag assumptions in words.
+- Say whether the record is already staged, excluded, or waiting for work or a
+  decision; name exactly what remains. Label a proposed mapping as proposed.
+
+Use a second example when an important retained-versus-excluded distinction
+would otherwise remain unclear. Straightforward sources do not need artificial
+complications or repetitive examples.
+
+For example, Haines Hole 150 stopped at a boulder at 12 ft on 22 April 2006,
+and the report explicitly says no permafrost was found in the borings. Its
+proposed representation is `pf_observed = 0`, `obs_limit = 365.76` cm, with
+`thaw_depth` and `pf_depth` blank and the boulder noted. This says nothing about
+deeper ground. Its location still needs extracting before the record is staged.
+The explicit no-permafrost evidence supports this mapping; a boulder refusal
+alone would not establish it.
+
 - Include a map of the newly ingested geographic positions. Where the source
   has interpretable numeric values, include maps or panels for active-layer or
   thaw depth and permafrost depth. Keep those measurement types distinct and

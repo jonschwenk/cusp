@@ -201,6 +201,14 @@ A known drilling or probing limit can support a useful non-detection even when
 an obstruction prevented going deeper; approximate locations should be assessed
 and documented rather than rejected automatically.
 
+For a decision that is not straightforward, include a short worked example
+from an actual source record in the issue. Give its ID/page/table, the reported
+values and units, what they mean, and the proposed CUSP fields (including limits
+and blanks). Explain assumptions in plain language. State whether the record is
+staged, excluded or still awaiting work, and exactly what remains. Add a contrasting
+example when needed to explain why similar records were treated differently.
+See the [worked-example instructions](https://github.com/jonschwenk/cusp/blob/review/dataset-sources-2026-12-02/agents/dataset-ingestion.md#worked-examples-for-decisions-that-need-explanation).
+
 The [Yukon review maps and rendering script](https://github.com/jonschwenk/cusp/tree/main/data/Yukon_Permafrost_Database#public-spatial-review)
 provide an example. Derive the plotted quantities and repeat handling from the
 new source's measurement semantics.
