@@ -1,6 +1,6 @@
 {
-  "processed_files": 70,
-  "rows_screened": 88528,
+  "processed_files": 77,
+  "rows_screened": 83405,
   "exact_station_id_hits": [],
   "within_100m_same_year": [],
   "interpretation": "Screen only. No rows removed by proximity; source date format/coordinates that are not normalized can escape this diagnostic."

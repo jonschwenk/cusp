@@ -51,10 +51,26 @@ the full input-to-output accounting is in `processing_audit.csv`.
 `plot_ingestion_review.py` recreates `council_2025_review.png`.
 
 The probe endpoint interpretation and 2024/2025 EML date conflict remain
-visible limitations for maintainer review. Release clearance stays
-`needs_review`.
+visible limitations for maintainer review. Release clearance is `approved` for the staged subset.
 
 The official DataCite DOI record gives publication year **2026**, preserved in
 `upstream_DOI.json` and the bibliography. This is distinct from the June **2025**
 field campaign and the erroneous **2024** EML temporal-coverage field. The source
 key names the campaign; it does not supply the citation or measurement year.
+
+## Maintainer decision — 5 December 2026
+
+[Issue #57 approval](https://github.com/jonschwenk/cusp/issues/57#issuecomment-7443130307): Review to make sense of the 2024/2025 discrepancy, but assume 2025 if no additional evidence found. Ingest approved.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.
+
+The follow-up fetched the provider's current EML again on 5 December 2026:
+its SHA-256 still matches the pinned original
+`48dfefeb0c8ba09e2c1012082b573bd03f8ef4bbdc47ca1491193428217f7630`.
+The abstract distinguishes the tower's establishment in **2024** from this
+ecological survey on **24–30 June 2025**; title, thaw filename and thaw-file
+description also specify 2025. The range field alone says 2024. This supports
+retaining 2025-06-27 as the representative date, with DA/DS flags and both the
+campaign bounds and conflicting original metadata preserved. It does not
+establish an exact measurement day.

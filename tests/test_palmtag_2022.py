@@ -17,7 +17,7 @@ class PalmtagTests(unittest.TestCase):
 
     def test_original_inventory_and_proven_native_copies(self):
         self.assertEqual(len(self.audit),651)
-        self.assertEqual(len(self.rows),271)
+        self.assertEqual(len(self.rows),270)
         self.assertEqual(len(self.proof),50)
         self.assertNotIn('KU-T1-07',self.by_id)
         row=next(r for r in self.proof if r['pedon_id']=='KU-T1-07')
@@ -77,10 +77,20 @@ class PalmtagTests(unittest.TestCase):
 
     def test_campaign_year_recovery_does_not_hide_precision(self):
         row=self.by_id['HE-T1-5']
-        self.assertEqual((row['source_date_earliest'],row['source_date_latest']),('2015-01-01','2015-12-31'))
+        self.assertEqual((row['source_date_earliest'],row['source_date_latest']),('2015-07-15','2015-08-23'))
         self.assertTrue(row['quality_flag_date_assigned'])
         self.assertIn('not a field day',row['source_date_basis'])
         self.assertEqual(palmtag.date_bounds('24-Jul','HE')[0].isoformat(),'2015-07-24')
+        self.assertEqual(self.by_id['ZK12-12']['source_date_earliest'],'2012-09-01')
+        self.assertEqual(self.by_id['ZK12-12']['source_date_latest'],'2012-09-30')
+        self.assertTrue(self.by_id['ZK12-12']['quality_flag_date_assigned'])
+        self.assertNotIn('ZK12-5',self.by_id)
+        held=next(r for r in self.audit if r['site_id']=='ZK12-5')
+        self.assertEqual(held['decision'],'held_year_only_or_year_range_after_date_recovery')
+        self.assertEqual(held['source_date_earliest'],'2012-01-01')
+        for retained in self.rows:
+            first,last=retained['source_date_earliest'],retained['source_date_latest']
+            self.assertFalse(first.endswith('-01-01') and last.endswith('-12-31'))
 
     def test_all_retained_rows_obey_censoring_contract(self):
         for row in self.rows:

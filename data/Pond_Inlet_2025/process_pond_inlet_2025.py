@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Pond_Inlet_2025"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = '''
 Kent, Kelcy; Trangmoe, Danielle; Murphy, Patrick (2025): Ecological Survey of
 Thaw Depth, Soil Organic Layer Thickness, Plant Functional Types, and
@@ -28,7 +28,7 @@ known_limitations = [
   "CUSP spatial overlap screening found no existing observation within 5 km of the tower in the v1.4 processed source files. No cross-source removals were made.",
 ]
 external_dependencies = ["Python standard library; pyproj; matplotlib; pinned Arctic Data Center ODS and EML files."]
-notes = "Tracking issue #56. The EML states CC0 1.0. Raw ODS MD5 is checked against the EML. Source rows remain subject to maintainer review."
+notes = "Tracking issue #56. The EML states CC0 1.0. Raw ODS MD5 is checked against the EML.  Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/56#issuecomment-7443148175. No new release was authorized or created."
 """
 
 import csv

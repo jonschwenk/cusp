@@ -45,4 +45,11 @@ The exact plotted rows are in `review_plot_data.csv`; the full 40-row
 accounting is in `processing_audit.csv`. `plot_ingestion_review.py`
 recreates `pond_inlet_2025_review.png`.
 
-Release clearance stays `needs_review`.
+Release clearance is `approved` for the staged subset.
+
+## Maintainer decision — 5 December 2026
+
+[Issue #56 approval](https://github.com/jonschwenk/cusp/issues/56#issuecomment-7443148175): Reconstructed coordinates method is ok here; best-guess or midpoint method for assigning dates (make sure to update the quality flags appropriately). Ingest.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

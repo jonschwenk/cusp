@@ -1,0 +1,100 @@
+{
+  "audit_date": "2026-12-05",
+  "approved_new_sources": 13,
+  "approved_new_observations": 766,
+  "review_pending": {
+    "Ely_2024": 58
+  },
+  "working_observations": 83378,
+  "working_sources": 78,
+  "canonical_qc": {
+    "validation_scope": "cusp_observations",
+    "input_path": "data\\cusp_observations.csv",
+    "ok": true,
+    "counts": {
+      "schema_mismatch": 0,
+      "invalid_contract_nullability": 0,
+      "invalid_contract_types": 0,
+      "invalid_contract_formats": 0,
+      "invalid_contract_vocabulary": 0,
+      "invalid_contract_relationships": 0,
+      "invalid_contract_identifiers": 0,
+      "invalid_cusp_obs_id": 0,
+      "invalid_pf_observed": 0,
+      "invalid_method": 0,
+      "invalid_coordinates": 0,
+      "bad_dates": 0,
+      "bad_depths": 0,
+      "zero_obs_limit": 0
+    },
+    "n_rows": 83378,
+    "n_cols": 12
+  },
+  "aggregated_qc": {
+    "validation_scope": "aggregated_30m",
+    "input_path": "data\\aggregated_30m.csv",
+    "membership_path": "data\\aggregated_30m_membership.csv",
+    "ok": true,
+    "counts": {
+      "schema_mismatch": 0,
+      "membership_schema_mismatch": 0,
+      "invalid_cusp_30m_id": 0,
+      "invalid_pf_observed_fraction": 0,
+      "invalid_n_grouped": 0,
+      "invalid_membership": 0,
+      "invalid_membership_counts": 0
+    },
+    "n_rows": 36719,
+    "n_cols": 13
+  },
+  "tests": {
+    "passed": 214,
+    "skipped": 2,
+    "subtests_passed": 230
+  },
+  "structured_metadata_records": 84,
+  "strict_metadata_check": "passed",
+  "readme_tracker_check": "passed",
+  "strict_documentation_build": "passed",
+  "published_baseline": {
+    "baseline_rows": 87110,
+    "proposed_rows": 83378,
+    "new_observation_ids": 824,
+    "missing_published_ids": 4556,
+    "authorized_working_withdrawals": {
+      "MyThaw_2026": 4399,
+      "Errington_2024": 157
+    },
+    "unexpected_missing_published_ids": 0,
+    "preserved_published_rows": 82554,
+    "substantive_changed_cells": 0,
+    "serialization_roundoff_cells": 90,
+    "roundoff_absolute_tolerance": 1e-12,
+    "published_exports_unchanged": true
+  },
+  "published_exports_unchanged": true,
+  "observation_checks": {
+    "candidate_observations": 824,
+    "counts": {
+      "52": 23,
+      "53": 29,
+      "54": 270,
+      "55": 54,
+      "56": 36,
+      "57": 40,
+      "58": 37,
+      "64": 54,
+      "65": 58,
+      "67": 20,
+      "68": 178,
+      "70": 10,
+      "71": 7,
+      "72": 8
+    },
+    "unrequested_observation_changes": 0,
+    "approved_midpoint_flags_checked": true,
+    "voigt_flagged_representative_dates": 26,
+    "council_representative_date": "2025-06-27"
+  },
+  "new_version_created": false
+}

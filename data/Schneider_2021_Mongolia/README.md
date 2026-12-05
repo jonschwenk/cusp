@@ -1,6 +1,6 @@
 # Central Mongolia soil profiles — issue 55
 
-Staged for maintainer review (`needs_review`): all 54 profiles in the original
+Approved for ingestion (`approved`): all 54 profiles in the original
 Table A1. There are 22 detections at 58–180 cm and 32 non-detections with observed
 profile-bottom limits of 52–130 cm. These are field measurements, not soil-carbon
 model output. Coordinates are the table's degrees/decimal minutes, converted to
@@ -60,3 +60,10 @@ are assigned indices as explained above. `validation_plot_data.csv` contains
 every plotted value. Source-specific map code is `plot_review.py`; the figure
 itself explicitly shows the actual field-season/date uncertainty.
 `overlap_review.csv` and `overlap_date_candidates.csv` retain the baseline screen.
+
+## Maintainer decision — 5 December 2026
+
+[Issue #55 approval](https://github.com/jonschwenk/cusp/issues/55#issuecomment-7443161384): Midpoint index OK with appropriate flagging. Approved for ingestion.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

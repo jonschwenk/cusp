@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Leffler_2025_Old_Chevak"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = "Leffler, A. Joshua; Beard, Karen; Kelsey, Katharine (2025). Soil pH, salinity, thaw depth, and respiration during summer 2023 near Old Chevak, Alaska. Arctic Data Center. https://doi.org/10.18739/A2DZ03380"
 processing_assumptions = ["Average the two source rod-to-resistance thaw readings in each 1-square-metre plot, preserving both raw values and SS. These are seasonal thaw depths on the source-described permafrost plateau; no annual maximum or independently measured permafrost depth is assigned."]
 temporal_handling = ["Use 2023-07-09: CSV date_collected agrees with the methods. This CSV field is missing from the EML attribute inventory."]
@@ -12,7 +12,7 @@ spatial_handling = ["Preserve each plot's geographic coordinates; CS identifies 
 manual_steps = []
 known_limitations = ["Rod resistance is the source operational thaw endpoint, not a thermal persistence measurement. No obstruction or cap code is supplied for these 54 plots.", "Overlap screening uses original campaign, date, plot identifiers and values. Whitley_2018 and Jones_2025 concern different 2016 and 2024 investigations; no proximity deduplication is applied. See overlap_review.csv for comparison against all baseline sources."]
 external_dependencies = ["Python standard library; pinned upstream rapid_soils.csv and EML metadata.xml."]
-notes = "Issue #64. CC BY 4.0 in the original EML; retain Leffler, Beard and Kelsey attribution. Not approved for release."
+notes = "Issue #64. CC BY 4.0 in the original EML; retain Leffler, Beard and Kelsey attribution. Not approved for release. Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/64#issuecomment-7443046623. No new release was authorized or created."
 """
 import csv
 import hashlib

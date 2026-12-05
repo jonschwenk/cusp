@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Stantec_2023_Iqaluit"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "needs_review"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = '''Stantec Consulting Ltd. (2023), Geotechnical Investigation,
 Lift Station #1, Septage Receiving Station and Lower Iqaluit Sewer Upgrades,
 Iqaluit, Nunavut. Project 1101000074, February 2023; fieldwork September 2022.
@@ -26,7 +26,7 @@ known_limitations = [
   "Appendix A requires Stantec/client consent for third-party use. Stage scientific facts with needs_review and report this restriction to the maintainer; no report PDF is redistributed.",
 ]
 external_dependencies = ["Python standard library; numpy; pyproj. Matplotlib/Pillow for separate map/control reproduction."]
-notes = "CUSP issue #71. Seven retained native holes, one uncertain-state hole and one repeated shallow print audited. Permission and release decisions remain with maintainer."
+notes = "CUSP issue #71. Seven retained native holes, one uncertain-state hole and one repeated shallow print audited. Permission and release decisions remain with maintainer. Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/71#issuecomment-7442990674. No new release was authorized or created."
 """
 import csv
 import json

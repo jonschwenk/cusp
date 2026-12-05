@@ -32,7 +32,7 @@
     "ESSD_paper": "CC BY 4.0",
     "Herschel_original": "CC BY 4.0, stated in original PANGAEA export",
     "Abisko_original_checked": "CC BY 3.0, stated in original PANGAEA export",
-    "decision_owner": "Maintainer; reuse facts never used to omit scientifically usable records; all staged data needs_review"
+    "decision_owner": "Maintainer; conditional approval7443193798 applied to supported output; upstream terms remain separately recorded."
   },
   "prior_abisko_recovery_result": "Original 47-pedon table does not contain the T11/T12 IDs missing coordinates in the compilation. Fourteen usable observations instead retain the archive's explicitly provided Abisko area point, x=18.5,y=68.2, with CS/CI/CF, unquantified uncertainty and no claim of point positioning. The original table also gives SOCPF=0 for AB-T1-02 but the raw Major Unit labels include PF; the actual state conflict remains visible for review.",
   "coordinate_eligibility_2026_12_05": {
@@ -44,5 +44,36 @@
       "Tulemalu": 15
     },
     "rule": "Each observation must have its own source position or traceable reconstruction; area representatives fail."
+  },
+  "date_recovery_2026_12_05": {
+    "maintainer_decision": "https://github.com/jonschwenk/cusp/issues/54#issuecomment-7443193798",
+    "interpretation": "Exclude observations still limited to a year/year range; retain sourced month and within-year campaign bounds with flags. This is source-specific approval, not a change to discovery rules.",
+    "reviewed_raw_files": "All three pinned original pedon/sample/additional CSV tables; original PANGAEA Herschel export has no per-pit date column.",
+    "herschel": {
+      "count": 17,
+      "bounds": [
+        "2015-07-15",
+        "2015-08-23"
+      ],
+      "campaign_catalog": "https://www.pangaea.de/expeditions/bybasis/AWI%20Arctic%20Land%20Expedition",
+      "campaign_id": "CA-Land_2015_YukonCoast",
+      "link_to_sampling": "https://doi.org/10.1029/2020GB006659, acknowledgments explicitly identify Yukon Coast Expedition2015; same38pedons as PANGAEA.927861. Campaign-wide bounds are an inference from that explicit lineage, not per-pit observed days.",
+      "result": "Use full expedition window with DA/DS; midpoint2015-08-03 is not an exact sampling day."
+    },
+    "zackenberg": {
+      "annual_report": "https://zackenberg.dk/fileadmin/Resources/DMU/GEM/Zackenberg/Nye_Zac_files/ZERO_2013_19_Juni.pdf",
+      "location": "18th Annual Report2012, section6.4, soil/permafrost distribution September subsection; Figure6.12 printedp85 labels ZK12-12.",
+      "result": "ZK12-12 can be bounded to September2012 (midpoint15September, DA/DS). ZK12-5 has no individual date crosswalk in the report and remains year-only/held. Late-summer multi-year descriptions in Palmtag2018 cannot establish its month.",
+      "other_checked": "https://doi.org/10.5194/tc-12-1735-2018, section3.1 and site map; exact ZK12-5/ZK12-12 searches."
+    },
+    "additional_searches": [
+      "Original Herschel paper methods/acknowledgments; literal supporting-file-name search; Wiley supplement download route inaccessible; primary PANGAEA campaign catalog independently recovered bounds.",
+      "Original2012Zackenberg field report exact-site matches and September section; contributor2018methods; later Yukon carbon-compilation supplement lists Siewert data only as2015 and cannot supply dates."
+    ],
+    "recovered_beyond_year_only": 18,
+    "remaining_year_only_held": 1,
+    "eligible": 270,
+    "coordinate_held": 30,
+    "crosswalk": "date_recovery_audit.csv"
   }
 }

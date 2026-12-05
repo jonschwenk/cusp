@@ -1,7 +1,7 @@
 """
 metadata_schema_version = 1
 source_key = "DOWL_2009_Haines"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "needs_review"
 original_author = "Codex"
 last_substantive_update = "2026-12-05"
@@ -19,7 +19,7 @@ spatial_handling = ["Retain eight individually mapped native boring symbols from
 manual_steps = ["Extract actual dated profiles, bottoms, methods, station/offset and field notes from original Appendix B. Digitize eight original map symbols and north/scale/matchline controls. No complete copyrighted report is redistributed."]
 known_limitations = ["The actual supplied appendix has95 auger logs and 21 test pits, not106 actual boring logs. Eleven narrative-only borings are not manufactured.21 pits remain excluded because the explicit no-permafrost summary addresses borings.", "Locations were not surveyed; the eight recovered map positions are eligible despite75 m uncertainty because each maps a specific native hole.87 held borings require further original-plan georeferencing; corridor support fails the individual-coordinate rule.", "Reuse evidence remains needs_review; raw report is not redistributed."]
 external_dependencies = ["Python standard library; numpy; pyproj. Matplotlib/Pillow for separate review/control maps. Original PDF and DGGS WMS only needed to independently reproduce visual source checks."]
-notes = "CUSP issue #72. Every retained observation is a bounded non-detection. Exact unknown permafrost/thaw depths remain empty. Eight individually mapped borings are retained;87 coordinate-held borings remain in audit."
+notes = "CUSP issue #72. Every retained observation is a bounded non-detection. Exact unknown permafrost/thaw depths remain empty. Eight individually mapped borings are retained;87 coordinate-held borings remain in audit. Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/72#issuecomment-7442982949. No new release was authorized or created."
 """
 import csv,json
 import hashlib

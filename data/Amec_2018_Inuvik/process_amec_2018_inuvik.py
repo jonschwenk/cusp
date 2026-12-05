@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Amec_2018_Inuvik"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "needs_review"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = '''Amec Foster Wheeler (2018), Geotechnical Investigation Report,
 Dempster Highway & Inuvik Airport Access Road, Task 1: Inuvik Airport Access Road
 & Mackenzie Road. EG10422, 13 June 2018, original June 2017 field logs.
@@ -23,7 +23,7 @@ known_limitations = [
   "Report terms reserve project/client reliance and give no explicit general redistribution license. This is recorded for maintainer review, not used to omit scientifically usable facts; no complete report PDF is redistributed.",
 ]
 external_dependencies = ["Python standard library; pyproj. Matplotlib for separate review map."]
-notes = "CUSP issue #70. All ten native holes retained; nine presence bounds and one profile-bottom non-detection. Release and permission review remain open."
+notes = "CUSP issue #70. All ten native holes retained; nine presence bounds and one profile-bottom non-detection. Release and permission review remain open. Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/70#issuecomment-7442997113. No new release was authorized or created."
 """
 import csv
 import hashlib

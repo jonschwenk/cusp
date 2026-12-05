@@ -18,7 +18,7 @@ The five zeros in Table 22 are excluded. Walker et al. (2009), Table 20, lists p
 
 Coordinates and dates are taken as published per relevé. The source-level overlap screen found nearby CALM Nadym grid points at distinct coordinates and/or dates, but no confirmed same-event duplicate. Rows from Nadym2 and VaskinyDachi1–3 are marked `quality_flag_possible_duplicate_or_overlap` for this shared monitoring-area context; no rows were removed by proximity.
 
-`processing_audit.csv` accounts for every positive, zero, or missing input field. `review_plot_data.csv` is the exact input to `plot_ingestion_review.py`, which recreates `yamal_2007_2008_review.png`. Clearance remains `needs_review`.
+`processing_audit.csv` accounts for every positive, zero, or missing input field. `review_plot_data.csv` is the exact input to `plot_ingestion_review.py`, which recreates `yamal_2007_2008_review.png`. Clearance remains `approved`.
 
 The batch coordinator also provides `validation_map.png` with its exact
 `validation_plot_data.csv`, reproduced using
@@ -33,3 +33,10 @@ within 5 km. These distances are review leads, never a deletion rule.
 
 - Walker, D. A. et al. (2009). *Yamal Transect: vegetation, soil and site characteristics*. PANGAEA Table 22, [dataset DOI](https://doi.org/10.1594/PANGAEA.842691), CC BY 3.0.
 - Walker, D. A. et al. (2009). *Yamal Expedition Report*, Table 20, Table 22, Appendix C, [report PDF](https://www.geobotany.uaf.edu/library/reports/WalkerDA2009_yamal_dr090401.pdf).
+
+## Maintainer decision — 5 December 2026
+
+[Issue #58 approval](https://github.com/jonschwenk/cusp/issues/58#issuecomment-7443097345): Ingest, but leave out recommended exclusions from ingestion.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

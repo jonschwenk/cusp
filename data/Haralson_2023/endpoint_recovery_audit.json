@@ -1,0 +1,1674 @@
+{
+  "review_date": "2026-12-05",
+  "maintainer_instruction": "https://github.com/jonschwenk/cusp/issues/53#issuecomment-7443212426",
+  "field_intervals": 151,
+  "field_stations": 92,
+  "formerly_excluded_stations": 65,
+  "companion_samples": 83,
+  "formerly_excluded_stations_with_companion_samples": 44,
+  "formerly_excluded_refusal_types": {
+    "Rock": 2,
+    "blank": 51,
+    "Unknown": 9,
+    "Other": 2,
+    "Bedrock": 1
+  },
+  "recovered_ground_ice_stations": [
+    "22HAH001",
+    "22HAH002"
+  ],
+  "retained_probe_observations": 27,
+  "recovered_presence_bounds": 2,
+  "eligible_total": 29,
+  "remaining_held": 63,
+  "sha256": {
+    "rdf2023_012_2022-astar-field-station-data.zip": "f50ac0909c4b907e2a293715e1a79c0de0d2cca3e5d35f6813edbc449c12b301",
+    "rdf2023_013_2022-astar-sample-descriptions.zip": "e95cec5974d846baabedc48bd9fcc340b6780c2313370e2c84e31326e767639b",
+    "rdf2023_012.pdf": "a47d89a82b6fc7873c3ae7c2885f9690bbbf275c79ceb2333e9eeb4133813427",
+    "rdf2023_013.pdf": "541784d256c53ba92492b50550e5d4e212017784e540f86ea773240171634dbe"
+  },
+  "interpretation": "Exact field ice intervals support frozen presence by their bottoms, not an exact thaw/permafrost boundary. Late-summer permafrost interpretation remains assumed. Companion laboratory samples were air-dried before description; wet/dry/moist labels and lab dates do not establish original field frozen state. Unknown or rock contacts and unlabeled intervals are not permafrost non-detections.",
+  "station_reviews": [
+    {
+      "site_id": "22ATG002",
+      "refusal_type": "Rock",
+      "refusal_depth_cm": "100",
+      "station_description": "On the bank of an east-flowing Inaru River tributary; Inner (south) bank of the river",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG002-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded, angular to rounded gravel with dark gray sand; 10-30 mm diameter chert and sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG002-0-0",
+          "sample_description": "Dark brown, well-graded gravel with sand, abundant (60-100%) clasts well-rounded to subangular black and brown chert, platy tan sandstone (Knf)",
+          "sample_description_date": "2022-08-31"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG003",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "North side of an eastward flowing tributary of the Inaru River; Bluff exposure",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG003-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "River bluff, sluffed off into river leaving exposure. sand"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG004",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": "120",
+      "station_description": "South side of an eastward flowing tributary of the Inaru River; Gravel bar",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG004-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded, sub round gravel with some bivalve and gastropod shells"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG004-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with sand, abundant (60-100%) clasts angular to well-rounded black, brown and gray chert, tan platy sandstone (likely Nanushuk Fm), and gastropod shell fragments (likely Gubik Fm)",
+          "sample_description_date": "2022-09-06"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG005",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of an eastward flowing tributary of the Inaru River; Subcrop",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG005-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Platy cobble-sized fragments of Knf (Nanushuk Fm); bivalve and gastropod shells are common"
+        }
+      ],
+      "companion_sample_count": 3,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG005-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with sand, abundant (60-100%) clasts subangular to rounded black and brown chert, tan sandstone (likely Nanushuk Fm), bivalve and gastropod shell fragments (likely Gubik Fm)",
+          "sample_description_date": "2022-09-13"
+        },
+        {
+          "interval_label": "22ATG005-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to subrounded reddish black siderite nodules with ice-eroded fractures, tan platy sandstone (likely Nanushuk Fm) some with fossilized organic detritus impressions (woody stems) parallel along bedding plane with iron staining",
+          "sample_description_date": "2022-10-04"
+        },
+        {
+          "interval_label": "22ATG005-0-0",
+          "sample_description": "abundant (60-100%) clasts angular to subangular bivalve and gastropod shell fragments and intact shells (likely Gubik Fm)",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG006",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "North side of the Inaru River; River bluffs",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG006-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG007",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "North side of the Inaru River; River bluffs",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG007-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Coarse sandy pebble gravel, chert clasts sub-angular to rounded, clasts up to 1 cm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG007-0-0",
+          "sample_description": "Very dark grayish brown, well-graded gravel with sand, abundant (60-100%) clasts subangular to well-rounded black and brown chert, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG008",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "East of Kucheak Creek; Distal terrace margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG008-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG009",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "East of Kucheak Creek; Thaw-lake margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG009-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG010",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": null,
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG010-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG011",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": null,
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG011-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG012",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of Nigasaktuvik River; Stream cutbank",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG012-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sand with some fragments of Knf (Nanushuk Fm)"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG013",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of the Nigisaktuvik River; Sand bank on point bar",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG013-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Thin veneer of pebbles, including coal, over sand"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG015",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": null,
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG015-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": null
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG016",
+      "refusal_type": "Other",
+      "refusal_depth_cm": ">122",
+      "station_description": "On the north side of the Inaru River; Sand dunes atop a river bluff",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG016-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Fine-grained sand"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG017",
+      "refusal_type": "Rock",
+      "refusal_depth_cm": "145",
+      "station_description": "North side of the Inaru River; Floodplain on the north side of the Inaru River; sand dunes present",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22ATG017-0-70",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "70",
+          "interval_desc": "Poorly graded; subangular to round, sandy pebble-gravel; clasts are primarily chert, up to 2 cm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG017-0-70",
+          "sample_description": "Well-graded gravel, clean very coarse-grained sand, abundant (60-100%) clasts angular to subrounded black, orange, brown, tan chert and white quartz",
+          "sample_description_date": "2022-09-15"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG019",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "Unnamed northwest-flowing tributary of the Inaru River; Southeast side of the stream; floodplain margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG019-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded, angular to subround gravel; clasts up to 10 cm; gravel abundant in stream bedload"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG019-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts subangular to well-rounded black, gray, brown, and red chert, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG020",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "East side of Kucheak Creek , ~3 miles upstream of the Inaru River; River floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG020-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Gravel with sand silt; fine gravel; black, tan, red chert; sub round to round; well-graded; includes Nanushuk sandstone; pebbles and cobbles to boulders; platy; angular; yellowish orange"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG020-0-0",
+          "sample_description": "Dark gray, fat clay with gravel, some (4-12%) clasts clasts subangular to well-rounded black, brown and tan chert, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG021",
+      "refusal_type": "Bedrock",
+      "refusal_depth_cm": "40",
+      "station_description": "East side of Kucheak Creek, in a westward flowing drainage ditch; Thermokarst gully",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22ATG021-0-40",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "40",
+          "interval_desc": "Poorly graded sand; scattered subround to round pebbles, up to 2 cm, on surface; brown chert; scattered organic lenses"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG021-0-40",
+          "sample_description": "Dark grayish brown, poorly graded sand, clean medium-grained sand, trace (less than 1%) clasts",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG022",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "Southern side of Kucheak Creek; Bluff along the creek bank; terrace margin",
+      "sampling_method": "Exposure/outcrop",
+      "intervals": [
+        {
+          "interval_label": "22ATG022-0-10",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "10",
+          "interval_desc": "Organic layer"
+        },
+        {
+          "interval_label": "22ATG022-10-130",
+          "interval_depth_top_cm": "10",
+          "interval_depth_bottom_cm": "130",
+          "interval_desc": "Poorly graded sand; light brown"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG023",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Kucheak Creek; creek bed",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG023-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Gravel with sand and silt; fine gravel; black, tan, red chert; sub round to round; well-graded; sparse Nanushuk sandstone; cobbles to boulders; platy; angular; yellowish orange"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG025",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "East bank of Kucheak Creek; Thaw slump at a terrace margin, adjacent to the stream floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG025-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Surface is generally sandy, but with abundant pebble to cobble clasts that include platy Nanushuk Sandstone and sub round to round black chert, pink and black granite, and quartzite; clasts are as large as 33 cm; granite clasts were up to 14 cm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG025-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to rounded brown and gray chert, reddish black siderite with ice-eroded fractures , tan platy sandstone (likely Nanushuk Fm), finely (roughly 1 mm) interbedded sandstone and mudstone (likely Nanushuk Fm), quartz with secondary 60/120 degree fracture fills",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG026",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "East bank of the Kucheak Creek; Cut bank slump",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG026-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "surface is generally sandy; common pebble to cobble clasts on surface ranging from platy Nanushuk sandstone to sub round to round black chert, pink and black granite, and quartzite; up to 33 cm clasts; granite clasts up to 14 cm"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG027",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": ">122",
+      "station_description": "East side of Kucheak Creek; Stream bar",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22ATG027-0-22",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "22",
+          "interval_desc": "Sandy, pebble-gravel; sub round to round chert and sandstone clasts and angular, platy Nanushuk sandstone clasts up to 5 cm; light brown; water at the base of this interval; well-graded"
+        },
+        {
+          "interval_label": "22ATG027-22-30",
+          "interval_depth_top_cm": "22",
+          "interval_depth_bottom_cm": "30",
+          "interval_desc": "Pebble-gravel sand; well-graded; light gray; gravels up to 5 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG027-0-22",
+          "sample_description": "Well-graded gravel with sand, abundant (60-100%) clasts angular to well-rounded brown. black, gray, orange chert, reddish black siderite",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG030",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Northeast side of Kucheak Creek; Floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG030-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Cobble, pebble, gravel; mostly subround to subangular includes black chert, granitics and Nanushuk Sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG030-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with sand, medium-grained sand, abundant (60-100%) clasts angular to well-rounded brown. black, gray, orange chert, reddish black siderite, bivalve shell fragments (likely Gubik Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG031",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "East side of Kucheak Creek; Terrace exposure",
+      "sampling_method": "Exposure/outcrop",
+      "intervals": [
+        {
+          "interval_label": "22ATG031-0-138",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "138",
+          "interval_desc": "Silty sand; poorly graded; olive gray; some organic layers; layers have grain size variability in sand size"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG036",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": "1",
+      "station_description": "Kikiakrorak",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG036-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Boulder cobble sand pebble gravel; well graded; subround to subangular; black chert, brown chert ss, granitic; quartzite; Boulder up to 57cm"
+        }
+      ],
+      "companion_sample_count": 2,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG036-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to well-rounded black, brown and tan chert, reddish black siderite with ice-eroded features, platy tan sandstone (likely Nanushuk Fm), reddish brown conglomerate angular clasts (highly weathered) with quartz vein",
+          "sample_description_date": "2022-10-12"
+        },
+        {
+          "interval_label": "22ATG036-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with silt and sand, fine to coarse-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, and tan chert, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-12"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG037",
+      "refusal_type": "Other",
+      "refusal_depth_cm": "75",
+      "station_description": "Kikolik Creek",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG037-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Cobble pebble gravel with sand; well graded; clasts include ss chert; quartzite; subround to subangular; light gray to yellow orange"
+        }
+      ],
+      "companion_sample_count": 2,
+      "companion_descriptions": [
+        {
+          "interval_label": "22ATG037-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with silt and sand, fine to coarse-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, and tan chert, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-12"
+        },
+        {
+          "interval_label": "22ATG037-0-0",
+          "sample_description": "Poorly graded gravel, abundant (60-100%) clasts subangular to well-rounded brown and tan chert, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-12"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22ATG038",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South of Barrow; Drainage that incises the coastal bluffs",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22ATG038-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded pebbly silty sand with few granite and sandstone boulders up to 32 cm and common chert gravels"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH201",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River; Floodplain on the eastern side of the stream",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22DAH201-0-15",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "15",
+          "interval_desc": "Poorly graded sandy gravel; round to subangular clasts, up to 35 mm, averaging  7 to 10 mm; primarily chert"
+        },
+        {
+          "interval_label": "22DAH201-15-60",
+          "interval_depth_top_cm": "15",
+          "interval_depth_bottom_cm": "60",
+          "interval_desc": "Sandy silt; olive gray with red stain; no gravel clasts, high organic content, including  roots"
+        }
+      ],
+      "companion_sample_count": 2,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH201-0-15",
+          "sample_description": "Well-graded gravel with sand, abundant (60-100%) clasts subangular to well-rounded black, brown, and tan chert, reddish black siderite",
+          "sample_description_date": "2022-09-13"
+        },
+        {
+          "interval_label": "22DAH201-15-60",
+          "sample_description": "Dark olive gray, lean clay",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH202",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Floodplain on the south side of the Inaru River",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH202-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sandy gravel, well-graded; subangular to well-rounded clasts up to 85 mm; light brown to olive gray sand"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH202-0-0",
+          "sample_description": "Poorly graded gravel, abundant (60-100%) clasts subrounded to well-rounded black, brown, and tan chert",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH204",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Floodplain on the north side of the river",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH204-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sand with gravel; poorly graded, coarse-grained sand; clean; light brown; angular to subangular gravel clasts are up to 4 mm and are primarily chert"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH204-0-0",
+          "sample_description": "Dark yellowish brown, poorly graded sand, rare (1-4%) clasts subangular black chert and quartz",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH205",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "West side of the Inaru River; Floodplain; channel bars",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH205-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Gravel with silt and sand; rounded to subangular clasts up to 20 mm; primarily chert but with a few sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH205-0-0",
+          "sample_description": "Dark grayish brown, gravelly elastic silt with sand, some (4-12%) clasts clasts subangular to rounded black and brown chert",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH206",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "West side of the Inaru River; Floodplain with abundant surface gravel",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH206-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Gravel with medium to coarse-grained sand; well-graded; well-rounded to subangular clasts up to 30 mm, average 10 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH206-0-0",
+          "sample_description": "Dark yellowish brown, gravelly organic soil with sand, common (12-30%) clasts subangular to angular brown and black chert, dark gray carbonaceous shale, black coal, and tan sandstone  (likely Nanushuk Fm)",
+          "sample_description_date": "2022-09-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH210",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Along the south side of the Inaru River; Floodplain",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22DAH210-0-1",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "1",
+          "interval_desc": "Pebble-sand; rounded to subangular clasts up to 15mm; yellow-orange chert; rare granitic and sandstone clasts; sparse organics;  gradual contact at the base"
+        },
+        {
+          "interval_label": "22DAH210-1-36",
+          "interval_depth_top_cm": "1",
+          "interval_depth_bottom_cm": "36",
+          "interval_desc": "Light brown, poorly graded, fine-grained sand; slightly mottled; trace organics"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH210-0-1",
+          "sample_description": "Light olive brown, poorly graded sand with gravel, medium-grained sand, common (12-30%) clasts subangular to rounded black, brown, and tan chert, white quartz",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH211",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "East side of the Inaru River; Floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH211-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Yellow-orange to olive gray, sandy, cobble, pebble gravel; clasts include cherts and rare sandstones and granitics; rare bivalves shells"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH211-0-0",
+          "sample_description": "Dark grayish brown, well-graded gravel with sand, fine to medium-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, and tan chert, white and yellow quartz, platy tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH212",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South east side of Inaru River; Gravel bar along the margin of the active channel",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH212-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Silty, sandy, cobble, pebble gravel; clasts include chert and rare sandstone, conglomerate and granitics; matrix is sandy; rare bivalves; yellow-orange to olive gray"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH212-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts subangular to well-rounded black, brown, and tan chert, yellow quartz, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH213",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of Inaru River; Channel bar",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH213-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sandy, cobble, pebble gravel; chert; rare sandstone, conglomerate  and granitic clasts; silty, sandy matrix; rare bivalves shells; yellow orange to olive gray"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH213-0-0",
+          "sample_description": "Dark grayish brown, poorly graded sand with gravel, medium-grained sandstone, many (30-60%) clasts clastssubangular to well-rounded black, brown, and tan chert, yellow and white quartz",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH214",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of Inaru River; Terrace surface above floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH214-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Yellow-orange to olive gray, well graded, rounded to subangular, sandy pebble cobble gravel; abundant, large granitic cobbles, chert and  common platy angular sandstone; clasts are polished to ventifacted"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH214-0-0",
+          "sample_description": "abundant (60-100%) clasts rounded reddish brown chert with iron staining, possible siderite concretion, ice-eroded waxy coating on surface",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22DAH215",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South side of the Inaru River; Flood plain across the river from a prominent thaw lake drainage with waterfall",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22DAH215-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded gravely sand; clasts up to 85 mm; rare sandstone and abundant chert; average clast size approximately10mm; round to subangular, chert, olive gray"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22DAH215-0-0",
+          "sample_description": "Very dark grayish brown, poorly graded sand with gravel, clean medium-grained sand, common (12-30%) clasts angular to well-rounded black, brown, and tan chert",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH001",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "North east side of and east-flowing tributary of Inaru River (no name)",
+      "sampling_method": "Auger",
+      "intervals": [
+        {
+          "interval_label": "22HAH001-0-5",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "5",
+          "interval_desc": "Organic layer"
+        },
+        {
+          "interval_label": "22HAH001-5-225",
+          "interval_depth_top_cm": "5",
+          "interval_depth_bottom_cm": "225",
+          "interval_desc": "Silt with sand; no clasts; dark gray; ice present"
+        },
+        {
+          "interval_label": "22HAH001-225-250",
+          "interval_depth_top_cm": "225",
+          "interval_depth_bottom_cm": "250",
+          "interval_desc": "Ice"
+        },
+        {
+          "interval_label": "22HAH001-250-276",
+          "interval_depth_top_cm": "250",
+          "interval_depth_bottom_cm": "276",
+          "interval_desc": "Silt with sand; olive gray, no clasts"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH001-250-276",
+          "sample_description": "Dark grayish brown, silt with sand",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [
+        "22HAH001-5-225",
+        "22HAH001-225-250"
+      ],
+      "decision": "recover_logged_ground_ice_presence_bound"
+    },
+    {
+      "site_id": "22HAH002",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Thaw lake",
+      "sampling_method": "Auger",
+      "intervals": [
+        {
+          "interval_label": "22HAH002-0-7",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "7",
+          "interval_desc": "Organic layer"
+        },
+        {
+          "interval_label": "22HAH002-7-75",
+          "interval_depth_top_cm": "7",
+          "interval_depth_bottom_cm": "75",
+          "interval_desc": "Silt with sand; dark gray; wet"
+        },
+        {
+          "interval_label": "22HAH002-75-276",
+          "interval_depth_top_cm": "75",
+          "interval_depth_bottom_cm": "276",
+          "interval_desc": "Sandy silt and ice; dark gray; no clasts"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH002-75-276",
+          "sample_description": "Very dark brown, organic soil with sand",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [
+        "22HAH002-75-276"
+      ],
+      "decision": "recover_logged_ground_ice_presence_bound"
+    },
+    {
+      "site_id": "22HAH003",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "On the east side of Kucheak Creek; River terrace",
+      "sampling_method": "Auger",
+      "intervals": [
+        {
+          "interval_label": "22HAH003-0-5",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "5",
+          "interval_desc": "Organic layer"
+        },
+        {
+          "interval_label": "22HAH003-5-30",
+          "interval_depth_top_cm": "5",
+          "interval_depth_bottom_cm": "30",
+          "interval_desc": "Silty sand; poorly graded; olive gray; no clasts, unfrozen"
+        },
+        {
+          "interval_label": "22HAH003-30-276",
+          "interval_depth_top_cm": "30",
+          "interval_depth_bottom_cm": "276",
+          "interval_desc": "Sand with gravel; poorly graded, medium-grained sand; common clasts up 9 mm; well-graded gravel, primarily subangular to subrounded chert"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH003-30-276",
+          "sample_description": "Very dark grayish brown, poorly graded sand, clean coarse-grained sand",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH004",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River, north side; Floodplain adjacent to the active stream channel",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22HAH004-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded sand with gravel; fine to medium grained sand; clasts up to 70 mm are subrounded and angular; clasts are primarily chert,"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH004-0-0",
+          "sample_description": "Very dark grayish brown, well-graded sand with gravel, medium to coarse-grained sand, many (30-60%) clasts clastssubangular to well-rounded black, brown, and black chert",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH005",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "West side of Inaru River; Floodplain along the stream channel margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22HAH005-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded gravel with sand; medium grained sand is yellow brown; clasts are up to 110 mm, with an average size of 8 mm; clasts primarily chert, and Nanushuk Sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH005-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to well-rounded black, gray, brown, and red chert, white quartz, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH006",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River, northwest margin; active channel cutbank",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22HAH006-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sand with gravel, medium-grained sand; gravel up 80 mm is well rounded to sub angular and includes chert and sandstone bed rock up to 250 mm"
+        }
+      ],
+      "companion_sample_count": 2,
+      "companion_descriptions": [
+        {
+          "interval_label": "22HAH006-0-0",
+          "sample_description": "Dark grayish brown, silty gravel with sand, fine-grained sand, many (30-60%) clasts clastssubangular to well-rounded black, gray, and brown chert, platy tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-04"
+        },
+        {
+          "interval_label": "22HAH006-0-0",
+          "sample_description": "abundant (60-100%) clasts  mollusks: bivalve shells with bilateral symmetry, shells with longitudinal/al hinge line shell (brachiopod or mussel?), gastropod, oyster (likely Gubik Fm), shells are fragmented and intact",
+          "sample_description_date": "2022-10-04"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH007",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River, northwest side; stream channel floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22HAH007-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Gravel"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22HAH008",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Thermokarst gully on the north side of the Inaru River",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22HAH008-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Light brown, well-graded, medium-grained sand with gravel; clasts include subrounded to subangular chert; organics present with a strong odor"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH010",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Tributary of the Inaru River",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH010-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded sand and gravel mixture, gravel is rounded to  subangular chert up to 20 mm; sand is light brown medium grained"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH010-0-0",
+          "sample_description": "Dark brown, silty gravel with sand, fine to medium-grained sand, abundant (60-100%) clasts subangular to well-rounded black, brown, and tan chert, white and yellow quartz",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH011",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Point bar/floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH011-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with sand and silt; cobbles and boulder clasts; a 310 cm granitic boulder was observed; others clasts primarily chert and Nanushuk sandstone; shell fragments include gastropod"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH011-0-0",
+          "sample_description": "Very dark grayish brown, well-graded gravel with sand, fine to medium-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, and tan chert, white and yellow quartz, platy tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH012",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Adjacent to the stream channel",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH012-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Platy pieces of Nanushuk sandstone up to 240 mm; clasts not in place; no USCS description"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH013",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Narrow channel margin of beaded stream",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH013-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with sand; well-rounded to sub-angular clasts up 160 mm; clasts include chert and Nanushuk sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH013-0-0",
+          "sample_description": "Very dark gray, well-graded gravel with sand, medium to coarse-grained sand, abundant (60-100%) clasts subangular to well-rounded black, brown, and tan chert, white and yellow quartz, platy tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-03"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH014",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Stream margin/floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH014-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded silt and sand with gravel; subangular clasts up to 80 mm; chert and Nanushuk Sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH014-0-0",
+          "sample_description": "Very dark grayish brown, well-graded sand with silt and gravel, very fine to medium-grained sand, many (30-60%) clasts clastssubangular to well-rounded black, brown, and black chert",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH015",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH015-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with sand and silt; rounded to subrounded clasts up to 110 mm; chert and Nanushuk sandstone"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH015-0-0",
+          "sample_description": "Very dark grayish brown, poorly graded gravel with sand, medium to coarse-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, red and tan chert, white and yellow quartz",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH016",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Point bar/floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH016-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded gravel with sand and silt; clasts up to 233 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH016-0-0",
+          "sample_description": "Very dark grayish brown, well-graded gravel with sand, very fine to medium-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown and tan chert, yellow quartz",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH017",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Stream channel margin and floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH017-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with silt and sand; rounded to subangular chert and sandstone clasts up to 15 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH017-0-0",
+          "sample_description": "Very dark gray, poorly graded gravel with sand, fine to medium-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, and tan chert, platy tan sandstone (likely Nanushuk Fm), laminated platy dark gray to black carbonaceous shale (possibly coal)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH018",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Inaru River tributary; Stream point bar on the point bar floodplain",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH018-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded silty sandy gravel; rounded to subangular clasts of chert up to 170 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH018-0-0",
+          "sample_description": "Very dark grayish brown, well-graded gravel with sand, fine to coarse-grained sand, abundant (60-100%) clasts angular to well-rounded black, brown, red and tan chert, white and yellow quartz, platy tan sandstone (likely Nanushuk Fm), bivalve shell fragments (likely Gubik Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH019",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Coast; Incised valley feeding into Arctic ocean, exposure along shoreline",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH019-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Well-graded gravel with sand, well rounded to sub angular, sand is light brown to gray medium grained, clasts are chert, sandstone, and mollusk shells,  sandstone Knf (Nanushuk Fm) clasts up to 400 mm"
+        }
+      ],
+      "companion_sample_count": 2,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH019-0-0",
+          "sample_description": "Poorly graded gravel, abundant (60-100%) clasts subrounded to well-rounded reddish black siderite nodule/concretion, platy tan and gray sandstone (likely Nanushuk Fm), iron staining common on sandstone",
+          "sample_description_date": "2022-10-05"
+        },
+        {
+          "interval_label": "22MDH019-0-0",
+          "sample_description": "Grayish brown, well-graded gravel with sand, medium to coarse-grained sand, abundant (60-100%) clasts angular to well-rounded brown and gray chert, reddish black siderite, tan platy sandstone (likely Nanushuk Fm), light gray mudstone (likely Nanushuk Fm), iron staining common on sandstone and mudstone, white and yellow quartz, bivalve shell fragments (likely Gubik Fm and modern)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH021",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Coast; Estuary with barrier feeding into Arctic ocean, gravel bar along stream margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH021-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel, clasts up tp 120 mm and average 25 mm, well rounded to rounded, abundant chert clasts, common sandstone Knf (Nanushuk Fm) clasts, few coal and shell clasts (modern bivalve, gastropod, oysters)"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH021-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts subangular to well-rounded black, brown, red and tan chert, white and yellow quartz, tan and gray sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH022",
+      "refusal_type": "Unknown",
+      "refusal_depth_cm": "122",
+      "station_description": "Stream feeding into Arctic ocean; gravel bar along stream margin",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH022-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with sand, well-rounded to subangular, clasts chert up 60 mm and average 20 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH022-0-0",
+          "sample_description": "Grayish brown, well-graded gravel with sand, fine-grained sand, abundant (60-100%) clasts angular to well-rounded black, gray, brown, and red chert, white and yellow quartz, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH023",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Stream feeding into Arctic ocean; Stream bed margin, gravel bar",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH023-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel with sand, well-rounded to subangular, clasts chert avg 40 mm"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH023-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to well-rounded black, gray, red and tan chert, reddish black siderite, tan sandstone (likely Nanushuk Fm)",
+          "sample_description_date": "2022-10-05"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH030",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South Wall of active material quarry, Ukpeagvik Inupiat Corporation (UIC) pit; Modern marine  shoreline deposits",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH030-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Poorly graded gravel includes well rounded to subrounded chert; average thickness of outcrop units is 5-15 thick , abrupt contacts randomly oriented; clasts have no preferred orientation"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH030-0-0",
+          "sample_description": "Very dark grayish brown, well-graded gravel with sand, coarse-grained sand, abundant (60-100%) clasts subangular to well-rounded",
+          "sample_description_date": "2022-10-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22MDH031",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South Wall of active material quarry, Ukpeagvik Inupiat Corporation (UIC) pit; Modern marine shoreline deposits",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22MDH031-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Sandy pebble gravel; subround to round, matrix supported, chert, yellowish orange, poorly graded medium grained sand; abrupt contacts, randomly oriented clasts in non preferred orientation"
+        }
+      ],
+      "companion_sample_count": 1,
+      "companion_descriptions": [
+        {
+          "interval_label": "22MDH031-0-0",
+          "sample_description": "Well-graded gravel, abundant (60-100%) clasts angular to well-rounded black, brown, red and tan chert, white and yellow quartz",
+          "sample_description_date": "2022-10-13"
+        }
+      ],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22TDH102",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "South east side of a westward flowing stream that empties into Walakpa Bay; River bluff exposure",
+      "sampling_method": "Exposure/outcrop",
+      "intervals": [
+        {
+          "interval_label": "22TDH102-0-2",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "2",
+          "interval_desc": "River bank surface is a pebble gravel with some cobbles; clasts include granitics, igneous rocks, sandstones and chert; clasts are subround"
+        },
+        {
+          "interval_label": "22TDH102-0-20",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "20",
+          "interval_desc": "Poorly graded, silty sand; light gray; wet"
+        },
+        {
+          "interval_label": "22TDH102-20-32",
+          "interval_depth_top_cm": "20",
+          "interval_depth_bottom_cm": "32",
+          "interval_desc": "Coarse sand; gray-brown; 2-3 cm clasts"
+        },
+        {
+          "interval_label": "22TDH102-32-54",
+          "interval_depth_top_cm": "32",
+          "interval_depth_bottom_cm": "54",
+          "interval_desc": "Silty sand; poorly graded; olive gray"
+        },
+        {
+          "interval_label": "22TDH102-54-60",
+          "interval_depth_top_cm": "54",
+          "interval_depth_bottom_cm": "60",
+          "interval_desc": "Pebble sand; yellow-orange; 1-2 cm clasts"
+        },
+        {
+          "interval_label": "22TDH102-60-90",
+          "interval_depth_top_cm": "60",
+          "interval_depth_bottom_cm": "90",
+          "interval_desc": "Poorly graded sand"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22TDH105",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "Walakpa Bay near the mouth of the Walakpa River; Floodplain/bay shoreline",
+      "sampling_method": "Surface observation",
+      "intervals": [
+        {
+          "interval_label": "22TDH105-0-0",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "0",
+          "interval_desc": "Silty sand with a surface veneer of pebbles with some small cobles; clasts include granitics, sandstones, cherts; clasts are subangular to round up to 16 cm"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    },
+    {
+      "site_id": "22TDH106",
+      "refusal_type": null,
+      "refusal_depth_cm": null,
+      "station_description": "North side of Singaruak Creek; adjacent to stream",
+      "sampling_method": "Soil pit",
+      "intervals": [
+        {
+          "interval_label": "22TDH106-0-70",
+          "interval_depth_top_cm": "0",
+          "interval_depth_bottom_cm": "70",
+          "interval_desc": "Pebble sand with few cobbles up to 8 cm; clasts subround yellowish orange"
+        },
+        {
+          "interval_label": "22TDH106-70-100",
+          "interval_depth_top_cm": "70",
+          "interval_depth_bottom_cm": "100",
+          "interval_desc": "Silty sand; poorly graded; mottled yellow orange to gray"
+        }
+      ],
+      "companion_sample_count": 0,
+      "companion_descriptions": [],
+      "ice_interval_labels": [],
+      "decision": "held_no_demonstrated_frozen_endpoint_or_permafrost_absence"
+    }
+  ]
+}

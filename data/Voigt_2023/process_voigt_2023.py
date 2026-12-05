@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Voigt_2023"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = "Voigt, Carolina; Sonnentag, Oliver; Virkkala, Anna-Maria; Bennett, Kathryn A; Marushchak, Maija E; Saarela, Taija; Wilcox, Evan James; Chevrier-Dion, Charles; Marquis, Charlotte (2023). Atmospheric methane consumption by upland soils - dataset 2: campaign-based manual chamber measurements. PANGAEA. https://doi.org/10.1594/PANGAEA.953119"
 processing_assumptions = ["Use numeric manual-campaign thaw depths only; blank depths are unknown. Preserve collar and landcover identifiers. Supplementary methods describe concurrent manual-campaign measurements but do not specify the thaw instrument: method unknown with MU. PA identifies permafrost state inferred from field thaw depth and site context.", "Do not import automatic flux timestamps or summarize away repeat manual visits. No generic 100/120-cm cap threshold is imposed."]
 temporal_handling = ["Retain 96 rows with identical flux/gas dates and 56 with only flux date. For 21 soil-gas-only rows use the sole supplied local field date, retain its association and flag DA/DS because the archive does not separately date the thaw probe.", "Retain the five Scotty Creek rows with discordant adjacent-day dates using the earlier supplied date as a representative index, DA/DS, and preserve both endpoints. This does not claim the thaw probe was measured on that particular day."]
@@ -12,7 +12,7 @@ spatial_handling = ["Preserve reported collar-level geographic coordinates; CS m
 manual_steps = []
 known_limitations = ["These are seasonal campaign observations, not annual maxima; depth to frozen layer does not independently establish two-year thermal persistence.", "Overlap compared with Wilcox, Errington, CALM/myThaw and all processed baseline sources by dated coordinate/value and native campaign identifiers. No proven copies removed; shared sites do not establish duplication. See overlap_review.csv."]
 external_dependencies = ["Python standard library and pinned original PANGAEA text export; original supplementary methods retained for traceability."]
-notes = "Issue #68. CC BY 4.0 explicitly stated in original export. Attribution is to the dataset creators, not just the paper author list. Review pending."
+notes = "Issue #68. CC BY 4.0 explicitly stated in original export. Attribution is to the dataset creators, not just the paper author list.  Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/68#issuecomment-7443011856. No new release was authorized or created."
 """
 import csv
 import io

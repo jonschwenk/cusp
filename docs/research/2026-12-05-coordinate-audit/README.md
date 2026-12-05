@@ -1,3 +1,5 @@
+> Snapshot before the subsequent [maintainer decisions](../2026-12-05-maintainer-decisions/README.md); that follow-up supersedes the current counts and issue status below.
+
 # Individual-coordinate enforcement audit —5December2026
 
 The location criterion is defined once in the ingestion runbook; this audit

@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Schneider_2021_Mongolia"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = "Schneider, Florian; Klinge, Michael; Brodthuhn, Jannik; Peplau, Tino; Sauer, Daniela (2021). Hydrological soil properties control tree regrowth after forest disturbance in the forest steppe of central Mongolia. SOIL 7, 563-584. Table A1. https://doi.org/10.5194/soil-7-563-2021. Date recovery: original authors' conference study doi:10.5194/egusphere-egu2020-21125 and companion field methods doi:10.1002/esp.5116."
 processing_assumptions = [
   "Use the 54 original Table A1 soil profiles once each, preserving Yes/No field permafrost labels and measured profile bottom in cm. The table caption explicitly equates the permafrost-table depth with profile depth when permafrost is present.",
@@ -23,7 +23,7 @@ known_limitations = [
   "Overlap is screened by profile identity, dated support and measurements against existing CUSP sources; no proximity-only removal is performed. See overlap_review.csv and README.md.",
 ]
 external_dependencies = ["Python standard library, openpyxl, pinned Table A1 workbook. Matplotlib/scipy are used by the separate shared review-map and overlap scripts."]
-notes = "Issue #55. CC BY 4.0 is stated for the original article/table. Reuse facts are reported for the maintainer's decision, not used to block scientifically supported processing. Scientific and release clearance remains needs_review."
+notes = "Issue #55. CC BY 4.0 is stated for the original article/table. Reuse facts are reported for the maintainer's decision, not used to block scientifically supported processing.  Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/55#issuecomment-7443161384. No new release was authorized or created."
 """
 import csv
 from datetime import date

@@ -1,0 +1,44 @@
+{
+  "council_latest_eml": {
+    "url": "https://arcticdata.io/metacat/d1/mn/v2/object/doi%3A10.18739%2FA2MW28H0H",
+    "bytes": 166475,
+    "sha256": "48dfefeb0c8ba09e2c1012082b573bd03f8ef4bbdc47ca1491193428217f7630",
+    "same_as_pinned": true
+  },
+  "arcgis_golder": {
+    "url": "https://www.arcgis.com/sharing/rest/search?q=Golder+AND+%28Alaska+OR+%22North+Slope%22%29&f=json&num=100",
+    "bytes": 2995,
+    "sha256": "b093b950c9b4ee96fce39fd36b1531c6b831a27fa5d94bb017fe373bc240cfd0",
+    "total": 1,
+    "results": [
+      {
+        "id": "f02e7fd021d6455f8d962cb480a10ff2",
+        "title": "Anchorage Earthquake Symposium poster",
+        "name": "Anchorage_EQ_Symposium_poster.pdf",
+        "type": "PDF",
+        "url": null
+      }
+    ],
+    "error": null
+  },
+  "arcgis_exact_title": {
+    "url": "https://www.arcgis.com/sharing/rest/search?q=%22GIS+Compilation+of+Alaska+North+Slope+Geotechnical+Data%22&f=json&num=100",
+    "bytes": 59,
+    "sha256": "3c184fc00570de7e47ad41a95a13f74e042b3c9991168d4bc76770988b155f67",
+    "total": 0,
+    "results": [],
+    "error": null
+  },
+  "northslope_catalog": {
+    "url": "https://catalog.northslopescience.org/api/3/action/package_search?q=Golder&rows=100",
+    "error": "<urlopen error [WinError 10060] A connection attempt failed because the connected party did not properly respond after a period of time, or established connection failed because connected host has failed to respond>"
+  },
+  "borough_portal": {
+    "url": "https://gis-public.north-slope.org/portal/sharing/rest/search?q=Golder+OR+geotechnical+OR+borehole&f=json&num=100",
+    "bytes": 104,
+    "sha256": "bb6cda32fc00ecdc41ef649e9f2a95103b3250392fa0fad53b74f9699094105d",
+    "total": 0,
+    "results": [],
+    "error": null
+  }
+}

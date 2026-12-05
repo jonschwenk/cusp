@@ -1,8 +1,8 @@
 {
   "inventory": 651,
-  "retained": 271,
+  "retained": 270,
   "decisions": {
-    "retained_reported_permafrost_boundary": 202,
+    "retained_reported_permafrost_boundary": 201,
     "retained_original_Herschel_PF_presence_bound": 2,
     "held_missing_individual_pedon_coordinate": 30,
     "no_explicit_permafrost_state_or_boundary_in_field_pedon_or_original_unit_labels": 279,
@@ -12,7 +12,8 @@
     "retained_original_PF_sample_presence_bound": 31,
     "duplicate_original_native_event_already_in_ALLena": 50,
     "review_qualified_or_conflicting_boundary_without_independent_PF_interval": 14,
-    "review_missing_collection_date_linkage": 2
+    "review_missing_collection_date_linkage": 2,
+    "held_year_only_or_year_range_after_date_recovery": 1
   },
   "source_regions": {
     "HE": 38,
@@ -20,7 +21,7 @@
     "Abisko": 42,
     "Spasskaya Pad": 27,
     "Lena Delta": 6,
-    "Zackenberg": 19,
+    "Zackenberg": 18,
     "Shalaurovo": 20,
     "Shalaurovo/Cherskii": 4,
     "Cherskii": 10,
@@ -32,15 +33,23 @@
   "coordinate_bases": {
     "original exact-pedon 11-subpedon centroid": 38,
     "source standardized coordinates": 145,
-    "source explicit native UTM zone; WGS84 datum assumed": 86,
+    "source explicit native UTM zone; WGS84 datum assumed": 85,
     "source degrees/decimal minutes recoded": 2
   },
-  "unique_coordinate_pairs": 269,
-  "assigned_dates": 82,
+  "unique_coordinate_pairs": 268,
+  "assigned_dates": 81,
+  "date_bases": {
+    "reported day": 189,
+    "Yukon Coast Expedition 2015 bounds; representative date is not a field day": 17,
+    "reported day/month; original contributor campaign year 2015": 17,
+    "reported month/year": 29,
+    "original Zackenberg 2012 annual report September campaign; exact site shown in Figure 6.12": 1,
+    "reported campaign range": 17
+  },
   "min_date": "2009-08-14",
   "max_date": "2017-08-16",
   "pf_depth": {
-    "n": 202,
+    "n": 201,
     "min_cm": 20.0,
     "max_cm": 147.0
   },

@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Council_2025"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = '''
 Kent, Kelcy; Trangmoe, Danielle; Lynoe, Kaj (2026): Ecological Survey of Thaw
 Depth, Soil Organic Layer Thickness, Plant
@@ -31,7 +31,7 @@ known_limitations = [
   "Spatial overlap screen finds many historical Moore_et_al_2025 measurements near the reused NGEE tower; those are distinct campaigns (2013, 2017, and 2022), not copies of the 2025 survey. No cross-source records were removed.",
 ]
 external_dependencies = ["Python standard library; pyproj; matplotlib; pinned Arctic Data Center CSV and EML files."]
-notes = "Tracking issue #57. The EML states CC0 1.0. Raw CSV MD5 is checked against the EML. Source rows remain subject to maintainer review."
+notes = "Tracking issue #57. The EML states CC0 1.0. Raw CSV MD5 is checked against the EML.  Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/57#issuecomment-7443130307. No new release was authorized or created."
 """
 
 import csv

@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Yamal_2007_2008"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = '''
 Walker, Donald A.; Epstein, Howard E.; Leibman, Marina O.; Moskalenko,
 Nataliya G.; Orekhov, Pavel; Kuss, Patrick; Matyshak, George V.; Kaarlejärvi,
@@ -27,7 +27,7 @@ known_limitations = [
   "PANGAEA declares CC BY 3.0. The cited expedition report is used as a methodological reference; this source package does not copy the report. Source rows remain subject to maintainer review; release clearance is needs_review.",
 ]
 external_dependencies = ["Python standard library; pinned PANGAEA TSV; matplotlib; numpy."]
-notes = "Tracking issue #58. Raw PANGAEA TSV SHA-256 and MD5 are asserted by the processor."
+notes = "Tracking issue #58. Raw PANGAEA TSV SHA-256 and MD5 are asserted by the processor. Maintainer approved the staged subset and documented assumptions on 2026-12-05: https://github.com/jonschwenk/cusp/issues/58#issuecomment-7443097345. No new release was authorized or created."
 """
 
 import csv

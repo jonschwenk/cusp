@@ -1,0 +1,196 @@
+{
+  "decisions": [
+    {
+      "issue": 52,
+      "url": "https://github.com/jonschwenk/cusp/issues/52#issuecomment-7443232282",
+      "text": "Ingest the 23; assign dataset-partially-ingested."
+    },
+    {
+      "issue": 53,
+      "url": "https://github.com/jonschwenk/cusp/issues/53#issuecomment-7443212426",
+      "text": "Make additional effort to discern frozen-ground endpoints for the 65 stations. If not possible, proceed with ingesting 27 obs. (new?) label dataset-partially-ingested."
+    },
+    {
+      "issue": 54,
+      "url": "https://github.com/jonschwenk/cusp/issues/54#issuecomment-7443193798",
+      "text": "Make more effort to identify years. If only a single year or year range is possible, do not ingest those observations. Otherwise proceed with ingestion."
+    },
+    {
+      "issue": 55,
+      "url": "https://github.com/jonschwenk/cusp/issues/55#issuecomment-7443161384",
+      "text": "Midpoint index OK with appropriate flagging. Approved for ingestion."
+    },
+    {
+      "issue": 56,
+      "url": "https://github.com/jonschwenk/cusp/issues/56#issuecomment-7443148175",
+      "text": "Reconstructed coordinates method is ok here; best-guess or midpoint method for assigning dates (make sure to update the quality flags appropriately). Ingest."
+    },
+    {
+      "issue": 57,
+      "url": "https://github.com/jonschwenk/cusp/issues/57#issuecomment-7443130307",
+      "text": "Review to make sense of the 2024/2025 discrepancy, but assume 2025 if no additional evidence found. Ingest approved."
+    },
+    {
+      "issue": 58,
+      "url": "https://github.com/jonschwenk/cusp/issues/58#issuecomment-7443097345",
+      "text": "Ingest, but leave out recommended exclusions from ingestion."
+    },
+    {
+      "issue": 59,
+      "url": "https://github.com/jonschwenk/cusp/issues/59#issuecomment-7443080572",
+      "text": "Close as dataset-not-ingested."
+    },
+    {
+      "issue": 61,
+      "url": "https://github.com/jonschwenk/cusp/issues/61#issuecomment-7443068978",
+      "text": "Data apparently unavailable; perform one more deep-dive search and close with dataset-not-found tag (create new tag if needed)."
+    },
+    {
+      "issue": 64,
+      "url": "https://github.com/jonschwenk/cusp/issues/64#issuecomment-7443046623",
+      "text": "All obs approved for ingestion."
+    },
+    {
+      "issue": 65,
+      "url": "https://github.com/jonschwenk/cusp/issues/65#issuecomment-7443041667",
+      "text": "More definition about what  \"groups\" are is needed to assess. If groups lump obs into single coordinates, close without ingesting; keep coordinates:approximate tag."
+    },
+    {
+      "issue": 67,
+      "url": "https://github.com/jonschwenk/cusp/issues/67#issuecomment-7443017713",
+      "text": "Approve all obs for ingestion."
+    },
+    {
+      "issue": 68,
+      "url": "https://github.com/jonschwenk/cusp/issues/68#issuecomment-7443011856",
+      "text": "Approve all obs for ingestion. Best guess on event date OK."
+    },
+    {
+      "issue": 70,
+      "url": "https://github.com/jonschwenk/cusp/issues/70#issuecomment-7442997113",
+      "text": "Approve 10 obs for ingestion."
+    },
+    {
+      "issue": 71,
+      "url": "https://github.com/jonschwenk/cusp/issues/71#issuecomment-7442990674",
+      "text": "Approved 7 obs for ingestion."
+    },
+    {
+      "issue": 72,
+      "url": "https://github.com/jonschwenk/cusp/issues/72#issuecomment-7442982949",
+      "text": "Approved the eight individually located observations for ingestion. Keep the remaining 87 observations deferred pending coordinate recovery, with the coordinates: approximate label retained."
+    }
+  ],
+  "current_sources": [
+    {
+      "issue": 52,
+      "source": "DGGS_2025_NPRA",
+      "observations": 23,
+      "clearance": "approved"
+    },
+    {
+      "issue": 53,
+      "source": "Haralson_2023",
+      "observations": 29,
+      "clearance": "approved"
+    },
+    {
+      "issue": 54,
+      "source": "Palmtag_2022",
+      "observations": 270,
+      "clearance": "approved"
+    },
+    {
+      "issue": 55,
+      "source": "Schneider_2021_Mongolia",
+      "observations": 54,
+      "clearance": "approved"
+    },
+    {
+      "issue": 56,
+      "source": "Pond_Inlet_2025",
+      "observations": 36,
+      "clearance": "approved"
+    },
+    {
+      "issue": 57,
+      "source": "Council_2025",
+      "observations": 40,
+      "clearance": "approved"
+    },
+    {
+      "issue": 58,
+      "source": "Yamal_2007_2008",
+      "observations": 37,
+      "clearance": "approved"
+    },
+    {
+      "issue": 60,
+      "source": "Schuuring_2024",
+      "observations": 0,
+      "clearance": "deferred"
+    },
+    {
+      "issue": 64,
+      "source": "Leffler_2025_Old_Chevak",
+      "observations": 54,
+      "clearance": "approved"
+    },
+    {
+      "issue": 65,
+      "source": "Ely_2024",
+      "observations": 58,
+      "clearance": "needs_review"
+    },
+    {
+      "issue": 66,
+      "source": "McLaren_2024_Herbivory",
+      "observations": 0,
+      "clearance": "deferred"
+    },
+    {
+      "issue": 67,
+      "source": "Kolari_2026",
+      "observations": 20,
+      "clearance": "approved"
+    },
+    {
+      "issue": 68,
+      "source": "Voigt_2023",
+      "observations": 178,
+      "clearance": "approved"
+    },
+    {
+      "issue": 69,
+      "source": "Deschamps_2022",
+      "observations": 0,
+      "clearance": "deferred"
+    },
+    {
+      "issue": 70,
+      "source": "Amec_2018_Inuvik",
+      "observations": 10,
+      "clearance": "approved"
+    },
+    {
+      "issue": 71,
+      "source": "Stantec_2023_Iqaluit",
+      "observations": 7,
+      "clearance": "approved"
+    },
+    {
+      "issue": 72,
+      "source": "DOWL_2009_Haines",
+      "observations": 8,
+      "clearance": "approved"
+    },
+    {
+      "issue": 73,
+      "source": "Loranty_2018",
+      "observations": 0,
+      "clearance": "deferred"
+    }
+  ],
+  "approved_observations": 766,
+  "review_pending_observations": 58
+}

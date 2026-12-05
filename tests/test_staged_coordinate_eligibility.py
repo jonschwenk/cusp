@@ -5,7 +5,7 @@ from pathlib import Path
 import pytest
 
 ROOT=Path(__file__).resolve().parents[1]
-EXPECTED={'DGGS_2025_NPRA':23,'Haralson_2023':27,'Palmtag_2022':271,'Schneider_2021_Mongolia':54,'Pond_Inlet_2025':36,'Council_2025':40,'Yamal_2007_2008':37,'Schuuring_2024':0,'Leffler_2025_Old_Chevak':54,'Ely_2024':58,'McLaren_2024_Herbivory':0,'Kolari_2026':20,'Voigt_2023':178,'Deschamps_2022':0,'Amec_2018_Inuvik':10,'Stantec_2023_Iqaluit':7,'DOWL_2009_Haines':8,'Loranty_2018':0}
+EXPECTED={'DGGS_2025_NPRA':23,'Haralson_2023':29,'Palmtag_2022':270,'Schneider_2021_Mongolia':54,'Pond_Inlet_2025':36,'Council_2025':40,'Yamal_2007_2008':37,'Schuuring_2024':0,'Leffler_2025_Old_Chevak':54,'Ely_2024':58,'McLaren_2024_Herbivory':0,'Kolari_2026':20,'Voigt_2023':178,'Deschamps_2022':0,'Amec_2018_Inuvik':10,'Stantec_2023_Iqaluit':7,'DOWL_2009_Haines':8,'Loranty_2018':0}
 CHANGED={'Palmtag_2022','Schuuring_2024','Ely_2024','McLaren_2024_Herbivory','Deschamps_2022','DOWL_2009_Haines','Loranty_2018'}
 
 @pytest.mark.parametrize('source',EXPECTED)

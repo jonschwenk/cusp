@@ -1,6 +1,6 @@
 # Leffler_2025_Old_Chevak: ingestion review
 
-Issue: 64. Release clearance: **needs_review**.
+Issue: 64. Release clearance: **approved**.
 
 Leffler, A. Joshua; Beard, Karen; Kelsey, Katharine (2025). Soil pH, salinity, thaw depth, and respiration during summer 2023 near Old Chevak, Alaska. Arctic Data Center. https://doi.org/10.18739/A2DZ03380
 
@@ -39,3 +39,10 @@ Issue #64. CC BY 4.0 in the original EML; retain Leffler, Beard and Kelsey attri
 
 - https://arcticdata.io/metacat/d1/mn/v2/object/doi%3A10.18739%2FA2DZ03380
 - https://arcticdata.io/metacat/d1/mn/v2/object/urn:uuid:d07982ed-c6bc-4e01-8566-2b7334141b96
+
+## Maintainer decision — 5 December 2026
+
+[Issue #64 approval](https://github.com/jonschwenk/cusp/issues/64#issuecomment-7443046623): All obs approved for ingestion.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

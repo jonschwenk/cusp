@@ -16,10 +16,17 @@ Reproduce the full original selection with `python docs/research/2026-12-02-inge
 
 ## Reproduce and review
 
-Release clearance: **needs_review**. Run `python data/DGGS_2025_NPRA/process_dggs_2025_npra.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
+Release clearance: **approved**. Run `python data/DGGS_2025_NPRA/process_dggs_2025_npra.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
 
 [Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
 
 ![Validation map](validation_map.png)
 
 Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.
+
+## Maintainer decision — 5 December 2026
+
+[Issue #52 approval](https://github.com/jonschwenk/cusp/issues/52#issuecomment-7443232282): Ingest the 23; assign dataset-partially-ingested.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

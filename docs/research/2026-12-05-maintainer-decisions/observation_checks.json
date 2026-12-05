@@ -1,0 +1,23 @@
+{
+  "candidate_observations": 824,
+  "counts": {
+    "52": 23,
+    "53": 29,
+    "54": 270,
+    "55": 54,
+    "56": 36,
+    "57": 40,
+    "58": 37,
+    "64": 54,
+    "65": 58,
+    "67": 20,
+    "68": 178,
+    "70": 10,
+    "71": 7,
+    "72": 8
+  },
+  "unrequested_observation_changes": 0,
+  "approved_midpoint_flags_checked": true,
+  "voigt_flagged_representative_dates": 26,
+  "council_representative_date": "2025-06-27"
+}

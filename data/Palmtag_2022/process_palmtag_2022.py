@@ -1,7 +1,7 @@
 """
 metadata_schema_version = 1
 source_key = "Palmtag_2022"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
 last_substantive_update = "2026-12-05"
@@ -14,17 +14,18 @@ processing_assumptions = [
 ]
 temporal_handling = [
   "Keep full reported day dates. For month/year or explicit date ranges, assign the full range midpoint and DA/DS; preserve earliest/latest bounds and original strings. Two-digit years are explicitly 2000s field campaigns, as established in article methods.",
-  "For Herschel rows missing their year, the original contributor PANGAEA.927861 explicitly identifies the 2015 field campaign. Preserve month/day where reported; a wholly blank row date receives the full 2015 calendar-year midpoint, not an invented July field day, with DA/DS and summer-season provenance. The article documents late-June to early-September field sampling generally. A source row reporting only 2012 receives its full-year midpoint, with uncertainty bounds, rather than an assumed exact field date.",
+  "For Herschel rows missing their year, original contributor PANGAEA.927861 identifies 2015. Preserve reported month/day; 17 wholly blank dates are bounded by the linked Yukon Coast Expedition 2015 (15 July-23 August, PANGAEA campaign catalog and Siewert2021 acknowledgments), with midpoint and DA/DS. ZK12-12 is explicitly depicted in the 2012 Zackenberg annual report's September soil/permafrost campaign section, supporting September2012 with DA/DS. No per-pit exact days are invented.",
+  "Per issue54 maintainer decision https://github.com/jonschwenk/cusp/issues/54#issuecomment-7443193798, omit any otherwise supported row still limited to a full calendar year/year range. ZK12-5 remains held: its year2012 is known but its link to the September campaign is not individually demonstrated. Month/year and documented within-year campaign ranges remain eligible with full bounds and date-assigned/source-approximate flags.",
 ]
 spatial_handling = ["Prefer source individual pedon decimal-degree coordinates. Recode Aktru degrees/decimal minutes and explicit native UTM zones; compilation UTM datum is unspecified, WGS84 assumed with CF.", "Recover 38 Herschel individual pits through exact original pedon IDs; the eleven constructed subpedon coordinates describe one physical pit. Their centroid supports that pit, not the study area; retain once with CS/CI.", "Hold 30 otherwise usable pedons without individual position support: 14 Abisko T11/T12 profiles, one unmatched Herschel profile, and all 15 Tulemalu profiles sharing an area coordinate. Study-area points cannot replace pedon positions. Audit all exclusions."]
 manual_steps = ["Download unchanged archive and original Herschel contributor; pin checksums. Inspect original paper field methods, contributor dictionaries and raw AL/PF intervals. See source_evidence.json and README.md for the recovery trail."]
 known_limitations = [
   "The audit separates genuine field-semantic contradictions from profiles with no recorded permafrost boundary, explicit state or usable PF interval. Seasonal freezing alone does not prove permafrost. No depths or dates are inferred from modeled soil carbon output.",
-  "Some date indices have month/year precision, some are year-only. Coarse Herschel fallback positions have unquantified study-area uncertainty; they must not be treated as surveyed pedon points. UTM datum remains a source limitation outside the explicitly documented Herschel contributor.",
+  "Retained date indices include month/year and bounded within-year campaign ranges; none retain year-only support. Held rows preserve missing-coordinate and date gaps. UTM datum remains a source limitation outside the explicitly documented Herschel contributor.",
   "Method pit summarizes the source's mixed excavated-pit/probe/core field protocol and is marked MU; original sample methods and notes remain available in the pinned archive. Neither a measured PF boundary nor a seasonal thaw front is automatically an annual maximum.",
 ]
 external_dependencies = ["Python standard library and pyproj; pinned original archive, original Herschel table, and existing original ALLena raw table for native-identity checks. Shared review map/overlap scripts use matplotlib/scipy."]
-notes = "Issue #54. Public archive reports Open Data Commons Attribution (ODC-By); original Herschel contributor states CC BY 4.0; article is CC BY 4.0. These are reported reuse facts, not a reason to stop processing or release approval. Maintainer makes the executive reuse decision."
+notes = "Issue #54. Maintainer conditionally approved ingestion at https://github.com/jonschwenk/cusp/issues/54#issuecomment-7443193798; approved output excludes unsupported coordinates and unresolved year-only dates. Public archive reports ODC-By, original Herschel contributor CC BY4.0 and compilation article CC BY4.0. Maintainer authorization is recorded separately from these upstream terms; it does not create an upstream license."
 """
 from collections import Counter,defaultdict
 from datetime import date,datetime
@@ -63,7 +64,7 @@ def read_archive():
             return list(csv.reader(io.StringIO(archive.read(filename).decode('utf-8-sig'))))
         return read('pedon-data-on-soil-carbon-and-nitrogen.csv'),read('additional-data-on-soil-carbon-and-nitrogen.csv'),read('sample-data-on-soil-carbon-and-nitrogen.csv')
 
-def date_bounds(raw,area):
+def date_bounds(raw,area,site_id=''):
     raw=raw.strip()
     for fmt in ['%d/%m/%Y','%d.%m.%Y','%d.%m.%y']:
         try:
@@ -82,7 +83,9 @@ def date_bounds(raw,area):
         if raw:
             day=datetime.strptime(raw+'-2015','%d-%b-%Y').date()
             return day,day,'reported day/month; original contributor campaign year 2015'
-        return date(2015,1,1),date(2015,12,31),'only campaign year 2015 recovered; representative date is not a field day'
+        return date(2015,7,15),date(2015,8,23),'Yukon Coast Expedition 2015 bounds; representative date is not a field day'
+    if area=='Zackenberg' and site_id=='ZK12-12' and raw=='2012':
+        return date(2012,9,1),date(2012,9,30),'original Zackenberg 2012 annual report September campaign; exact site shown in Figure 6.12'
     if re.fullmatch(r'20\d{2}',raw):return date(int(raw),1,1),date(int(raw),12,31),'reported year only'
     raise ValueError('Unresolved date: '+repr(raw))
 
@@ -201,8 +204,12 @@ def process():
         pos=coordinates(row,herschel)
         if rec is not None and pos is None:reason='held_missing_individual_pedon_coordinate';rec=None
         if rec is not None:
-            try:first,last,date_basis=date_bounds(row[4],area)
+            try:first,last,date_basis=date_bounds(row[4],area,name)
             except ValueError:reason='review_missing_collection_date_linkage';rec=None
+            else:
+                base.update(source_date_earliest=first.isoformat(),source_date_latest=last.isoformat(),source_date_basis=date_basis)
+                if first.month==1 and first.day==1 and last.month==12 and last.day==31:
+                    reason='held_year_only_or_year_range_after_date_recovery';rec=None
         if rec is not None:
             lat,lon,basis,flags=pos
             if not(49<lat<80 and -180<lon<180):raise ValueError('Unexpected coordinates '+name)
@@ -215,15 +222,15 @@ def process():
             if tier in ['original_PF_sample_presence_bound','original_Herschel_PF_presence_bound']:flags.add('upper_bound_presence')
             if re.search('bedrock|stone|wet|water|collapse|hard|pipe|RC length',row[39],re.I):flags.add('refusal_or_obstruction_note')
             rec.update(source=SOURCE,lat=lat,lon=lon,date=day.isoformat(),method='pit',**base,
-                       source_date_earliest=first.isoformat(),source_date_latest=last.isoformat(),source_date_basis=date_basis,
                        source_field_season='late June to early September (article methods); row date bounds take precedence',
                        source_coordinate_basis=basis,source_evidence_tier=tier)
             for flag in sorted(flags):rec['quality_flag_'+flag]=True
             retained.append(rec);reason='retained_'+tier
         audit.append(dict(base,decision=reason))
     assert len({key(r['site_id']) for r in retained})==len(retained)
-    assert len(retained)==271
+    assert len(retained)==270
     assert sum(r['decision']=='held_missing_individual_pedon_coordinate' for r in audit)==30
+    assert sum(r['decision']=='held_year_only_or_year_range_after_date_recovery' for r in audit)==1
     return retained,audit,proof
 
 def main():
@@ -234,6 +241,7 @@ def main():
                coordinate_bases=dict(Counter(r['source_coordinate_basis'] for r in retained)),
                unique_coordinate_pairs=len({(r['lat'],r['lon']) for r in retained}),
                assigned_dates=sum(r.get('quality_flag_date_assigned',False) for r in retained),
+               date_bases=dict(Counter(r['source_date_basis'] for r in retained)),
                min_date=min(r['date'] for r in retained),max_date=max(r['date'] for r in retained))
     for field in ['pf_depth','thaw_depth','obs_limit']:
         values=[r[field] for r in retained if r[field]!=''];stats[field]=dict(n=len(values),min_cm=min(values) if values else None,max_cm=max(values) if values else None)

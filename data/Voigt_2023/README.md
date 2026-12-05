@@ -12,10 +12,17 @@ Original: [PANGAEA953119](https://doi.org/10.1594/PANGAEA.953119). The original 
 
 ## Reproduce and review
 
-Release clearance: **needs_review**. Run `python data/Voigt_2023/process_voigt_2023.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
+Release clearance: **approved**. Run `python data/Voigt_2023/process_voigt_2023.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
 
 [Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
 
 ![Validation map](validation_map.png)
 
 Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.
+
+## Maintainer decision — 5 December 2026
+
+[Issue #68 approval](https://github.com/jonschwenk/cusp/issues/68#issuecomment-7443011856): Approve all obs for ingestion. Best guess on event date OK.
+
+The staged subset is approved; excluded or deferred records remain outside it.
+Approval does not change the recorded reuse terms or create a new CUSP release.

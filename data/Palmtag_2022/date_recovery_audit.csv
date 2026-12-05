@@ -1,0 +1,20 @@
+site_id,source_collection_date,source_date_earliest,source_date_latest,source_date_basis,decision
+HE-T1-5,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T1-6,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T1-7,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T1-8,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T1-9,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T2-1,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T2-7,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-C2-1,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-C2-3,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-C2-4,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T3-1,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T3-2,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T3-3,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-T3-4,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_original_Herschel_PF_presence_bound
+HE-C3-1,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-C3-3,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+HE-C3-4,,2015-07-15,2015-08-23,Yukon Coast Expedition 2015 bounds; representative date is not a field day,retained_reported_permafrost_boundary
+ZK12-5,2012,2012-01-01,2012-12-31,reported year only,held_year_only_or_year_range_after_date_recovery
+ZK12-12,2012,2012-09-01,2012-09-30,original Zackenberg 2012 annual report September campaign; exact site shown in Figure 6.12,retained_reported_permafrost_boundary

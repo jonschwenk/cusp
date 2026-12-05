@@ -184,8 +184,11 @@ map/geometry checks, preserving their extraction and recovery evidence outside
 the normal processed-output path. Retain eligible subsets. Add the searchable
 `coordinates: approximate` issue label for the deferred records; when no eligible
 observations remain, close the issue as not planned with the coordinate blocker
-and the evidence needed to revisit it. Mixed sources stay open for review of
-their eligible subset, with held counts stated. Historical release files remain
+and the evidence needed to revisit it. Mixed sources stay open during review of
+their eligible subset, with held counts stated. After maintainer approval and
+commit of that subset, close with `dataset-partially-ingested`, retaining
+`coordinates: approximate` when other rows still need coordinate recovery.
+Historical release files remain
 immutable; document any published-coordinate failures and their exclusion from
 future builds separately.
 

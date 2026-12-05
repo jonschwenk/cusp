@@ -1,5 +1,30 @@
 # Ely 2024 ground observations — issue65
 
+## What “group” means — maintainer follow-up, 5 December 2026
+
+The original `Co-locatedSamples` dictionary says that a **single thaw
+measurement** was recorded for leaf samples from the same plant or nearby
+plants, then copied into each leaf-sample row. We remove those explicit copies;
+we do not average independent thaw measurements or assign several independent
+probe locations to a shared site center. Across the full inventory, 58 groups
+have one leaf row, seven have two and two have three: 78 leaf rows represent
+67 original ground measurements.
+
+For example, BNL21838 and BNL21840 both report the same **83 cm** measurement
+on **18 July 2023**, and each explicitly lists the other as co-located. CUSP
+keeps one 83 cm observation and the surveyed position of its co-located sample,
+preserving both leaf IDs and the GPS source ID in the output. The dictionary
+does not claim independent thaw probes at each leaf position, so these are
+not two separately located depths to be combined.
+
+The four groups without any surveyed member stay held, and five rocky-stream
+groups remain excluded. The remaining **58 observations at 58 coordinate pairs**
+have individually supported measurement locations. The maintainer's conditional
+rejection of lumped independent observations therefore does not apply; however,
+the [request for clarification](https://github.com/jonschwenk/cusp/issues/65#issuecomment-7443041667)
+is not itself explicit ingestion approval. Clearance remains `needs_review`
+until that clarification has been reviewed.
+
 58 ground-measurement groups remain eligible:56 measured thaw depths and two bounded non-detections at 120 cm. Explicit co-located leaf sample IDs identify copies of one physical ground observation; the processor groups them once per date and joins an actual sample dGPS position. Shared positions of explicitly colocated samples are acceptable.
 
 Four groups lack any surveyed colocated member and are held:one measured depth and three 120-cm bounds. The former Teller_M27 sample-coordinate median is removed; it did not locate those groups. Five rocky-stream groups remain excluded for unresolved frozen-ground versus substrate/reference semantics. Thus78 leaf rows form67 ground groups=58 eligible+4 coordinate holds+5 rocky-stream exclusions.

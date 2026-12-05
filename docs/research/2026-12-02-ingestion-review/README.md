@@ -1,3 +1,5 @@
+> Snapshot before the subsequent [maintainer decisions](../2026-12-05-maintainer-decisions/README.md); that follow-up supersedes the current counts and issue status below.
+
 # Current review of the December dataset candidates
 
 **Updated5December2026:14 sources contain823 eligible observations.** The earlier
