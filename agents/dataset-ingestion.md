@@ -69,6 +69,13 @@ When asked to find new data, search for primary observational datasets and the
 papers or repository records that document them. Prefer canonical publisher,
 DOI, institutional repository, and data-archive pages over mirrors.
 
+Coordinate eligibility is an ingestion requirement, not a discovery filter.
+Return otherwise promising observational sources even when individual coordinates
+are missing, approximate, not yet parsed, or may require recovery from maps or
+companion files. Report the location gap and possible recovery routes; do not
+omit a candidate merely because coordinates cannot be extracted immediately.
+A discovery-stage gap alone is not grounds to close its issue as ineligible.
+
 For each plausible candidate, report:
 
 - title, authors, year, DOI, and canonical data URL;
