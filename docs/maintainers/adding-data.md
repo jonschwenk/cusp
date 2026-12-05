@@ -9,6 +9,13 @@ new-source clearance at `needs_review`. Do not use a reuse question as a reason
 to abandon processing, and do not repost a source report merely to stage its
 factual observations. No release is implied by staging.
 
+For every staged dataset, use the
+[consistent ingestion issue review](ingestion-issue-review-template.md): a
+supported-observation-count headline, then short sections for coordinates,
+time coverage, duplication, interpretation/examples, reuse, validation and
+files, and finally potential blockers. Make missing individual coordinates or
+assigned dates visible without requiring a reviewer to inspect the processor.
+
 Recoverable location, date, format and interpretation work belongs to the
 ingestion task. Complete it and prepare defensible subsets rather than stopping
 because a source is not already a clean table with exact GPS positions.

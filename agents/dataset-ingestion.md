@@ -427,6 +427,40 @@ add batch indexes, lists of other candidates, or links to unrelated dataset issu
 Discuss another source only when it is needed to explain an actual overlap or
 deduplication question for this dataset.
 
+### Required structure for staged-ingestion issue reviews
+
+Use the [ingestion issue review template](../docs/maintainers/ingestion-issue-review-template.md)
+for every issue where observations have been staged. Update the existing
+review comment in place, preserving relevant evidence and worked examples.
+Lead with **N observations supported for review**, distinguishing observations
+from independently located points, then use these exact headings in this order:
+
+1. **Coordinates** — individual reported/surveyed positions, projected-coordinate
+   conversion, reconstructed positions, or shared site/grid/watershed/corridor
+   support; give mixed-support counts and known precision. Explicitly say when
+   individual coordinates are unavailable, even if every processed row has a
+   representative latitude/longitude.
+2. **Time coverage** — actual sampling period and date precision; identify
+   representative dates and preserved ranges rather than presenting an assigned
+   index as an observed visit.
+3. **Duplication check** — comparison performed, result and actual removals or
+   within-source collapsing. A brief "checked; nothing within 5 km" is sufficient
+   when accurate. Use N/A only when genuinely inapplicable, with a reason.
+4. **Interpretation** — measurement meaning and an actual short worked example
+   for a non-straightforward decision, following the requirements below.
+5. **Reuse terms** — declared terms, restrictions or evidence gaps, reported for
+   the maintainer's decision without blocking scientific processing/staging.
+6. **Validation and files** — brief statistics/check results; put maps and long
+   evidence links in an expandable details block so the review stays scannable.
+7. **Potential blockers for ingestion** — always the last section; give the
+   agent's concise assessment, naming affected records and distinguishing
+   staged limitations from already-held/excluded records. Say when no blocker
+   was identified for the staged subset.
+
+Keep each section short, normally one to three sentences. Preserve uncertainty
+in plain language; do not imply surveyed GPS, exact field dates or proven
+duplicate identity simply because corresponding output fields are populated.
+
 Write issue reviews in plain language for a reader who has not followed the
 investigation. Lead with the decision, then say what was found, what was used or
 left out, why, and the next concrete step. Explain necessary technical terms and
@@ -457,9 +491,10 @@ complications or repetitive examples.
 
 For example, Haines Hole 150 stopped at a boulder at 12 ft on 22 April 2006,
 and the report explicitly says no permafrost was found in the borings. Its
-proposed representation is `pf_observed = 0`, `obs_limit = 365.76` cm, with
+staged representation is `pf_observed = 0`, `obs_limit = 365.76` cm, with
 `thaw_depth` and `pf_depth` blank and the boulder noted. This says nothing about
-deeper ground. Its location still needs extracting before the record is staged.
+deeper ground. Its approximate location was recovered from the original plans;
+it is not a surveyed GPS position.
 The explicit no-permafrost evidence supports this mapping; a boulder refusal
 alone would not establish it.
 
