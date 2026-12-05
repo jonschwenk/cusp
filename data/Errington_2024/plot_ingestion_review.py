@@ -33,8 +33,8 @@ def main():
     xpad=max((xmax-xmin)*.06,.15); ypad=max((ymax-ymin)*.06,.15)
     fig, axes = plt.subplots(1,2,figsize=(13.2,8.3),sharex=True,sharey=True)
     fig.subplots_adjust(left=.075,right=.90,top=.86,bottom=.17,wspace=.15)
-    fig.suptitle("Mackenzie Valley peatland probe observations",fontsize=16,y=.96)
-    fig.text(.075,.915,"17 sites · 18 transects · 278 audited quadrats · 157 provisionally retained",fontsize=10)
+    fig.suptitle("Mackenzie Valley deferred coordinate evidence",fontsize=16,y=.96)
+    fig.text(.075,.915,"17 sites · 18 transects · 278 audited quadrats · 157 deferred; 0 build-eligible",fontsize=10)
     fig.text(.075,.89,"Campaign years 2007–08 and 2017–18; representative dates assigned to September 1.",fontsize=9)
     specs=[("median_frost_depth_cm","retained_ice_detections_n","Median measured seasonal frost depth (cm)","viridis",11.5,139),
            ("median_T1_CS_obs_limit_cm","retained_T1_CS_nondetections_n","Median measured T1 non-detection limit (cm)","cividis",117,500)]

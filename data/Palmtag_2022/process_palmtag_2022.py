@@ -4,7 +4,7 @@ source_key = "Palmtag_2022"
 release_clearance = "needs_review"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-02"
+last_substantive_update = "2026-12-05"
 source_dataset = "Palmtag et al. (2022). A high spatial resolution soil carbon and nitrogen dataset for the northern permafrost region based on circumpolar land cover upscaling. ESSD 14, 4095-4110. doi:10.5194/essd-14-4095-2022. Original pedon archive doi:10.17043/palmtag-2022-pedon-1. Original Herschel contributor: Siewert et al. (2021), doi:10.1594/PANGAEA.927861, linked to doi:10.1029/2020GB006659."
 processing_assumptions = [
   "Process original field pedons, not modeled carbon rasters. Preserve all 651 inventory rows in a decision audit. Numeric Top Permafrost means an observed boundary in cm, corroborated by original sample intervals explicitly labeled cm. Depth frozen AL is a separate seasonal freezing front, not interchangeable with the permafrost boundary.",
@@ -16,11 +16,7 @@ temporal_handling = [
   "Keep full reported day dates. For month/year or explicit date ranges, assign the full range midpoint and DA/DS; preserve earliest/latest bounds and original strings. Two-digit years are explicitly 2000s field campaigns, as established in article methods.",
   "For Herschel rows missing their year, the original contributor PANGAEA.927861 explicitly identifies the 2015 field campaign. Preserve month/day where reported; a wholly blank row date receives the full 2015 calendar-year midpoint, not an invented July field day, with DA/DS and summer-season provenance. The article documents late-June to early-September field sampling generally. A source row reporting only 2012 receives its full-year midpoint, with uncertainty bounds, rather than an assumed exact field date.",
 ]
-spatial_handling = [
-  "Prefer source standardized decimal-degree coordinates. Recode Aktru degrees/decimal minutes. Convert explicit native UTM zones 27N, 47X and 57N to WGS84; X is the northern latitude band. Native UTM datum is not specified in the compilation: WGS84 is assumed and CF marks this unresolved datum precision, with RC for conversion.",
-  "Recover Herschel positions from the original contributor's exact matching pedon ID (leading zeros and separators normalized), using the centroid of its 11 explicit subpedon coordinates as one representative pit location, CS/CI. Do not turn the virtual subpedons into independent observations. This also repairs malformed or copied compilation coordinates without guessing digits. Original archive documents NAD83/UTM 7N, EPSG26907.",
-  "For a Herschel record absent from that original 38-pedon inventory, use the compilation's explicit Herschel study-area coordinate only as coarse shared support, with CS/CI/CF and no invented horizontal accuracy. Fourteen Abisko records without pedon coordinates use the archive's explicit Abisko study-area point (68.2 N, 18.5 E), which is 20-30 km from many surveyed pedons: representative area support, not point accuracy. All Tulemalu pedons share their supplied coordinate and receive CS.",
-]
+spatial_handling = ["Prefer source individual pedon decimal-degree coordinates. Recode Aktru degrees/decimal minutes and explicit native UTM zones; compilation UTM datum is unspecified, WGS84 assumed with CF.", "Recover 38 Herschel individual pits through exact original pedon IDs; the eleven constructed subpedon coordinates describe one physical pit. Their centroid supports that pit, not the study area; retain once with CS/CI.", "Hold 30 otherwise usable pedons without individual position support: 14 Abisko T11/T12 profiles, one unmatched Herschel profile, and all 15 Tulemalu profiles sharing an area coordinate. Study-area points cannot replace pedon positions. Audit all exclusions."]
 manual_steps = ["Download unchanged archive and original Herschel contributor; pin checksums. Inspect original paper field methods, contributor dictionaries and raw AL/PF intervals. See source_evidence.json and README.md for the recovery trail."]
 known_limitations = [
   "The audit separates genuine field-semantic contradictions from profiles with no recorded permafrost boundary, explicit state or usable PF interval. Seasonal freezing alone does not prove permafrost. No depths or dates are inferred from modeled soil carbon output.",
@@ -96,7 +92,7 @@ def coordinates(row,herschel):
         original=herschel.get(key(name))
         if original:
             return statistics.mean(float(x[14]) for x in original),statistics.mean(float(x[15]) for x in original),'original exact-pedon 11-subpedon centroid',{'coord_site_level','coord_lookup_or_interpolated'}
-        return 69.58,-139.09,'compilation supplied Herschel study-area location; uncertainty unquantified',{'coord_site_level','coord_lookup_or_interpolated','coord_source_flagged'}
+        return None  # Study-area coordinate cannot locate this individual pedon.
     if row[8] and row[9]:
         try:lat,lon=float(row[8]),float(row[9]);basis='source standardized coordinates';flags=set()
         except ValueError:
@@ -104,14 +100,14 @@ def coordinates(row,herschel):
                 d,m=map(float,value.split());assert 0<=m<60
                 return d+m/60
             lat,lon=ddm(row[8]),ddm(row[9]);basis='source degrees/decimal minutes recoded';flags={'source_unit_or_code_recoded'}
-        if area=='Tulemalu lake, Canada':flags.add('coord_site_level')
+        if area=='Tulemalu lake, Canada':return None  # Repeated area coordinate has no individual pedon support.
         return lat,lon,basis,flags
     if row[5] and row[6] and row[7]:
         zone=int(re.search(r'\d+',row[5])[0])
         lon,lat=Transformer.from_crs(32600+zone,4326,always_xy=True).transform(float(row[6]),float(row[7]))
         return lat,lon,'source explicit native UTM zone; WGS84 datum assumed',{'source_unit_or_code_recoded','coord_source_flagged'}
     if area=='Abisko':
-        return 68.2,18.5,'Abisko, Sweden study-area support; source coordinates-study-sites.csv x=18.5 y=68.2; uncertainty unquantified',{'coord_site_level','coord_lookup_or_interpolated','coord_source_flagged'}
+        return None  # Missing T11/T12 individual positions were not recovered from original pedon table.
     return None
 
 def proven_copies(pedons):
@@ -203,7 +199,7 @@ def process():
             else:reason='review_unsupported_bound'
         else:reason='no_explicit_permafrost_state_or_boundary_in_field_pedon_or_original_unit_labels'
         pos=coordinates(row,herschel)
-        if rec is not None and pos is None:reason='review_missing_native_or_standard_pedon_coordinate';rec=None
+        if rec is not None and pos is None:reason='held_missing_individual_pedon_coordinate';rec=None
         if rec is not None:
             try:first,last,date_basis=date_bounds(row[4],area)
             except ValueError:reason='review_missing_collection_date_linkage';rec=None
@@ -226,8 +222,8 @@ def process():
             retained.append(rec);reason='retained_'+tier
         audit.append(dict(base,decision=reason))
     assert len({key(r['site_id']) for r in retained})==len(retained)
-    assert len(retained)==301 and sum(r['pf_observed']==0 for r in retained)==52
-    assert sum(r['pf_depth']!='' for r in retained)==216
+    assert len(retained)==271
+    assert sum(r['decision']=='held_missing_individual_pedon_coordinate' for r in audit)==30
     return retained,audit,proof
 
 def main():

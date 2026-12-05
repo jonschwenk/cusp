@@ -15,7 +15,7 @@ HERE = Path(__file__).resolve().parent
 
 
 def main() -> None:
-    with (HERE / "processed_mythaw_2026.csv").open(encoding="utf-8", newline="") as stream:
+    with (HERE / "deferred_coordinate_evidence_mythaw_2026.csv").open(encoding="utf-8", newline="") as stream:
         observations = list(csv.DictReader(stream))
     groups = defaultdict(list)
     for row in observations:
@@ -37,7 +37,7 @@ def main() -> None:
     positions = {site: index for index, site in enumerate(sites)}
     fig = plt.figure(figsize=(13.5, 11), layout="constrained")
     grid = fig.add_gridspec(3, 2, height_ratios=[0.85, 1, 1])
-    fig.suptitle("myThaw seasonal probe observations · 2021–2024", fontsize=18)
+    fig.suptitle("myThaw deferred coordinate evidence · 2021–2024", fontsize=18)
     map_ax = fig.add_subplot(grid[0, :])
     unique = {(row["site"], row["lon"], row["lat"]) for row in plotted}
     offsets = {"Bayelva": (3, -12), "CNR@Bayelva": (3, 12),
@@ -80,7 +80,7 @@ def main() -> None:
         ax.grid(alpha=0.15)
         ax.set_axisbelow(True)
     fig.colorbar(dots, ax=axes, label="Median measured seasonal thaw per site/date (cm)", shrink=0.78)
-    fig.supxlabel("Each dot summarizes only the retained measured depths at one site/date.\n"
+    fig.supxlabel("Deferred: individual measurement positions remain unsupported. Each dot summarizes one site/date.\n"
                   "Open red squares mark visits containing non-detections to 150 cm.",
                   fontsize=10)
     fig.savefig(HERE / "mythaw_review.png", dpi=170, facecolor="white")

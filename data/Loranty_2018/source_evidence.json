@@ -37,6 +37,7 @@
     }
   ],
   "transect_date_check": "All four inversion headers give only LT1-LT4 survey names and model blocks; no acquisition date or year. Relevant analysis scripts and README supply no explicit calendar-year linkage for these separate transects. Paper says mid-July, while flux dates and temperature-record years are explicitly separate measurements.",
-  "geographic_support": "Published Y4 companion-study Table1 coordinate envelope center, not Cherskii town and not a digitized stand GPS",
-  "coordinate_source": "https://doi.org/10.5194/bg-14-4279-2017"
+  "geographic_support": "No canonical coordinates assigned. Original Figure1 yellow stand circle and Webb20-site envelope do not locate15 individual flux plots. Methods section2.2 gives no per-plot positions,arrangement or bearing;72 otherwise usable means held.",
+  "coordinate_source": "https://doi.org/10.5194/bg-14-4279-2017",
+  "prior_geographic_support": "Published Y4 companion-study Table1 coordinate envelope center, not Cherskii town and not a digitized stand GPS"
 }

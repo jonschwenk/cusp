@@ -54,10 +54,6 @@ Ely_2024,BNL14323,2023-07-19,65.16653664,-164.8166686,1,32.0,,,tp,False,False,Fa
 Ely_2024,BNL14319,2023-07-19,65.16654343,-164.816715,1,34.0,,,tp,False,False,False,False,surveyed colocated sample,BNL14319,Kougarok_MM64,20230719,34.0,BNL14319,2023-07-19,0.4,1
 Ely_2024,BNL14322,2023-07-19,65.1665794,-164.8167318,1,20.0,,,tp,False,False,False,False,surveyed colocated sample,BNL14322,Kougarok_MM64,20230719,20.0,BNL14322,2023-07-19,0.4,1
 Ely_2024,BNL14324,2023-07-19,65.16656179,-164.8166243,1,29.0,,,tp,False,False,False,False,surveyed colocated sample,BNL14324,Kougarok_MM64,20230719,29.0,BNL14324,2023-07-19,0.4,1
-Ely_2024,BNL21872;BNL21881,2023-07-24,64.72427935,-165.9430994,1,110.0,,,tp,False,True,True,True,same-site sample-coordinate median; individual position unknown,BNL21872;BNL21881,Teller_M27,20230724,110.0,,,,2
-Ely_2024,BNL21868;BNL21884;BNL21891,2023-07-24,64.72427935,-165.9430994,0,,,120,tp,True,True,True,True,same-site sample-coordinate median; individual position unknown,BNL21868;BNL21884;BNL21891,Teller_M27,20230724,120.0,,,,3
-Ely_2024,BNL13439;BNL21887;BNL21888,2023-07-24,64.72427935,-165.9430994,0,,,120,tp,True,True,True,True,same-site sample-coordinate median; individual position unknown,BNL13439;BNL21887;BNL21888,Teller_M27,20230724,120.0,,,,3
 Ely_2024,BNL21885,2023-07-24,64.73331025,-165.9429109,0,,,120,tp,True,False,False,False,surveyed colocated sample,BNL21885,Teller_M27,20230724,120.0,BNL21885,2023-07-24,0.4,1
-Ely_2024,BNL21882;BNL21886,2023-07-24,64.72427935,-165.9430994,0,,,120,tp,True,True,True,True,same-site sample-coordinate median; individual position unknown,BNL21882;BNL21886,Teller_M27,20230724,120.0,,,,2
 Ely_2024,BNL21890,2023-07-24,64.73337631,-165.9427394,1,118.0,,,tp,False,False,False,False,surveyed colocated sample,BNL21890,Teller_M27,20230724,118.0,BNL21890,2023-07-24,0.4,1
 Ely_2024,BNL21889,2023-07-24,64.7334313,-165.9426735,0,,,120,tp,True,False,False,False,surveyed colocated sample,BNL21889,Teller_M27,20230724,120.0,BNL21889,2023-07-24,0.4,1

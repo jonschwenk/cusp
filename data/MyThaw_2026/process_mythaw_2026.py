@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "MyThaw_2026"
-release_clearance = "approved"
+release_clearance = "deferred"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-29"
+last_substantive_update = "2026-12-05"
 source_dataset = '''
 Boike et al. (2024), Circumarctic seasonal measurements of permafrost parameters.
 PANGAEA collection https://doi.org/10.1594/PANGAEA.971787.
@@ -14,6 +14,7 @@ Hammar et al. (2025, 2026): 10.1594/PANGAEA.956039 (2021),
 10.1594/PANGAEA.997035 (2024). All four child records are CC BY 4.0.
 '''
 processing_assumptions = [
+  "All 4399 otherwise interpretable observations are deferred from current CUSP builds: shared site/transect coordinates do not locate individual measurement points. Preserve extraction in deferred_coordinate_evidence_mythaw_2026.csv; never emit a processed_*.csv until individual positions are supplied or defensibly reconstructed.",
   "Keep dated seasonal steel-rod thaw depths in centimetres. Set contextual permafrost presence with PA, leave pf_depth blank, and preserve the supplied error and comments. The metadata identifies these as permafrost monitoring sites, but seasonal frozen ground reached during a visit need not be the top of permafrost.",
   "The 21 Bayelva entries at 150 cm explicitly described as rod-limited in 2021 and 2022 become bounded non-detections with obs_limit=150 cm and LB. Blank and zero thaw entries remain unresolved in the audit.",
   "Exclude source-identified stone stops, questionable over-hammered values, measurements explicitly inconsistent with unfrozen ground beneath a surface crust, and four uncertain 2023 Bayelva near-limit values. The 182 cm 2024 Bayelva reading exceeds the metadata's stated 1-1.5 m rod length and its note describes a difficult single measurement without documenting a longer rod. Hold that reading for clarification. Other points on the same visits are retained.",
@@ -23,7 +24,7 @@ temporal_handling = [
   "Retain exact source dates and repeated visits. Correct Bayelva points 0-3 in the 2023-07-31 protocol to 2023-07-28 using its explicit note. Three of these are held for uncertain depth, leaving one retained date correction. Keep the original date in provenance.",
 ]
 spatial_handling = [
-  "Use published transect coordinates for 2021, 2023 and 2024, repeated at all transect points and flagged CS. For 2022 use the precise site-description coordinates because the transect fields are rounded to whole degrees; preserve both raw coordinate fields.",
+  "For deferred evidence only, preserve published transect coordinates for 2021, 2023 and 2024 and site-description coordinates for 2022 (whose transect fields are rounded to whole degrees). These representative positions are not eligible individual measurement coordinates. No point-specific reconstruction has been validated.",
 ]
 manual_steps = []
 known_limitations = [
@@ -33,7 +34,7 @@ known_limitations = [
   "Source notes sometimes apply to specific points within a whole protocol. Unmeasured points described as completely thawed lack a numeric observation limit and remain unresolved.",
 ]
 external_dependencies = ["Python standard library; pinned raw source archive; existing CALM and Veremeeva_etal_2025 processed files for overlap review."]
-notes = "Issue #44. All four public annual files retrieved 2026-11-24. The 2024 child record was published on 2026-11-09 and is now publicly downloadable. Individual annual and provider citations remain in the raw metadata and per-row accession. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/44#issuecomment-7262274212. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
+notes = "Issue #44. All four public annual files retrieved 2026-11-24. Individual annual and provider citations remain in raw metadata and per-row accession. Historical maintainer approval on 2026-11-29: https://github.com/jonschwenk/cusp/issues/44#issuecomment-7262274212. On 2026-12-05 the maintainer required individually supportable locations; all 4399 rows are now deferred from current builds pending validated point reconstruction. Historical v1.4 archives remain unchanged; upstream CC BY 4.0 terms are unaffected."
 """
 
 from collections import Counter
@@ -50,6 +51,7 @@ from zipfile import ZipFile
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 SOURCE = "MyThaw_2026"
+EVIDENCE_FILENAME = "deferred_coordinate_evidence_mythaw_2026.csv"
 FILES = {
     2021: ("956039", "b7b9da5712e34ff2a4f224e15fa567fac796cc92dbdf1f4e2937819ad500fafb", 1824),
     2022: ("971586", "75fbaeffac5c36ad8065d6a4a2068843391e9e8fafb115e2e55274ea7d51aeec", 3655),
@@ -227,9 +229,12 @@ def main() -> None:
     if len(keys) != len(set(keys)):
         raise ValueError("Repeated site/date key remains after source-level copy removal.")
     write_csv(HERE / "processing_audit.csv", audit)
-    write_csv(HERE / "processed_mythaw_2026.csv", processed)
+    write_csv(HERE / EVIDENCE_FILENAME, processed)
+    # Remove only this processor's obsolete generated output from older versions.
+    # Evidence above preserves every extracted row outside the build input glob.
+    (HERE / "processed_mythaw_2026.csv").unlink(missing_ok=True)
     write_csv(HERE / "overlap_review.csv", overlap_review(processed))
-    print(f"{SOURCE}: {len(processed)} retained observations from {len(raw)} rows.")
+    print(f"{SOURCE}: 0 build-eligible; {len(processed)} deferred coordinate evidence rows from {len(raw)} raw rows.")
     print(dict(counts))
 
 

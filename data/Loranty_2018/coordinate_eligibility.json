@@ -1,0 +1,8 @@
+{
+  "review_date": "2026-12-05",
+  "eligible": 0,
+  "held_missing_individual_coordinate": 72,
+  "release_clearance": "deferred",
+  "output": "deferred_observations.csv",
+  "historical_outputs": "pre_coordinate_rule_* files are historical recovery evidence and are not eligible observations"
+}

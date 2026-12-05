@@ -1,23 +1,23 @@
 {
   "inventory": 651,
-  "retained": 301,
+  "retained": 271,
   "decisions": {
-    "retained_reported_permafrost_boundary": 216,
+    "retained_reported_permafrost_boundary": 202,
     "retained_original_Herschel_PF_presence_bound": 2,
+    "held_missing_individual_pedon_coordinate": 30,
     "no_explicit_permafrost_state_or_boundary_in_field_pedon_or_original_unit_labels": 279,
-    "retained_explicit_no_pf_to_collected_pedon_bottom": 49,
+    "retained_explicit_no_pf_to_collected_pedon_bottom": 36,
     "no_positive_observed_depth_for_explicit_no_pf": 4,
     "review_conflicting_no_pf_and_original_PF_evidence": 1,
     "retained_original_PF_sample_presence_bound": 31,
     "duplicate_original_native_event_already_in_ALLena": 50,
     "review_qualified_or_conflicting_boundary_without_independent_PF_interval": 14,
-    "review_missing_collection_date_linkage": 2,
-    "retained_reported_lower_bound_no_boundary_reached": 3
+    "review_missing_collection_date_linkage": 2
   },
   "source_regions": {
-    "HE": 39,
+    "HE": 38,
     "Kytalyk": 24,
-    "Abisko": 56,
+    "Abisko": 42,
     "Spasskaya Pad": 27,
     "Lena Delta": 6,
     "Zackenberg": 19,
@@ -26,34 +26,31 @@
     "Cherskii": 10,
     "Taymyr, Arymas": 33,
     "Taymyr, Logata": 29,
-    "Tulemalu lake, Canada": 15,
     "Adventdalen, Svalbard": 17,
     "Aktru, Russia": 2
   },
   "coordinate_bases": {
     "original exact-pedon 11-subpedon centroid": 38,
-    "compilation supplied Herschel study-area location; uncertainty unquantified": 1,
-    "source standardized coordinates": 160,
-    "Abisko, Sweden study-area support; source coordinates-study-sites.csv x=18.5 y=68.2; uncertainty unquantified": 14,
+    "source standardized coordinates": 145,
     "source explicit native UTM zone; WGS84 datum assumed": 86,
     "source degrees/decimal minutes recoded": 2
   },
-  "unique_coordinate_pairs": 272,
-  "assigned_dates": 98,
-  "min_date": "2006-08-11",
+  "unique_coordinate_pairs": 269,
+  "assigned_dates": 82,
+  "min_date": "2009-08-14",
   "max_date": "2017-08-16",
   "pf_depth": {
-    "n": 216,
+    "n": 202,
     "min_cm": 20.0,
     "max_cm": 147.0
   },
   "thaw_depth": {
-    "n": 71,
+    "n": 69,
     "min_cm": 15.0,
     "max_cm": 80.0
   },
   "obs_limit": {
-    "n": 85,
+    "n": 69,
     "min_cm": 0.1,
     "max_cm": 220.0
   }

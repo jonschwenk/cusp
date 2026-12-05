@@ -1,16 +1,17 @@
 """
 metadata_schema_version = 1
 source_key = "Errington_2024"
-release_clearance = "approved"
+release_clearance = "deferred"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-11-29"
+last_substantive_update = "2026-12-05"
 source_dataset = '''
 Errington, Ruth; Macdonald, Ellen; Bhatti, Jagtar (2024): Data from: Rate of
 permafrost thaw and associated plant community dynamics in peatlands of
 northwestern Canada. Dryad, version 2. https://doi.org/10.5061/dryad.g4f4qrfz5
 '''
 processing_assumptions = [
+  "All 157 otherwise interpretable observations are deferred from current CUSP builds because their individual quadrat locations are unsupported. Preserve extraction in deferred_coordinate_evidence_errington_2024.csv; never emit processed_*.csv until defensible individual positions are available.",
   "Retain 94 records where deepest probe material is ice and measured frostd equals probed; copy this seasonal frost-table depth in centimetres to pf_depth and thaw_depth. Retain 63 first-period records where mineral was reached in CS quadrats as explicit non-detection with measured probed limit. Canonical depths are blank for these absences.",
   "Exclude from canonical output but preserve in audit: 110 T2 mineral records because 102 have probed equal to carried-forward or inferred peatd and eight lack numeric probed; 8 T1 mineral/Trans records because a single probe-point absence cannot establish absence for a spatially mixed quadrat; and 3 mixed ice/mineral records pending probe interpretation.",
   "Do not use adjfd=200 as a measured depth/limit or peatd=0 as a measured peat thickness. Keep the source classification and environmental context in all-fields output.",
@@ -18,11 +19,11 @@ processing_assumptions = [
   "Use quadratID in site_id to retain repeated quadrats across years; the site/transect/quadrat provenance remains in all-fields output. No cross-source overlap exclusions are applied by this processor; see README and source duplication notes for review status.",
 ]
 temporal_handling = ["Use the source measurement year; assign September 1 as representative date and mark date_assigned and date_source_approximate because exact day is not supplied. Sampling occurred from late June to early September; frost depth is not claimed to be annual maximum thaw depth."]
-spatial_handling = ["Join quadrats to env_transect.csv by exact source site and transesct fields. Use supplied decimal-degree longitude/latitude as representative transect coordinates (coord_site_level). Source does not specify datum; provisional EPSG:4326 interpretation is flagged coord_source_flagged. Do not infer point coordinates from dfc."]
+spatial_handling = ["For deferred evidence only, join quadrats to env_transect.csv by exact source site and transesct fields and preserve representative transect coordinates. These do not locate individual quadrats and are not eligible CUSP positions. Source datum is unspecified. Do not infer point coordinates from dfc; no point-specific reconstruction has been validated."]
 manual_steps = ["Download Dryad version 2 files env_quadrat.csv, env_transect.csv, and README.md from https://doi.org/10.5061/dryad.g4f4qrfz5; the README snapshot is stored as upstream_README.md. Replace pinned source snapshots only after updating checksum assertions and reviewing row accounting."]
 known_limitations = ["110 T2 mineral records lack verified numeric penetration limits: 102 have probed equal to carried-forward or inferred peatd, and eight lack numeric probed. Eight T1 mineral/Trans absences and three mixed endpoint records are retained in audit only. Coordinates are site/transect level with unspecified datum. Exact measurement dates are absent. These interpretation choices require maintainer review.", "Cross-source screen compared 87,009 existing processed rows (39 without usable coordinates omitted) against all 18 transects and found 62 pairs within 4 km; no demonstrated copies were removed. Nearby FireALT/Talucci and Moore rows have distinct provider or campaign evidence. One nearby 2018 FireALT Holloway-attributed row has broad seasonal overlap but no demonstrated row identity. See overlap_review.md and overlap_review.csv.", "Source frost depths are seasonal frost-table observations, not necessarily maximum active-layer depths."]
 external_dependencies = ["Python standard library; matplotlib for review map."]
-notes = "Dryad version 2 metadata reports CC0-1.0, checked 2026-11-29. CUSP tracking issue #48. Associated paper https://doi.org/10.1111/1365-2745.14339. Maintainer reviewed and approved the documented retained subset on 2026-11-29, authorizing repository integration and issue closure: https://github.com/jonschwenk/cusp/issues/48#issuecomment-7262277328. Existing exclusions, limitations and upstream permission basis remain unchanged. No new CUSP version or release was authorized; publication awaits the separate code PR."
+notes = "Dryad version 2 metadata reports CC0-1.0, checked 2026-11-29. CUSP issue #48. Associated paper https://doi.org/10.1111/1365-2745.14339. Historical maintainer approval on 2026-11-29: https://github.com/jonschwenk/cusp/issues/48#issuecomment-7262277328. On 2026-12-05 the maintainer required individually supportable locations; all 157 rows are now deferred from current builds pending validated quadrat reconstruction. Historical v1.4 archives remain unchanged; upstream CC0 terms are unaffected."
 """
 
 from collections import Counter
@@ -32,6 +33,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 SOURCE = "Errington_2024"
+EVIDENCE_FILENAME = "deferred_coordinate_evidence_errington_2024.csv"
 HASHES = {
     "env_quadrat.csv": "7ae9411ecca5ad67ede8383b35f251810b35abc69a424045d79b01717c818ed4",
     "env_transect.csv": "95ce6bd8074010b8d29e30088a22f1ec14f62c4834601966e5f50b7538fa5a9f",
@@ -136,8 +138,10 @@ def main():
     if any(r["pf_observed"] == 0 and (r["pf_depth"] or r["thaw_depth"]) for r in kept):
         raise ValueError("Absence has a depth value")
     write_csv("processing_audit.csv", AUDIT_FIELDS, audit)
-    write_csv("processed_errington_2024.csv", OUTPUT_FIELDS, kept)
-    print(f"{SOURCE}: {len(kept)} retained; audit={dict(counts)}; coords={len(coord)}")
+    write_csv(EVIDENCE_FILENAME, OUTPUT_FIELDS, kept)
+    # Clear only this processor's obsolete build input after preserving evidence.
+    (HERE / "processed_errington_2024.csv").unlink(missing_ok=True)
+    print(f"{SOURCE}: 0 build-eligible; {len(kept)} deferred coordinate evidence rows; audit={dict(counts)}; coords={len(coord)}")
 
 
 if __name__ == "__main__":

@@ -24,15 +24,13 @@ def test_iqaluit_possible_frost_and_repeated_print_are_not_new_binary_records():
 
 def test_haines_boulder_refusal_and_seasonal_frost_do_not_change_permafrost_bounds():
     r=rows('DOWL_2009_Haines','processed_dowl_2009_haines.csv');audit=rows('DOWL_2009_Haines','processing_audit.csv')
-    assert len(r)==95 and len(audit)==116
+    assert len(r)==8 and len(audit)==116
     assert all(x['pf_observed']=='0' and not x['thaw_depth'] and not x['pf_depth'] for x in r)
     one=next(x for x in r if x['site_id']=='150')
     assert one['date']=='2006-04-22' and float(one['obs_limit'])==365.76 and one['quality_flag_refusal_or_obstruction_note']=='True'
     assert any(x['source_seasonal_frozen_description']=='True' and x['pf_observed']=='0' for x in r)
     assert '138' not in {x['site_id'] for x in r}
     assert next(x for x in audit if x['site_id']=='138')['source_log_type']=='test_pit'
-    point=[x for x in r if x['quality_flag_coord_site_level']=='False'];corridor=[x for x in r if x['quality_flag_coord_site_level']=='True']
-    assert len(point)==8 and len(corridor)==87
-    assert len({(x['lat'],x['lon']) for x in corridor})==1
-    assert all('report corridor' in x['coordinate_support'] and float(x['estimated_horizontal_support_radius_m'])==20000 for x in corridor)
-    assert all(float(x['estimated_horizontal_support_radius_m'])==75 for x in point)
+    assert all(x['quality_flag_coord_site_level']=='False' for x in r)
+    assert sum(x['decision']=='held_missing_individual_boring_coordinate' for x in audit)==87
+    assert all('digitized native boring' in x['coordinate_support'] and float(x['estimated_horizontal_support_radius_m'])==75 for x in r)

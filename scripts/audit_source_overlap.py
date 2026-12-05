@@ -8,6 +8,7 @@ import csv
 import subprocess
 import argparse
 import math
+from io import StringIO
 from pathlib import Path
 from collections import defaultdict
 from scipy.spatial import cKDTree
@@ -21,9 +22,15 @@ def xyz(lat,lon):
     return (math.cos(a)*math.cos(b),math.cos(a)*math.sin(b),math.sin(a))
 
 
-def read(path):
+def read(path,baseline_ref=None):
     rr=[]
-    with path.open(encoding='utf-8-sig',newline='') as f:
+    if baseline_ref:
+        name=path.relative_to(R).as_posix()
+        data=subprocess.check_output(['git','show',f'{baseline_ref}:{name}'],cwd=R)
+        stream=StringIO(data.decode('utf-8-sig'),newline='')
+    else:
+        stream=path.open(encoding='utf-8-sig',newline='')
+    with stream as f:
         for r in csv.DictReader(f):
             try:
                 p=xyz(r['lat'],r['lon'])
@@ -40,7 +47,9 @@ def main():
     for name in files:
         path=R/name
         if path.name.startswith('processed_') and path.suffix=='.csv':
-            rr=read(path)
+            # Read the pinned baseline itself, even when its current source
+            # extraction has subsequently been corrected or deferred.
+            rr=read(path,baseline_ref='4c27125')
             if rr:baseline.append((name,rr,cKDTree(np.array([pt for _,pt in rr]))))
     for d in args.directories:
         candidates=read(next(d.glob('processed_*.csv')));points=np.array([pt for _,pt in candidates]);out=[];matches=[]

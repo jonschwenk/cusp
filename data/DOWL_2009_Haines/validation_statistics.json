@@ -1,10 +1,15 @@
 {
-  "retained": 95,
-  "coordinate_pairs": 9,
-  "date_min": "2005-11-14",
-  "date_max": "2006-05-01",
-  "bounded_nondetections": 95,
-  "presence_only": 0,
+  "retained": 8,
+  "coordinate_pairs": 8,
+  "date_min": "2005-11-21",
+  "date_max": "2006-04-22",
+  "held_missing_individual_coordinate": 87,
+  "bounded_nondetections": 8,
+  "decisions": {
+    "excluded_test_pit": 21,
+    "held_missing_individual_boring_coordinate": 87,
+    "retained_individually_mapped": 8
+  },
   "thaw_depth": {
     "n": 0,
     "min_cm": null,
@@ -18,9 +23,9 @@
     "max_cm": null
   },
   "obs_limit": {
-    "n": 95,
-    "min_cm": 76.2,
-    "median_cm": 243.84,
-    "max_cm": 518.16
+    "n": 8,
+    "min_cm": 167.64,
+    "median_cm": 434.34000000000003,
+    "max_cm": 502.92
   }
 }

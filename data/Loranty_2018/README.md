@@ -1,21 +1,9 @@
-# Loranty_2018: completed ingestion review
+# Loranty 2018 — deferred for individual flux-plot positions
 
-Prepared **72 dated plot means** from 15 flux plots in one Y4 watershed larch stand near Cherskii. The two metal-rod readings on opposite plot sides are preserved; their published mean is checked to its reported precision (including one-decimal rounding). The workbook repeats these measurements and is not counted again. Fifteen rows have no measured depth.
+Zero observations are eligible.72 measured plot/date means of paired north/south probes remain reproducibly extracted to `deferred_observations.csv`,with blank canonical coordinates.15 flux-table depths are missing;192 separate transect depths also lack an established calendar-year linkage. The audit retains all 279 input rows.
 
-The original paper's Figure1 and methods place the stand in Y4. [The companion watershed study cited there](https://doi.org/10.5194/bg-14-4279-2017), Table1, publishes 20 Y4 sample coordinates. `y4_published_sites.csv` transcribes those checked pairs; the processor uses their geographic envelope center as a **coarse watershed representative position**, with CS/CI/CF. This is neither the Cherskii town coordinate nor a reconstructed stand/plot GPS. A sample envelope is not a surveyed watershed boundary or an independently measured error bound. This deliberately coarse support is retained rather than discarding dated measurements because individual GPS are absent.
+The former midpoint of the 20 Webb companion-study sites is arbitrary for these observations and has been removed. Original Loranty Figure 1 identifies one flux/soil-temperature stand. Methods section 2.2 describes15 distinct0.25-square-metre flux plots about 20 m from soil-temperature plots,but does not locate each plot or document arrangement/bearings. Digitizing the yellow stand circle would still assign one representative point to 15 separate plots; it does not reconstruct them. The paired-probe means themselves are scientifically acceptable once each physical plot is located.
 
-**Example:** plot1.1 on 1August2013 reports probes72.5 and89cm, whose mean is80.75cm; the archive reports80.8cm. CUSP keeps80.8cm with SS, retaining both original readings.
+[Original paper,Figure 1 and section 2.2](https://doi.org/10.1371/journal.pone.0194014),[Zenodo archive](https://doi.org/10.5281/zenodo.1146037),[original repository](https://github.com/mloranty/lichen_pft/tree/v2.0),[Webb coordinate table checked](https://doi.org/10.5194/bg-14-4279-2017). Source files and checksums remain unchanged. Actual2013 dates and cm depths are preserved. The paper's CC BY terms and archived software licensing do not cure the coordinate gap.
 
-The four separate transect files contain another192 depths. They have distance and vegetation, but no dates. The paper says that survey was in mid-July; its calendar year is not explicitly linked to those files, unlike the clearly dated flux measurements. These192 remain in the audit with that specific temporal gap after inspecting repository files, methods, results and Figure3. No individual flux date is transferred to a different survey.
-
-Originals: [measurement repository v2.0](https://github.com/mloranty/lichen_pft/tree/v2.0), [Zenodo record](https://doi.org/10.5281/zenodo.1146037), [field methods paper](https://doi.org/10.1371/journal.pone.0194014). Zenodo labels the software release **other-open** without a specific data license; the paper is CC BY and links the repository. This distinction is reported for the maintainer's decision and does not block processing. No upstream analysis software is copied.
-
-## Reproduce and review
-
-Release clearance: **needs_review**. Run `python data/Loranty_2018/process_loranty_2018.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
-
-[Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
-
-![Validation map](validation_map.png)
-
-Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.
+Run `python data/Loranty_2018/process_loranty_2018.py`. It creates no `processed_*.csv`; clearance is `deferred`. Historical output/maps/statistics and Webb transcription remain recovery evidence under `pre_coordinate_rule_*` and `y4_published_sites.csv`,not eligible observation positions. Revisit with actual plot positions or traceable original maps/documented geometry; separately recover the 192 transect dates if possible.

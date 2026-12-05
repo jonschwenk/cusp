@@ -1,8 +1,13 @@
 """Regression checks for the source's caps, copy protocols and dated field notes."""
 
 import importlib.util
+import csv
 from pathlib import Path
+import shutil
+import tempfile
+import tomllib
 import unittest
+from unittest.mock import patch
 
 
 SOURCE = Path(__file__).resolve().parents[1] / "data/MyThaw_2026/process_mythaw_2026.py"
@@ -56,6 +61,24 @@ class MyThawTests(unittest.TestCase):
     def test_undocumented_long_rod_is_deferred(self):
         row = self.find(2024, "Bayelva", "2024-09-10", 1)
         self.assertEqual(mythaw.decision(row, 2024), "excluded_protocol_length_conflict")
+
+    def test_rerun_preserves_evidence_without_reenabling_unsupported_points(self):
+        self.assertEqual(tomllib.loads(mythaw.__doc__)["release_clearance"], "deferred")
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory)
+            shutil.copyfile(mythaw.HERE / "pangaea_annual_exports.zip", target / "pangaea_annual_exports.zip")
+            (target / "processed_mythaw_2026.csv").write_text("obsolete canonical input")
+            with patch.object(mythaw, "HERE", target):
+                mythaw.main()
+                first = (target / mythaw.EVIDENCE_FILENAME).read_bytes()
+                mythaw.main()
+                self.assertEqual(first, (target / mythaw.EVIDENCE_FILENAME).read_bytes())
+            self.assertEqual(list(target.glob("processed_*.csv")), [])
+            with (target / mythaw.EVIDENCE_FILENAME).open(encoding="utf-8", newline="") as stream:
+                evidence = list(csv.DictReader(stream))
+            self.assertEqual(len(evidence), 4399)
+            self.assertEqual(sum(r["pf_observed"] == "0" for r in evidence), 21)
+            self.assertEqual(len({r["site_id"] for r in evidence}), 277)
 
 
 if __name__ == "__main__":

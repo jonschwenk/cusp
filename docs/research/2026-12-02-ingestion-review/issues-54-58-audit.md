@@ -1,3 +1,5 @@
+> Historical review: coordinate eligibility and counts below are superseded by the [5 December audit](../2026-12-05-coordinate-audit/staged-sources.md). Retained as the extraction and interpretation history.
+
 # Northern soil and Yamal field observations
 
 **Issue54, Palmtag:**301 supported original profiles are staged:216 boundaries,

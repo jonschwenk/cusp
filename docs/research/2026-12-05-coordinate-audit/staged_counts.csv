@@ -1,0 +1,19 @@
+issue,source,previously_staged,eligible,coordinate_held,action,coordinate_pairs
+52,DGGS_2025_NPRA,23,23,0,unchanged eligible,23
+53,Haralson_2023,27,27,0,unchanged eligible,27
+54,Palmtag_2022,301,271,30,eligible subset; coordinate-held rows,269
+55,Schneider_2021_Mongolia,54,54,0,unchanged eligible,54
+56,Pond_Inlet_2025,36,36,0,unchanged eligible,36
+57,Council_2025,40,40,0,unchanged eligible,40
+58,Yamal_2007_2008,37,37,0,unchanged eligible,31
+60,Schuuring_2024,557,0,557,deferred; close for coordinates,0
+64,Leffler_2025_Old_Chevak,54,54,0,unchanged eligible,54
+65,Ely_2024,62,58,4,eligible subset; coordinate-held rows,58
+66,McLaren_2024_Herbivory,1238,0,1238,deferred; close for coordinates,0
+67,Kolari_2026,20,20,0,unchanged eligible,20
+68,Voigt_2023,178,178,0,unchanged eligible,54
+69,Deschamps_2022,430,0,430,deferred; close for coordinates,0
+70,Amec_2018_Inuvik,10,10,0,unchanged eligible,10
+71,Stantec_2023_Iqaluit,7,7,0,unchanged eligible,7
+72,DOWL_2009_Haines,95,8,87,eligible subset; coordinate-held rows,8
+73,Loranty_2018,72,0,72,deferred; close for coordinates,0

@@ -1,3 +1,5 @@
+> Historical review: coordinate eligibility and counts below are superseded by the [5 December audit](../../2026-12-05-coordinate-audit/staged-sources.md). Retained as the extraction and interpretation history.
+
 # Completed engineering, thermal and spatial review
 
 All supported factual extractions are staged with release clearance needs_review.

@@ -1,9 +1,16 @@
 {
   "baseline_rows": 87110,
-  "proposed_rows": 90351,
-  "new_observation_ids": 3241,
-  "missing_published_ids": 0,
+  "proposed_rows": 83377,
+  "new_observation_ids": 823,
+  "missing_published_ids": 4556,
+  "authorized_working_withdrawals": {
+    "MyThaw_2026": 4399,
+    "Errington_2024": 157
+  },
+  "unexpected_missing_published_ids": 0,
+  "preserved_published_rows": 82554,
   "substantive_changed_cells": 0,
   "serialization_roundoff_cells": 90,
-  "roundoff_absolute_tolerance": 1e-12
+  "roundoff_absolute_tolerance": 1e-12,
+  "published_exports_unchanged": true
 }

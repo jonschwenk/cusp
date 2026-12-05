@@ -1,11 +1,24 @@
 # Mackenzie Valley peatland permafrost observations
 
 Prepared for [CUSP issue #48](https://github.com/jonschwenk/cusp/issues/48).
-Release clearance is `approved`.
+**Current release clearance: `deferred` (2026-12-05). Zero observations from this
+source are eligible for current CUSP builds.** All 157 otherwise interpretable
+quadrat/campaign rows use shared transect coordinates; no individual quadrat
+positions have been validated. The extraction is preserved in
+[`deferred_coordinate_evidence_errington_2024.csv`](deferred_coordinate_evidence_errington_2024.csv),
+outside the canonical `processed_*.csv` build-input naming convention. The processor preserves that
+deferral on rerun and removes its obsolete canonical input if present.
+
+Reconsider only after original maps or documented anchors, bearings and quadrat
+ordering permit defensible individual reconstruction. Distance to a moving
+collapse boundary (`dfc`) alone cannot supply positions. Raw files, scientific
+extraction, exclusions and campaign repeats remain available. See the
+[coordinate audit](../../docs/research/2026-12-05-coordinate-audit/published-additions.md).
 
 Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/48#issuecomment-7262277328) for the documented
-retained subset, exclusions and limitations. Publication is deferred until
-the separate code PR is complete; no new CUSP version is created here.
+retained subset, exclusions and limitations. Those observations were published
+in v1.4; immutable archived exports remain unchanged. The extraction and review
+below describe that historical representation, not current eligibility.
 
 The observations are from Errington, Macdonald and Bhatti's Dryad version 2
 dataset, [Data from: Rate of permafrost thaw and associated plant community
@@ -86,12 +99,14 @@ campaigns or distinct later field programs. No records were removed by
 proximity. See `overlap_review.md` and the complete pair table in
 `overlap_review.csv`.
 
-The seasonal depth interpretation, coordinate datum and precision flags, and
-excluded mixed cases remain documented limitations of the approved subset.
-Approval is based on the explicit maintainer decision linked above; the Dryad
-CC0 license independently supplies the upstream reuse basis.
+The seasonal interpretation and excluded mixed cases remain documented evidence.
+The historical approval linked above does not resolve the new individual-location
+requirement. The Dryad CC0 license independently supplies the upstream reuse basis.
 
 ![Overview map of transect coordinates and audited observations](errington_2024_review.png)
+
+This checked-in image is the historical v1.4 review, not evidence of individually
+located quadrats. Rerunning the plotting script labels the evidence as deferred.
 
 The two-panel map summarizes observations at the source's transect coordinates.
 Circle size indicates retained quadrat count; color shows the median frost depth

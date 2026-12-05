@@ -1,21 +1,11 @@
-# Ely_2024: completed ingestion review
+# Ely 2024 ground observations — issue65
 
-Prepared **62 ground-measurement groups from78 leaf-sample rows**. Explicit co-located sample IDs identify repeated copies of one ground reading; these are grouped once per date. There are57 measured depths and5 bounded non-detections. Five rocky running-stream groups remain excluded because the notes leave frozen-ground versus shallow rocky-stream resistance/reference ambiguous; no binary ground state is invented from that ambiguity.
+58 ground-measurement groups remain eligible:56 measured thaw depths and two bounded non-detections at 120 cm. Explicit co-located leaf sample IDs identify copies of one physical ground observation; the processor groups them once per date and joins an actual sample dGPS position. Shared positions of explicitly colocated samples are acceptable.
 
-Four groups lack an individually surveyed member. They explicitly belong to Teller_M27, so they now use a shared representative position calculated from the median of surveyed sample locations labelled that same site. CS/CI/CF distinguish this fallback from sample GPS. No individual plant coordinate or finite point-error bound is asserted. Other groups retain their own sample GPS and reported precision.
+Four groups lack any surveyed colocated member and are held:one measured depth and three 120-cm bounds. The former Teller_M27 sample-coordinate median is removed; it did not locate those groups. Five rocky-stream groups remain excluded for unresolved frozen-ground versus substrate/reference semantics. Thus78 leaf rows form67 ground groups=58 eligible+4 coordinate holds+5 rocky-stream exclusions.
 
-**Example:** the source dictionary defines120 as **greater than120cm**, rather than an exact frozen front. CUSP keeps permafrost not encountered to120cm, with `obs_limit=120`, LB, and both exact depth fields blank. Three such bounds were previously held solely for missing individual GPS; they now retain the documented Teller_M27 site support.
+The dictionary defines120 as greater than120 cm, represented with `pf_observed=0,obs_limit=120`,empty exact depths,and LB. Use the actual covariate dates; preserve GPS dates and horizontal precision separately.
 
-Use covariate measurement dates, preserving separate GPS dates. These are2023 field visits, distinct from earlier Seward Peninsula campaigns; no proximity-only removal is made. Original source files and dictionaries remain pinned.
+[Original ESS-DIVE/NGEE Arctic package](https://doi.org/10.15485/2341585) declares CC BY4.0. Original CSVs,dictionaries and metadata remain pinned and checked. Release clearance stays `needs_review`.
 
-Original: [NGEE Arctic/ESS-DIVE dataset](https://doi.org/10.15485/2341585). Package metadata explicitly declares **CC BY4.0**. Reported for the maintainer's reuse decision.
-
-## Reproduce and review
-
-Release clearance: **needs_review**. Run `python data/Ely_2024/process_ely_2024.py` from the repository root, then the shared `scripts/plot_source_review.py` and `scripts/audit_source_overlap.py` with this source directory. Raw input hashes are checked by the processor; all retained rows remain separate in the processed table.
-
-[Complete row audit](processing_audit.csv) · [Validation statistics](validation_statistics.json) · [Exact plotted values](validation_plot_data.csv) · [Baseline overlap screen](overlap_review.csv) · [Same-day candidates](overlap_date_candidates.csv). Proximity alone is not a duplicate decision.
-
-![Validation map](validation_map.png)
-
-Shared-location points are representative support, not independent surveyed plot positions. Repeat observations are summarized only for map display; bounds and measured depths have separate panels. Final release and reuse decisions remain with the maintainer.
+Reproduce: `python data/Ely_2024/process_ely_2024.py`,then `python scripts/plot_source_review.py data/Ely_2024`. The audit accounts for all 67 groups. Current validation outputs show58 eligible groups; `pre_coordinate_rule_*` files preserve historical outputs. Revisit the four held groups if individual source GPS or documented geometry becomes available.

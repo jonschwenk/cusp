@@ -15,6 +15,8 @@ matplotlib.use('Agg')
 HERE=Path(__file__).resolve().parent
 sys.argv=[str(HERE.parents[1]/'scripts'/'plot_source_review.py'),str(HERE)]
 runpy.run_path(sys.argv[0],run_name='__main__')
+if not (HERE/'processed_schuuring_2024.csv').exists():
+    raise SystemExit('Source deferred: individual tube positions unresolved; historical maps are pre_coordinate_rule_* only.')
 rows=list(csv.DictReader((HERE/'processed_schuuring_2024.csv').open(encoding='utf-8')))
 depths=[float(r['thaw_depth']) for r in rows]
 stats=dict(retained=len(rows),coordinate_pairs=len({(r['lat'],r['lon']) for r in rows}),

@@ -17,7 +17,7 @@ class PalmtagTests(unittest.TestCase):
 
     def test_original_inventory_and_proven_native_copies(self):
         self.assertEqual(len(self.audit),651)
-        self.assertEqual(len(self.rows),301)
+        self.assertEqual(len(self.rows),271)
         self.assertEqual(len(self.proof),50)
         self.assertNotIn('KU-T1-07',self.by_id)
         row=next(r for r in self.proof if r['pedon_id']=='KU-T1-07')
@@ -38,7 +38,7 @@ class PalmtagTests(unittest.TestCase):
         self.assertEqual(missing['decision'],'no_explicit_permafrost_state_or_boundary_in_field_pedon_or_original_unit_labels')
 
     def test_observed_bedrock_and_greater_than_are_non_detections(self):
-        for name,limit in [('AB-T3-03',3.5),('TL 1-5',74)]:
+        for name,limit in [('AB-T3-03',3.5)]:
             row=self.by_id[name]
             self.assertEqual((row['pf_observed'],row['pf_depth'],row['thaw_depth']),(0,'',''))
             self.assertEqual(row['obs_limit'],limit)
@@ -68,11 +68,12 @@ class PalmtagTests(unittest.TestCase):
         row=self.by_id['HE-T1-5']  # compilation easting has an extra digit; recover original exact pedon
         self.assertTrue(69.58<row['lat']<69.59 and -138.93<row['lon']<-138.91)
         self.assertTrue(row['quality_flag_coord_lookup_or_interpolated'])
-        for name in ['AB-T11-02','AB-T12-01']:
-            row=self.by_id[name]
-            self.assertEqual((row['lat'],row['lon']),(68.2,18.5))
-            self.assertTrue(row['quality_flag_coord_source_flagged'])
-            self.assertIn('study-area support',row['source_coordinate_basis'])
+        held=[r for r in self.audit if r['decision']=='held_missing_individual_pedon_coordinate']
+        self.assertEqual(len(held),30)
+        self.assertNotIn('AB-T11-02',self.by_id)
+        self.assertNotIn('AB-T12-01',self.by_id)
+        self.assertNotIn('TL 1-5',self.by_id)
+        self.assertFalse(any(r['source_study_area']=='Tulemalu lake, Canada' for r in self.rows))
 
     def test_campaign_year_recovery_does_not_hide_precision(self):
         row=self.by_id['HE-T1-5']

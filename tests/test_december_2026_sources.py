@@ -14,7 +14,7 @@ def rows(source,filename=None):
 
 def test_ely_protocol_limit_is_not_exact_depth_and_leaf_copies_are_removed():
     rr=rows('Ely_2024'); bounds=[r for r in rr if r['source_thaw_cm']=='120.0']
-    assert len(bounds)==5
+    assert len(bounds)==2
     assert all(r['pf_observed']=='0' and r['obs_limit']=='120' and not r['thaw_depth'] and not r['pf_depth'] for r in bounds)
     ids=[(r['source_sample_ids'],r['date']) for r in rr]
     assert len(ids)==len(set(ids))
@@ -32,11 +32,10 @@ def test_kolari_laboratory_sections_are_not_independent_permafrost_points():
     assert len(negative)==7 and all(r['obs_limit']==r['source_penetration_cm'] and not r['thaw_depth'] and not r['pf_depth'] for r in negative)
 
 
-def test_mammal_repeats_retained_but_submerged_reference_excluded():
-    rr=rows('McLaren_2024_Herbivory')
-    assert len(rr)==1238
-    assert all(not r['source_notes'] for r in rr)
-    assert len({r['lat']+','+r['lon'] for r in rr})==9
+def test_mammal_individual_probe_positions_are_required():
+    rr=rows('McLaren_2024_Herbivory','deferred_observations.csv')
+    assert len(rr)==1238 and all(not r['lat'] and not r['lon'] for r in rr)
+    assert not list((ROOT/'McLaren_2024_Herbivory').glob('processed_*.csv'))
     assert len({r['date'] for r in rr if r['site_id']=='toolik_IM_CT_1'})==4
 
 
@@ -67,15 +66,12 @@ def test_yamal_conflicting_zeros_are_held_and_microsite_means_are_not_averaged()
     assert {r['upstream_microsite_class'] for r in paired}=={'NSC','Inter'}
 
 
-def test_svalbard_preserves_individual_grid_ambiguity_with_coarser_support():
-    rr=rows('Schuuring_2024')
-    assert len(rr)==557
+def test_svalbard_grid_reference_is_not_an_individual_tube_position():
+    rr=rows('Schuuring_2024','deferred_observations.csv')
+    assert len(rr)==557 and len({r['site_id'] for r in rr})==79
     assert {r['native_grid'] for r in rr}=={'1','2','5','6'}
-    assert len({r['site_id'] for r in rr})==79
-    assert len({(r['lat'],r['lon']) for r in rr})==3
-    ambiguous=[r for r in rr if r['native_grid'] in {'5','6'}]
-    assert len(ambiguous)==282 and all(not r['paper_grid'] and r['candidate_paper_grids']=='3;4' for r in ambiguous)
-    assert all(r['date'].startswith('2021-') and r['method']=='tt' and r['quality_flag_coord_site_level']=='True' for r in rr)
+    assert all(not r['lat'] and not r['lon'] for r in rr)
+    assert not list((ROOT/'Schuuring_2024').glob('processed_*.csv'))
 
 
 def test_recovered_npra_card_correction_is_bound_not_exact_front():
@@ -86,11 +82,12 @@ def test_recovered_npra_card_correction_is_bound_not_exact_front():
     assert sum(r['quality_flag_date_source_approximate']=='True' for r in rr)==3
 
 
-def test_recovered_ecology_means_preserve_native_identity_and_coarse_support():
-    bylot=rows('Deschamps_2022');assert len(bylot)==430
+def test_ecology_means_are_preserved_but_no_area_representatives_are_eligible():
+    bylot=rows('Deschamps_2022','deferred_observations.csv');assert len(bylot)==430
     assert {r['source_year'] for r in bylot}=={'17','18','19'}
     assert all(r['date'].startswith('20'+r['source_year']) for r in bylot)
-    larch=rows('Loranty_2018');assert len(larch)==72
-    assert len({(r['lat'],r['lon']) for r in larch})==1
-    assert all(r['quality_flag_coord_source_flagged']=='True' for r in larch)
+    larch=rows('Loranty_2018','deferred_observations.csv');assert len(larch)==72
+    for source, rr in [('Deschamps_2022',bylot),('Loranty_2018',larch)]:
+        assert all(not r['lat'] and not r['lon'] for r in rr)
+        assert not list((ROOT/source).glob('processed_*.csv'))
     assert all(abs(float(r['thaw_depth'])-(float(r['source_td1_cm'])+float(r['source_td2_cm']))/2)<=.05000001 for r in larch)

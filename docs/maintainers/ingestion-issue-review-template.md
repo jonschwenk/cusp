@@ -6,9 +6,13 @@ section headings and order, including the final blockers section. Usually one
 to three sentences per section is enough. Keep maps and long evidence links in
 the expandable validation section.
 
-The headline counts **supported observations**, not raw input rows or
-independently surveyed points. State the observation type immediately below it.
-Shared locations and repeated visits must not inflate the number of sites.
+The headline counts **eligible, individually located observations**, not raw
+input rows or independent survey points. Apply the
+[observation-location rule](https://github.com/jonschwenk/cusp/blob/review/dataset-sources-2026-12-02/agents/dataset-ingestion.md#observation-locations).
+State withheld counts and observation types immediately below it. Shared station
+locations and repeated visits must not inflate the number of sites. For a wholly
+coordinate-deferred issue, use a zero-eligible headline and state its closed,
+revisitable status.
 
 ```markdown
 **{N} observations supported for review — staged; awaiting maintainer approval.**
@@ -18,11 +22,10 @@ or other retained observation types.}
 ### Coordinates
 {Were individual coordinates supplied for every retained observation? State
 whether positions are surveyed/reported, converted from a named projected CRS,
-reconstructed from offsets/maps, or shared at plot/grid/site/watershed/corridor
-level. Give mixed-support counts and known accuracy or uncertainty. Say plainly
-when individual positions are unavailable; a coordinate pair in every output
-row does not establish individual GPS coverage. Do not infer accuracy from
-decimal places.}
+reconstructed from offsets/maps, or only representative locations for withheld
+records. Give eligible/withheld counts and known accuracy or uncertainty. A
+coordinate pair in every output row does not establish an individual location;
+do not infer accuracy from decimal places.}
 
 ### Time coverage
 {Actual sampling dates or campaign range. State date precision, unresolved
@@ -73,5 +76,5 @@ approval remains separate, as reported above.}
 Keep each issue self-contained. Do not add a list or index of other candidate
 issues. Mention another dataset only to explain an actual duplication question.
 Retain source-specific examples and meaningful caveats when reformatting; this
-template changes presentation, not observation counts, processing decisions,
-source clearance or release status.
+template itself changes presentation; a new eligibility decision must separately
+update counts, processing, clearance and issue status consistently.

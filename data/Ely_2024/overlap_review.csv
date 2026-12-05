@@ -12,7 +12,7 @@ data/Douglas_Koyukuk_2022/processed_douglas_koyukuk_2022.csv,45,387106.123,0,0,0
 data/Ebel_2018/processed_ebel_2018.csv,2,670870.677,0,0,0,0
 data/Errington_2024/processed_errington_2024.csv,157,1648080.011,0,0,0,0
 data/Fisher_2016/processed_fisher_2016.csv,150,1498601.131,0,0,0,0
-data/Hanston_etal_2024/processed_hanston_etal_2024.csv,546,23.763,56,0,0,0
+data/Hanston_etal_2024/processed_hanston_etal_2024.csv,546,23.763,52,0,0,0
 data/Hollingsworth_2005/processed_hollingsworth_2005.csv,140,668756.505,0,0,0,0
 data/Holloway_2019/processed_holloway_2019.csv,141,2435786.794,0,0,0,0
 data/Jafarov_2016/processed_jafarov_2016.csv,6049,751607.584,0,0,0,0
@@ -30,7 +30,7 @@ data/Langer_etal_2020/processed_langer_etal_2020.csv,292,804758.731,0,0,0,0
 data/Minsley_2015/processed_minsley_2015.csv,534,663101.829,0,0,0,0
 data/Minsley_2017/processed_minsley_2017.csv,401,662501.269,0,0,0,0
 data/Minsley_2021/processed_minsley_2021.csv,79,776966.86,0,0,0,0
-data/Moore_et_al_2025/processed_moore_et_al_2025.csv,18945,201.387,62,0,0,0
+data/Moore_et_al_2025/processed_moore_et_al_2025.csv,18945,201.387,58,0,0,0
 data/MyThaw_2026/processed_mythaw_2026.csv,4399,763338.369,0,0,0,0
 data/Myers-Smith_2005/processed_myers-smith_2005.csv,469,776855.533,0,0,0,0
 data/NCSS_Lab_Data_Mart/processed_ncss_lab_data_mart.csv,735,60881.395,0,0,0,0
@@ -47,7 +47,7 @@ data/Sannel_2020/processed_sannel_2020.csv,24,5010437.759,0,0,0,0
 data/Scheer_etal_2023/processed_scheer_etal_2023.csv,553,4141194.167,0,0,0,0
 data/Schwenk_PFRR/processed_schwenk_pfrr.csv,85,806778.673,0,0,0,0
 data/Selawik/processed_selawik.csv,31,298095.061,0,0,0,0
-data/Seward/processed_seward.csv,870,16.738,62,0,0,0
+data/Seward/processed_seward.csv,870,16.738,58,0,0,0
 data/Seward_2022/processed_seward_2022.csv,50,29492.127,0,0,0,0
 data/Sjoberg_2026_Two_Boat_Lake/processed_sjoberg_2026_two_boat_lake.csv,1225,4338257.053,0,0,0,0
 data/Smith_Burgess_2000/processed_smith_burgess_2000.csv,177,1316873.256,0,0,0,0

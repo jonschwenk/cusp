@@ -15,6 +15,7 @@ from pandas.api.types import is_integer_dtype
 
 from cusp.citations import DEFAULT_MASTER_BIB_PATH, parse_bibtex_table
 from cusp.data_utils import _ROOT_DIR
+from cusp.process_script_metadata import extract_module_docstring, parse_structured_metadata
 from cusp.schema_contract import (
     ALLOWED_METHODS as CONTRACT_ALLOWED_METHODS,
     CANONICAL_COLUMNS as CONTRACT_CANONICAL_COLUMNS,
@@ -134,7 +135,23 @@ def list_included_sources(
     """Return source directories that are currently part of the observation release."""
 
     skipped = set(skipped_sources or DEFAULT_SKIPPED_SOURCES)
-    return [source for source in list_available_sources(data_dir) if source not in skipped]
+    included = []
+    for source in list_available_sources(data_dir):
+        if source in skipped:
+            continue
+        deferred = False
+        for script in sorted((data_dir / source).glob("process_*.py")):
+            docstring, extraction_error = extract_module_docstring(script)
+            if extraction_error:
+                raise ValueError(f"Cannot read processing metadata for {source}: {extraction_error}")
+            _, metadata, errors = parse_structured_metadata(docstring, script)
+            if errors:
+                raise ValueError(f"Invalid processing metadata for {source}: {'; '.join(errors)}")
+            if metadata.get("release_clearance") == "deferred":
+                deferred = True
+        if not deferred:
+            included.append(source)
+    return included
 
 
 def ensure_release_columns(df: pd.DataFrame) -> pd.DataFrame:

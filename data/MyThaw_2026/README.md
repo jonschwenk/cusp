@@ -1,11 +1,24 @@
 # myThaw seasonal probe observations
 
 [Issue #44](https://github.com/jonschwenk/cusp/issues/44).
-Release clearance is `approved`.
+**Current release clearance: `deferred` (2026-12-05). Zero observations from this
+source are eligible for current CUSP builds.** All 4,399 otherwise interpretable
+rows lack individually supported measurement locations: the supplied coordinates
+locate shared sites/transects. They are preserved in
+[`deferred_coordinate_evidence_mythaw_2026.csv`](deferred_coordinate_evidence_mythaw_2026.csv),
+outside the canonical `processed_*.csv` build-input naming convention. The processor preserves that
+deferral on rerun and removes its obsolete canonical input if present.
+
+Reconsider only after point positions can be supplied or reasonably reconstructed
+from validated anchors and geometry; protocol images alone do not establish that
+mapping. Raw files, scientific extraction, exclusions and repeat visits are
+preserved. See the
+[coordinate audit](../../docs/research/2026-12-05-coordinate-audit/published-additions.md).
 
 Maintainer approval was recorded on [2026-11-29](https://github.com/jonschwenk/cusp/issues/44#issuecomment-7262274212) for the documented
-retained subset, exclusions and limitations. Publication is deferred until
-the separate code PR is complete; no new CUSP version is created here.
+retained subset, exclusions and limitations. Those observations were published
+in v1.4; immutable archived exports remain unchanged. The extraction and review
+below describe that historical representation, not current eligibility.
 
 The [myThaw collection](https://doi.pangaea.de/10.1594/PANGAEA.971787)
 contains four public annual releases. The
@@ -99,14 +112,15 @@ myThaw site. None has a date shared by the retained myThaw visits. The
 [overlap audit](overlap_review.csv) records the candidate counts and zero
 deletions. Spatial proximity alone does not establish repeated publication.
 
-## Spatial review
+## Historical spatial review
 
 ![Site positions and date-specific seasonal thaw medians](mythaw_review.png)
 
-The map uses every distinct retained site or transect coordinate.
+The checked-in map is historical evidence of the v1.4 representation, not proof
+of individual point support. It uses every distinct shared site or transect coordinate.
 The depth panels use one median per site/date for measured seasonal depths,
 with units in centimetres. Open red squares identify visits with 150 cm
 non-detections, which contribute no measured depth to the median.
 The [exact plotted data](review_plot_data.csv) includes measured and bounded
 counts for every site/date. The [map code](plot_ingestion_review.py) regenerates
-the panels from the unaggregated processed file.
+the panels from the deferred evidence file, with an explicit deferred-status title.

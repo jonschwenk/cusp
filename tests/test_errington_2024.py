@@ -1,15 +1,23 @@
 """Protect measured frost depths and limits from the source's synthetic values."""
 import csv
+import importlib.util
 from pathlib import Path
+import shutil
+import tempfile
+import tomllib
 import unittest
+from unittest.mock import patch
 
 HERE = Path(__file__).resolve().parents[1] / 'data/Errington_2024'
+SPEC = importlib.util.spec_from_file_location("errington", HERE / "process_errington_2024.py")
+errington = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(errington)
 
 
 class ErringtonSemanticsTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        with (HERE / 'processed_errington_2024.csv').open(encoding='utf-8', newline='') as f:
+        with (HERE / errington.EVIDENCE_FILENAME).open(encoding='utf-8', newline='') as f:
             cls.rows = {r['upstream_quadrat_id']: r for r in csv.DictReader(f)}
         with (HERE / 'processing_audit.csv').open(encoding='utf-8', newline='') as f:
             cls.audit = {r['quadratID']: r for r in csv.DictReader(f)}
@@ -42,6 +50,24 @@ class ErringtonSemanticsTests(unittest.TestCase):
             self.assertEqual(row['quality_flag_' + flag], 'True')
         self.assertAlmostEqual(float(row['lat']), 61.64141667)
         self.assertAlmostEqual(float(row['lon']), -121.40672)
+
+    def test_rerun_preserves_evidence_without_reenabling_unsupported_quadrats(self):
+        self.assertEqual(tomllib.loads(errington.__doc__)["release_clearance"], "deferred")
+        with tempfile.TemporaryDirectory() as directory:
+            target = Path(directory)
+            for name in errington.HASHES:
+                shutil.copyfile(HERE / name, target / name)
+            (target / 'processed_errington_2024.csv').write_text('obsolete canonical input')
+            with patch.object(errington, 'HERE', target):
+                errington.main()
+                first = (target / errington.EVIDENCE_FILENAME).read_bytes()
+                errington.main()
+                self.assertEqual(first, (target / errington.EVIDENCE_FILENAME).read_bytes())
+            self.assertEqual(list(target.glob('processed_*.csv')), [])
+            with (target / errington.EVIDENCE_FILENAME).open(encoding='utf-8', newline='') as stream:
+                evidence = list(csv.DictReader(stream))
+            self.assertEqual(len(evidence), 157)
+            self.assertEqual(sum(r['pf_observed'] == '0' for r in evidence), 63)
 
 
 if __name__ == '__main__':

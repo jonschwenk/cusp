@@ -13,8 +13,10 @@ For every staged dataset, use the
 [consistent ingestion issue review](ingestion-issue-review-template.md): a
 supported-observation-count headline, then short sections for coordinates,
 time coverage, duplication, interpretation/examples, reuse, validation and
-files, and finally potential blockers. Make missing individual coordinates or
-assigned dates visible without requiring a reviewer to inspect the processor.
+files, and finally potential blockers. Apply the
+[observation-location rule](https://github.com/jonschwenk/cusp/blob/review/dataset-sources-2026-12-02/agents/dataset-ingestion.md#observation-locations)
+and make withheld records or assigned dates visible without requiring a reviewer
+to inspect the processor.
 
 Recoverable location, date, format and interpretation work belongs to the
 ingestion task. Complete it and prepare defensible subsets rather than stopping
@@ -218,8 +220,9 @@ Use plain language: state the decision, useful observations, exclusions and
 reasons, and next action. Explain necessary technical terms. Distinguish data
 that cannot support an interpretation from processing that has not been finished.
 A known drilling or probing limit can support a useful non-detection even when
-an obstruction prevented going deeper; approximate locations should be assessed
-and documented rather than rejected automatically.
+an obstruction prevented going deeper. Assess locations under the ingestion
+runbook's observation-location rule rather than treating a populated coordinate
+field as sufficient evidence.
 
 For a decision that is not straightforward, include a short worked example
 from an actual source record in the issue. Give its ID/page/table, the reported

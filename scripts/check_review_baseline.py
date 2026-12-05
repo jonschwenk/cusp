@@ -1,9 +1,13 @@
-"""Verify the proposed ingestion preserves published v1.4 observation identities."""
+"""Protect v1.4 history and permit only explicitly documented working withdrawals."""
 import csv
 import json
+import subprocess
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
+# Maintainer-directed individual-location audit, 2026-12-05. These are working
+# build exclusions, never permission to rewrite the immutable published files.
+COORDINATE_WITHDRAWALS={'MyThaw_2026':4399,'Errington_2024':157}
 
 
 def main():
@@ -11,10 +15,17 @@ def main():
         with p.open(encoding='utf-8-sig',newline='') as f:
             return {r['cusp_obs_id']:r for r in csv.DictReader(f)}
     old=load(ROOT/'exports/archived/v1.4/cusp_v1.4.csv');new=load(ROOT/'data/cusp_observations.csv')
-    missing=old.keys()-new.keys(); assert not missing, f'{len(missing)} published identities missing'
+    withdrawn={k for k,r in old.items() if r['source'] in COORDINATE_WITHDRAWALS}
+    for source,expected in COORDINATE_WITHDRAWALS.items():
+        assert sum(r['source']==source for r in old.values())==expected,source
+    missing=old.keys()-new.keys()
+    assert missing==withdrawn, f'Unexpected published withdrawals/restorations: {len(missing^withdrawn)}'
+    assert not any(r['source'] in COORDINATE_WITHDRAWALS for r in new.values())
+    subprocess.run(['git','diff','--exit-code','v1.4','--','exports'],cwd=ROOT,check=True,capture_output=True)
     numeric={'lat','lon','thaw_depth','pf_depth','obs_limit'}
     changes=[];roundoff=[]
     for key,r in old.items():
+        if key in withdrawn:continue
         for field,value in r.items():
             current=new[key][field]
             if current==value:continue
@@ -22,7 +33,7 @@ def main():
                 roundoff.append((key,field))
             else:changes.append((key,field,value,current))
     assert not changes, changes[:5]
-    result=dict(baseline_rows=len(old),proposed_rows=len(new),new_observation_ids=len(new.keys()-old.keys()),missing_published_ids=len(missing),substantive_changed_cells=len(changes),serialization_roundoff_cells=len(roundoff),roundoff_absolute_tolerance=1e-12)
+    result=dict(baseline_rows=len(old),proposed_rows=len(new),new_observation_ids=len(new.keys()-old.keys()),missing_published_ids=len(missing),authorized_working_withdrawals=COORDINATE_WITHDRAWALS,unexpected_missing_published_ids=0,preserved_published_rows=len(old)-len(withdrawn),substantive_changed_cells=len(changes),serialization_roundoff_cells=len(roundoff),roundoff_absolute_tolerance=1e-12,published_exports_unchanged=True)
     out=ROOT/'docs/research/2026-12-02-ingestion-review/baseline_validation.json'
     out.write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')
     print(json.dumps(result,indent=2))

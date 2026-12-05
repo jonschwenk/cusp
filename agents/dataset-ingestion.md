@@ -23,8 +23,8 @@ to the maintainer. This does not authorize restricted access or republishing
 copyrighted source reports; retain source links/checksums and factual extraction
 where appropriate instead of reposting the full report.
 
-Finish recoverable work. A missing ready-made coordinate CSV, an approximate
-location, an unfamiliar column, or a further paper/map to inspect is a processing
+Finish recoverable work. A missing ready-made coordinate CSV, recoverable
+location information, an unfamiliar column, or a further paper/map to inspect is a processing
 task, not by itself a reason to defer a dataset. Follow the original evidence,
 recover locations/dates, and implement supported subsets. Hold only records with
 a specific unresolved access or scientific problem after the relevant recovery
@@ -160,6 +160,27 @@ Answer these questions in a candidate assessment:
    check does not decide whether scientifically usable records are processed.
 9. Is the dataset original, a synthesis, or a republished subset of data that
    CUSP may already contain?
+
+### Observation locations
+
+Each ingested observation must have an individually supported latitude/longitude:
+supplied for its actual measurement point/site, or reasonably reconstructed from
+a source map or documented anchors, bearings and offsets. Record the evidence
+and uncertainty; survey-grade accuracy is not required. Repeated dates at the
+same physical station and local replicate means around a located instrument
+can share that position. A study-area, watershed, corridor or transect reference
+coordinate cannot stand in for unlocated constituent points, and an area
+aggregate does not become point-supported by assigning it a centroid.
+
+Exclude records whose individual locations remain unsupported after reasonable
+map/geometry checks, preserving their extraction and recovery evidence outside
+the normal processed-output path. Retain eligible subsets. Add the searchable
+`coordinates: approximate` issue label for the deferred records; when no eligible
+observations remain, close the issue as not planned with the coordinate blocker
+and the evidence needed to revisit it. Mixed sources stay open for review of
+their eligible subset, with held counts stated. Historical release files remain
+immutable; document any published-coordinate failures and their exclusion from
+future builds separately.
 
 Classify the result as one of:
 
@@ -439,7 +460,8 @@ from independently located points, then use these exact headings in this order:
    conversion, reconstructed positions, or shared site/grid/watershed/corridor
    support; give mixed-support counts and known precision. Explicitly say when
    individual coordinates are unavailable, even if every processed row has a
-   representative latitude/longitude.
+   representative latitude/longitude. State which rows fail the observation-location
+   rule above and are withheld.
 2. **Time coverage** — actual sampling period and date precision; identify
    representative dates and preserved ranges rather than presenting an assigned
    index as an observed visit.
@@ -468,8 +490,8 @@ quality flags instead of relying on abbreviations. Separate an unsuitable
 measurement from unfinished extraction work, an approximate location, missing
 information, or a documented reuse restriction. A hole that found no permafrost
 before stopping at a known depth can be useful: record that observation limit;
-do not require evidence about deeper ground. Approximate coordinates are not
-automatically disqualifying when their basis and uncertainty can be recorded.
+do not require evidence about deeper ground. Apply the observation-location
+rule above when assessing approximate coordinates.
 
 ### Worked examples for decisions that need explanation
 
