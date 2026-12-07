@@ -1,0 +1,308 @@
+{
+  "filename": "2008-2014ARF_ThawDepths.csv",
+  "local_sha256": "ed8fc1f430fffc12256a18246ebde6c2bba336731ce73e439e2c3edfd0a8e164",
+  "bytes": 73972,
+  "rows": 3320,
+  "measurement_columns": [
+    "Date",
+    "Thaw depth Unburned",
+    "Thaw depth Moderate",
+    "Thaw depth Severe"
+  ],
+  "date_min": "2008-06-22",
+  "date_max": "2014-09-01",
+  "unique_dates": 42,
+  "per_date_counts": {
+    "2008-06-22": 32,
+    "2008-07-04": 76,
+    "2008-07-24": 76,
+    "2008-08-06": 76,
+    "2008-08-30": 76,
+    "2009-06-05": 76,
+    "2009-06-14": 76,
+    "2009-06-29": 76,
+    "2009-07-19": 84,
+    "2009-08-11": 76,
+    "2009-08-17": 76,
+    "2009-08-27": 76,
+    "2010-06-20": 76,
+    "2010-07-30": 76,
+    "2010-08-25": 76,
+    "2011-06-03": 76,
+    "2011-06-19": 76,
+    "2011-07-05": 76,
+    "2011-07-18": 76,
+    "2011-08-01": 76,
+    "2011-08-11": 76,
+    "2012-06-13": 84,
+    "2012-06-26": 84,
+    "2012-07-13": 84,
+    "2012-08-03": 84,
+    "2012-08-20": 84,
+    "2012-09-03": 84,
+    "2013-06-21": 80,
+    "2013-07-19": 84,
+    "2013-08-04": 84,
+    "2013-08-24": 84,
+    "2013-09-02": 84,
+    "2014-06-10": 84,
+    "2014-06-17": 84,
+    "2014-07-04": 84,
+    "2014-07-16": 84,
+    "2014-07-24": 84,
+    "2014-07-26": 84,
+    "2014-07-31": 84,
+    "2014-08-07": 84,
+    "2014-08-23": 84,
+    "2014-09-01": 84
+  },
+  "comparisons": [
+    {
+      "site": "Mod_Rocha",
+      "reference_column": "Thaw depth Moderate",
+      "target_n": 51,
+      "best_numerical_overlaps": [
+        {
+          "date": "2013-08-04",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 36,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2011-08-11",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 35,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2009-08-17",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 34,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2013-08-24",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 32,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-09-01",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 32,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        }
+      ],
+      "complete_value_matches": [],
+      "complete_vector_matches": []
+    },
+    {
+      "site": "Sev 1_Rocha",
+      "reference_column": "Thaw depth Severe",
+      "target_n": 51,
+      "best_numerical_overlaps": [
+        {
+          "date": "2010-07-30",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 42,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2008-08-30",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 37,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-09-01",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 37,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2009-08-17",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 36,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-08-07",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 36,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        }
+      ],
+      "complete_value_matches": [],
+      "complete_vector_matches": []
+    },
+    {
+      "site": "Sev N_Rocha",
+      "reference_column": "Thaw depth Severe",
+      "target_n": 49,
+      "best_numerical_overlaps": [
+        {
+          "date": "2009-07-19",
+          "original_n": 82,
+          "target_n": 49,
+          "multiset_matches": 40,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2012-07-13",
+          "original_n": 84,
+          "target_n": 49,
+          "multiset_matches": 40,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2008-07-24",
+          "original_n": 76,
+          "target_n": 49,
+          "multiset_matches": 39,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-07-31",
+          "original_n": 84,
+          "target_n": 49,
+          "multiset_matches": 39,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-07-24",
+          "original_n": 84,
+          "target_n": 49,
+          "multiset_matches": 38,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        }
+      ],
+      "complete_value_matches": [],
+      "complete_vector_matches": []
+    },
+    {
+      "site": "Unb N_Rocha",
+      "reference_column": "Thaw depth Unburned",
+      "target_n": 51,
+      "best_numerical_overlaps": [
+        {
+          "date": "2014-08-23",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 43,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-09-01",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 43,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2012-09-03",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 41,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2010-08-25",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 40,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2009-08-11",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 38,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        }
+      ],
+      "complete_value_matches": [],
+      "complete_vector_matches": []
+    },
+    {
+      "site": "Unb_Rocha",
+      "reference_column": "Thaw depth Unburned",
+      "target_n": 51,
+      "best_numerical_overlaps": [
+        {
+          "date": "2011-08-11",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 37,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2013-08-24",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 37,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2011-08-01",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 35,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2009-08-11",
+          "original_n": 76,
+          "target_n": 51,
+          "multiset_matches": 32,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        },
+        {
+          "date": "2014-08-23",
+          "original_n": 84,
+          "target_n": 51,
+          "multiset_matches": 32,
+          "all_target_values_present": false,
+          "contiguous_vector_starts": []
+        }
+      ],
+      "complete_value_matches": [],
+      "complete_vector_matches": []
+    }
+  ],
+  "scope": "Compare reported numerical depths within corresponding burn-severity columns. The reference has no point IDs or coordinates; burn class alone does not establish identical sites. Partial integer-depth overlap cannot establish an event date. No independent unit metadata is present in the supplied CSV.",
+  "inference": "No date selected. Absence from this monitoring series does not exclude a separate transect survey on that date."
+}
