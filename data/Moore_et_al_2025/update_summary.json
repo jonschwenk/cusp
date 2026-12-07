@@ -18,7 +18,22 @@
   "old_input_sha256": "9779507278d2c16c02502aed2abecfa4b61411f4a4fcd42ffe61b7a977ae9baa",
   "baseline_sha256_normalized_newlines": "36d5ce29f7168af2533143b41c102a7e2ce0c2b4bbf0a086a9484abba1f6f895",
   "prior_approval_preserved_separately": true,
-  "updated_source_clearance": "needs_review",
+  "updated_source_clearance": "approved",
+  "maintainer_approval": {
+    "date": "2026-12-07",
+    "maintainer": "jonschwenk",
+    "issue": 94,
+    "comment_url": "https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016",
+    "instruction": "Approved ingestion holding back the 253 + 5 observations.",
+    "release_clearance": "approved",
+    "approved_source_observations": 20278,
+    "additional_observations": 1338,
+    "preserved_historical_observations": 18940,
+    "held_conflicting_date_points": 253,
+    "held_line_location_averages": 5,
+    "net_source_increase": 1333,
+    "new_version_or_release_created": false
+  },
   "pipeline_counts": {
     "raw_rows": 529862,
     "excluded_missing_ALT": 305662,

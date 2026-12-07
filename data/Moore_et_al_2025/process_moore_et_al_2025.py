@@ -3,10 +3,10 @@
 """
 metadata_schema_version = 1
 source_key = "Moore_et_al_2025"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "jschwenk + Codex"
-last_substantive_update = "2026-12-06"
+last_substantive_update = "2026-12-07"
 source_dataset = '''
 Moore, M.A., K. Schaefer, L.K. Clayton, E.E. Hoy, M. Auclair,
 K. Bakian-Dogaheh, M.J. Battaglia, K. Bennett, W.R. Bolton,
@@ -69,7 +69,7 @@ manual_steps = [
   "Obtain the current authenticated ORNL CSV, or the maintainer-supplied download, at the unchanged Version2 filename. Place it in this folder. Required raw SHA256d35333c6499d34a866cdf8fd0c50431edec40fad7becc31093166bfbfa44a27f;121883773bytes and529862rows. Gitignored because the source CSV exceeds100MB. The pinned approved_baseline_moore_2025.csv preserves historical approved values independently of the updated extraction.",
 ]
 known_limitations = [
-  "Updated source/additions need maintainer review; prior approval is recorded in the protected18945-row baseline, not treated as approval of1338 additional observations or5 coordinate withdrawals. Source key and DOI are unchanged. Published archives/latest exports are never rewritten by this update.",
+  "Maintainer approved the updated20278-observation source on2026-12-07, explicitly holding back253 conflicting-date point records and5 unsupported line averages: https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016. The1338 additions and18940 retained historical observations are approved; source key and DOI are unchanged. Published archives/latest exports are never rewritten by this update.",
   "The253 newly located Rocha points exactly repeat vectors behind5 older line-coordinate means but have2018rather than2013 dates; paper campaign years do not resolve the discrepancy. All258 representations are preserved outside canonical inputs for review; newpoint count is not inflated by appending both representations.",
   "Errington_2024 screening found 13 Moore rows within 4 km of FS 03. The one same-year 2008 row is 2.192 km away and attributed to Bourgeau-Chavez with separate site and observer identifiers. No copied Errington quadrats were established; retain both campaigns without proximity filtering. See Errington_2024/overlap_review.csv and .md.",
   "The source file labels the measurement ALT rather than supplying a separate binary permafrost field, so conversion from numeric ALT to presence is flagged as a source-context state assignment.",
@@ -83,7 +83,7 @@ known_limitations = [
 external_dependencies = [
   "Gitignored authenticated ORNL CSV; see README.md and input_manifest.json for retrieval, mandatory provider SHA256 and row accounting. Committed baseline, original Douglas workbook/geometry, and original Jafarov files support reproducibility.",
 ]
-notes = "Issue94. Same provider filename and Version2 label identify different snapshots; input and approved-baseline hashes are mandatory. Stable numeric plot sorting repairs a new lexical ordering before the unchanged14 workbook-vector and geometry/count guards. The existing dataset approval remains historical; current archive update is needs_review. The paper is CC BY4.0, but that is not asserted as the CSV license; retain ORNL/NASA data-specific terms and citation evidence for maintainer reuse review. Douglas workbook and official geometry remain pinned correction companions."
+notes = "Issue94 update approved byjonschwenk on2026-12-07: https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016. Exact instruction: Approved ingestion holding back the253+5observations. Same provider filename and Version2 label identify different snapshots; input and approved-baseline hashes remain mandatory. Stable numeric plot sorting preserves the unchanged14 workbook-vector and geometry/count guards. Approval does not create an upstream license: the paper'sCC BY4.0 is not asserted as the CSV license; original ORNL/NASA use-policy evidence remains documented. Douglas workbook and official geometry remain pinned correction companions. No new CUSP version or release authorized by this approval."
 """
 
 import geopandas as gpd
@@ -91,6 +91,7 @@ import pandas as pd
 import numpy as np
 import hashlib
 import json
+import tomllib
 from pathlib import Path
 from scipy.spatial import cKDTree
 from cusp.data_utils import _ROOT_DIR
@@ -551,7 +552,10 @@ def reconcile_archive_update(out, raw, folder, pipeline_counts=None):
                    current_input_sha256=CURRENT_INPUT_SHA256,
                    old_input_sha256="9779507278d2c16c02502aed2abecfa4b61411f4a4fcd42ffe61b7a977ae9baa",
                    baseline_sha256_normalized_newlines=BASELINE_SHA256,
-                   prior_approval_preserved_separately=True, updated_source_clearance="needs_review")
+                   prior_approval_preserved_separately=True,
+                   updated_source_clearance=tomllib.loads(__doc__)["release_clearance"])
+    if summary["updated_source_clearance"] == "approved":
+        summary["maintainer_approval"] = json.loads((folder / "maintainer_approval.json").read_text(encoding="utf-8"))
     summary["pipeline_counts"] = pipeline_counts or {}
     (folder / "update_summary.json").write_text(json.dumps(summary, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(summary))

@@ -1,0 +1,43 @@
+{
+  "approval_date": "2026-12-07",
+  "approval": {
+    "date": "2026-12-07",
+    "maintainer": "jonschwenk",
+    "issue": 94,
+    "comment_url": "https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016",
+    "instruction": "Approved ingestion holding back the 253 + 5 observations.",
+    "release_clearance": "approved",
+    "approved_source_observations": 20278,
+    "additional_observations": 1338,
+    "preserved_historical_observations": 18940,
+    "held_conflicting_date_points": 253,
+    "held_line_location_averages": 5,
+    "net_source_increase": 1333,
+    "new_version_or_release_created": false
+  },
+  "processed_observations": 20278,
+  "additional_observations": 1338,
+  "held_point_records": 253,
+  "held_line_averages": 5,
+  "observation_files_unchanged_from_review": true,
+  "canonical_observation_hash_unchanged_on_rebuild": true,
+  "artifact_sha256": {
+    "processed_moore_et_al_2025.csv": "54b46389ee88108ae380e9359f78a1c2f20fac52bfe20a1b4b53c0ab420503ce",
+    "deferred_rocha_date_conflicts.csv": "ebfe284722180bf5db42ec38750009c14cac5f7f207bc43b71de8a2423f304c5",
+    "deferred_legacy_location_means.csv": "a2b5f42845c8e71d6fa8eb873b789a86f73217aefcc23cb388ef640520672455",
+    "new_observation_audit.csv": "084782f50a6b1e895d852faca9019d8eea2cbf31c604539eec88e1560c3cae93",
+    "validation_update_map.png": "3ac89af66c41e839da4a85c5607e7d2441e1f3e13727c14e439081043765029c"
+  },
+  "focused_tests_passed": 7,
+  "strict_metadata_records": 84,
+  "strict_metadata_errors": 0,
+  "strict_documentation_build": "passed",
+  "prior_full_suite": {
+    "date": "2026-12-06",
+    "passed": 221,
+    "skipped": 2,
+    "subtests_passed": 230
+  },
+  "published_exports_unchanged": true,
+  "new_version_created": false
+}

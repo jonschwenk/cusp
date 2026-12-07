@@ -10,6 +10,8 @@ ROOT=Path(__file__).resolve().parents[1]
 COORDINATE_WITHDRAWALS={'MyThaw_2026':4399,'Errington_2024':157}
 # Issue94 update: five identified historical survey-line means fail the same
 # individual-location rule. Never authorize withdrawal of the whole Moore source.
+# Maintainer confirmed holding these five back on2026-12-07:
+# https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016
 EVENT_COORDINATE_WITHDRAWALS={
     ('Moore_et_al_2025',site,'2013-08-11')
     for site in ['Mod_Rocha','Sev 1_Rocha','Sev N_Rocha','Unb_Rocha','Unb N_Rocha']

@@ -1,10 +1,12 @@
 # SMALT / Moore archive update — issue94
 
-**1,338 additional observations staged for review; 20,278 observations in the
+**1,338 additional observations approved for ingestion; 20,278 observations in the
 updated source.** This updates `Moore_et_al_2025` under its existing DOI and
 source key. It does not ingest the synthesis a second time or create a release.
-The updated source is `needs_review`; prior approval is preserved separately in
-the protected 18,945-row baseline snapshot.
+The updated source is `approved` under the [7 December2026 maintainer decision](https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016):
+“Approved ingestion holding back the253+5observations.” The253 conflicting-date
+point records and five unsupported line averages remain excluded. Prior approval
+is preserved separately in the protected18,945-row baseline snapshot.
 
 | Accounting | Observations |
 |---|---:|
@@ -114,8 +116,8 @@ NASA CMR's dataset-specific `UseConstraints` links the
 preserved in [collection metadata](upstream_collections_umm_2026_12_06.json).
 ORNL supplies the dataset citation above. The article is CC BY4.0; that article
 license is not asserted as the CSV license. Prior source approval remains
-historical; approval of the additional observations and reuse remains the
-maintainer's decision. No reuse term was used to veto processing.
+historical; the maintainer approved the documented updated subset on7December2026.
+That approval does not create an upstream license. No reuse term was used to veto processing.
 
 ## Reproduction and review files
 
@@ -143,8 +145,8 @@ location for display; all visits remain separate. The five old line means and
 
 ## Potential blockers for ingestion
 
-The1,338 additions are technically staged and need maintainer scientific/reuse
-approval. Resolve Rocha event dates before using the253 alternative point
+No blocker remains for the approved20,278-observation subset, including the1,338
+additions. Resolve Rocha event dates before using the253 alternative point
 representations. The five line averages cannot be retained as individually
 located observations. Neither the CSV update nor these working withdrawals
 changes any published v1.3/v1.4/latest export, creates a new source key, or

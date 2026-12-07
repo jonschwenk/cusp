@@ -10,8 +10,14 @@ preserved unchanged plus **1,338 eligible additions** (914 AlaskaTundraFire,
 means fail individual-location support;253 matching Rocha point representations
 have conflicting event dates and are also held. No double-counted Rocha branch
 is appended, no old records outside those five location failures are changed,
-and no published exports are rewritten. Updated clearance is `needs_review`;
-the existing approval is preserved separately in its protected snapshot.
+and no published exports are rewritten. The maintainer
+[approved ingestion on7December2026](https://github.com/jonschwenk/cusp/issues/94#issuecomment-7487418016),
+explicitly holding back253+5 records. Updated clearance is `approved`; the
+existing approval is also preserved separately in its protected snapshot.
+
+The6December validation report records the pre-approval audit. The separate
+[approval validation](approval_validation.json) records the7December finalization
+and confirms that approval did not change any observation values or exclusions.
 
 The working CUSP build should contain **84,711 observations from78 sources**.
 Exactly2,162 are additions relative to v1.4:824 from the earlier review batch
