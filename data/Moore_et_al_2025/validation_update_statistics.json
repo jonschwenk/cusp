@@ -1,0 +1,45 @@
+{
+  "previous_approved": 18945,
+  "preserved_historical": 18940,
+  "legacy_coordinate_holds": 5,
+  "new_observations": 1338,
+  "new_coordinate_pairs": 1178,
+  "new_date_min": "2016-07-22",
+  "new_date_max": "2024-08-19",
+  "new_thaw_depth_cm": {
+    "min": 13.0,
+    "median": 49.0,
+    "max": 234.0
+  },
+  "new_measured_pf_depths": 0,
+  "new_non_detections": 0,
+  "held_rocha_point_representations": 253,
+  "total_processed": 20278,
+  "map_statistic": "Median seasonal thaw depth by coordinate across newly staged dates; visits remain separate in CSV",
+  "groups": {
+    "AlaskaTundraFire": {
+      "observations": 914,
+      "coordinate_pairs": 913,
+      "date_min": "2016-07-22",
+      "date_max": "2018-08-27",
+      "thaw_min": 13.0,
+      "thaw_max": 100.0
+    },
+    "Eight Mile Lake": {
+      "observations": 104,
+      "coordinate_pairs": 104,
+      "date_min": "2022-08-24",
+      "date_max": "2022-08-24",
+      "thaw_min": 33.0,
+      "thaw_max": 120.0
+    },
+    "Scotty Creek": {
+      "observations": 320,
+      "coordinate_pairs": 161,
+      "date_min": "2023-09-23",
+      "date_max": "2024-08-19",
+      "thaw_min": 39.0,
+      "thaw_max": 234.0
+    }
+  }
+}

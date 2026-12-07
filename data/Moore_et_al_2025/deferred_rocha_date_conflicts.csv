@@ -1,0 +1,254 @@
+site_id,date,lat,lon,thaw_depth_cm,decision,native_plot_point_ids,raw_rows,distinct_depths,native_point_count,source_csv_data_rows,coordinate_support
+Mod_Rocha,2018-08-26,68.951412777,-150.211519109,78.0,held_republished_event_date_conflict,"[["""", ""0""]]",1,1,1,518451,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95142928962,-150.21150111008,84.0,held_republished_event_date_conflict,"[["""", ""2""]]",1,1,1,518453,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95144580224,-150.21148311116,90.0,held_republished_event_date_conflict,"[["""", ""4""]]",1,1,1,518455,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95146231486,-150.21146511224,83.0,held_republished_event_date_conflict,"[["""", ""6""]]",1,1,1,518457,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95147882748,-150.21144711332,76.0,held_republished_event_date_conflict,"[["""", ""8""]]",1,1,1,518459,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9514953401,-150.2114291144,70.0,held_republished_event_date_conflict,"[["""", ""10""]]",1,1,1,518461,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95151185272,-150.21141111548,70.0,held_republished_event_date_conflict,"[["""", ""12""]]",1,1,1,518463,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95152836534,-150.21139311656,82.0,held_republished_event_date_conflict,"[["""", ""14""]]",1,1,1,518465,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95154487796,-150.21137511764,75.0,held_republished_event_date_conflict,"[["""", ""16""]]",1,1,1,518467,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95156139058,-150.21135711872,85.0,held_republished_event_date_conflict,"[["""", ""18""]]",1,1,1,518469,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9515779032,-150.2113391198,55.0,held_republished_event_date_conflict,"[["""", ""20""]]",1,1,1,518471,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95159441582,-150.21132112088,68.0,held_republished_event_date_conflict,"[["""", ""22""]]",1,1,1,518473,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95161092844,-150.21130312196,55.0,held_republished_event_date_conflict,"[["""", ""24""]]",1,1,1,518475,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95162744106,-150.21128512304,55.0,held_republished_event_date_conflict,"[["""", ""26""]]",1,1,1,518477,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95164395368,-150.21126712412,55.0,held_republished_event_date_conflict,"[["""", ""28""]]",1,1,1,518479,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9516604663,-150.2112491252,85.0,held_republished_event_date_conflict,"[["""", ""30""]]",1,1,1,518481,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95167697892,-150.21123112628,72.0,held_republished_event_date_conflict,"[["""", ""32""]]",1,1,1,518483,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95169349154,-150.21121312736,66.0,held_republished_event_date_conflict,"[["""", ""34""]]",1,1,1,518485,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95171000416,-150.21119512844,60.0,held_republished_event_date_conflict,"[["""", ""36""]]",1,1,1,518487,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95172651678,-150.21117712952,63.0,held_republished_event_date_conflict,"[["""", ""38""]]",1,1,1,518489,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9517430294,-150.2111591306,50.0,held_republished_event_date_conflict,"[["""", ""40""]]",1,1,1,518491,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95175954202,-150.21114113168,57.0,held_republished_event_date_conflict,"[["""", ""42""]]",1,1,1,518493,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95177605464,-150.21112313276,56.0,held_republished_event_date_conflict,"[["""", ""44""]]",1,1,1,518495,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95179256726,-150.21110513384,47.0,held_republished_event_date_conflict,"[["""", ""46""]]",1,1,1,518497,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95180907988,-150.21108713492,48.0,held_republished_event_date_conflict,"[["""", ""48""]]",1,1,1,518499,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9518255925,-150.211069136,45.0,held_republished_event_date_conflict,"[["""", ""50""]]",1,1,1,518501,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95184210512,-150.21105113708,48.0,held_republished_event_date_conflict,"[["""", ""52""]]",1,1,1,518503,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95185861774,-150.21103313816,54.0,held_republished_event_date_conflict,"[["""", ""54""]]",1,1,1,518505,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95187513036,-150.21101513924,50.0,held_republished_event_date_conflict,"[["""", ""56""]]",1,1,1,518507,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95189164298,-150.21099714032,62.0,held_republished_event_date_conflict,"[["""", ""58""]]",1,1,1,518509,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9519081556,-150.2109791414,68.0,held_republished_event_date_conflict,"[["""", ""60""]]",1,1,1,518511,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95192466822,-150.21096114248,84.0,held_republished_event_date_conflict,"[["""", ""62""]]",1,1,1,518513,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95194118084,-150.21094314356,60.0,held_republished_event_date_conflict,"[["""", ""64""]]",1,1,1,518515,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95195769346,-150.21092514464,83.0,held_republished_event_date_conflict,"[["""", ""66""]]",1,1,1,518517,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95197420608,-150.21090714572,74.0,held_republished_event_date_conflict,"[["""", ""68""]]",1,1,1,518519,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9519907187,-150.2108891468,62.0,held_republished_event_date_conflict,"[["""", ""70""]]",1,1,1,518521,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95200723132,-150.21087114788,43.0,held_republished_event_date_conflict,"[["""", ""72""]]",1,1,1,518523,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95202374394,-150.21085314896,57.0,held_republished_event_date_conflict,"[["""", ""74""]]",1,1,1,518525,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95204025656,-150.21083515004,54.0,held_republished_event_date_conflict,"[["""", ""76""]]",1,1,1,518527,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95205676918,-150.21081715112,60.0,held_republished_event_date_conflict,"[["""", ""78""]]",1,1,1,518529,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9520732818,-150.2107991522,68.0,held_republished_event_date_conflict,"[["""", ""80""]]",1,1,1,518531,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95208979442,-150.21078115328,55.0,held_republished_event_date_conflict,"[["""", ""82""]]",1,1,1,518533,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95210630704,-150.21076315436,77.0,held_republished_event_date_conflict,"[["""", ""84""]]",1,1,1,518535,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95212281966,-150.21074515544,46.0,held_republished_event_date_conflict,"[["""", ""86""]]",1,1,1,518537,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95213933228,-150.21072715652,53.0,held_republished_event_date_conflict,"[["""", ""88""]]",1,1,1,518539,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.9521558449,-150.2107091576,45.0,held_republished_event_date_conflict,"[["""", ""90""]]",1,1,1,518541,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95217235752,-150.21069115868,44.0,held_republished_event_date_conflict,"[["""", ""92""]]",1,1,1,518543,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95218887014,-150.21067315976,54.0,held_republished_event_date_conflict,"[["""", ""94""]]",1,1,1,518545,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95220538276,-150.21065516084,50.0,held_republished_event_date_conflict,"[["""", ""96""]]",1,1,1,518547,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.95222189538,-150.21063716192,54.0,held_republished_event_date_conflict,"[["""", ""98""]]",1,1,1,518549,individual source point; source-interpolated transect position
+Mod_Rocha,2018-08-26,68.952238408,-150.210619163,49.0,held_republished_event_date_conflict,"[["""", ""100""]]",1,1,1,518551,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.996751031,-150.281505451,45.0,held_republished_event_date_conflict,"[["""", ""0""]]",1,1,1,518043,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99676790436,-150.2814890734,84.0,held_republished_event_date_conflict,"[["""", ""2""]]",1,1,1,518045,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99678477772,-150.2814726958,56.0,held_republished_event_date_conflict,"[["""", ""4""]]",1,1,1,518047,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99680165108,-150.2814563182,66.0,held_republished_event_date_conflict,"[["""", ""6""]]",1,1,1,518049,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99681852444,-150.2814399406,65.0,held_republished_event_date_conflict,"[["""", ""8""]]",1,1,1,518051,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9968353978,-150.281423563,66.0,held_republished_event_date_conflict,"[["""", ""10""]]",1,1,1,518053,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99685227116,-150.2814071854,57.0,held_republished_event_date_conflict,"[["""", ""12""]]",1,1,1,518055,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99686914452,-150.2813908078,68.0,held_republished_event_date_conflict,"[["""", ""14""]]",1,1,1,518057,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99688601788,-150.2813744302,69.0,held_republished_event_date_conflict,"[["""", ""16""]]",1,1,1,518059,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99690289124,-150.2813580526,75.0,held_republished_event_date_conflict,"[["""", ""18""]]",1,1,1,518061,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9969197646,-150.281341675,96.0,held_republished_event_date_conflict,"[["""", ""20""]]",1,1,1,518063,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99693663796,-150.2813252974,58.0,held_republished_event_date_conflict,"[["""", ""22""]]",1,1,1,518065,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99695351132,-150.2813089198,62.0,held_republished_event_date_conflict,"[["""", ""24""]]",1,1,1,518067,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99697038468,-150.2812925422,71.0,held_republished_event_date_conflict,"[["""", ""26""]]",1,1,1,518069,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99698725804,-150.2812761646,64.0,held_republished_event_date_conflict,"[["""", ""28""]]",1,1,1,518071,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9970041314,-150.281259787,57.0,held_republished_event_date_conflict,"[["""", ""30""]]",1,1,1,518073,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99702100476,-150.2812434094,54.0,held_republished_event_date_conflict,"[["""", ""32""]]",1,1,1,518075,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99703787812,-150.2812270318,62.0,held_republished_event_date_conflict,"[["""", ""34""]]",1,1,1,518077,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99705475148,-150.2812106542,57.0,held_republished_event_date_conflict,"[["""", ""36""]]",1,1,1,518079,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99707162484,-150.2811942766,46.0,held_republished_event_date_conflict,"[["""", ""38""]]",1,1,1,518081,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9970884982,-150.281177899,69.0,held_republished_event_date_conflict,"[["""", ""40""]]",1,1,1,518083,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99710537156,-150.2811615214,35.0,held_republished_event_date_conflict,"[["""", ""42""]]",1,1,1,518085,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99712224492,-150.2811451438,60.0,held_republished_event_date_conflict,"[["""", ""44""]]",1,1,1,518087,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99713911828,-150.2811287662,70.0,held_republished_event_date_conflict,"[["""", ""46""]]",1,1,1,518089,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99715599164,-150.2811123886,51.0,held_republished_event_date_conflict,"[["""", ""48""]]",1,1,1,518091,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.997172865,-150.281096011,53.0,held_republished_event_date_conflict,"[["""", ""50""]]",1,1,1,518093,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99718973836,-150.2810796334,45.0,held_republished_event_date_conflict,"[["""", ""52""]]",1,1,1,518095,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99720661172,-150.2810632558,41.0,held_republished_event_date_conflict,"[["""", ""54""]]",1,1,1,518097,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99722348508,-150.2810468782,43.0,held_republished_event_date_conflict,"[["""", ""56""]]",1,1,1,518099,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99724035844,-150.2810305006,45.0,held_republished_event_date_conflict,"[["""", ""58""]]",1,1,1,518101,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9972572318,-150.281014123,38.0,held_republished_event_date_conflict,"[["""", ""60""]]",1,1,1,518103,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99727410516,-150.2809977454,64.0,held_republished_event_date_conflict,"[["""", ""62""]]",1,1,1,518105,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99729097852,-150.2809813678,60.0,held_republished_event_date_conflict,"[["""", ""64""]]",1,1,1,518107,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99730785188,-150.2809649902,49.0,held_republished_event_date_conflict,"[["""", ""66""]]",1,1,1,518109,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99732472524,-150.2809486126,59.0,held_republished_event_date_conflict,"[["""", ""68""]]",1,1,1,518111,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9973415986,-150.280932235,52.0,held_republished_event_date_conflict,"[["""", ""70""]]",1,1,1,518113,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99735847196,-150.2809158574,60.0,held_republished_event_date_conflict,"[["""", ""72""]]",1,1,1,518115,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99737534532,-150.2808994798,54.0,held_republished_event_date_conflict,"[["""", ""74""]]",1,1,1,518117,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99739221868,-150.2808831022,53.0,held_republished_event_date_conflict,"[["""", ""76""]]",1,1,1,518119,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99740909204,-150.2808667246,56.0,held_republished_event_date_conflict,"[["""", ""78""]]",1,1,1,518121,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9974259654,-150.280850347,64.0,held_republished_event_date_conflict,"[["""", ""80""]]",1,1,1,518123,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99744283876,-150.2808339694,63.0,held_republished_event_date_conflict,"[["""", ""82""]]",1,1,1,518125,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99745971212,-150.2808175918,53.0,held_republished_event_date_conflict,"[["""", ""84""]]",1,1,1,518127,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99747658548,-150.2808012142,48.0,held_republished_event_date_conflict,"[["""", ""86""]]",1,1,1,518129,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99749345884,-150.2807848366,51.0,held_republished_event_date_conflict,"[["""", ""88""]]",1,1,1,518131,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.9975103322,-150.280768459,49.0,held_republished_event_date_conflict,"[["""", ""90""]]",1,1,1,518133,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99752720556,-150.2807520814,61.0,held_republished_event_date_conflict,"[["""", ""92""]]",1,1,1,518135,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99754407892,-150.2807357038,34.0,held_republished_event_date_conflict,"[["""", ""94""]]",1,1,1,518137,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99756095228,-150.2807193262,57.0,held_republished_event_date_conflict,"[["""", ""96""]]",1,1,1,518139,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.99757782564,-150.2807029486,67.0,held_republished_event_date_conflict,"[["""", ""98""]]",1,1,1,518141,individual source point; source-interpolated transect position
+Sev 1_Rocha,2018-08-26,68.997594699,-150.280686571,58.0,held_republished_event_date_conflict,"[["""", ""100""]]",1,1,1,518143,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.074203102,-150.403968933,40.0,held_republished_event_date_conflict,"[["""", ""0""]]",1,1,1,518145,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07420985774,-150.4039222889,53.0,held_republished_event_date_conflict,"[["""", ""2""]]",1,1,1,518147,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07421661348,-150.4038756448,49.0,held_republished_event_date_conflict,"[["""", ""4""]]",1,1,1,518149,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07422336922,-150.4038290007,49.0,held_republished_event_date_conflict,"[["""", ""6""]]",1,1,1,518151,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07423012496,-150.4037823566,44.0,held_republished_event_date_conflict,"[["""", ""8""]]",1,1,1,518153,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07424363644,-150.4036890684,42.0,held_republished_event_date_conflict,"[["""", ""12""]]",1,1,1,518157,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07425039218,-150.4036424243,41.0,held_republished_event_date_conflict,"[["""", ""14""]]",1,1,1,518159,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07425714792,-150.4035957802,43.0,held_republished_event_date_conflict,"[["""", ""16""]]",1,1,1,518161,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07426390366,-150.4035491361,36.0,held_republished_event_date_conflict,"[["""", ""18""]]",1,1,1,518163,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0742706594,-150.403502492,41.0,held_republished_event_date_conflict,"[["""", ""20""]]",1,1,1,518165,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07427741514,-150.4034558479,45.0,held_republished_event_date_conflict,"[["""", ""22""]]",1,1,1,518167,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07428417088,-150.4034092038,53.0,held_republished_event_date_conflict,"[["""", ""24""]]",1,1,1,518169,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07429092662,-150.4033625597,55.0,held_republished_event_date_conflict,"[["""", ""26""]]",1,1,1,518171,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07429768236,-150.4033159156,49.0,held_republished_event_date_conflict,"[["""", ""28""]]",1,1,1,518173,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0743044381,-150.4032692715,57.0,held_republished_event_date_conflict,"[["""", ""30""]]",1,1,1,518175,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07431119384,-150.4032226274,63.0,held_republished_event_date_conflict,"[["""", ""32""]]",1,1,1,518177,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07431794958,-150.4031759833,52.0,held_republished_event_date_conflict,"[["""", ""34""]]",1,1,1,518179,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07432470532,-150.4031293392,63.0,held_republished_event_date_conflict,"[["""", ""36""]]",1,1,1,518181,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07433146106,-150.4030826951,47.0,held_republished_event_date_conflict,"[["""", ""38""]]",1,1,1,518183,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0743382168,-150.403036051,44.0,held_republished_event_date_conflict,"[["""", ""40""]]",1,1,1,518185,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07434497254,-150.4029894069,52.0,held_republished_event_date_conflict,"[["""", ""42""]]",1,1,1,518187,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07435172828,-150.4029427628,58.0,held_republished_event_date_conflict,"[["""", ""44""]]",1,1,1,518189,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07435848402,-150.4028961187,61.0,held_republished_event_date_conflict,"[["""", ""46""]]",1,1,1,518191,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07436523976,-150.4028494746,50.0,held_republished_event_date_conflict,"[["""", ""48""]]",1,1,1,518193,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0743719955,-150.4028028305,42.0,held_republished_event_date_conflict,"[["""", ""50""]]",1,1,1,518195,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07437875124,-150.4027561864,43.0,held_republished_event_date_conflict,"[["""", ""52""]]",1,1,1,518197,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07438550698,-150.4027095423,43.0,held_republished_event_date_conflict,"[["""", ""54""]]",1,1,1,518199,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07439901846,-150.4026162541,50.0,held_republished_event_date_conflict,"[["""", ""58""]]",1,1,1,518203,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0744057742,-150.40256961,42.0,held_republished_event_date_conflict,"[["""", ""60""]]",1,1,1,518205,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07441252994,-150.4025229659,47.0,held_republished_event_date_conflict,"[["""", ""62""]]",1,1,1,518207,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07441928568,-150.4024763218,51.0,held_republished_event_date_conflict,"[["""", ""64""]]",1,1,1,518209,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07442604142,-150.4024296777,56.0,held_republished_event_date_conflict,"[["""", ""66""]]",1,1,1,518211,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07443279716,-150.4023830336,61.0,held_republished_event_date_conflict,"[["""", ""68""]]",1,1,1,518213,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0744395529,-150.4023363895,69.0,held_republished_event_date_conflict,"[["""", ""70""]]",1,1,1,518215,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07444630864,-150.4022897454,51.0,held_republished_event_date_conflict,"[["""", ""72""]]",1,1,1,518217,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07445306438,-150.4022431013,41.0,held_republished_event_date_conflict,"[["""", ""74""]]",1,1,1,518219,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07445982012,-150.4021964572,54.0,held_republished_event_date_conflict,"[["""", ""76""]]",1,1,1,518221,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07446657586,-150.4021498131,43.0,held_republished_event_date_conflict,"[["""", ""78""]]",1,1,1,518223,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0744733316,-150.402103169,47.0,held_republished_event_date_conflict,"[["""", ""80""]]",1,1,1,518225,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07448008734,-150.4020565249,48.0,held_republished_event_date_conflict,"[["""", ""82""]]",1,1,1,518227,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07448684308,-150.4020098808,50.0,held_republished_event_date_conflict,"[["""", ""84""]]",1,1,1,518229,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07449359882,-150.4019632367,48.0,held_republished_event_date_conflict,"[["""", ""86""]]",1,1,1,518231,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07450035456,-150.4019165926,50.0,held_republished_event_date_conflict,"[["""", ""88""]]",1,1,1,518233,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.0745071103,-150.4018699485,49.0,held_republished_event_date_conflict,"[["""", ""90""]]",1,1,1,518235,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07451386604,-150.4018233044,35.0,held_republished_event_date_conflict,"[["""", ""92""]]",1,1,1,518237,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07452062178,-150.4017766603,44.0,held_republished_event_date_conflict,"[["""", ""94""]]",1,1,1,518239,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07452737752,-150.4017300162,51.0,held_republished_event_date_conflict,"[["""", ""96""]]",1,1,1,518241,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.07453413326,-150.4016833721,45.0,held_republished_event_date_conflict,"[["""", ""98""]]",1,1,1,518243,individual source point; source-interpolated transect position
+Sev N_Rocha,2018-08-26,69.074540889,-150.401636728,59.0,held_republished_event_date_conflict,"[["""", ""100""]]",1,1,1,518245,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934485295,-150.272805282,53.0,held_republished_event_date_conflict,"[["""", ""0""]]",1,1,1,518349,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345016352,-150.27278426682,73.0,held_republished_event_date_conflict,"[["""", ""2""]]",1,1,1,518351,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345179754,-150.27276325164,72.0,held_republished_event_date_conflict,"[["""", ""4""]]",1,1,1,518353,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345343156,-150.27274223646,46.0,held_republished_event_date_conflict,"[["""", ""6""]]",1,1,1,518355,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345506558,-150.27272122128,63.0,held_republished_event_date_conflict,"[["""", ""8""]]",1,1,1,518357,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934566996,-150.2727002061,43.0,held_republished_event_date_conflict,"[["""", ""10""]]",1,1,1,518359,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345833362,-150.27267919092,57.0,held_republished_event_date_conflict,"[["""", ""12""]]",1,1,1,518361,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9345996764,-150.27265817574,63.0,held_republished_event_date_conflict,"[["""", ""14""]]",1,1,1,518363,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9346160166,-150.27263716056,67.0,held_republished_event_date_conflict,"[["""", ""16""]]",1,1,1,518365,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9346323568,-150.27261614538,59.0,held_republished_event_date_conflict,"[["""", ""18""]]",1,1,1,518367,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934648697,-150.2725951302,39.0,held_republished_event_date_conflict,"[["""", ""20""]]",1,1,1,518369,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9346650372,-150.27257411502,53.0,held_republished_event_date_conflict,"[["""", ""22""]]",1,1,1,518371,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9346813774,-150.27255309984,44.0,held_republished_event_date_conflict,"[["""", ""24""]]",1,1,1,518373,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9346977176,-150.27253208466,43.0,held_republished_event_date_conflict,"[["""", ""26""]]",1,1,1,518375,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9347140578,-150.27251106948,44.0,held_republished_event_date_conflict,"[["""", ""28""]]",1,1,1,518377,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934730398,-150.2724900543,62.0,held_republished_event_date_conflict,"[["""", ""30""]]",1,1,1,518379,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9347467382,-150.27246903912,38.0,held_republished_event_date_conflict,"[["""", ""32""]]",1,1,1,518381,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9347630784,-150.27244802394,44.0,held_republished_event_date_conflict,"[["""", ""34""]]",1,1,1,518383,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9347794186,-150.27242700876,55.0,held_republished_event_date_conflict,"[["""", ""36""]]",1,1,1,518385,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9347957588,-150.27240599358,41.0,held_republished_event_date_conflict,"[["""", ""38""]]",1,1,1,518387,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934812099,-150.2723849784,40.0,held_republished_event_date_conflict,"[["""", ""40""]]",1,1,1,518389,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9348284392,-150.27236396322,54.0,held_republished_event_date_conflict,"[["""", ""42""]]",1,1,1,518391,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9348447794,-150.27234294804,44.0,held_republished_event_date_conflict,"[["""", ""44""]]",1,1,1,518393,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9348611196,-150.27232193286,59.0,held_republished_event_date_conflict,"[["""", ""46""]]",1,1,1,518395,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9348774598,-150.27230091768,44.0,held_republished_event_date_conflict,"[["""", ""48""]]",1,1,1,518397,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9348938,-150.2722799025,65.0,held_republished_event_date_conflict,"[["""", ""50""]]",1,1,1,518399,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9349101402,-150.27225888732,49.0,held_republished_event_date_conflict,"[["""", ""52""]]",1,1,1,518401,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9349264804,-150.27223787214,65.0,held_republished_event_date_conflict,"[["""", ""54""]]",1,1,1,518403,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9349428206,-150.27221685696,46.0,held_republished_event_date_conflict,"[["""", ""56""]]",1,1,1,518405,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9349591608,-150.27219584178,34.0,held_republished_event_date_conflict,"[["""", ""58""]]",1,1,1,518407,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.934975501,-150.2721748266,52.0,held_republished_event_date_conflict,"[["""", ""60""]]",1,1,1,518409,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9349918412,-150.27215381142,24.0,held_republished_event_date_conflict,"[["""", ""62""]]",1,1,1,518411,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9350081814,-150.27213279624,36.0,held_republished_event_date_conflict,"[["""", ""64""]]",1,1,1,518413,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9350245216,-150.27211178106,38.0,held_republished_event_date_conflict,"[["""", ""66""]]",1,1,1,518415,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9350408618,-150.27209076588,48.0,held_republished_event_date_conflict,"[["""", ""68""]]",1,1,1,518417,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.935057202,-150.2720697507,53.0,held_republished_event_date_conflict,"[["""", ""70""]]",1,1,1,518419,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9350735422,-150.27204873552,58.0,held_republished_event_date_conflict,"[["""", ""72""]]",1,1,1,518421,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9350898824,-150.27202772034,41.0,held_republished_event_date_conflict,"[["""", ""74""]]",1,1,1,518423,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9351062226,-150.27200670516,36.0,held_republished_event_date_conflict,"[["""", ""76""]]",1,1,1,518425,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9351225628,-150.27198568998,50.0,held_republished_event_date_conflict,"[["""", ""78""]]",1,1,1,518427,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.935138903,-150.2719646748,49.0,held_republished_event_date_conflict,"[["""", ""80""]]",1,1,1,518429,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9351552432,-150.27194365962,38.0,held_republished_event_date_conflict,"[["""", ""82""]]",1,1,1,518431,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9351715834,-150.27192264444,36.0,held_republished_event_date_conflict,"[["""", ""84""]]",1,1,1,518433,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9351879236,-150.27190162926,57.0,held_republished_event_date_conflict,"[["""", ""86""]]",1,1,1,518435,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9352042638,-150.27188061408,43.0,held_republished_event_date_conflict,"[["""", ""88""]]",1,1,1,518437,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.935220604,-150.2718595989,38.0,held_republished_event_date_conflict,"[["""", ""90""]]",1,1,1,518439,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9352369442,-150.27183858372,38.0,held_republished_event_date_conflict,"[["""", ""92""]]",1,1,1,518441,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9352532844,-150.27181756854,36.0,held_republished_event_date_conflict,"[["""", ""94""]]",1,1,1,518443,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9352696246,-150.27179655336,55.0,held_republished_event_date_conflict,"[["""", ""96""]]",1,1,1,518445,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.9352859648,-150.27177553818,49.0,held_republished_event_date_conflict,"[["""", ""98""]]",1,1,1,518447,individual source point; source-interpolated transect position
+Unb_Rocha,2018-08-26,68.935302305,-150.271754523,53.0,held_republished_event_date_conflict,"[["""", ""100""]]",1,1,1,518449,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040426768,-150.412025198,50.0,held_republished_event_date_conflict,"[["""", ""0""]]",1,1,1,518247,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404314892,-150.41207313422,50.0,held_republished_event_date_conflict,"[["""", ""2""]]",1,1,1,518249,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404362104,-150.41212107044,57.0,held_republished_event_date_conflict,"[["""", ""4""]]",1,1,1,518251,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404409316,-150.41216900666,40.0,held_republished_event_date_conflict,"[["""", ""6""]]",1,1,1,518253,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404456528,-150.41221694288,47.0,held_republished_event_date_conflict,"[["""", ""8""]]",1,1,1,518255,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040450374,-150.4122648791,48.0,held_republished_event_date_conflict,"[["""", ""10""]]",1,1,1,518257,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404550952,-150.41231281532,50.0,held_republished_event_date_conflict,"[["""", ""12""]]",1,1,1,518259,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404598164,-150.41236075154,49.0,held_republished_event_date_conflict,"[["""", ""14""]]",1,1,1,518261,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404645376,-150.41240868776,46.0,held_republished_event_date_conflict,"[["""", ""16""]]",1,1,1,518263,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404692588,-150.41245662398,58.0,held_republished_event_date_conflict,"[["""", ""18""]]",1,1,1,518265,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.04047398,-150.4125045602,59.0,held_republished_event_date_conflict,"[["""", ""20""]]",1,1,1,518267,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404787012,-150.41255249642,62.0,held_republished_event_date_conflict,"[["""", ""22""]]",1,1,1,518269,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404834224,-150.41260043264,55.0,held_republished_event_date_conflict,"[["""", ""24""]]",1,1,1,518271,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404881436,-150.41264836886,51.0,held_republished_event_date_conflict,"[["""", ""26""]]",1,1,1,518273,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0404928648,-150.41269630508,59.0,held_republished_event_date_conflict,"[["""", ""28""]]",1,1,1,518275,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040497586,-150.4127442413,56.0,held_republished_event_date_conflict,"[["""", ""30""]]",1,1,1,518277,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405023072,-150.41279217752,48.0,held_republished_event_date_conflict,"[["""", ""32""]]",1,1,1,518279,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405070284,-150.41284011374,44.0,held_republished_event_date_conflict,"[["""", ""34""]]",1,1,1,518281,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405117496,-150.41288804996,53.0,held_republished_event_date_conflict,"[["""", ""36""]]",1,1,1,518283,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405164708,-150.41293598618,53.0,held_republished_event_date_conflict,"[["""", ""38""]]",1,1,1,518285,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040521192,-150.4129839224,48.0,held_republished_event_date_conflict,"[["""", ""40""]]",1,1,1,518287,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405259132,-150.41303185862,43.0,held_republished_event_date_conflict,"[["""", ""42""]]",1,1,1,518289,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405306344,-150.41307979484,45.0,held_republished_event_date_conflict,"[["""", ""44""]]",1,1,1,518291,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405353556,-150.41312773106,42.0,held_republished_event_date_conflict,"[["""", ""46""]]",1,1,1,518293,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405400768,-150.41317566728,40.0,held_republished_event_date_conflict,"[["""", ""48""]]",1,1,1,518295,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040544798,-150.4132236035,52.0,held_republished_event_date_conflict,"[["""", ""50""]]",1,1,1,518297,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405495192,-150.41327153972,43.0,held_republished_event_date_conflict,"[["""", ""52""]]",1,1,1,518299,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405542404,-150.41331947594,50.0,held_republished_event_date_conflict,"[["""", ""54""]]",1,1,1,518301,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405589616,-150.41336741216,54.0,held_republished_event_date_conflict,"[["""", ""56""]]",1,1,1,518303,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405636828,-150.41341534838,56.0,held_republished_event_date_conflict,"[["""", ""58""]]",1,1,1,518305,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040568404,-150.4134632846,45.0,held_republished_event_date_conflict,"[["""", ""60""]]",1,1,1,518307,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405731252,-150.41351122082,54.0,held_republished_event_date_conflict,"[["""", ""62""]]",1,1,1,518309,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405778464,-150.41355915704,51.0,held_republished_event_date_conflict,"[["""", ""64""]]",1,1,1,518311,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405825676,-150.41360709326,63.0,held_republished_event_date_conflict,"[["""", ""66""]]",1,1,1,518313,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405872888,-150.41365502948,53.0,held_republished_event_date_conflict,"[["""", ""68""]]",1,1,1,518315,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.04059201,-150.4137029657,66.0,held_republished_event_date_conflict,"[["""", ""70""]]",1,1,1,518317,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0405967312,-150.41375090192,52.0,held_republished_event_date_conflict,"[["""", ""72""]]",1,1,1,518319,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406014524,-150.41379883814,45.0,held_republished_event_date_conflict,"[["""", ""74""]]",1,1,1,518321,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406061736,-150.41384677436,54.0,held_republished_event_date_conflict,"[["""", ""76""]]",1,1,1,518323,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406108948,-150.41389471058,65.0,held_republished_event_date_conflict,"[["""", ""78""]]",1,1,1,518325,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040615616,-150.4139426468,53.0,held_republished_event_date_conflict,"[["""", ""80""]]",1,1,1,518327,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406203372,-150.41399058302,46.0,held_republished_event_date_conflict,"[["""", ""82""]]",1,1,1,518329,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406250584,-150.41403851924,45.0,held_republished_event_date_conflict,"[["""", ""84""]]",1,1,1,518331,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406297796,-150.41408645546,50.0,held_republished_event_date_conflict,"[["""", ""86""]]",1,1,1,518333,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406345008,-150.41413439168,53.0,held_republished_event_date_conflict,"[["""", ""88""]]",1,1,1,518335,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040639222,-150.4141823279,56.0,held_republished_event_date_conflict,"[["""", ""90""]]",1,1,1,518337,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406439432,-150.41423026412,51.0,held_republished_event_date_conflict,"[["""", ""92""]]",1,1,1,518339,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406486644,-150.41427820034,39.0,held_republished_event_date_conflict,"[["""", ""94""]]",1,1,1,518341,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406533856,-150.41432613656,40.0,held_republished_event_date_conflict,"[["""", ""96""]]",1,1,1,518343,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.0406581068,-150.41437407278,53.0,held_republished_event_date_conflict,"[["""", ""98""]]",1,1,1,518345,individual source point; source-interpolated transect position
+Unb N_Rocha,2018-08-26,69.040662828,-150.414422009,39.0,held_republished_event_date_conflict,"[["""", ""100""]]",1,1,1,518347,individual source point; source-interpolated transect position

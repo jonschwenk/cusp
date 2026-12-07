@@ -1,0 +1,6 @@
+site_id,date,lat,lon,thaw_depth,pf_observed,pf_depth,obs_limit,method,source,gpr_native_count,gpr_aggregation_spacing_m,quality_flag_summary_statistic,quality_flag_source_unit_or_code_recoded,quality_flag_date_assigned,quality_flag_date_source_approximate,quality_flag_coord_lookup_or_interpolated
+Mod_Rocha,2013-08-11,68.95141278,-150.2115191,62.431372549019606,1,62.431372549019606,,tp,Moore_et_al_2025,,,True,False,False,False,False
+Sev 1_Rocha,2013-08-11,68.99675103,-150.2815055,57.64705882352941,1,57.64705882352941,,tp,Moore_et_al_2025,,,True,False,False,False,False
+Sev N_Rocha,2013-08-11,69.0742031,-150.4039689,49.10204081632653,1,49.10204081632653,,tp,Moore_et_al_2025,,,True,False,False,False,False
+Unb_Rocha,2013-08-11,68.9344853,-150.2728053,48.76470588235294,1,48.76470588235294,,tp,Moore_et_al_2025,,,True,False,False,False,False
+Unb N_Rocha,2013-08-11,69.04042677,-150.4120252,50.6078431372549,1,50.6078431372549,,tp,Moore_et_al_2025,,,True,False,False,False,False

@@ -1,0 +1,67 @@
+{
+  "including_date": {
+    "same_event_copies": 218719,
+    "old": {
+      "unmatched": 4511,
+      "by_team": {
+        "AlaskaTundraFire": 2473,
+        "Bourgeau-Chavez": 1045,
+        "Eight Mile Lake": 440,
+        "Nicholis Lewis": 20,
+        "Rocha": 253,
+        "Scotty Creek": 65,
+        "Trail Valley Creek/Sonnentag": 215
+      },
+      "missing_dates": 3183
+    },
+    "new": {
+      "unmatched": 5481,
+      "by_team": {
+        "'Nicholis Lewis'": 20,
+        "AlaskaTundraFire": 2473,
+        "Bourgeau-Chavez": 1045,
+        "Eight Mile Lake": 440,
+        "Rocha": 253,
+        "Scotty Creek": 1035,
+        "Trail Valley Creek/Sonnentag": 215
+      },
+      "missing_dates": 17
+    }
+  },
+  "excluding_date": {
+    "same_event_copies": 221632,
+    "old": {
+      "unmatched": 1598,
+      "by_team": {
+        "Bourgeau-Chavez": 1045,
+        "Nicholis Lewis": 20,
+        "Rocha": 253,
+        "Scotty Creek": 65,
+        "Trail Valley Creek/Sonnentag": 215
+      },
+      "missing_dates": 270
+    },
+    "new": {
+      "unmatched": 2568,
+      "by_team": {
+        "'Nicholis Lewis'": 20,
+        "Bourgeau-Chavez": 1045,
+        "Rocha": 253,
+        "Scotty Creek": 1035,
+        "Trail Valley Creek/Sonnentag": 215
+      },
+      "missing_dates": 17
+    }
+  },
+  "date_change_signatures": 2577,
+  "date_changes_by_team": {
+    "AlaskaTundraFire": {
+      "signatures": 2473,
+      "raw_copies": 2473.0
+    },
+    "Eight Mile Lake": {
+      "signatures": 104,
+      "raw_copies": 440.0
+    }
+  }
+}

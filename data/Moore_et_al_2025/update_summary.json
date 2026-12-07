@@ -1,0 +1,35 @@
+{
+  "current_raw_rows": 529862,
+  "current_numeric_ALT_rows": 224200,
+  "previous_approved": 18945,
+  "preserved_approved": 18940,
+  "deferred_legacy_area_means": 5,
+  "new_candidate_points": 1591,
+  "deferred_republished_date_conflicts": 253,
+  "staged_new_observations": 1338,
+  "staged_by_group": {
+    "Scotty Creek 2023-2024": 320,
+    "AlaskaTundraFire corrected dates": 914,
+    "Eight Mile Lake corrected dates": 104
+  },
+  "processed_total": 20278,
+  "unchanged_historical_cells": true,
+  "current_input_sha256": "d35333c6499d34a866cdf8fd0c50431edec40fad7becc31093166bfbfa44a27f",
+  "old_input_sha256": "9779507278d2c16c02502aed2abecfa4b61411f4a4fcd42ffe61b7a977ae9baa",
+  "baseline_sha256_normalized_newlines": "36d5ce29f7168af2533143b41c102a7e2ce0c2b4bbf0a086a9484abba1f6f895",
+  "prior_approval_preserved_separately": true,
+  "updated_source_clearance": "needs_review",
+  "pipeline_counts": {
+    "raw_rows": 529862,
+    "excluded_missing_ALT": 305662,
+    "excluded_missing_or_invalid_coordinates": 124,
+    "removed_Jafarov_GPR": 57294,
+    "removed_Jafarov_probe": 1297,
+    "removed_Natali": 1962,
+    "excluded_unusable_dates": 138,
+    "raw_ALT_rows_after_exclusions": 163385,
+    "exact_coordinate_date_groups_before_GPR_cells": 144770,
+    "retained_GPR_cells": 8178,
+    "candidate_observations_before_update_review": 20536
+  }
+}

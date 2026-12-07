@@ -1,0 +1,19 @@
+{
+  "retrieval_date": "2026-12-06",
+  "provided_by": "maintainer download from ORNL/Earthdata",
+  "filename": "ABoVE_Soil_ThawDepth_Moisture_Validation_V2.csv",
+  "doi": "10.3334/ORNLDAAC/2369",
+  "version": 2,
+  "cmr_granule": "G4200234633-ORNL_CLOUD",
+  "provider_size_bytes": 121883773,
+  "provider_sha256": "d35333c6499d34a866cdf8fd0c50431edec40fad7becc31093166bfbfa44a27f",
+  "local_sha256": "d35333c6499d34a866cdf8fd0c50431edec40fad7becc31093166bfbfa44a27f",
+  "rows": 529862,
+  "numeric_ALT_rows": 224200,
+  "raw_committed": false,
+  "raw_not_committed_reason": "Authenticated121.9MBsource CSV; filename ignored by existingrepository policy",
+  "current_source_url": "https://data.ornldaac.earthdata.nasa.gov/protected/above/ABoVE_Soil_ThawMoisture/data/ABoVE_Soil_ThawDepth_Moisture_Validation_V2.csv",
+  "provider_metadata_url": "https://cmr.earthdata.nasa.gov/search/granules.umm_json?concept_id=G4200234633-ORNL_CLOUD",
+  "data_use_policy": "https://science.nasa.gov/earth-science/earth-science-data/data-information-policy",
+  "associated_paper": "https://doi.org/10.1038/s41597-026-08314-9"
+}
