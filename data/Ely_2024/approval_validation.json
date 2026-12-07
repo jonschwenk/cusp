@@ -1,0 +1,30 @@
+{
+  "approval_date": "2026-12-07",
+  "approval": {
+    "date": "2026-12-07",
+    "maintainer": "jonschwenk",
+    "issue": 65,
+    "comment_url": "https://github.com/jonschwenk/cusp/issues/65#issuecomment-7487487589",
+    "instruction": "Approved for ingestion; do not include the four coordinate-held groups.",
+    "release_clearance": "approved",
+    "approved_observations": 58,
+    "measured_thaw_depths": 56,
+    "bounded_nondetections": 2,
+    "coordinate_held_groups": 4,
+    "separate_rocky_stream_exclusions": 5,
+    "new_version_or_release_created": false
+  },
+  "approved_observations": 58,
+  "coordinate_pairs": 58,
+  "bounded_nondetections": 2,
+  "coordinate_held_groups": 4,
+  "separate_rocky_stream_exclusions": 5,
+  "reviewed_observations_audit_statistics_map_unchanged": true,
+  "canonical_observations_unchanged_on_rebuild": true,
+  "processed_sha256": "15b82c5ed77fc3cda133c37d6157d297e2368322318320a43acce4ec043626f2",
+  "focused_tests_passed": 2,
+  "strict_metadata_check": "passed84records",
+  "strict_documentation_build": "passed",
+  "published_exports_unchanged": true,
+  "new_version_created": false
+}

@@ -1,5 +1,11 @@
 # Ely 2024 ground observations — issue65
 
+**58 observations approved for ingestion**, under the
+[7December2026 maintainer decision](https://github.com/jonschwenk/cusp/issues/65#issuecomment-7487487589):
+“Approved for ingestion; do not include the four coordinate-held groups.”
+The four missing-coordinate groups remain held, and the five rocky-stream
+groups remain separately excluded. Release clearance is `approved`.
+
 ## What “group” means — maintainer follow-up, 5 December 2026
 
 The original `Co-locatedSamples` dictionary says that a **single thaw
@@ -20,10 +26,9 @@ not two separately located depths to be combined.
 The four groups without any surveyed member stay held, and five rocky-stream
 groups remain excluded. The remaining **58 observations at 58 coordinate pairs**
 have individually supported measurement locations. The maintainer's conditional
-rejection of lumped independent observations therefore does not apply; however,
-the [request for clarification](https://github.com/jonschwenk/cusp/issues/65#issuecomment-7443041667)
-is not itself explicit ingestion approval. Clearance remains `needs_review`
-until that clarification has been reviewed.
+rejection of lumped independent observations therefore does not apply. The
+maintainer reviewed this clarification and subsequently approved the58
+supported observations while explicitly excluding the four coordinate holds.
 
 58 ground-measurement groups remain eligible:56 measured thaw depths and two bounded non-detections at 120 cm. Explicit co-located leaf sample IDs identify copies of one physical ground observation; the processor groups them once per date and joins an actual sample dGPS position. Shared positions of explicitly colocated samples are acceptable.
 
@@ -31,6 +36,6 @@ Four groups lack any surveyed colocated member and are held:one measured depth a
 
 The dictionary defines120 as greater than120 cm, represented with `pf_observed=0,obs_limit=120`,empty exact depths,and LB. Use the actual covariate dates; preserve GPS dates and horizontal precision separately.
 
-[Original ESS-DIVE/NGEE Arctic package](https://doi.org/10.15485/2341585) declares CC BY4.0. Original CSVs,dictionaries and metadata remain pinned and checked. Release clearance stays `needs_review`.
+[Original ESS-DIVE/NGEE Arctic package](https://doi.org/10.15485/2341585) declares CC BY4.0. Original CSVs,dictionaries and metadata remain pinned and checked. The maintainer approved the documented58-observation subset; this does not create an upstream license or publish a new CUSP version.
 
 Reproduce: `python data/Ely_2024/process_ely_2024.py`,then `python scripts/plot_source_review.py data/Ely_2024`. The audit accounts for all 67 groups. Current validation outputs show58 eligible groups; `pre_coordinate_rule_*` files preserve historical outputs. Revisit the four held groups if individual source GPS or documented geometry becomes available.

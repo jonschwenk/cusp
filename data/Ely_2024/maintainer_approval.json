@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-07",
+  "maintainer": "jonschwenk",
+  "issue": 65,
+  "comment_url": "https://github.com/jonschwenk/cusp/issues/65#issuecomment-7487487589",
+  "instruction": "Approved for ingestion; do not include the four coordinate-held groups.",
+  "release_clearance": "approved",
+  "approved_observations": 58,
+  "measured_thaw_depths": 56,
+  "bounded_nondetections": 2,
+  "coordinate_held_groups": 4,
+  "separate_rocky_stream_exclusions": 5,
+  "new_version_or_release_created": false
+}

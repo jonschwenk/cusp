@@ -1,10 +1,10 @@
 """
 metadata_schema_version = 1
 source_key = "Ely_2024"
-release_clearance = "needs_review"
+release_clearance = "approved"
 permission_basis = "public_repository_terms"
 original_author = "Codex"
-last_substantive_update = "2026-12-05"
+last_substantive_update = "2026-12-07"
 source_dataset = "Ely, Kim; Yang, Dedi; Anderson, Jeremiah; Serbin, Shawn; Rogers, Alistair (2024). Plant physiology, shrub size, thaw depth and soil water content, Seward Peninsula, Alaska, 2023. NGEE Arctic / ESS-DIVE. https://doi.org/10.15485/2341585"
 processing_assumptions = ["Group only explicitly listed Co-locatedSamples within each measurement date; verify group depths/site/date agree and retain one ground reading per physical colocated sample group.", "Dictionary defines 120 as greater than 120, represented as bounded non-detection with obs_limit=120, LB and exact depths blank.", "Exclude five rocky stream groups for unresolved depth reference. Hold four otherwise usable groups lacking any surveyed colocated member; a site median is not individual observation support."]
 temporal_handling = ["Parse the covariate measurement date, not leaf gas-exchange or GPS observation time. Preserve GPS date separately."]
@@ -12,7 +12,7 @@ spatial_handling = ["Join exact sample IDs to the original dGPS table, using the
 manual_steps = []
 known_limitations = ["58 groups retained: 56 measured depths and two 120-cm bounds. Four missing-GPS groups held, including three bounds and one measured depth. Five rocky-stream groups excluded. The 2023 campaign is distinct from earlier Seward Peninsula campaigns; no proximity deletions."]
 external_dependencies = ["Python standard library and pinned original covariates, dGPS table, dictionaries and package metadata."]
-notes = "Issue #65. CC BY 4.0 in ESS-DIVE package metadata. All original authors retained; scientific/release review pending."
+notes = "Issue #65. CC BY 4.0 in ESS-DIVE package metadata. All original authors retained. Maintainer approved ingestion on2026-12-07: https://github.com/jonschwenk/cusp/issues/65#issuecomment-7487487589. Exact decision: Approved for ingestion; do not include the four coordinate-held groups. The approved58 observations exclude those four groups and retain the five separate rocky-stream exclusions. No new CUSP version or release created."
 """
 import csv
 import hashlib
