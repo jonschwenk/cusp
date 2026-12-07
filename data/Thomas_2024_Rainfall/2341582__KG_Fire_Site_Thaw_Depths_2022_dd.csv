@@ -1,0 +1,8 @@
+Column_or_Row_Name,Unit,Definition,Column_or_Row_Name,Data_Type
+ID,N/A,name of ID,ID,string
+Active_layer_depth,centimeters,thickness of the active layer,Active_layer_depth,integer
+Date,yyyy-mm-dd,date of measurement,Date,string
+Plot,N/A,name of plot,Plot,string
+Latitude,decimal degrees,latitude of measurement,Latitude,float
+Longitude,decimal degrees,longitude of measurement,Longitude,float
+Notes,N/A,information regarding location of measurement within plot and topographic features,Notes,string

@@ -1,0 +1,778 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:ds="eml://ecoinformatics.org/dataset-2.2.0" xsi:schemaLocation="eml://ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" packageId="knb-lter-bnz.862.2" system="knb" scope="system">
+<access scope="document" order="allowFirst" authSystem="knb">
+<allow>
+<principal>uid=BNZ,o=EDI,dc=edirepository,dc=org</principal>
+<permission>all</permission>
+</allow>
+<allow>
+<principal>public</principal>
+<permission>read</permission>
+</allow>
+</access>
+<dataset>
+<shortName>knb-lter-bnz.862.2</shortName>
+<title>Decadal Impacts of Wildfire Fuel Reduction Treatments in Interior Alaska Boreal Forests: Active Layer Depth and Soil Thaw Measurements</title>
+<creator>
+<individualName>
+<givenName>Melissa</givenName>
+<givenName>A</givenName>
+<surName>Boyd</surName>
+</individualName>
+<!--No position recorded in Database ( pers/position when lead_contact=1 )-->
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society (Ecoss) PO Box 5620
+</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<!--No phone info in Database  ( pers/tel1, tel2 or cell when lead_contact=1 )-->
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>melissa.boyd@nau.edu
+</electronicMailAddress>
+<!--No personal web address info on file-->
+</creator>
+<creator>
+<individualName>
+<givenName>Xanthe</givenName>
+<surName>Walker</surName>
+</individualName>
+<!--No position recorded in Database ( pers/position when lead_contact=1 )-->
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society (Ecoss) PO Box 5620
+</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<!--No phone info in Database  ( pers/tel1, tel2 or cell when lead_contact=1 )-->
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>xanthe.walker@nau.edu</electronicMailAddress>
+<onlineUrl>https://ecoss.nau.edu/team/xanthe-walker/</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>Jennifer</givenName>
+<givenName>L</givenName>
+<surName>Barnes</surName>
+</individualName>
+<!--No position recorded in Database ( pers/position when lead_contact=1 )-->
+<!--No address recorded in database ( pers/address when lead_contact=1 )-->
+<!--No phone info in Database  ( pers/tel1, tel2 or cell when lead_contact=1 )-->
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<!--No email present on file  ( pers/email1 or email2 when lead_contact=1 )-->
+<!--No personal web address info on file-->
+</creator>
+<creator>
+<individualName>
+<givenName>Gerardo</givenName>
+<surName>Celis</surName>
+</individualName>
+<positionName>Postdoctoral Research Associate</positionName>
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society Center (ECOSS)  PO Box 5620</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">352-328-5031</phone>
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>gerardo.celis@nau.edu</electronicMailAddress>
+<onlineUrl>https://www2.nau.edu/schuurlab-p/Schaedel.html</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>Scott</givenName>
+<givenName>J</givenName>
+<surName>Goetz</surName>
+</individualName>
+<positionName>Senior Investigator</positionName>
+<address>
+<deliveryPoint>School of Informatics Computing and Cyber Systems 1295 S. Knoles Drive PO Box 5693</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">928-523-8903</phone>
+<phone phonetype="fax">928-523-2300</phone>
+<electronicMailAddress>Scott.Goetz@nau.edu</electronicMailAddress>
+<onlineUrl>https://nau.edu/siccs/faculty/scott-goetz/</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>Jill</givenName>
+<surName>Johnstone</surName>
+</individualName>
+<positionName>Senior Investigator</positionName>
+<address>
+<deliveryPoint>Department of Biology;  University of Saskatchewan;  112 Science Place</deliveryPoint>
+<city>Saskatoon</city>
+<administrativeArea>Saskatchewan</administrativeArea>
+<postalCode>S7N 5E2</postalCode>
+<country>Canada</country>
+</address>
+<phone phonetype="voice">(306) 966-4421</phone>
+<phone phonetype="fax">(306) 966-4461</phone>
+<electronicMailAddress>jfjohnstone@alaska.edu</electronicMailAddress>
+<onlineUrl>http://npelusask.weebly.com/</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>Nicholas</givenName>
+<givenName>Turner</givenName>
+<surName>Link</surName>
+</individualName>
+<positionName>PhD Student</positionName>
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society Center (ECOSS) 600 South Knoles Drive PO Box 5620</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<!--No phone info in Database  ( pers/tel1, tel2 or cell when lead_contact=1 )-->
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>ntl36@nau.edu</electronicMailAddress>
+<onlineUrl>https://ecoss.nau.edu/team/nick-link/</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>April</givenName>
+<givenName>M</givenName>
+<surName>Melvin</surName>
+</individualName>
+<!--No position recorded in Database ( pers/position when lead_contact=1 )-->
+<address>
+<deliveryPoint>National Academies of Sciences, Engineering, and Medicine, 500 5th St NW</deliveryPoint>
+<city>Washington
+</city>
+<administrativeArea>District of Columbia
+</administrativeArea>
+<postalCode>20001</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">202-334-2684
+</phone>
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>aprilmmelvin@gmail.com</electronicMailAddress>
+<!--No personal web address info on file-->
+</creator>
+<creator>
+<individualName>
+<givenName>Edward</givenName>
+<surName>Schuur</surName>
+</individualName>
+<positionName>Senior Investigator</positionName>
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society Center (ECOSS)  PO Box 5620</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">(928) 523-8344</phone>
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>Ted.Schuur@nau.edu</electronicMailAddress>
+<onlineUrl>https://www2.nau.edu/schuurlab-p/</onlineUrl>
+</creator>
+<creator>
+<individualName>
+<givenName>Michelle</givenName>
+<givenName>Cailin</givenName>
+<surName>Mack</surName>
+</individualName>
+<positionName>Principal Investigator</positionName>
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society Center (ECOSS)  PO Box 5620</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ</administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">(928) 523-9415
+</phone>
+<!--No fax info present in Database  ( pers/fax when lead_contact=1 )-->
+<electronicMailAddress>Michelle.Mack@nau.edu</electronicMailAddress>
+<onlineUrl>https://macklab.nau.edu/</onlineUrl>
+</creator>
+<creator>
+<organizationName>Bonanza Creek LTER</organizationName>
+<address>
+<deliveryPoint>Boreal Ecology Cooperative Research Unit </deliveryPoint>
+<deliveryPoint>University of Alaska Fairbanks</deliveryPoint>
+<deliveryPoint>P.O. Box 756780 </deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK</administrativeArea>
+<postalCode>99775</postalCode>
+<country>USA</country>
+</address>
+<phone phonetype="voice">907-474-6364</phone>
+<phone phonetype="fax">907-474-6251</phone>
+<electronicMailAddress>uaf-bnz-im-team@alaska.edu</electronicMailAddress>
+<onlineUrl>http://www.lter.uaf.edu</onlineUrl>
+<userId directory="https://ror.org/">https://ror.org/01nysf027</userId>
+</creator>
+<metadataProvider>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Data Manager</positionName>
+<address>
+<deliveryPoint>Boreal Ecology Cooperative Research Unit </deliveryPoint>
+<deliveryPoint>University of Alaska Fairbanks</deliveryPoint>
+<deliveryPoint>P.O. Box 756780 </deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK</administrativeArea>
+<postalCode>99775</postalCode>
+<country>USA</country>
+</address>
+<phone phonetype="voice">907-474-6364</phone>
+<phone phonetype="fax">907-474-6251</phone>
+<electronicMailAddress>uaf-bnz-im-team@alaska.edu</electronicMailAddress>
+<onlineUrl>http://www.lter.uaf.edu</onlineUrl>
+<userId directory="https://ror.org/">https://ror.org/01nysf027</userId>
+</metadataProvider>
+<!--No other people associated with this dataset found on file (pers/lastname/lead_contact=0)-->
+<pubDate>2026-02-19</pubDate>
+<abstract>
+<para>This dataset contains active layer (thaw depth) and soil surface measurements collected from fuel reduction treatment sites in Interior Alaska boreal forests located along the Interior Alaska road system. Data are provided at the site and subsite level for hand-thinned, shearbladed, and unmanaged stands. Observations correspond to sampling periods labeled (2012/2013) and 2018. Measurements were collected along transects and include thaw depth (cm), green moss depth (cm), and organic layer depth excluding green moss (cm), along with site and subsite identifiers, treatment type, sampling date, and sample type (core or field). These data were used in the associated manuscript to evaluate how fuel reduction treatments influenced active layer thickness and soil surface conditions approximately two decades after treatment.</para>
+</abstract>
+<keywordSet>
+<keyword>Alaska</keyword>
+<keyword>Interior Alaska</keyword>
+<keyword>boreal forests</keyword>
+<keyword>disturbance</keyword>
+<keyword>soils</keyword>
+<keyword>soil carbon</keyword>
+<keyword>soil nitrogen</keyword>
+<keyword>soil moisture</keyword>
+<keyword>soil temperature</keyword>
+<keyword>soil chemistry</keyword>
+<keyword>carbon cycling</keyword>
+<keyword>nitrogen cycling</keyword>
+<keyword>biogeochemistry</keyword>
+<keywordThesaurus>Soils</keywordThesaurus>
+</keywordSet>
+<intellectualRights>
+<section>
+<title>Data Use</title>
+<para>This work has been produced as part of the Long Term Ecological Research Program and data users should adhere to the Data Use Agreement of the Long Term Ecological Research Network. The consumer of these data (“Data User” herein) has an ethical obligation to cite it appropriately in any publication that results from its use. The Data User should realize that these data may be actively used by others for ongoing research and that coordination may be necessary to prevent duplicate publication. The Data User is urged to contact the authors of these data if any questions about methodology or results occur. Where appropriate, the Data User is encouraged to consider collaboration or coauthorship with the authors. The Data User should realize that misinterpretation of data may occur if used out of context of the original study. While substantial efforts are made to ensure the accuracy of data and associated documentation, complete accuracy of data sets cannot be guaranteed. All data are made available “as is.” The Data User should be aware, however, that data are updated periodically and it is the responsibility of the Data User to check for new versions of the data. The data authors and the repository where these data were obtained shall not be liable for damages resulting from any use or misinterpretation of the data. Thank you.</para>
+</section>
+<section>
+<title>Citation</title>
+<para>It is considered a matter of professional ethics to acknowledge the work of other scientists. Thus, the Data User should properly cite the Data Set in any publications or in the metadata of any derived data products that were produced using the Data Set. Citation should take the following general form: Creator(s), Year of Data Publication, Title of Dataset, Publisher, Dataset identifier, Dataset URL, Dataset DOI.  For Example:   Van Cleve, Keith; Chapin, F. Stuart; Ruess, Roger W. 2016. Bonanza Creek Experimental Forest: Hourly Temperature (sample, min, max) at 50 cm and 150 cm from 1988 to Present, Bonanza Creek LTER - University of Alaska Fairbanks. BNZ:1, http://www.lter.uaf.edu/data/data-detail/id/1. doi:10.6073/pasta/725db90d86686be13e6d6b2da5d61217.</para>
+</section>
+<section>
+<title>Acknowledgement</title>
+<para>The Data User should acknowledge any institutional support or specific funding awards referenced in the metadata accompanying this dataset in any publications where the Data Set contributed significantly to its content. Acknowledgements should identify the supporting party, the party that received the support, and any identifying information such as grant numbers. For example: Data are provided by the Bonanza Creek LTER, a partnership between the University of Alaska Fairbanks, and the U.S. Forest Service. Significant funding for collection of these data was provided by the National Science Foundation Long-Term Ecological Research program (NSF Grant numbers   DEB-2224776, DEB-1636476, DEB-1026415, DEB-0620579, DEB-0423442, DEB-0080609, DEB-9810217, DEB-9211769, DEB-8702629) and by the USDA Forest Service, Pacific Northwest Research Station (Agreement # RJVA-PNW-20-JV-11261932-018).</para>
+</section>
+<section>
+<title>Notification</title>
+<para>The Data User will notify the Data Set Contact when any derivative work or publication based on or derived from the Data Set is distributed.</para>
+</section>
+<section>
+<title>Collaboration</title>
+<para>The Data Set has been released in the spirit of open scientific collaboration. Data Users are thus strongly encouraged to consider consultation, collaboration and/or co-authorship with the Data Set Creator.</para>
+</section>
+<section>
+<title>Disclaimer</title>
+<para>While substantial efforts are made to ensure the accuracy of data and documentation contained in this Data Set, complete accuracy of data and metadata cannot be guaranteed. All data and metadata are made available in its present condition. The Data User holds all parties involved in the production or distribution of the Data Set harmless for damages resulting from its use or interpretation.</para>
+</section>
+<!--No additional acknowledgements found in database (datafile/intellectual_rights)-->
+</intellectualRights>
+<distribution id="distributionReference">
+<online>
+<url function="information">http://www.lter.uaf.edu/data/data-detail/id/862</url>
+</online>
+</distribution>
+<coverage>
+<geographicCoverage id="geoReference">
+<geographicDescription>Dataset geographic description information is unavailable. {datafile/geoCoverage is empty}</geographicDescription>
+<boundingCoordinates>
+<westBoundingCoordinate>-148.78</westBoundingCoordinate>
+<eastBoundingCoordinate>-144.97</eastBoundingCoordinate>
+<northBoundingCoordinate>64.96</northBoundingCoordinate>
+<southBoundingCoordinate>63.83</southBoundingCoordinate>
+</boundingCoordinates>
+</geographicCoverage>
+<temporalCoverage>
+<rangeOfDates>
+<beginDate>
+<calendarDate>2012-06-01</calendarDate>
+</beginDate>
+<endDate>
+<calendarDate>2018-09-01</calendarDate>
+</endDate>
+</rangeOfDates>
+</temporalCoverage>
+</coverage>
+<maintenance>
+<description>
+<section>
+<title>Status</title>
+<para>Completed</para>
+</section>
+</description>
+</maintenance>
+<contact>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Data Manager</positionName>
+<address>
+<deliveryPoint>Boreal Ecology Cooperative Research Unit </deliveryPoint>
+<deliveryPoint>University of Alaska Fairbanks</deliveryPoint>
+<deliveryPoint>P.O. Box 756780 </deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK</administrativeArea>
+<postalCode>99775</postalCode>
+<country>USA</country>
+</address>
+<phone phonetype="voice">907-474-6364</phone>
+<phone phonetype="fax">907-474-6251</phone>
+<electronicMailAddress>uaf-bnz-im-team@alaska.edu</electronicMailAddress>
+<onlineUrl>http://www.lter.uaf.edu</onlineUrl>
+</contact>
+<publisher>
+<organizationName>Bonanza Creek LTER</organizationName>
+<address>
+<deliveryPoint>Boreal Ecology Cooperative Research Unit </deliveryPoint>
+<deliveryPoint>University of Alaska Fairbanks</deliveryPoint>
+<deliveryPoint>P.O. Box 756780 </deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK</administrativeArea>
+<postalCode>99775</postalCode>
+<country>USA</country>
+</address>
+<phone phonetype="voice">907-474-6364</phone>
+</publisher>
+<pubPlace>Bonanza Creek LTER</pubPlace>
+<methods>
+<methodStep>
+<description>
+<section>
+<title>Experimental Design</title>
+<para>Soil organic layer depth and thaw depth were measured within treated (hand-thinned and shearbladed) and paired unmanaged black spruce-dominated reference stands in Interior Alaska. Sites were originally established in 2012 or 2013 and re-sampled in 2018. At most locations, two 20 m transects were established within each stand. Three smaller thinned areas followed a paired 9 x 9 m plot design with two 7 m transects per plot. Soil measurements were collected along these transects to compare treatment effects across sampling years.</para>
+</section>
+<section>
+<title>Methods</title>
+<para>FIELD:  At each sampling location, a 10 x 10 cm block of organic soil was cut using a knife and removed to the mineral soil or permafrost interface. Total soil organic layer (SOL) depth was measured from the soil surface, including moss, to the mineral soil or permafrost surface. Adjacent to each soil sampling point, late summer thaw depth (an index of active layer depth) was measured using a 2 m steel probe inserted vertically into the ground until resistance from ice or frozen soil was encountered. At thinned sites with 7 m transects, seedling density, SOL depth, and thaw depth were measured at two random locations along each transect.</para>
+</section>
+</description>
+</methodStep>
+<sampling>
+<studyExtent>
+<coverage>
+<temporalCoverage>
+<rangeOfDates>
+<beginDate>
+<calendarDate>2012-06-01</calendarDate>
+</beginDate>
+<endDate>
+<calendarDate>2018-09-01</calendarDate>
+</endDate>
+</rangeOfDates>
+</temporalCoverage>
+</coverage>
+</studyExtent>
+<samplingDescription>
+<section>
+<title>Sampling Frequency</title>
+<para>Measurements were collected during discrete field campaigns in 2012 or 2013 and re-sampled in 2018.</para>
+</section>
+</samplingDescription>
+</sampling>
+</methods>
+<project>
+<title>The Bonanza Creek LTER</title>
+<personnel id="VanCleveID">
+<individualName>
+<givenName>Keith</givenName>
+<surName>Van Cleve</surName>
+</individualName>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Lead Principal Investigator</positionName>
+<role>Principal Investigator</role>
+</personnel>
+<personnel id="ChapinID">
+<individualName>
+<givenName>F.S.</givenName>
+<givenName>Stuart</givenName>
+<surName>Chapin</surName>
+</individualName>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Lead Principal Investigator</positionName>
+<address>
+<deliveryPoint>Department of Biology and Wildlife;  Institute of Arctic Biology:  University of Alaska Fairbanks 193 Arctic Health P.O. Box 757000</deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK </administrativeArea>
+<postalCode>99775</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">(907) 455-6408</phone>
+<phone phonetype="fax">(907) 474-6967</phone>
+<electronicMailAddress>terry.chapin@alaska.edu</electronicMailAddress>
+<onlineUrl>http://terrychapin.org/</onlineUrl>
+<role>Principal Investigator</role>
+</personnel>
+<personnel id="RuessID">
+<individualName>
+<givenName>Roger</givenName>
+<givenName>W.</givenName>
+<surName>Ruess</surName>
+</individualName>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Lead Principal Investigator</positionName>
+<address>
+<deliveryPoint>Institute of Arctic Biology  University of Alaska Fairbanks P.O. Box 757000</deliveryPoint>
+<city>Fairbanks</city>
+<administrativeArea>AK </administrativeArea>
+<postalCode>99775-0180</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">(907) 474-7153</phone>
+<phone phonetype="fax">(907) 474-6967</phone>
+<electronicMailAddress>rwruess@alaska.edu</electronicMailAddress>
+<onlineUrl>http://www.iab.uaf.edu/~roger_ruess/</onlineUrl>
+<role>Principal Investigator</role>
+</personnel>
+<personnel id="MackID">
+<individualName>
+<givenName>Michelle</givenName>
+<givenName>Cailin</givenName>
+<surName>Mack</surName>
+</individualName>
+<organizationName>Bonanza Creek LTER</organizationName>
+<positionName>Lead Principal Investigator</positionName>
+<address>
+<deliveryPoint>Northern Arizona University: Ecosystem Science and Society Center (ECOSS) PO Box 5620</deliveryPoint>
+<city>Flagstaff</city>
+<administrativeArea>AZ </administrativeArea>
+<postalCode>86011</postalCode>
+<country>United States</country>
+</address>
+<phone phonetype="voice">(928) 523-9415</phone>
+<electronicMailAddress>Michelle.Mack@nau.edu</electronicMailAddress>
+<onlineUrl>https://macklab.nau.edu/</onlineUrl>
+<role>Principal Investigator</role>
+</personnel>
+<funding>
+<para>NSF Grant numbers  DEB-2224776, DEB-1636476, DEB-1026415, DEB-0620579, DEB-0423442, DEB-0080609, DEB-9810217, DEB-9211769, DEB-8702629</para>
+<para>USDA Forest Service, Pacific Northwest Research Station (Agreement # RJVA-PNW-20-JV-11261932-018)</para>
+</funding>
+</project>
+<dataTable>
+<entityName>862_Melvin_Boyd_SoilThaw_GC.csv</entityName>
+<entityDescription>Measurements of post-treatment seedling density, recruitment, and regeneration dynamics across fuel reduction treatments in Interior Alaska boreal forests.</entityDescription>
+<physical>
+<objectName>862_Melvin_Boyd_SoilThaw_GC.csv</objectName>
+<dataFormat>
+<textFormat>
+<numHeaderLines>1</numHeaderLines>
+<recordDelimiter>\n</recordDelimiter>
+<physicalLineDelimiter>\n</physicalLineDelimiter>
+<attributeOrientation>column</attributeOrientation>
+<simpleDelimited>
+<fieldDelimiter>,</fieldDelimiter>
+<quoteCharacter>"</quoteCharacter>
+</simpleDelimited>
+</textFormat>
+</dataFormat>
+<distribution>
+<online>
+<url function="download">http://www.lter.uaf.edu/php/download_data.php?f=/ascii/files/862_Melvin_Boyd_SoilThaw_GC.csv</url>
+</online>
+</distribution>
+</physical>
+<attributeList>
+<attribute>
+<attributeName>Site_old</attributeName>
+<attributeLabel>Site_old</attributeLabel>
+<attributeDefinition>full site name</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>full site name</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Site</attributeName>
+<attributeLabel>Site</attributeLabel>
+<attributeDefinition>site abbreviation</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>site abbreviation</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Subsite</attributeName>
+<attributeLabel>Subsite</attributeLabel>
+<attributeDefinition>old subsite code</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>old subsite code</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Treatment.Type</attributeName>
+<attributeLabel>Treatment.Type</attributeLabel>
+<attributeDefinition>Type of treatment for plot (shearblade, masticated, unmanaged)</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>Type of treatment for plot (shearblade, masticated, unmanaged)</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Sample.Name</attributeName>
+<attributeLabel>Sample.Name</attributeLabel>
+<attributeDefinition>full sample name</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>full sample name</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Year</attributeName>
+<attributeLabel>Year</attributeLabel>
+<attributeDefinition>year sampled</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>year sampled</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Transect..</attributeName>
+<attributeLabel>Transect..</attributeLabel>
+<attributeDefinition>transect number</attributeDefinition>
+<storageType>integer</storageType>
+<measurementScale>
+<ratio>
+<unit>
+<customUnit>count</customUnit>
+</unit>
+<numericDomain>
+<numberType>real</numberType>
+<!--No minimum value recorded in database (datafilevaribles/minvalid)-->
+</numericDomain>
+</ratio>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Sampled.Location.on.Transect..m.</attributeName>
+<attributeLabel>Sampled.Location.on.Transect..m.</attributeLabel>
+<attributeDefinition>location on transect where sampled</attributeDefinition>
+<storageType>integer</storageType>
+<measurementScale>
+<ratio>
+<unit>
+<standardUnit>meter</standardUnit>
+</unit>
+<numericDomain>
+<numberType>real</numberType>
+<!--No minimum value recorded in database (datafilevaribles/minvalid)-->
+</numericDomain>
+</ratio>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Date.sampled</attributeName>
+<attributeLabel>Date.sampled</attributeLabel>
+<attributeDefinition>date sampled</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>date sampled</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Sample.type..core.or.field.</attributeName>
+<attributeLabel>Sample.type..core.or.field.</attributeLabel>
+<attributeDefinition>Type of sample collected</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>Type of sample collected</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+<attribute>
+<attributeName>Thaw.depth..cm.</attributeName>
+<attributeLabel>Thaw.depth..cm.</attributeLabel>
+<attributeDefinition>active layer depth (cm)</attributeDefinition>
+<storageType>float</storageType>
+<measurementScale>
+<ratio>
+<unit>
+<standardUnit>centimeter</standardUnit>
+</unit>
+<numericDomain>
+<numberType>real</numberType>
+<!--No minimum value recorded in database (datafilevaribles/minvalid)-->
+</numericDomain>
+</ratio>
+</measurementScale>
+<missingValueCode>
+<code>NA</code>
+<codeExplanation>Missing Value</codeExplanation>
+</missingValueCode>
+</attribute>
+<attribute>
+<attributeName>Green.moss.depth..cm.</attributeName>
+<attributeLabel>Green.moss.depth..cm.</attributeLabel>
+<attributeDefinition>green moss depth (cm)</attributeDefinition>
+<storageType>float</storageType>
+<measurementScale>
+<ratio>
+<unit>
+<standardUnit>centimeter</standardUnit>
+</unit>
+<numericDomain>
+<numberType>real</numberType>
+<!--No minimum value recorded in database (datafilevaribles/minvalid)-->
+</numericDomain>
+</ratio>
+</measurementScale>
+<missingValueCode>
+<code>NA</code>
+<codeExplanation>Missing Value</codeExplanation>
+</missingValueCode>
+</attribute>
+<attribute>
+<attributeName>organic.layer.depth.excluding.green.moss..cm.</attributeName>
+<attributeLabel>organic.layer.depth.excluding.green.moss..cm.</attributeLabel>
+<attributeDefinition>total SOL depth (cm)</attributeDefinition>
+<storageType>float</storageType>
+<measurementScale>
+<ratio>
+<unit>
+<standardUnit>centimeter</standardUnit>
+</unit>
+<numericDomain>
+<numberType>real</numberType>
+<!--No minimum value recorded in database (datafilevaribles/minvalid)-->
+</numericDomain>
+</ratio>
+</measurementScale>
+<missingValueCode>
+<code>NA</code>
+<codeExplanation>Missing Value</codeExplanation>
+</missingValueCode>
+</attribute>
+<attribute>
+<attributeName>Notes</attributeName>
+<attributeLabel>Notes</attributeLabel>
+<attributeDefinition>notes</attributeDefinition>
+<storageType>string</storageType>
+<measurementScale>
+<nominal>
+<nonNumericDomain>
+<textDomain>
+<definition>notes</definition>
+</textDomain>
+</nonNumericDomain>
+</nominal>
+</measurementScale>
+<!--No missing value/character in database (datafilevarible/errorcode)-->
+</attribute>
+</attributeList>
+</dataTable>
+<otherEntity id="SERDP_Boyd_Site_Cooridnates.csv">
+<entityName>SERDP_Boyd_Site_Cooridnates.csv</entityName>
+<entityDescription>Spatial and experimental design metadata describing site locations, treatments, and structural attributes for the SERDP fuel reduction study in Interior Alaska boreal forests.</entityDescription>
+<physical>
+<objectName>SERDP_Boyd_Site_Cooridnates.csv</objectName>
+<dataFormat>
+<externallyDefinedFormat>
+<formatName>CSV FILE</formatName>
+</externallyDefinedFormat>
+</dataFormat>
+<distribution>
+<online>
+<url function="download">http://www.lter.uaf.edu/php/download_data.php?f=/ascii/supplementaryFiles/SERDP_Boyd_Site_Cooridnates.csv</url>
+</online>
+</distribution>
+</physical>
+<entityType>CSV FILE</entityType>
+</otherEntity>
+<otherEntity id="2560_Boyd_Walker_2023.pdf">
+<entityName>2560_Boyd_Walker_2023.pdf</entityName>
+<entityDescription>Boyd, M.A., X.J. Walker, J.L. Barnes, G. Celis, S.J. Goetz, J.F. Johnstone, N.T. Link, A.M. Melvin, L. Saperstein, E.A.G. Schuur, M.C. Mack. 2023. Decadal impacts of wildfire fuel reduction treatments on ecosystem characteristics and fire behavior in alaskan boreal forests. Forest Ecology and Management 546. doi: 10.1016/j.foreco.2023.121347</entityDescription>
+<physical>
+<objectName>2560_Boyd_Walker_2023.pdf</objectName>
+<dataFormat>
+<externallyDefinedFormat>
+<formatName>PDF FILE</formatName>
+</externallyDefinedFormat>
+</dataFormat>
+<distribution>
+<online>
+<url function="download">http://www.lter.uaf.edu/php/download_data.php?f=/ascii/supplementaryFiles/2560_Boyd_Walker_2023.pdf</url>
+</online>
+</distribution>
+</physical>
+<entityType>PDF FILE</entityType>
+</otherEntity>
+</dataset>
+<additionalMetadata>
+ <metadata>
+ <unitList>
+<unit id="count"/>
+</unitList>
+ </metadata>
+ </additionalMetadata>
+</eml:eml>

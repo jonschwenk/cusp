@@ -1,0 +1,250 @@
+[
+  {
+    "file": "1523635__Barrow_2017_ZPW_Deployment_dGPS_Locations.csv",
+    "sha256": "24774b632afad3e090ed9958718e5b5aa996677843870a636a2d7053f2af4126",
+    "bytes": 4215,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-d8c017666e2dc20-20240827T171746155540",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523635__Barrow_2017_ZPW_Deployment_dGPS_Locations.kml",
+    "sha256": "e5f9f0f9442e57b55d12307106e213d1797d1d1d9e801bf53b84337ccf3367f9",
+    "bytes": 3081,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2ec7e84615996d4-20240827T171747416537",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523635__Barrow_2017_ZPW_Deployment_dGPS_Locations.xlsx",
+    "sha256": "603edf5492ba8d2de553b013d87f34a93bb6d2bfcf26e2855ef8eaee31e4b222",
+    "bytes": 11687,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-bbce0bed655f821-20240827T171749564761",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523635__ZPW thaw depth.csv",
+    "sha256": "2602918d6d6c7bba91bfc0bffc43fe667eef13b82718b960203466a5cfb2db30",
+    "bytes": 15046,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fe53876c22f0d74-20240827T171751018173",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523635__ZPW thaw depth.xlsx",
+    "sha256": "dc6f0f6f025c090bf23a0abd1759b67e6ace9f377e9a23e9819cb1e08d99edcd",
+    "bytes": 20581,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-74f1214870873ba-20240827T171753263491",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__Barrow_2018_ZPW_Deployment_dGPS_Locations.kmz",
+    "sha256": "12052dc084ad6532691cfae4159761657feeb2e576ce00c613f88f2de26cde50",
+    "bytes": 3507,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f47e320eb596f15-20240827T181452955358",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__NGA159.Barrow_2018_ZPW_dGPS.csv",
+    "sha256": "c4c26b5f0f17d21cd7e8687e75563db0df492723de7501617b2020ae55ecdde3",
+    "bytes": 5911,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-edd30c881b07093-20240827T181455004775",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__NGA159.Barrow_2018_ZPW_dGPS.xlsx",
+    "sha256": "81fbcb0b9a2a7cec5414c6bc77f387b4b6d7d559825bf2fc45bd2138a8944cf3",
+    "bytes": 99331,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f9c98014dae942d-20240827T181456529085",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__ZPW_thaw_depth_2018.csv",
+    "sha256": "44b703126272365c83a54b0f2cd2ef936c324d23f4f6556bb00e537571ed7793",
+    "bytes": 17158,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-f4913a94af1f67d-20240913T174112029",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__ZPW_thaw_depth_2018.xlsx",
+    "sha256": "ed3b8c7a016c18066b684e45938531f2103774f548a0d5bafda6ea3bc291a942",
+    "bytes": 23780,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8b027c438e9a812-20240827T181458971700",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1523844__ZPW_thaw_depth_2018_info.csv",
+    "sha256": "3021dac4ba661b3b31ab3685c8d78030e051fa60d12d39f1e0d1ee59df995255",
+    "bytes": 1946,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-c4bf4a08c76d658-20240913T174112036",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__NGA201_flmd.csv",
+    "sha256": "40ac9a3efb76f24d7e3480e4370a629bf9acfda1171ea8a73b79c469d222f2c2",
+    "bytes": 989,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-66af2a453b5e6a1-20240828T222333656",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__ZPW_dGPS_2019.csv",
+    "sha256": "7cd6a9a16bdb4a6dc276aaa177838f6167584bbbed788ca7e2271f5b17218456",
+    "bytes": 5467,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6ffa840db17745b-20240828T221804293",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__ZPW_dGPS_dd.csv",
+    "sha256": "c4b97c942a9b8f97669c50538d13ebe6a4737d43cae6c29d17cce5c58bf65c35",
+    "bytes": 1192,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-313b02ff7f854b6-20240828T222101285",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__ZPW_dGPS_elevations_2019.csv",
+    "sha256": "d7ca705102da71b80550414d39ba2dca162b076e71922df4c57968bb5b2c5815",
+    "bytes": 1798,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e015b6d5247d748-20240828T221804300",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__ZPW_thaw_dd.csv",
+    "sha256": "71ecc1c3584cabc0289b82ed46775c84ffebaa0abb2768e614c7b0b2984f14e5",
+    "bytes": 673,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8efe492f754b473-20240828T221744866",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1887568__ZPW_thaw_depth_2019.csv",
+    "sha256": "b2c931e2a077113f0ad8d572d81ccacade2b517f62f7f9de215d09e6fc42ba01",
+    "bytes": 17251,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-a58172e97191538-20240828T221744862",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1886061__NGA290_flmd.csv",
+    "sha256": "7f8bee834a4c0dc2c512b5c48ce443a76fceddbbbb3a76a94aa05dab3bb6050b",
+    "bytes": 787,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-59fd63b87544e78-20240913T172154678",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1886061__ZPW_dGPS_2021.csv",
+    "sha256": "6d3e33754f720c7d09fa83df6a847f34b822835e8eaf8121efc3a4e1b5f6aeb6",
+    "bytes": 3669,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-b0afce4554b74f7-20240826T210054228963",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1886061__ZPW_dGPS_dd.csv",
+    "sha256": "8f18d1a3db7b0c8e8426201af966a549e8a8b32ac0657bc2daa7189d0275a79b",
+    "bytes": 1264,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-53d1863cb8a24d3-20240917T160114267",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1886061__ZPW_thaw_dd.csv",
+    "sha256": "71ecc1c3584cabc0289b82ed46775c84ffebaa0abb2768e614c7b0b2984f14e5",
+    "bytes": 673,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-90f46f2752c67ff-20240826T210100120229",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1886061__ZPW_thaw_depth_2021.csv",
+    "sha256": "c70376a8d28156d8662aab7f33fbf80071dbf5b6c19866a39124da1d99c12d24",
+    "bytes": 17238,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8a4ca62175d66a0-20240826T210101522715",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1784757__2018_ZPW_ORNL_EnvironmentObservations.csv",
+    "sha256": "779971a8d8653a2d48e58e1596c36a64f88140387968f09e21a96b5f71c12938",
+    "bytes": 3693,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-51edde8a014caaa-20230630T222922098519",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1784757__2018_ZPW_ORNL_ThawDepth.csv",
+    "sha256": "decb66cfa450824ffe18051135fd6abdd9815c3ab3ddb7bcd7b84f2d68fc868f",
+    "bytes": 1957,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-166b3bae5d95a44-20230630T222923342735",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1784757__NGEE User Guide 15N Uptake Experimental Data Environmental Observations and Thaw depth.pdf",
+    "sha256": "701e7b9d526a47556dfd5f4af8bf9f7ba266c98beaf5d93db27a6a0ff8feb9c8",
+    "bytes": 600656,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-57df61834d2bb55-20230630T222923804372",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1784757__NGEE User Guide 15N Uptake Experimental Data Environmental Observations and Thaw depth.txt",
+    "sha256": "85687fda365987a01d0d0e5c46828ad2bfa20b314c3613345a0b7617c39722ca",
+    "bytes": 17789,
+    "url": "https://data.ess-dive.lbl.gov/view/doi:10.5440/1784757",
+    "retrieved": "2026-12-02",
+    "note": "Original benchmark cache; txt files are source PDF extraction companions."
+  },
+  {
+    "file": "package_1523635.json",
+    "sha256": "a7685ec763c61a86ad1b419d33371cc223ef99bea7051246699c707990b10776",
+    "bytes": 6986,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-19989081e9a2b51-20240828T231907400",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  },
+  {
+    "file": "package_1523844.json",
+    "sha256": "fc1fab78128fed5db362c02aaf762356793f10c5040749c636e258b1335e6f5b",
+    "bytes": 7187,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-e2e923501772f9e-20240913T174432427",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  },
+  {
+    "file": "package_1887568.json",
+    "sha256": "0f2b1ec5eb0be305175e9f96fbc088f3dd31eb785dbca86c8c1d9b0c8ad95e36",
+    "bytes": 7547,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-e7d943d40a67bf2-20240828T222438365",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  },
+  {
+    "file": "package_1886061.json",
+    "sha256": "c989925c1e8d613a6a1ca4d26ba3e58909e335735c9973e04491f158f5d01deb",
+    "bytes": 7329,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-5b11ec3ed8d8efc-20240917T160146055",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  },
+  {
+    "file": "package_1784757.json",
+    "sha256": "2175310f8d03c11668970554daf2cff6ea6a7a37a58132fade22065bbed61986",
+    "bytes": 10642,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-50521ba1f9f14dc-20241009T191723124",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

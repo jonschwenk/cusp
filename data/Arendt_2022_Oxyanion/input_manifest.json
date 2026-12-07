@@ -1,0 +1,42 @@
+[
+  {
+    "file": "1544779__Barrow_2016-2017_User_Guidance_20220613.pdf",
+    "sha256": "3aff8a26db2f62e18dc6207f8378995590029f5f8a4fdbf34f30ee9d50357484",
+    "bytes": 260373,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-7cc6ea873acb31c-20240926T192620862684",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1544779__Barrow_2016-2017_User_Guidance_20220613.txt",
+    "sha256": "d48078ce7a57e179e0a889e9d12598713fa078abcdcf477dad568a306436b52a",
+    "bytes": 10748,
+    "url": "https://data.ess-dive.lbl.gov/view/doi:10.5440/1544779",
+    "retrieved": "2026-12-02",
+    "note": "Original benchmark cache; txt files are source PDF extraction companions."
+  },
+  {
+    "file": "1544779__Barrow_Oxyanion_Hydrochemistry_Summer_2016.csv",
+    "sha256": "a22993b224567143bdb99c9b9acf02f1acb8de59b738c2dff3d7d24480447984",
+    "bytes": 9370,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fac3e1f84c0468a-20240926T192618137872",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1544779__Barrow_Oxyanion_Hydrochemistry_Summer_2017.csv",
+    "sha256": "dfd5dfa6e2c838935a92bfb152d4eb091fa5df399163f79ff00b1ea37619de4d",
+    "bytes": 15219,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2f9a01888731420-20240926T192619655934",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "package_1544779.json",
+    "sha256": "1afc943c0a6bc7dfe007b9593889bda33b3d058b7f701886a9fcf7c4249b5a61",
+    "bytes": 7640,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-10bdff71802281c-20241028T193019161",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

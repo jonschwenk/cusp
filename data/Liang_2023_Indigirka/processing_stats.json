@@ -1,0 +1,21 @@
+{
+  "source": "Liang_2023_Indigirka",
+  "raw_rows": 212,
+  "eligible_observations": 0,
+  "held_observations": 212,
+  "eligible_coordinate_pairs": 0,
+  "decisions": {
+    "held_missing_individual_tree_or_transect_position": 212
+  },
+  "duplicate_rows_removed": 0,
+  "source_date_min": "2010-07-14",
+  "source_date_max": "2013-08-02",
+  "source_site_coordinate_pairs": 4,
+  "methods": {
+    "Leveling measurement": 173,
+    "Published data": 24,
+    "Soil sampling": 15
+  },
+  "date_range_rows": 18,
+  "exactly_repeated_source_rows": 129
+}

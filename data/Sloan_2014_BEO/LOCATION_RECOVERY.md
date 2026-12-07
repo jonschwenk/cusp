@@ -1,0 +1,5 @@
+The vegetation-location table documents four dGPS corners for each of 48 physical 1 × 1 m vegetation plots. Its dictionary explicitly specifies NAD83, UTM zone 4, survey 29 September 2012; vertical NAVD 88 is irrelevant to the horizontal conversion. The processor averages the four corners in the source metric CRS(EPSG26904), then transforms to WGS 84. The published probe protocol averages five measurements around each small plot margin, so the position supports that local mean. A vegetation-plot center is not being substituted for a whole polygon or a transect.
+
+The raw table contains 60 missing−9999 entries and 2 malformed−99999 entries. All 62 remain nonmeasurements. The mean thaw depths are referenced to the top of green moss; where flooded, researchers felt for the submerged soil surface. No standing-water depth is added to thaw depth.
+
+[Original package](https://data.ess-dive.lbl.gov/view/doi:10.5440/1121134). Original dates start 16 June 2012 despite package start 18 June. Geometry survey dates are not observation dates. No required named file remains inaccessible.

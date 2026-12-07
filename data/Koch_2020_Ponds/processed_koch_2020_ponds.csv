@@ -1,0 +1,12 @@
+source,site_id,lat,lon,date,pf_observed,thaw_depth,pf_depth,obs_limit,method,quality_flag_coord_source_flagged,quality_flag_pf_state_assumed,quality_flag_lower_bound_absence,source_raw_row,source_site,source_landscape,source_description,source_refusal_cm,source_permeameter_screen_depth_cm
+Koch_2020_Ponds,ATQ206__14,70.423314,-156.999416,2016-08-02,1,85.0,,,tp,True,True,False,14,ATQ206,Sandy Bluff,Sand & silt,85,31
+Koch_2020_Ponds,ATQ206__16,70.423363,-156.999865,2016-08-02,1,46.0,,,tp,True,True,False,16,ATQ206,High-Centered Polygon near bluff,Fine organics with sand,46,30
+Koch_2020_Ponds,ATQ206__17,70.423062,-156.99941,2016-08-02,1,30.0,,,tp,True,True,False,17,ATQ206,Lake edge marsh,Moss/grass and organics,30,17
+Koch_2020_Ponds,ATQ201__18,70.333352,-156.82,2016-08-02,1,66.0,,,tp,True,True,False,18,ATQ201,Sandy Bluff,Sand,66,29
+Koch_2020_Ponds,ATQ200__20,70.459995,-156.933753,2016-08-04,1,34.0,,,tp,True,True,False,20,ATQ200,High-Centered Polygon,"Dark, organic soil, a bit of vf sand",34,
+Koch_2020_Ponds,ATQ200__21,70.460294,-156.935003,2016-08-04,0,,,120.0,tp,True,False,True,21,ATQ200,Sand bluff slope,"vf orange sand, bit of silt",>120,29
+Koch_2020_Ponds,ATQ200__22,70.460234,-156.934796,2016-08-04,1,47.0,,,tp,True,True,False,22,ATQ200,Lower on bluff slope,"vf sand, little silt, high moisture content",47,21
+Koch_2020_Ponds,ATQ200__23,70.459837,-156.933507,2016-08-04,1,28.0,,,tp,True,True,False,23,ATQ200,High-Centered Polygon,"Fine, dark mixture of mineral and organics",28,18
+Koch_2020_Ponds,RDC311__24,69.99179,-156.696433,2016-08-03,1,51.0,,,tp,True,True,False,24,RDC311,Lake edge marsh towards slope,silt to very fine sand,51,
+Koch_2020_Ponds,RDC311__25,69.991677,-156.697874,2016-08-03,1,42.0,,,tp,True,True,False,25,RDC311,Grassy trough on slope,silt to very fine sand,42,30
+Koch_2020_Ponds,RDC309__27,70.025,-156.55,2016-08-03,1,31.0,,,tp,True,True,False,27,RDC309,Bluff on E. side of lake,Fine grained mineral,31,23

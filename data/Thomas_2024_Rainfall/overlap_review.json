@@ -1,0 +1,19 @@
+{
+  "baseline_count": 84711,
+  "baseline_sha256": "bb1da06df3f8ed050b7f0ce0cc8ec25bfdcad4b23536ab2dcf3594646d6e05fc",
+  "native_allfields_sha256": "32f6ae20db692ec9d78ec5215f706e7e2001d7388346c4164c9b7b7ba4cddf05",
+  "near_5km_count": 234,
+  "near_5km_sources": {
+    "Moore_et_al_2025": 188,
+    "Talucci_2024": 24,
+    "CALM": 22
+  },
+  "same_day_within10m_pairs": 0,
+  "same_year_within10m_pairs": 0,
+  "native_provenance_literal_hits": {
+    "2341582": 0,
+    "Thomas": 0
+  },
+  "retention_rule": "No records removed by spatial proximity. Compare source experiment IDs, actual dates and values with canonical and native all-fields records. Different visits and distinct manipulated experiments remain distinct.",
+  "removed_cross_source": 0
+}

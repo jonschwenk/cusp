@@ -1,0 +1,34 @@
+{
+  "source": "Welch_2025_CiPEHR",
+  "raw_rows": 15903,
+  "eligible_observations": 15816,
+  "held_observations": 87,
+  "eligible_coordinate_pairs": 48,
+  "decisions": {
+    "eligible_reported_plot_mean": 15816,
+    "held_endpoint_or_value_ambiguity": 66,
+    "held_mean_bound_representation_review": 17,
+    "held_conflicting_same_plot_date": 2,
+    "held_zero_endpoint_ambiguity": 1,
+    "held_unexplained_numeric_note": 1
+  },
+  "duplicate_rows_removed": 0,
+  "date_min": "2009-05-07",
+  "date_max": "2025-10-23",
+  "distinct_dates": 353,
+  "presence_count": 15816,
+  "bounded_nondetection_count": 0,
+  "thaw_depth_min_cm": 0.5,
+  "thaw_depth_max_cm": 330.75,
+  "held_source_mean_bounds": 17,
+  "recent2019_2025_raw_rows": 6305,
+  "recent2019_2025_eligible_rows": 6218,
+  "earlier2009_2018_eligible_rows": 9598,
+  "held_reasons": {
+    "held_endpoint_or_value_ambiguity": 66,
+    "held_mean_bound_representation_review": 17,
+    "held_conflicting_same_plot_date": 2,
+    "held_zero_endpoint_ambiguity": 1,
+    "held_unexplained_numeric_note": 1
+  }
+}

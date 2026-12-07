@@ -1,0 +1,21 @@
+{
+  "observations": 44,
+  "coordinate_pairs": 42,
+  "date_min": "2023-08-15",
+  "date_max": "2024-08-19",
+  "dates": [
+    "2023-08-15",
+    "2023-08-16",
+    "2023-08-20",
+    "2024-08-19"
+  ],
+  "thaw_min_cm": 39.0,
+  "thaw_median_cm": 70.5625,
+  "thaw_max_cm": 104.5,
+  "audit_rows": 55,
+  "decisions": {
+    "retained_point": 44,
+    "missing_depth": 9,
+    "held_inconsistent_individual_coordinate": 2
+  }
+}

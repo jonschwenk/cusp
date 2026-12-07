@@ -1,0 +1,77 @@
+{
+  "baseline_rows": 84711,
+  "baseline_sha256": "bb1da06df3f8ed050b7f0ce0cc8ec25bfdcad4b23536ab2dcf3594646d6e05fc",
+  "baseline_includes": {
+    "Ely_2024": 58,
+    "Moore_et_al_2025": 20278
+  },
+  "same_date_within10m": [],
+  "same_year_within10m": [],
+  "native_source_proximity_diagnostics": {
+    "Natali_2023": {
+      "canonical_count": 2865,
+      "nearest_distance_m": 1386.6206304516325,
+      "nearest_site_id": "Natali_2023_EML_T3_L0",
+      "nearest_baseline_date": "2017-06-09",
+      "candidate_nearest_site_id": "A_F1_P8"
+    },
+    "ViPER_2018": {
+      "canonical_count": 4820,
+      "nearest_distance_m": 1315.7511292153602,
+      "nearest_site_id": "ViPER_2015_S24_T3_L20",
+      "nearest_baseline_date": "2015-08-08",
+      "candidate_nearest_site_id": "A_F1_P8"
+    },
+    "Moore_et_al_2025": {
+      "canonical_count": 20278,
+      "nearest_distance_m": 30.83203450126573,
+      "nearest_site_id": "Eight_Mile_Lake-CiPEHR_Eight Mile Lake",
+      "nearest_baseline_date": "2022-08-24",
+      "candidate_nearest_site_id": "B_F3_P2"
+    },
+    "Ely_2024": {
+      "canonical_count": 58,
+      "nearest_distance_m": 756608.5414613081,
+      "nearest_site_id": "BNL14320",
+      "nearest_baseline_date": "2023-07-19",
+      "candidate_nearest_site_id": "A_F1_P8"
+    },
+    "Hanston_etal_2024": {
+      "canonical_count": 546,
+      "nearest_distance_m": 750821.3631196183,
+      "nearest_site_id": "Kougarok_MM82",
+      "nearest_baseline_date": "2022-07-23",
+      "candidate_nearest_site_id": "A_F1_P8"
+    },
+    "CALM": {
+      "canonical_count": 3697,
+      "nearest_distance_m": 74873.46079097321,
+      "nearest_site_id": "CALM_U57",
+      "nearest_baseline_date": "2014-09-01",
+      "candidate_nearest_site_id": "B_F4_P7"
+    },
+    "Barrow_CALM_U1": {
+      "canonical_count": 1353,
+      "nearest_distance_m": 881491.1422252095,
+      "nearest_site_id": "U1_P1",
+      "nearest_baseline_date": "1962-08-01",
+      "candidate_nearest_site_id": "B_F4_P7"
+    },
+    "Pastick": {
+      "canonical_count": 7928,
+      "nearest_distance_m": 4262.9729061744665,
+      "nearest_site_id": "Denali6_Projected_Albers",
+      "nearest_baseline_date": "1998-07-24",
+      "candidate_nearest_site_id": "B_F3_P8"
+    },
+    "Seward": {
+      "canonical_count": 870,
+      "nearest_distance_m": 756140.3039126677,
+      "nearest_site_id": "KG",
+      "nearest_baseline_date": "2019-08-15",
+      "candidate_nearest_site_id": "A_F1_P8"
+    }
+  },
+  "removed_proven_republished_copies": 0,
+  "rule": "Proximity alone is never a deletion rule. Same-date10m comparison is a diagnostic; physical site/plot/transect identities and source visit dates determine identity. No proven republished event found."
+}

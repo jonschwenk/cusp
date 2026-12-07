@@ -1,0 +1,240 @@
+
+PDF PAGE 1
+Last update: November 15, 2018 
+1 
+ 
+NGEE Arctic Tram:  Periodic Soil Moisture, 
+Temperature, and Thaw Depth Measurements 
+across Polygonal Tundra, Barrow, Alaska, 2014-
+2015 
+ 
+Record_id: NGA167 
+ 
+Review and follow the current NGEE Data and Fair-Use Policies prior to 
+using these data (http://ngee-arctic.ornl.gov/content/ngee-arctic-data-management-policies-and-
+plans). 
+ 
+ 
+Summary: 
+ 
+Manual measurements of soil moisture, temperature, and thaw depth were collected in the 
+footprint of the NGEE Arctic Tram starting 2014-07-20 and continuing through 2015-07-16. 
+There were 10 periodic sampling events.  
+ 
+These measurements were collected under the Tram observational platform.  Probes were 
+inserted into ground beneath the track closest to Tram sensors measurement locations at each 
+Tram measurement position (Position # marked on the tracks). A MiniTrase Time Domain 
+Reflectometry (TDR) instrument was used to measure volumetric water content (VWC; units = 
+m3/m3). Soil temperature was measured with a thermocouple probe. Depth of thawed soil was 
+measured from the top of the moss layer or top of soil. 
+ 
+ 
+Tram Background:  
+ 
+The Tram observational platform is an automated cart carrying a suite of radiation and remote 
+sensing instruments running on 68 meters of elevated track 1 to 1.5 meters above the surface of 
+the vegetation communities of low- and high-centered polygon ground.  
+ 
+The Tram is in the footprint of the NGEE Arctic/AmeriFlux eddy covariance flux tower (US-
+NGB, http://ameriflux.lbl.gov/sites/siteinfo/US-NGB) at the Barrow Environmental Observatory, 
+Barrow, Alaska. 
+ 
+
+
+PDF PAGE 2
+Last update: November 15, 2018 
+2 
+ 
+ 
+ 
+Figure 1. The automated sensor-laden tram cart traversed the polygonal landscape on a defined schedule. The tram 
+was co-located with continuous measurements of soil moisture and temperature, with periodic manual 
+measurements of soil moisture, temperature, and thaw depth, and with periodic measurement of CO2 and CH4 
+fluxes using the static chambers visible in the right photo. The tram was in the footprint of an eddy covariance flux 
+tower. 
+ 
+The Tram dataset will elucidate the scale of variability of climate relevant surface properties and 
+inform earth system models that account for varying response mechanisms from individual 
+landscape features. In other words, the Tram data are poised to provide independent validation of 
+modeled fluxes at plot to landscape scales. 
+ 
+ 
+ 
+Please use this citation to reference the data. 
+ 
+Bryan Curtis, Oriana Chafe, John Peterson, Margaret Torn. [Date]. NGEE Arctic Tram:  Periodic 
+Soil Moisture, Temperature, and Thaw Depth Measurements across Polygonal Tundra, Barrow, 
+Alaska, 2014-2015. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge 
+National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed 
+on [insert_date] at http://dx.doi.org/10.5440/1482177 
+ 
+ 
+Tram Data Collection Overview: 
+ 
+Table 1. Measurement types in this Tram data set 
+ 
+Sensor:                                               Purpose: 
+                                          
+Thermocouple probe                                      Soil temperature, measured 5 cm below the top of moss layer 
+ 
+MiniTrase Time Domain                                Measure volumetric water content (VWC; units = m3/m3). 
+Reflectometry (TDR) 
+ 
+Thaw depth probe                                           Depth to frost layer or permafrost 
+ 
+
+
+PDF PAGE 3
+Last update: November 15, 2018 
+3 
+ 
+ 
+ 
+ 
+ 
+Figure 1: Location of Tram and ancillary measurement sites. Note positions of flux tower and 
+phenocam relative to Tram. 
+ 
+Coordinates for beginning and end of Tram -- Latitude and Longitude (WGS84) 
+ 
+Start (west):  71.2801917, -156.6090722 
+ 
+End (east):  71.2802778, -156.6073917 
+ 
+ 
+Data Characteristics 
+ 
+• There is one *.csv file with measurements starting 2014-07-20 with a total of 10 sampling 
+events through 2015-07-16.   
+• No measurements in 2016, 2017 or 2018. 
+• Missing data value code: “-9999”. Note that not all measurements were taken on a given 
+event. 
+ 
+  
+
+
+PDF PAGE 4
+Last update: November 15, 2018 
+4 
+ 
+Data File:  
+ 
+NGA167_Tram_soil_temp_moist_thawdepth_20180713 
+ 
+ 
+Data Dictionary  
+ 
+Column name 
+Units/ 
+format Descriptions 
+Position  Measurement position from 1 – 137. Corresponds to measurements positions for automated Tram. 
+Date_sampled yyyy-mm-dd Starting 2014-07-20, total of 10 sampling events through 2015-07-16 
+Thaw_depth cm 
+Depth of thawed soil as measured from the top of the moss 
+layer or top of soil. If standing water present, measurement 
+does not include depth of standing water.  
+Water_depth cm Depth of standing water 
+Temp_5_cm Deg C Soil temperature measured 5 cm below the top of moss layer or top of soil using a thermocouple probe.  
+Temp_10_cm Deg C Soil temperature measured 10 cm below the top of moss layer or top of soil using a thermocouple probe.  
+Soil_moisture_depth cm 
+Depth in the soil from which moisture measurement was 
+made. Measured from the top of the moss layer or top of 
+soil and integrated along depth profile.  
+Soil_Moisture % 
+Volumetric water content measured on a Soilmoisture 
+Minitrase TDR and calculated using the instrument’s internal 
+calibration.  
+Ka  
+Apparent dielectric constant measured with a Soilmoisture 
+Minitrase TDR. Measurement is integrated over 8 cm depth 
+profile from top of moss layer. 
+Sampled_by  OC, BC, CB, JP, BZ, IB 
+ 
+ 
+ 
+ 
+Example Data Records: 
+ 
+Position,Date_sampled,Thaw_depth,Water_depth,Temp_5_cm,Temp_10_cm,depth,Soil
+_moisture,Ka,Sampled_by 
+,yyyy-mm-dd,cm,cm,Deg C,Deg C,cm,%,, 
+ 
+1,2014-07-20,25,1,-9999,2.8,8,83.6,63.8,OC/BC 
+2,2014-07-20,24.5,3,-9999,2.8,8,84.2,64.6,OC/BC 
+3,2014-07-20,27,2,-9999,2.8,8,83.7,63.9,OC/BC  
+… 
+
+PDF PAGE 5
+Last update: November 15, 2018 
+5 
+ 
+134,2014-09-12,25,11,2.1,1.9,8,94.6,75.7,OC/BC 
+135,2014-09-12,26,11,2.2,2,8,95.4,76.3,OC/BC 
+136,2014-09-12,25,12,2.1,1.8,8,98.4,78.8,OC/BC 
+137,2014-09-12,28,5,1.9,1.5,8,93.3,74.7,OC/BC 
+… 
+1,2015-07-16,29,0,5.3,4.2,10,81.1,60.7,IB/BC 
+2,2015-07-16,31,0,5.8,4.6,10,80.4,59.8,IB/BC 
+3,2015-07-16,31,0,5.4,4.5,10,83.3,63.5,IB/BC 
+… 
+135,2015-07-16,29,0,4.2,3.6,10,86.6,67.6,IB/BC 
+136,2015-07-16,30,0,5.1,4.1,10,85.2,65.9,IB/BC 
+137,2015-07-16,35,0,4.7,3.7,10,81.3,60.9,IB/BC 
+… 
+ 
+ 
+ 
+ 
+Data Acquisition Materials and Methods 
+ 
+These measurements are made by manually inserting a probe (thaw depth, moisture, and 
+temperature) vertically into the ground; as compared to the automated measurements that consist 
+of probes installed horizontally at the specified depths. Probes were inserted into ground beneath 
+the outside track (remember cart rolls on two tracks like train; outside track would be closest 
+to sensors) at each Tram Position (Position # marked on the tracks).  
+ 
+In this dataset, the surface for determining measurement depths was the top of either bare soil or 
+the moss layer (they are synonymous in this case). If the sampling location was inundated with 
+water, the measurements depths are recorded from soil/moss surface, not water surface. 
+ 
+We used the MiniTrase Time Domain Reflectometry (TDR) instrument to measure volumetric 
+water content (VWC; units = m3/m3).  
+ 
+Soil temperature was measured at 5 or 10 cm below the top of moss layer or top of soil using a 
+thermocouple probe. 
+ 
+Manual vs. automated VWC measurements 
+The difference between automated probes and TDR instrument is the technology used to 
+measure VWC and the subsequent calibration equations to convert electrical signals to % 
+moisture. Both techniques are measuring the dielectric constant of the material surrounding the 
+probe, but only the TDR outputs the absolute dielectric constant. 
+ 
+ 
+ 
+  
+
+PDF PAGE 6
+Last update: November 15, 2018 
+6 
+ 
+Data Access: 
+ 
+Disclaimer of Liability  
+ 
+Data and documents available from the NGEE Arctic web site (http://ngee.ornl.gov/) were 
+prepared as an account of work sponsored by an agency of the U.S. Government. Neither the 
+U.S. Government nor any agency thereof, or any of their employees, makes any warranty, 
+express or implied, or assumes any legal liability or responsibility for the accuracy, 
+completeness, or usefulness of any information, apparatus, product, or process disclosed, or 
+represents that its use would not infringe privately owned rights. Further, Oak Ridge National 
+Laboratory is not responsible for the contents of any off-site pages referenced.  
+  
+The complete ORNL disclaimer can be viewed at 
+http://www.ornl.gov/ornlhome/disclaimers.shtml . 
+ 
+ 
+Data Center Contact: 
+support-ngee-arctic@ornl.gov 
+ 
+ 
+ 

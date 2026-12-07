@@ -1,0 +1,18 @@
+{
+  "observations": 9,
+  "coordinate_pairs": 9,
+  "date_min": "2014-08-31",
+  "date_max": "2014-09-05",
+  "dates": [
+    "2014-08-31",
+    "2014-09-05"
+  ],
+  "thaw_min_cm": 23.0,
+  "thaw_median_cm": 31.0,
+  "thaw_max_cm": 44.0,
+  "audit_rows": 31,
+  "decisions": {
+    "missing_depth": 22,
+    "retained_point": 9
+  }
+}

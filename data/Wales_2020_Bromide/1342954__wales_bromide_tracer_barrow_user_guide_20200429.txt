@@ -1,0 +1,462 @@
+
+PDF PAGE 1
+April 29, 2020 
+1 
+ 
+Subsurface Flow Across Polygonal Tundra 
+Measured by Bromide Tracer, Utqiagvik (Barrow), 
+Alaska, 2015-2016 
+ 
+NGEE Arctic Record_id: NGA130 
+ 
+Review and follow the current NGEE Data and Fair-Use Policies prior to 
+using these data (https://ngee-arctic.ornl.gov/data-policies).   
+ 
+ 
+Summary: 
+ 
+A tracer study with the primary focus on hydrology in the active layer of polygonal tundra in the 
+Barrow Environmental Observatory in Utqiagvik (Barrow), Alaska from July 2015 to September 
+2016. Sampling devices placed at various depths in the polygon centers, rims, and troughs were 
+used to monitor tracer concentrations during thaw seasons. The tracer was continually monitored 
+simultaneously on a low- and high-centered polygon throughout thaw seasons. Water level data, 
+meteorological data, and thaw depth measurements were taken throughout the experiment. Our 
+approach permits a comparison of hydrological behaviors in low- and high-centered polygons 
+over the same time period and meteorological conditions.  
+ 
+The Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a 10-year research 
+effort (2012-2022) to reduce uncertainty in Earth System Models by developing a predictive 
+understanding of carbon-rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was 
+supported by the Department of Energy’s Office of Biological and Environmental Research. 
+ 
+The NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal 
+tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near 
+Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the 
+Seward Peninsula north of Nome, Alaska. 
+ 
+Through observations, experiments, and synthesis with existing datasets, NGEE Arctic provided 
+an enhanced knowledge base for multi-scale modeling and contributed to improved process 
+representation at global pan-Arctic scales within the Department of Energy’s Earth system 
+Model (the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM 
+Land Model component (ELM). 
+ 
+ 
+Please use this citation to reference the data. 
+ 
+Nathan Wales, Brent Newman, Cathy Wilson. 2020. Subsurface Flow Across Polygonal Tundra 
+Measured by Bromide Tracer, Utqiagvik (Barrow), Alaska, 2015-2016. Next Generation 
+Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. 
+Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed at 
+https://doi.org/10.5440/1342954.     
+
+
+PDF PAGE 2
+April 29, 2020 
+2 
+ 
+  
+ 
+Related publication 
+ 
+Wales, N. A., Gomez-Velez, J. D., Newman, B. D., Wilson, C. J., Dafflon, B., Kneafsey, T. J., 
+Soom, F., and Wullschleger, S. D.: Understanding the Relative Importance of Vertical and 
+Horizontal Flow in Ice-Wedge Polygons, Hydrol. Earth Syst. Sci., 24, 1109-1129, 2020, 
+https://doi.org/10.5194/hess-24-1-2020  
+ 
+ 
+ 
+Data Characteristics 
+ 
+User Notes 
+ 
+Precipitation_Barrow_2015-2016.csv 
+Precipitation values from Hinzman, 2014 of 6999.00 were gap-filled with NOAA CRN 
+data for Utqiagvik (Barrow), AK. The invalid precipitation measurement was likely 
+caused by instrument malfunction.    
+ 
+All data files contain a flag column indicates either valid data values or problem/missing data 
+values. The flag value will provide a code with the code definition in the Data Dictionary or 
+Notes area in the data file header. 
+ 
+Example 
+ 
+water_table_elevation water_table_elevation_fl 
+-9999 MD 
+ 
+MD=Missing value because sample not available due to ground being dry around 
+sampler. Missing value represented as -9999. 
+ 
+ 
+ 
+Data Dictionary  
+ 
+Data Files  
+ 
+• Bromide_Tracer_Concentrations_Ice-wedge_Polygons_Barrow_2015-2016.csv 
+• Frost_Table_Depth_Ice-wedge_Polygons_Barrow_2015-2016.csv 
+• Precipitation_Barrow_2015-2016.csv 
+• Water_Table_Elevations_Ice-wedge_Polygons_XXX_Barrow_2015-2016 
+o One file for each well = 12 files 
+o XXX in the filename = well_name 
+ 
+
+PDF PAGE 3
+April 29, 2020 
+3 
+ 
+ 
+Bromide_Tracer_Concentrations_Ice-wedge_Polygons_Barrow_2015-2016 
+ 
+Column heading Units/format Description 
+Region   Possible value: North Slope 
+Locale   Possible value: Barrow 
+Administrative_area   Possible value: Barrow Environmental Observatory (BEO) 
+Site   Possible values: Intensive Site 1 
+Area   Possible values: B, C 
+Polygonal_type   Possible values: High-Centered Polygon (HCP) and Low- Centered Polygon (LCP) 
+Microtopography   Possible values: Center, Rim, Trough 
+sample_location    Name associated with sample location at study site 
+sampling_event   sample_location number in sequence that sampling events occurred - not all sample sets were analyzed. 
+date yyyy-mm-dd Date of sample collection.   
+time hh:mm 
+Time, in Alaska Standard Time (AKST), that sample 
+collection began at the sample location. Samples 
+accumulated overnight and were collected approximately 
+24 hours later. 
+Northing_UTM meters 
+Coordinate system is Universal Transverse Mercator 
+(UTM). Details: UTM Zone 4, horizontal datum is NAD83, 
+vertical datum is NAVD88 using GEOID09.  Data was 
+recorded using a dGPS total station. 
+Easting_UTM meters 
+Coordinate system is Universal Transverse Mercator 
+(UTM). Details: UTM Zone 4, horizontal datum is NAD83, 
+vertical datum is NAVD88 using GEOID09.  Data was 
+recorded using a dGPS total station. 
+elevation meters 
+Elevation of ground surface, in meters above sea level, 
+where where sampler resides.  Data was recorded using a 
+dGPS total station.  Data was originally recorded in 
+GEOID99 and later translated to GEOID09. For wells, 
+elevation is given for top of casing. 
+lower_sample_depth centimeters 
+Lower depth of 5 cm sampling interval. 
+Deepest part of the sampling device relative to surface 
+from which the sample was taken.  Sample is taken from 
+5 cm of the soil profile with this value as the deepest 
+point.  Example: 15 cm means sample was taken from the 
+10-15 cm depth of the soil profile.  Note that 0 cm depth 
+is at the bottom of the moss layer. 
+bromide mg/L Concentration of bromide in the sample. 
+
+PDF PAGE 4
+April 29, 2020 
+4 
+ 
+bromide_fl   
+Bromide flag -- Additional information about the reported 
+data value including validity, reasons for missing values, 
+and indicating below detection limit data.   
+Values: 
+V0=Valid value;   
+V1= Valid value but comprised wholly or partially of 
+below detection limit data.  
+MF=Missing value because sample not available due to 
+ground being frozen around sampler.  Missing value 
+represented as -9999. 
+MD=Missing value because sample not available due to 
+ground being dry around sampler.  Missing value 
+represented as -9999.                                                                                                                                                                                  
+M1=Missing value due to reason listed in notes column.  
+Missing value represented as -9999. 
+notes   Notes about the sample. 
+ 
+ 
+Frost_Table_Depth_Ice-wedge_Polygons_Barrow_2015-2016 
+ 
+Column heading Units/format Description 
+Region   Possible values: North Slope 
+Locale   Possible values: Barrow 
+Administrative_area   Possible value: Barrow Environmental Observatory (BEO) 
+Site   Possible values: Intensive Site 1 
+Area   Possible values: B 
+Polygonal_type   Possible values: High-Centered Polygon (HCP) 
+Microtopography   Possible values: Center, Rim, Trough 
+sample_location    Name associated with sample location at study site 
+date yyyy-mm-dd Date of frost table depth measurement.   
+Northing_UTM meters 
+Coordinate system is Universal Transverse Mercator (UTM). 
+Details: UTM Zone 4, horizontal datum is NAD83, vertical 
+datum is NAVD88 using GEOID09.  Data was recorded using a 
+dGPS total station. 
+Easting_UTM meters 
+Coordinate system is Universal Transverse Mercator (UTM). 
+Details: UTM Zone 4, horizontal datum is NAD83, vertical 
+datum is NAVD88 using GEOID09.  Data was recorded using a 
+dGPS total station. 
+elevation meters 
+Elevation of ground surface, in meters above sea level, where 
+measurement was taken.  Elevation data was recorded using 
+a dGPS total station.  Data was originally recorded in GEOID99 
+and later translated to GEOID09. For wells, elevation is given 
+for top of casing. 
+
+PDF PAGE 5
+April 29, 2020 
+5 
+ 
+frost_table_depth centimeters 
+Lower depth of 5 cm sampling interval. 
+Depth to the frost table relative to surface from which the 
+sample was taken.  Measurement is to the nearest 0.5 cm.  
+Note that 0 cm is at the bottom of the moss layer. 
+frost_table_fl   
+Frost table flag -- Additional information about the reported 
+data value including validity and reasons for missing values.   
+Values: 
+V0=Valid value;   
+V2=Valid estimated value; 
+M1=Missing value due to reason listed in notes column.  
+Missing value represented as -9999. 
+notes   Notes about the measurement. 
+ 
+ 
+Precipitation_Barrow_2015-2016 
+ 
+Column 
+heading Units/format Description 
+Region   Possible values: North Slope 
+Locale   Possible values: Barrow 
+date yyyy-mm-dd Date of sample collection.   
+time hh:mm 
+Time, in Alaska Standard Time (AKST), that sample collection began 
+at the sample location. Samples accumulated overnight and were 
+collected approximately 24 hours later. 
+precip mm Hourly average of precipitation in millimeters. 
+precip_fl   
+Precip flag -- Additional information about the reported data value 
+including validity.   
+Values: V0=Valid value 
+data_source   
+UAF=University of Alaska Fairbainks 
+(https://doi.org/10.5440/1164893), Met tower operated by Bob 
+Busey;  
+CRN=Climate Reference Network-NOAA 
+(https://www.ncdc.noaa.gov/crn/)                     
+notes   Notes about the data value. 
+ 
+ 
+Water_Table_Elevations_Ice-wedge_Polygons_XXX_Barrow_2015-2016 
+ 
+Column heading Units/format Description 
+Region   Possible values: North Slope 
+Locale   Possible values: Barrow 
+Administrative_area   Possible value: Barrow Environmental Observatory (BEO) 
+Site   Possible values: Intensive Site 1 
+
+PDF PAGE 6
+April 29, 2020 
+6 
+ 
+Area   Possible values: B, C 
+Polygonal_type   Possible values: High-Centered Polygon (HCP) and Low-Centered Polygon (LCP) 
+Microtopography   Possible values: Center, Trough 
+well_name   Name associated with well at study site 
+date yyyy-mm-dd Date of sample collection.   
+time hh:mm 
+Time, in Alaska Standard Time (AKST), that 
+sample collection began at the sample location. 
+Samples accumulated overnight and were 
+collected approximately 24 hours later. 
+Northing_UTM meters 
+Coordinate system is Universal Transverse 
+Mercator (UTM). Details: UTM Zone 4, 
+horizontal datum is NAD83, vertical datum is 
+NAVD88 using GEOID09.  Data was recorded 
+using a dGPS total station. 
+Easting_UTM meters 
+Coordinate system is Universal Transverse 
+Mercator (UTM). Details: UTM Zone 4, 
+horizontal datum is NAD83, vertical datum is 
+NAVD88 using GEOID09.  Data was recorded 
+using a dGPS total station. 
+water_table_elevation masl 
+Water table elevation in units of masl (meters 
+above sea level).  Measurements have an 
+accuracy of ±0.05 cm-H2O. 
+water_table_elevation_fl   
+Water table elevation flag -- Additional 
+information about the reported data value 
+including validity and reasons for missing values.   
+Values: 
+V0=Valid value;   
+MD=Missing value because sample not available 
+due to ground being dry around sampler. Missing 
+value represented as -9999. 
+ 
+ 
+ 
+  
+
+PDF PAGE 7
+April 29, 2020 
+7 
+ 
+Example Data Records: 
+ 
+Bromide_Tracer_Concentrations_Ice-wedge_Polygons_Barrow_2015-2016 
+Region,Locale,Administrative_area,Site,Area,Polygonal_type,Microtopog
+raphy,sample_location 
+,sampling_event,date,time,Northing_UTM,Easting_UTM,elevation,lower_sa
+mple_depth,bromide,bromide_fl,notes,,,,,,,,,, 
+,,,,,,,,,yyyy-mm-dd,hh:mm,meters,meters,masl,cm,mg/L,,,,,,,,,,,, 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,rim,HR_RS,1,2015-07-
+11,17:00,7910294.518,585822.248,5.294,15,0.00,V1,,,,,,,,,,, 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,rim,HR_RS,3,2015-07-
+21,17:00,7910294.518,585822.248,5.294,15,0.08,V0,,,,,,,,,,, 
+ 
+ 
+ 
+Frost_Table_Depth_Ice-wedge_Polygons_Barrow_2015-2016 
+ 
+Region,Locale,Administrative_area,Site,Area,Polygonal_type,Microtopog
+raphy,sample_location ,date,Northing_UTM,Easting_UTM,elevation,frost 
+table depth,frost_table_fl,notes 
+,,,,,,,,yyyy-mm-dd,meters,meters,masl,cm,, 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,rim,HR_R,2015-07-
+10,7910294.518,585822.248,5.294,21.5,V0, 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,rim,HR_R,2015-07-
+31,7910294.518,585822.248,5.294,25.5,V0, 
+ 
+ 
+ 
+Precipitation_Barrow_2015-2016 
+ 
+Region,Locale,date,time,precip ,precip_fl,data_source,notes,,,,, 
+,,yyyy-mm-dd,hh:mm,hourly average [mm],,,,,,,, 
+North Slope,Barrow,2015-07-03,16:00,0,V0,UAF,,,,,, 
+North Slope,Barrow,2015-07-03,17:00,0,V0,UAF,,,,,, 
+ 
+ 
+ 
+Water_Table_Elevations_Ice-wedge_Polygons_B64_Barrow_2015-2016 
+ 
+Region,Locale,Administrative_area,Site,Area,Polygonal_type,Microtopog
+raphy,well_name 
+,date,time,Northing_UTM,Easting_UTM,water_table_elevation,water_table
+_elevation_fl 
+,,,,,,,,yyyy-mm-dd,hh:mm,meters,meters,masl, 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,trough,B64,2015-07-
+10,18:00,7910296.161,585825.418,4.3806,V0 
+North Slope,Barrow,BEO,Intensive Site 1,B,HCP,trough,B64,2015-07-
+10,18:15,7910296.161,585825.418,4.3771,V0 
+ 
+
+PDF PAGE 8
+April 29, 2020 
+8 
+ 
+Data Acquisition Materials and Methods 
+One high-center polygon and one low-center polygon were chosen to reflect the extremes of 
+tundra polygon morphology.  Each polygon was instrumented with six fully-screened 
+observation wells, one in the center of the polygon and five distributed along the surrounding 
+troughs.  Pressure transducers were deployed in each well to measure stage fluctuations at 
+fifteen-minute intervals and used to estimate water table elevations relative to ground surface.  
+Precipitation was measured using a tipping gauge rain bucket, 65 m from the study site. 
+ 
+MacroRhizon samplers (Rhizosphere Research Products, Netherlands) were used to sample pore 
+water at various locations and depths in both study sites. These samplers minimize perturbations 
+to the porous media matrix and flow field by collecting sample volumes at low rates, no greater 
+than 60 ml day-1, driven by the suction of a syringe at the surface.  Sample depths refer to the 
+insertion depth of sampler tip ends.   
+ 
+The rims of each polygon had 8 nests of MacroRhizon samplers oriented in a radial pattern 
+around the polygon.  Each sampler nest had samplers at 3 depths: 15 cm, 25 cm, and at the frost 
+table.  Samplers at the 15- and 25-cm depths were fixed over time while the deepest sampler, 
+installed once the frost table reached a depth of 35 cm, was moved downward on a weekly basis 
+as the frost table depth increased.  Troughs surrounding each polygon also had 8 nests of 
+samplers adjacent to corresponding sampler nests on the rims.  Three nests of samplers were 
+placed in the center of the low-center polygon and only one in the center of the high-center 
+polygon due to its smaller relative area.   
+ 
+Samples were frozen and shipped to the Geochemistry and Geomaterials Research Laboratory at 
+Los Alamos National Laboratory for analysis.  Samples were thawed and filtered through a 0.45-
+µm syringe filter prior to analysis via ion chromatography with an uncertainty of ±5%. 
+ 
+For more information on the Materials and Methods, see Wales, 2020. 
+ 
+Some of the precipitation data used in this dataset (Hinzman, 2014) include values of 6999.00 
+which is an invalid precipitation measurement and likely caused by instrument malfunction.  
+Data were gap-filled for 6999.00 value with NOAACRN data for Barrow, AK.  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+PDF PAGE 9
+April 29, 2020 
+9 
+ 
+  
+Figure 1. Map showing the portion of the Barrow Peninsula where the study was conducted 
+(left) and a close-up of the area containing the low- and high-centered polygons used for the 
+tracer study. (Wales, 2020) 
+ 
+  
+ 
+Figure 2. Well Map of High-centered Polygon (Image credit: Lauren Charsley-Groffman) 
+
+
+PDF PAGE 10
+April 29, 2020 
+10 
+ 
+ 
+Figure 3. Well Map of Low-centered Polygon (Image credit: Lauren Charsley-Groffman) 
+ 
+References 
+ 
+Larry Hinzman, Bob Busey, William Cable, Vladimir Romanovsky. 2014. Surface Meteorology, 
+Utqiagvik (Barrow), Alaska, Area A, B, C and D, Ongoing from 2012. Next Generation 
+Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. 
+Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed at 
+https://doi.org/10.5440/1164893.  
+ 
+ 
+NOAA CRN data for Barrow, AK ( https://www.arm.gov/capabilities/instruments/noaacrn/xds).  
+ 
+ 
+Data Access: 
+ 
+Disclaimer of Liability  
+Data and documents available from the NGEE Arctic web site (http://ngee.ornl.gov/) were 
+prepared as an account of work sponsored by an agency of the U.S. Government. Neither the 
+U.S. Government nor any agency thereof, or any of their employees, makes any warranty, 
+
+
+PDF PAGE 11
+April 29, 2020 
+11 
+ 
+express or implied, or assumes any legal liability or responsibility for the accuracy, 
+completeness, or usefulness of any information, apparatus, product, or process disclosed, or 
+represents that its use would not infringe privately owned rights. Further, Oak Ridge National 
+Laboratory is not responsible for the contents of any off-site pages referenced.  
+  
+The complete ORNL disclaimer can be viewed at 
+http://www.ornl.gov/ornlhome/disclaimers.shtml. 
+ 
+ 
+Data Center Contact: 
+support@ngee-arctic.ornl.gov 
+ 
+ 
+ 
+ 

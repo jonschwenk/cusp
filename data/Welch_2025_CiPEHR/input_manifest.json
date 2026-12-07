@@ -1,0 +1,34 @@
+[
+  {
+    "file": "provider_metadata.xml",
+    "sha256": "825cacdae59963648570ccb9ba9291c5b0b2943cfb849b0604f47cd9f98c414e",
+    "bytes": 31519,
+    "url": "https://www.lter.uaf.edu/eml/BNZeml480.xml",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "480_EML_AK_CiPEHR_thaw_depth_data_2009-2025.csv",
+    "sha256": "6aca8bf87521f6a3720208b35c6ec51f9313d8c1dba34f80d5fd3e5c8fca1357",
+    "bytes": 1016042,
+    "url": "https://www.lter.uaf.edu/php/download_data.php?f=/data_files/ascii/files/480_EML_AK_CiPEHR_thaw_depth_data_2009-2025.csv",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "GPS_plot_metadata.xml",
+    "sha256": "becc3567267d27d25ada93b3c6b7ecde59ce757329a82aeccafe5a3e1f3d26af",
+    "bytes": 23616,
+    "url": "https://www.lter.uaf.edu/eml/BNZeml730.xml",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "730_EML_AK_CiPEHR_GPS_Plot_Locations.zip",
+    "sha256": "1630c3f7c804ae5c2199f9cce5c646a1b0531272c182b139e7b1c1b89aada757",
+    "bytes": 2557,
+    "url": "https://www.lter.uaf.edu/php/download_data.php?f=/data_files/ascii/files/730_EML_AK_CiPEHR_GPS_Plot_Locations.zip",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes"
+  }
+]

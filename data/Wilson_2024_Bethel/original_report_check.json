@@ -1,0 +1,12 @@
+{
+  "url": "https://arcticdata.io/metacat/d1/mn/v2/object/urn:uuid:14060075-1e01-4ba5-9d0b-1143b6dc0d18",
+  "sha256": "17072745da9f9fc1fe7b19cadc4ceb4a63a76d46fbc8e76b7f02eec9141d2e58",
+  "pdf_pages": [
+    25,
+    32
+  ],
+  "source_fid": 688,
+  "native_bottom_m": 6.1,
+  "corrected_bottom_m": 9.144,
+  "original_bottom_ft": 30
+}

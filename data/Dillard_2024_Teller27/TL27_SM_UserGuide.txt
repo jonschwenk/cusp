@@ -1,0 +1,229 @@
+
+PDF PAGE 1
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+Volumetric Soil Moisture Measurements at the Teller 
+27 Site, Seward Peninsula, Alaska, 2022-2023 
+ 
+NGEE Arctic Record_id: NGA533 
+ 
+Summary 
+ 
+The Teller 27 watershed on the Seward Peninsula, Alaska, has been 
+well characterized by the NGEE Arctic project. The study site is 
+underlain by discontinuous permafrost that is thawing as the climate warms. As a result, the 
+site is experiencing a short-term wetting trend as a perched water table above the remaining 
+permafrost provides plant available water during the growing season. Soil moisture patterns 
+drive microbial activity and plant species compositions including plant density and height. 
+This study aimed to understand how soil moisture patterns were influenced by tundra 
+microtopography. To accomplish this, we placed a strategic network of soil moisture sensors 
+in micro-highs, micro-lows, and control areas under different vegetation types within the 
+Teller 27 watershed from summer of 2022 through fall of 2023. This data was used in 
+conjunction with other soil data from the Teller 27 watershed to gain a more comprehensive 
+understanding of soil moisture patterns in a rapidly thawing discontinuous permafrost region. 
+ 
+This dataset includes six *.csv files: four of time series soil moisture data, one of field soil 
+moisture data, and one of site conditions. The dataset also includes one *.kml file of the 
+watershed and the soil moisture sensor sites as well as this user guide to provide details on 
+data collection and processing methods.  
+ 
+Please use this citation to reference the data. 
+ 
+Shannon Dillard, Lauren Thomas, Evan Thaler, Caleb Renner, Eve Gasarch, Nathan Conroy, Yu 
+Zhang, Cade Trotter. 2024. Volumetric Soil Moisture Measurements at the Teller 27 Site, 
+Seward Peninsula, Alaska, 2022-2023. Next Generation Ecosystem Experiments Arctic Data 
+Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, 
+USA. Dataset accessed on [INSERT_DATE] at [DOI]. 
+ 
+NGEE Arctic Project Summary 
+The Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a research effort to 
+reduce uncertainty in Earth System Models by developing a predictive understanding of carbon-
+rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was supported by the Department 
+of Energy’s Office of Biological and Environmental Research.  
+ 
+The NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal 
+tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near 
+Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the 
+Seward Peninsula north of Nome, Alaska.  
+ 
+Through observations, experiments, and synthesis with existing datasets, NGEE Arctic provided 
+
+
+PDF PAGE 2
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+an enhanced knowledge base for multi-scale modeling and contributed to improved process 
+representation at global pan-Arctic scales within the Department of Energy’s Earth system 
+Model (the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM 
+Land Model component (ELM). 
+ 
+Data Acquisition Materials and Methods 
+ 
+The in-situ sensor network at Teller 27 consists of spatial and temporal soil moisture data. We 
+installed soil moisture sensors (10HS Soil Moisture Smart Sensor, Onset Computer Corporation, 
+Bourne, MA) throughout the Teller watershed logging (H21-USB, HOBO USB Micro-Station 
+Data Logger, Onset Computer Corporation, Bourne, MA) continuously every 30 minutes starting 
+in July of 2022. These sensors measure volumetric water content (VWC) in cm3 water per cm3 of 
+soil (±3% accuracy) with a stated sensor volume of one liter to prevent bias from very fine-scale 
+soil variability. The loggers were strategically placed in permafrost thaw features with high 
+microtopographic heterogeneity which were identified by hydrology analyses from a fine 
+resolution, lidar-derived digital elevation model. We placed four loggers with five sensors each 
+at a depth of approximately 5-10 cm below the soil surface. At each logging station, two sensors 
+were placed in micro-highs, two sensors in micro-lows, and one sensor in a control area of the 
+permafrost feature. Ten of the 20 soil moisture sensors collected data between July 2022 until 
+August 2022 before they were destroyed by wildlife. The remaining ten soil moisture sensors 
+collected data until September 2023 for multi-year, spatially and temporally discrete soil 
+moisture measurements. From the ten soil moisture sensors that remained in the field throughout 
+the winter of 2022, we omitted observations when soils were frozen. We determined freeze and 
+thaw dates by plotting the time series data in Hoboware software and assessing when the VWC 
+rapidly dropped and rose, respectively. From the remaining data, we calculated daily averages 
+and removed any observations with a VWC of less than 0 or greater than 1, which is due to 
+sensor error.  
+ 
+During the initial sensor installation, we also collected field data relevant to soil moisture. These 
+data include O horizon depths in cm from seven cores per sensor site, vegetation type according 
+to the Teller 27 hyperspectral vegetation map (SWDT: sedge-willow-Dryas tundra; WS: willow 
+shrub; MSSTT: mixed shrub-sedge tussock tundra; Konduri et al., 2022), the maximum 
+vegetation height in cm, and thaw depths in cm using a thaw probe from five locations around 
+each site. The O horizon depths and thaw depths were averaged to reduce the risk of sampling 
+heterogenous soils.  
+ 
+At each sensor location, we collected soil samples and brought them back to the laboratory for 
+field soil moisture analysis. We dried each soil sample in a drying oven first at 65°C for 72 hours 
+and then at 105°C for 22 hours. The field weight minus the dry weight gives the amount of water 
+in the soils under ambient conditions from July 2022. 
+  
+
+PDF PAGE 3
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+Measurement Details: 
+ 
+Sensor Name Latitude Longitude Dates Logging Microtopography Type 
+SM1A 64.734641 -165.953116 2022/07/04- 
+2022/08/08 
+Control 
+SM1B 64.734664 -165.953096 2022/07/04- 
+2022/08/08 
+Micro-high 
+SM1C 64.734620 -165.953119 2022/07/04- 
+2022/08/08 
+Micro-high 
+SM1D 64.734603 -165.953104 2022/07/04- 
+2022/08/08 
+Micro-low 
+SM1E 64.734659 -165.953071 2022/07/04- 
+2022/08/05 
+Micro-low 
+SM2A 64.734869 -165.952494 2022/07/04- 
+2022/08/02 
+Control 
+SM2B 64.734822 -165.952420 2022/07/04- 
+2022/08/08 
+Micro-high 
+SM2C 64.734832 -165.952396 2022/07/04- 
+2022/07/10 
+Micro-high 
+SM2D 64.734792 -165.952427 2022/07/04- 
+2022/08/08 
+Micro-low 
+SM2E 64.734822 -165.952387 2022/07/04- 
+2022/08/08 
+Micro-low 
+SM3A 64.731785 -165.951344 2022/07/04- 
+2023/09/15 
+Control 
+SM3B 64.731727 -165.951284 2022/07/04- 
+2023/09/15 
+Micro-high 
+SM3C 64.731785 -165.951311 2022/07/04- 
+2023/09/15 
+Micro-high 
+SM3D 64.731724 -165.951288 2022/07/04- 
+2023/09/15 
+Micro-low 
+SM3E 64.731725 -165.951236 2022/07/04- 
+2023/09/15 
+Micro-low 
+SM4A 64.732024 -165.950822 2022/07/04- 
+2023/09/18 
+Control 
+SM4B 64.732045 -165.950927 2022/07/04- 
+2023/09/18 
+Micro-high 
+SM4C 64.732072 -165.950828 2022/07/04- 
+2023/09/18 
+Micro-high 
+SM4D 64.732043 -165.950805 2022/07/04- 
+2023/09/18 
+Micro-low 
+SM4E 64.732064 -165.950937 2022/07/04- 
+2023/09/18 
+Mico-low 
+ 
+Calibration: 
+
+PDF PAGE 4
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+Sensors were not calibrated specifically to soil types because soil can be highly 
+heterogenous, and sites were chosen in the field. Thus, there is a ±3.3% or ±0.033 m³/m³ 
+accuracy for the 10HS soil moisture sensors.  
+ 
+Measurements 
+ 
+Measurement Type Equipment  Units 
+O horizon depth Soil core and tape measure cm 
+Thaw depth Thaw probe cm 
+Maximum vegetation height Tape measure cm 
+Volumetric soil moisture 10HS soil moisture sensor m3 m-3 
+Field soil moisture Drying oven, balance g 
+ 
+After downloading the VWC data from the data loggers, we used Hoboware software which 
+automatically converts the dielectric constant measured by the sensors to volumetric water 
+content (m3 water per m-3 soil). 
+ 
+ 
+References 
+ 
+Hobo Onset Data Loggers: https://www.onsetcomp.com/products/data-loggers/h21-usb 
+Hobo Soil Moisture Sensors: https://www.onsetcomp.com/products/sensors/s-smd-m005 
+ 
+Dillard, Shannon L. Permafrost Disturbances in Alaska and Their Effects on Soil Moisture 
+Patterns and Biogeochemical Cycling. The University of Wisconsin-Madison, 2023. 
+ 
+Venkata Konduri, Amy Breen, William Hargrove, Forrest Hoffman, Verity Salmon, Colleen 
+Iversen, Auroop Ganguly, Jitendra Kumar. 2022. Hyperspectral remote sensing-based plant 
+community map for region around NGEE-Arctic intensive research watersheds at Seward 
+Peninsula, Alaska, 2017-2019. Next Generation Ecosystem Experiments Arctic Data Collection, 
+Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. 
+Dataset accessed on [6/18/24] at https://doi.org/10.5440/1828604. 
+ 
+  
+
+PDF PAGE 5
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+=========== 
+Appendices 
+ Figure 1. Photograph of field set-up of soil moisture sensors at the Teller 27 field site.  
+ 
+
+
+PDF PAGE 6
+LA-UR-24-26202        Last update: June 24, 2024 
+ 
+   
+ 
+ Figure 2. Map of soil moisture sensors at the Teller 27 field site. See *.kml file for sensor 
+locations. 

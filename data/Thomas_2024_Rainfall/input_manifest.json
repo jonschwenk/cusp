@@ -1,0 +1,50 @@
+[
+  {
+    "file": "2341582__KG_Fire_Site_Data_Collection_Locations.kml",
+    "sha256": "e3f428ac94a9592278227f18fce1dc00053df2710eff7bce2b455366a207eae2",
+    "bytes": 2994,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-124ee4cf2379cf0-20240418T221816822",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "2341582__KG_Fire_Site_Thaw_Depths_2022.csv",
+    "sha256": "5739b8b9731c2c8191909a7c6bea5628040efee6f4da955da9bf8d5aa9f26f83",
+    "bytes": 2030,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-ff6ea19cb8daa40-20240418T221721410",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "2341582__KG_Fire_Site_Thaw_Depths_2022_dd.csv",
+    "sha256": "96860a85085bdd6698054bc511d840fa471c45e21d311f0a444bc56d3b20dd85",
+    "bytes": 507,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8ffa8331983b151-20240418T202701458",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "2341582__NGA525_Rainfall_Simulation_Geochemistry_Userguide.pdf",
+    "sha256": "b7c0a0fae4642e598c9beba52a51d086af8b4343c06b6f582b66cc638608304a",
+    "bytes": 9099027,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0c8f7ce44ca982d-20240422T171109995",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "2341582__NGA525_Rainfall_Simulation_Geochemistry_Userguide.txt",
+    "sha256": "4bd0a1987ddc1f2054a210594909489c19bc819db10bdbe5092b804bc31bac0d",
+    "bytes": 9308,
+    "url": "https://data.ess-dive.lbl.gov/view/doi:10.15485/2341582",
+    "retrieved": "2026-12-02",
+    "note": "Original benchmark cache; txt files are source PDF extraction companions."
+  },
+  {
+    "file": "package_2341582.json",
+    "sha256": "1b36bd69769bc489f286b49cd26bee14e26554f22318a33c114a591f6b5bdcb7",
+    "bytes": 12274,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-2a1f5198a421182-20240422T171122018",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

@@ -1,0 +1,521 @@
+Date,Chamber_ID,Position,Depth_cm,Operator
+20210619,31,chamber interior,10,KSE
+20210619,31,chamber interior,8,KSE
+20210619,31,chamber interior,10,KSE
+20210619,31,chamber interior,13,KSE
+20210619,31,chamber interior,12,KSE
+20210619,31,chamber interior,13,KSE
+20210619,31,chamber interior,11,KSE
+20210619,31,chamber interior,12,KSE
+20210619,31,chamber interior,10,KSE
+20210619,31,chamber margin,10,KSE
+20210619,31,chamber margin,7,KSE
+20210619,31,chamber margin,7,KSE
+20210619,31,chamber margin,15,KSE
+20210619,31,chamber margin,10,KSE
+20210619,31,chamber margin,17,KSE
+20210619,31,chamber margin,10,KSE
+20210619,31,chamber margin,10,KSE
+20210619,31,ambient,8,KSE
+20210619,31,ambient,6,KSE
+20210619,31,ambient,7,KSE
+20210619,31,ambient,9,KSE
+20210619,31,ambient,9,KSE
+20210619,31,ambient,9,KSE
+20210619,31,ambient,10,KSE
+20210619,31,ambient,13,KSE
+20210619,31,ambient,5,KSE
+20210619,32,chamber interior,11,KSE
+20210619,32,chamber interior,10,KSE
+20210619,32,chamber interior,11,KSE
+20210619,32,chamber interior,11,KSE
+20210619,32,chamber interior,15,KSE
+20210619,32,chamber interior,11,KSE
+20210619,32,chamber interior,7,KSE
+20210619,32,chamber interior,10,KSE
+20210619,32,chamber interior,7,KSE
+20210619,32,chamber margin,9,KSE
+20210619,32,chamber margin,15,KSE
+20210619,32,chamber margin,4,KSE
+20210619,32,chamber margin,2,KSE
+20210619,32,chamber margin,6,KSE
+20210619,32,chamber margin,11,KSE
+20210619,32,chamber margin,5,KSE
+20210619,32,chamber margin,3,KSE
+20210619,32,ambient,7,KSE
+20210619,32,ambient,6,KSE
+20210619,32,ambient,4,KSE
+20210619,32,ambient,6,KSE
+20210619,32,ambient,8,KSE
+20210619,32,ambient,6,KSE
+20210619,32,ambient,5,KSE
+20210619,32,ambient,7,KSE
+20210619,32,ambient,3,KSE
+20210619,33,chamber interior,7,KSE
+20210619,33,chamber interior,6,KSE
+20210619,33,chamber interior,6,KSE
+20210619,33,chamber interior,6,KSE
+20210619,33,chamber interior,5,KSE
+20210619,33,chamber interior,4,KSE
+20210619,33,chamber interior,3,KSE
+20210619,33,chamber interior,5,KSE
+20210619,33,chamber interior,6,KSE
+20210619,33,chamber margin,6,KSE
+20210619,33,chamber margin,5,KSE
+20210619,33,chamber margin,6,KSE
+20210619,33,chamber margin,2,KSE
+20210619,33,chamber margin,5,KSE
+20210619,33,chamber margin,7,KSE
+20210619,33,chamber margin,4,KSE
+20210619,33,chamber margin,4,KSE
+20210619,33,ambient,6,KSE
+20210619,33,ambient,7,KSE
+20210619,33,ambient,9,KSE
+20210619,33,ambient,8,KSE
+20210619,33,ambient,15,KSE
+20210619,33,ambient,13,KSE
+20210619,33,ambient,5,KSE
+20210619,33,ambient,4,KSE
+20210619,33,ambient,3,KSE
+20210619,34,chamber interior,4,KSE
+20210619,34,chamber interior,4,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber interior,6,KSE
+20210619,34,chamber interior,5,KSE
+20210619,34,chamber margin,2,KSE
+20210619,34,chamber margin,4,KSE
+20210619,34,chamber margin,6,KSE
+20210619,34,chamber margin,5,KSE
+20210619,34,chamber margin,6,KSE
+20210619,34,chamber margin,6,KSE
+20210619,34,chamber margin,6,KSE
+20210619,34,chamber margin,5,KSE
+20210619,34,ambient,3,KSE
+20210619,34,ambient,5,KSE
+20210619,34,ambient,5,KSE
+20210619,34,ambient,5,KSE
+20210619,34,ambient,4,KSE
+20210619,34,ambient,4,KSE
+20210619,34,ambient,2,KSE
+20210619,34,ambient,4,KSE
+20210619,34,ambient,5,KSE
+20210619,35,chamber interior,3,KSE
+20210619,35,chamber interior,5,KSE
+20210619,35,chamber interior,3,KSE
+20210619,35,chamber interior,4,KSE
+20210619,35,chamber interior,5,KSE
+20210619,35,chamber interior,4,KSE
+20210619,35,chamber interior,5,KSE
+20210619,35,chamber interior,5,KSE
+20210619,35,chamber interior,5,KSE
+20210619,35,chamber margin,3,KSE
+20210619,35,chamber margin,3,KSE
+20210619,35,chamber margin,4,KSE
+20210619,35,chamber margin,4,KSE
+20210619,35,chamber margin,4,KSE
+20210619,35,chamber margin,2,KSE
+20210619,35,chamber margin,6,KSE
+20210619,35,chamber margin,1,KSE
+20210619,35,ambient,7,KSE
+20210619,35,ambient,7,KSE
+20210619,35,ambient,6,KSE
+20210619,35,ambient,7,KSE
+20210619,35,ambient,8,KSE
+20210619,35,ambient,9,KSE
+20210619,35,ambient,8,KSE
+20210619,35,ambient,7,KSE
+20210619,35,ambient,8,KSE
+20210712,31,chamber interior,28,KSE
+20210712,31,chamber interior,29,KSE
+20210712,31,chamber interior,30,KSE
+20210712,31,chamber interior,30,KSE
+20210712,31,chamber interior,30,KSE
+20210712,31,chamber interior,32,KSE
+20210712,31,chamber interior,25,KSE
+20210712,31,chamber interior,23,KSE
+20210712,31,chamber interior,27,KSE
+20210712,31,chamber margin,31,KSE
+20210712,31,chamber margin,27,KSE
+20210712,31,chamber margin,25,KSE
+20210712,31,chamber margin,31,KSE
+20210712,31,chamber margin,29,KSE
+20210712,31,chamber margin,37,KSE
+20210712,31,chamber margin,28,KSE
+20210712,31,chamber margin,32,KSE
+20210712,31,ambient,25,KSE
+20210712,31,ambient,23,KSE
+20210712,31,ambient,30,KSE
+20210712,31,ambient,27,KSE
+20210712,31,ambient,23,KSE
+20210712,31,ambient,27,KSE
+20210712,31,ambient,27,KSE
+20210712,31,ambient,30,KSE
+20210712,31,ambient,25,KSE
+20210712,32,chamber interior,25,KSE
+20210712,32,chamber interior,31,KSE
+20210712,32,chamber interior,23,KSE
+20210712,32,chamber interior,25,KSE
+20210712,32,chamber interior,29,KSE
+20210712,32,chamber interior,30,KSE
+20210712,32,chamber interior,26,KSE
+20210712,32,chamber interior,33,KSE
+20210712,32,chamber interior,23,KSE
+20210712,32,chamber margin,15,KSE
+20210712,32,chamber margin,13,KSE
+20210712,32,chamber margin,29,KSE
+20210712,32,chamber margin,18,KSE
+20210712,32,chamber margin,16,KSE
+20210712,32,chamber margin,20,KSE
+20210712,32,chamber margin,30,KSE
+20210712,32,chamber margin,26,KSE
+20210712,32,ambient,15,KSE
+20210712,32,ambient,10,KSE
+20210712,32,ambient,19,KSE
+20210712,32,ambient,17,KSE
+20210712,32,ambient,17,KSE
+20210712,32,ambient,17,KSE
+20210712,32,ambient,17,KSE
+20210712,32,ambient,12,KSE
+20210712,32,ambient,12,KSE
+20210712,33,chamber interior,32,KSE
+20210712,33,chamber interior,29,KSE
+20210712,33,chamber interior,29,KSE
+20210712,33,chamber interior,30,KSE
+20210712,33,chamber interior,21,KSE
+20210712,33,chamber interior,27,KSE
+20210712,33,chamber interior,27,KSE
+20210712,33,chamber interior,28,KSE
+20210712,33,chamber interior,30,KSE
+20210712,33,chamber margin,30,KSE
+20210712,33,chamber margin,30,KSE
+20210712,33,chamber margin,27,KSE
+20210712,33,chamber margin,26,KSE
+20210712,33,chamber margin,7,KSE
+20210712,33,chamber margin,21,KSE
+20210712,33,chamber margin,30,KSE
+20210712,33,chamber margin,24,KSE
+20210712,33,ambient,17,KSE
+20210712,33,ambient,19,KSE
+20210712,33,ambient,18,KSE
+20210712,33,ambient,18,KSE
+20210712,33,ambient,18,KSE
+20210712,33,ambient,19,KSE
+20210712,33,ambient,27,KSE
+20210712,33,ambient,29,KSE
+20210712,33,ambient,27,KSE
+20210712,34,chamber interior,17,KSE
+20210712,34,chamber interior,27,KSE
+20210712,34,chamber interior,28,KSE
+20210712,34,chamber interior,25,KSE
+20210712,34,chamber interior,23,KSE
+20210712,34,chamber interior,26,KSE
+20210712,34,chamber interior,25,KSE
+20210712,34,chamber interior,24,KSE
+20210712,34,chamber interior,24,KSE
+20210712,34,chamber margin,26,KSE
+20210712,34,chamber margin,18,KSE
+20210712,34,chamber margin,19,KSE
+20210712,34,chamber margin,27,KSE
+20210712,34,chamber margin,20,KSE
+20210712,34,chamber margin,15,KSE
+20210712,34,chamber margin,27,KSE
+20210712,34,chamber margin,25,KSE
+20210712,34,ambient,25,KSE
+20210712,34,ambient,25,KSE
+20210712,34,ambient,21,KSE
+20210712,34,ambient,22,KSE
+20210712,34,ambient,22,KSE
+20210712,34,ambient,20,KSE
+20210712,34,ambient,22,KSE
+20210712,34,ambient,23,KSE
+20210712,34,ambient,18,KSE
+20210712,35,chamber interior,26,KSE
+20210712,35,chamber interior,27,KSE
+20210712,35,chamber interior,24,KSE
+20210712,35,chamber interior,23,KSE
+20210712,35,chamber interior,27,KSE
+20210712,35,chamber interior,25,KSE
+20210712,35,chamber interior,22,KSE
+20210712,35,chamber interior,25,KSE
+20210712,35,chamber interior,21,KSE
+20210712,35,chamber margin,12,KSE
+20210712,35,chamber margin,13,KSE
+20210712,35,chamber margin,20,KSE
+20210712,35,chamber margin,15,KSE
+20210712,35,chamber margin,12,KSE
+20210712,35,chamber margin,22,KSE
+20210712,35,chamber margin,21,KSE
+20210712,35,chamber margin,17,KSE
+20210712,35,ambient,24,KSE
+20210712,35,ambient,25,KSE
+20210712,35,ambient,28,KSE
+20210712,35,ambient,26,KSE
+20210712,35,ambient,25,KSE
+20210712,35,ambient,29,KSE
+20210712,35,ambient,25,KSE
+20210712,35,ambient,22,KSE
+20210712,35,ambient,22,KSE
+20210729,31,chamber interior,40,KSE
+20210729,31,chamber interior,35,KSE
+20210729,31,chamber interior,39,KSE
+20210729,31,chamber interior,37,KSE
+20210729,31,chamber interior,37,KSE
+20210729,31,chamber interior,38,KSE
+20210729,31,chamber interior,36,KSE
+20210729,31,chamber interior,35,KSE
+20210729,31,chamber interior,28,KSE
+20210729,31,chamber margin,30,KSE
+20210729,31,chamber margin,28,KSE
+20210729,31,chamber margin,41,KSE
+20210729,31,chamber margin,48,KSE
+20210729,31,chamber margin,35,KSE
+20210729,31,chamber margin,44,KSE
+20210729,31,chamber margin,39,KSE
+20210729,31,chamber margin,40,KSE
+20210729,31,ambient,32,KSE
+20210729,31,ambient,31,KSE
+20210729,31,ambient,31,KSE
+20210729,31,ambient,27,KSE
+20210729,31,ambient,25,KSE
+20210729,31,ambient,26,KSE
+20210729,31,ambient,22,KSE
+20210729,31,ambient,27,KSE
+20210729,31,ambient,31,KSE
+20210729,32,chamber interior,25,KSE
+20210729,32,chamber interior,32,KSE
+20210729,32,chamber interior,27,KSE
+20210729,32,chamber interior,28,KSE
+20210729,32,chamber interior,25,KSE
+20210729,32,chamber interior,32,KSE
+20210729,32,chamber interior,27,KSE
+20210729,32,chamber interior,29,KSE
+20210729,32,chamber interior,31,KSE
+20210729,32,chamber margin,17,KSE
+20210729,32,chamber margin,24,KSE
+20210729,32,chamber margin,30,KSE
+20210729,32,chamber margin,29,KSE
+20210729,32,chamber margin,26,KSE
+20210729,32,chamber margin,23,KSE
+20210729,32,chamber margin,27,KSE
+20210729,32,chamber margin,38,KSE
+20210729,32,ambient,23,KSE
+20210729,32,ambient,25,KSE
+20210729,32,ambient,23,KSE
+20210729,32,ambient,21,KSE
+20210729,32,ambient,24,KSE
+20210729,32,ambient,25,KSE
+20210729,32,ambient,22,KSE
+20210729,32,ambient,19,KSE
+20210729,32,ambient,21,KSE
+20210729,33,chamber interior,34,KSE
+20210729,33,chamber interior,32,KSE
+20210729,33,chamber interior,33,KSE
+20210729,33,chamber interior,35,KSE
+20210729,33,chamber interior,30,KSE
+20210729,33,chamber interior,30,KSE
+20210729,33,chamber interior,30,KSE
+20210729,33,chamber interior,33,KSE
+20210729,33,chamber interior,30,KSE
+20210729,33,chamber margin,26,KSE
+20210729,33,chamber margin,25,KSE
+20210729,33,chamber margin,14,KSE
+20210729,33,chamber margin,22,KSE
+20210729,33,chamber margin,34,KSE
+20210729,33,chamber margin,25,KSE
+20210729,33,chamber margin,29,KSE
+20210729,33,chamber margin,30,KSE
+20210729,33,ambient,35,KSE
+20210729,33,ambient,24,KSE
+20210729,33,ambient,27,KSE
+20210729,33,ambient,30,KSE
+20210729,33,ambient,32,KSE
+20210729,33,ambient,36,KSE
+20210729,33,ambient,33,KSE
+20210729,33,ambient,27,KSE
+20210729,33,ambient,22,KSE
+20210729,34,chamber interior,28,KSE
+20210729,34,chamber interior,27,KSE
+20210729,34,chamber interior,27,KSE
+20210729,34,chamber interior,30,KSE
+20210729,34,chamber interior,30,KSE
+20210729,34,chamber interior,24,KSE
+20210729,34,chamber interior,30,KSE
+20210729,34,chamber interior,26,KSE
+20210729,34,chamber interior,29,KSE
+20210729,34,chamber margin,26,KSE
+20210729,34,chamber margin,26,KSE
+20210729,34,chamber margin,28,KSE
+20210729,34,chamber margin,24,KSE
+20210729,34,chamber margin,21,KSE
+20210729,34,chamber margin,35,KSE
+20210729,34,chamber margin,31,KSE
+20210729,34,chamber margin,32,KSE
+20210729,34,ambient,26,KSE
+20210729,34,ambient,25,KSE
+20210729,34,ambient,28,KSE
+20210729,34,ambient,30,KSE
+20210729,34,ambient,32,KSE
+20210729,34,ambient,31,KSE
+20210729,34,ambient,27,KSE
+20210729,34,ambient,26,KSE
+20210729,34,ambient,25,KSE
+20210729,35,chamber interior,23,KSE
+20210729,35,chamber interior,28,KSE
+20210729,35,chamber interior,25,KSE
+20210729,35,chamber interior,25,KSE
+20210729,35,chamber interior,27,KSE
+20210729,35,chamber interior,29,KSE
+20210729,35,chamber interior,29,KSE
+20210729,35,chamber interior,27,KSE
+20210729,35,chamber interior,27,KSE
+20210729,35,chamber margin,22,KSE
+20210729,35,chamber margin,16,KSE
+20210729,35,chamber margin,25,KSE
+20210729,35,chamber margin,20,KSE
+20210729,35,chamber margin,21,KSE
+20210729,35,chamber margin,23,KSE
+20210729,35,chamber margin,24,KSE
+20210729,35,chamber margin,26,KSE
+20210729,35,ambient,32,KSE
+20210729,35,ambient,29,KSE
+20210729,35,ambient,31,KSE
+20210729,35,ambient,27,KSE
+20210729,35,ambient,27,KSE
+20210729,35,ambient,28,KSE
+20210729,35,ambient,24,KSE
+20210729,35,ambient,27,KSE
+20210729,35,ambient,28,KSE
+20210919,31,chamber interior,35,KSE
+20210919,31,chamber interior,35,KSE
+20210919,31,chamber interior,37,KSE
+20210919,31,chamber interior,39,KSE
+20210919,31,chamber interior,39,KSE
+20210919,31,chamber interior,38,KSE
+20210919,31,chamber interior,35,KSE
+20210919,31,chamber interior,35,KSE
+20210919,31,chamber interior,35,KSE
+20210919,31,chamber margin,40,KSE
+20210919,31,chamber margin,43,KSE
+20210919,31,chamber margin,41,KSE
+20210919,31,chamber margin,39,KSE
+20210919,31,chamber margin,48,KSE
+20210919,31,chamber margin,46,KSE
+20210919,31,chamber margin,42,KSE
+20210919,31,chamber margin,36,KSE
+20210919,31,ambient,36,KSE
+20210919,31,ambient,42,KSE
+20210919,31,ambient,41,KSE
+20210919,31,ambient,40,KSE
+20210919,31,ambient,39,KSE
+20210919,31,ambient,47,KSE
+20210919,31,ambient,40,KSE
+20210919,31,ambient,38,KSE
+20210919,31,ambient,37,KSE
+20210919,32,chamber interior,33,KSE
+20210919,32,chamber interior,35,KSE
+20210919,32,chamber interior,30,KSE
+20210919,32,chamber interior,35,KSE
+20210919,32,chamber interior,35,KSE
+20210919,32,chamber interior,32,KSE
+20210919,32,chamber interior,33,KSE
+20210919,32,chamber interior,28,KSE
+20210919,32,chamber interior,31,KSE
+20210919,32,chamber margin,43,KSE
+20210919,32,chamber margin,37,KSE
+20210919,32,chamber margin,28,KSE
+20210919,32,chamber margin,35,KSE
+20210919,32,chamber margin,34,KSE
+20210919,32,chamber margin,34,KSE
+20210919,32,chamber margin,32,KSE
+20210919,32,chamber margin,29,KSE
+20210919,32,ambient,30,KSE
+20210919,32,ambient,30,KSE
+20210919,32,ambient,31,KSE
+20210919,32,ambient,29,KSE
+20210919,32,ambient,28,KSE
+20210919,32,ambient,31,KSE
+20210919,32,ambient,25,KSE
+20210919,32,ambient,28,KSE
+20210919,32,ambient,28,KSE
+20210919,33,chamber interior,37,KSE
+20210919,33,chamber interior,37,KSE
+20210919,33,chamber interior,37,KSE
+20210919,33,chamber interior,34,KSE
+20210919,33,chamber interior,36,KSE
+20210919,33,chamber interior,38,KSE
+20210919,33,chamber interior,35,KSE
+20210919,33,chamber interior,35,KSE
+20210919,33,chamber interior,32,KSE
+20210919,33,chamber margin,32,KSE
+20210919,33,chamber margin,33,KSE
+20210919,33,chamber margin,33,KSE
+20210919,33,chamber margin,32,KSE
+20210919,33,chamber margin,37,KSE
+20210919,33,chamber margin,29,KSE
+20210919,33,chamber margin,30,KSE
+20210919,33,chamber margin,28,KSE
+20210919,33,ambient,31,KSE
+20210919,33,ambient,30,KSE
+20210919,33,ambient,28,KSE
+20210919,33,ambient,35,KSE
+20210919,33,ambient,33,KSE
+20210919,33,ambient,32,KSE
+20210919,33,ambient,32,KSE
+20210919,33,ambient,29,KSE
+20210919,33,ambient,31,KSE
+20210919,34,chamber interior,31,KSE
+20210919,34,chamber interior,32,KSE
+20210919,34,chamber interior,31,KSE
+20210919,34,chamber interior,31,KSE
+20210919,34,chamber interior,33,KSE
+20210919,34,chamber interior,31,KSE
+20210919,34,chamber interior,35,KSE
+20210919,34,chamber interior,30,KSE
+20210919,34,chamber interior,33,KSE
+20210919,34,chamber margin,30,KSE
+20210919,34,chamber margin,34,KSE
+20210919,34,chamber margin,33,KSE
+20210919,34,chamber margin,39,KSE
+20210919,34,chamber margin,33,KSE
+20210919,34,chamber margin,31,KSE
+20210919,34,chamber margin,34,KSE
+20210919,34,chamber margin,31,KSE
+20210919,34,ambient,35,KSE
+20210919,34,ambient,34,KSE
+20210919,34,ambient,32,KSE
+20210919,34,ambient,32,KSE
+20210919,34,ambient,30,KSE
+20210919,34,ambient,27,KSE
+20210919,34,ambient,29,KSE
+20210919,34,ambient,28,KSE
+20210919,34,ambient,28,KSE
+20210919,35,chamber interior,31,KSE
+20210919,35,chamber interior,32,KSE
+20210919,35,chamber interior,33,KSE
+20210919,35,chamber interior,31,KSE
+20210919,35,chamber interior,33,KSE
+20210919,35,chamber interior,35,KSE
+20210919,35,chamber interior,32,KSE
+20210919,35,chamber interior,29,KSE
+20210919,35,chamber interior,29,KSE
+20210919,35,chamber margin,31,KSE
+20210919,35,chamber margin,35,KSE
+20210919,35,chamber margin,32,KSE
+20210919,35,chamber margin,29,KSE
+20210919,35,chamber margin,30,KSE
+20210919,35,chamber margin,25,KSE
+20210919,35,chamber margin,30,KSE
+20210919,35,chamber margin,26,KSE
+20210919,35,ambient,35,KSE
+20210919,35,ambient,35,KSE
+20210919,35,ambient,33,KSE
+20210919,35,ambient,37,KSE
+20210919,35,ambient,33,KSE
+20210919,35,ambient,33,KSE
+20210919,35,ambient,32,KSE
+20210919,35,ambient,31,KSE
+20210919,35,ambient,27,KSE

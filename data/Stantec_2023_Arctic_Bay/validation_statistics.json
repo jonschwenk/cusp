@@ -1,0 +1,30 @@
+{
+  "baseline_rows": 84711,
+  "retained_observations": 15,
+  "coordinate_pairs": 15,
+  "date_min": "2020-11-15",
+  "date_max": "2022-07-19",
+  "presence": 15,
+  "absence": 0,
+  "minimum_baseline_distance_m": 144181.64380568912,
+  "nearby_baseline_sources_within_5km": {},
+  "same_day_pairs_within_5km": 0,
+  "same_day_pairs_within_10m": 0,
+  "depth_statistics": {
+    "thaw_depth": {
+      "count": 3,
+      "min_cm": 70.0,
+      "max_cm": 110.00000000000001
+    },
+    "pf_depth": {
+      "count": 0,
+      "min_cm": null,
+      "max_cm": null
+    },
+    "obs_limit": {
+      "count": 15,
+      "min_cm": 90.0,
+      "max_cm": 1040.0
+    }
+  }
+}

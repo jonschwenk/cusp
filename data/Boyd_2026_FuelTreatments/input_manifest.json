@@ -1,0 +1,26 @@
+[
+  {
+    "file": "provider_metadata.xml",
+    "sha256": "0d1d632bab448761548513eca5b8f625278659220fe18ea59b3bbbcc1db2ed02",
+    "bytes": 32390,
+    "url": "https://www.lter.uaf.edu/eml/BNZeml862.xml",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "862_Melvin_Boyd_SoilThaw_GC.csv",
+    "sha256": "e6b5b270e49c736daa3f3a6f558b69f3017d750914a4df1c211057689e142590",
+    "bytes": 105573,
+    "url": "https://www.lter.uaf.edu/php/download_data.php?f=/data_files/ascii/files/862_Melvin_Boyd_SoilThaw_GC.csv",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "SERDP_Boyd_Site_Cooridnates.csv",
+    "sha256": "71f57707c5b110dff366bbf531a0549d3b7798c08fc17d333bd6c9c8461cc135",
+    "bytes": 2615,
+    "url": "https://www.lter.uaf.edu/php/download_data.php?f=/data_files/ascii/supplementaryFiles/SERDP_Boyd_Site_Cooridnates.csv",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  }
+]

@@ -1,0 +1,2 @@
+Plot workflow: `../plot_ingestion_review.py`. Exact unaggregated inputs: `plot_observations.csv`.
+Repeated dates share positions. Measured thaw is displayed as the temporal median per physical position. Bounds are separate triangles representing minimum source-reported lower bounds; see plot_lower_bounds.csv for counts, ranges and maximum limits. No numeric permafrost-depth observations are claimed.

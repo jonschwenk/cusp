@@ -1,0 +1,45 @@
+{
+  "url": "https://orbit.dtu.dk/files/458095884/Ingeman-Nielsen_2026_Kangerlussuaq_Airport_FINAL.pdf",
+  "filename": "Ingeman-Nielsen_2026_Kangerlussuaq_Airport_FINAL.pdf",
+  "sha256": "6b61cceb6a9a7fd676cf946b9c1972e69f55b15cd61390a5f07c9298c65852f1",
+  "access_note": "Downloaded by maintainer after automated DTU403; original PDF inspected2026-12-07, not redistributed.",
+  "overrides": {
+    "KAN2016-02": {
+      "thaw_depth_cm": 580,
+      "pdf_pages": [
+        63,
+        68
+      ],
+      "evidence": "Explicit observed thaw/frost table5.8m confirms workbook possible-ice refusal."
+    },
+    "KAN2016-03": {
+      "thaw_depth_cm": 340,
+      "pdf_pages": [
+        63
+      ],
+      "evidence": "Explicit frost table near3.4m, approximate."
+    },
+    "KAN2005-01": {
+      "observation_date": "2005-07-29",
+      "pdf_pages": [
+        26,
+        101
+      ],
+      "evidence": "Explicit frost-table observation date, not midpoint of drilling range."
+    },
+    "KAN2005-04": {
+      "thaw_depth_cm": null,
+      "pdf_pages": [
+        51,
+        55,
+        103
+      ],
+      "evidence": "Saline cryotic soil remained ice-free/plastic belowzero;170cm is a thermal zero crossing, not physical thaw boundary.",
+      "assessed_profile_bottom_cm": 500
+    }
+  },
+  "coordinate_evidence": {
+    "pdf_page": 17,
+    "notes": "Station/offset reconstruction validated against orthophoto markings; georeferenced map coordinates expected±2m, not blanket accuracy for all positions."
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "source": "Dillard_2024_Teller27",
+  "raw_rows": 24,
+  "eligible_observations": 20,
+  "held_observations": 0,
+  "eligible_coordinate_pairs": 20,
+  "decisions": {
+    "eligible_sensor_local_probe_mean": 20,
+    "excluded_logger_no_thaw_measurement": 4
+  },
+  "duplicate_rows_removed": 0,
+  "date_min": "2022-07-04",
+  "date_max": "2022-07-04",
+  "distinct_dates": 1,
+  "presence_count": 20,
+  "bounded_nondetection_count": 0,
+  "thaw_depth_min_cm": 8.0,
+  "thaw_depth_max_cm": 35.8
+}

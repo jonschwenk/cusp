@@ -1,0 +1,903 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:acf75896-9ba9-44af-8cdd-b442ffd68949" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-84f8dd8c-ab50-482e-9051-6bc5f4c55939">
+    <title>Synthesis of near surface permafrost borehole information from Bethel Geotechnical Reports (1967-2004).</title>
+    <creator id="7134647050238568">
+      <individualName>
+        <givenName>Phillip</givenName>
+        <surName>Wilson</surName>
+      </individualName>
+      <organizationName>UAF INE</organizationName>
+      <phone phonetype="voice">9073227296</phone>
+      <electronicMailAddress>prwilson@alaska.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0009-0002-7255-1840</userId>
+    </creator>
+    <creator id="2773043581261066">
+      <individualName>
+        <givenName>Benjamin</givenName>
+        <surName>Jones</surName>
+      </individualName>
+      <organizationName>UAF INE</organizationName>
+      <electronicMailAddress>bmjones3@alaska.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-1517-4711</userId>
+    </creator>
+    <creator id="1497461335717134">
+      <individualName>
+        <givenName>Mikhail</givenName>
+        <surName>Kanevskiy</surName>
+      </individualName>
+      <electronicMailAddress>mkanevskiy@alaska.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-0565-0187</userId>
+    </creator>
+    <pubDate>2024</pubDate>
+    <abstract>
+      <para>Bethel, Alaska is located in a zone of discontinuous permafrost and was thought to lack ice wedges. Historical  geotechnical drilling reports from 1967 to 2005 were analyzed for any previously reported massive ground ice. Relevant borehole data was manually extracted from 18 historical geotechnical reports. Digital scans of these reports were processed using Adobe Acrobat Pro 2020, specifically utilizing the Scan and OCR (optical character recognition) tool to make the text searchable. Pertinent data including depth to permafrost, permafrost presence, presence of visible ice, presence of massive ice, and borehole depths, were manually extracted and compiled into Excel spreadsheets. This dataset provides historical context regarding permafrost conditions and variability in the Yukon-Kuskokwim Delta.</para>
+    </abstract>
+    <keywordSet>
+      <keyword>permafrost</keyword>
+      <keyword>active layer</keyword>
+      <keyword>talik</keyword>
+      <keyword>Bethel</keyword>
+      <keyword>Alaska</keyword>
+      <keyword>ADOT</keyword>
+      <keyword>ice</keyword>
+      <keyword>frozen</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is dedicated to the public domain under the Creative Commons Universal 1.0 Public Domain Dedication. To view a copy of this dedication, visit https://creativecommons.org/publicdomain/zero/1.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Roads and airports of Bethel, Alaska</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-161.86592</westBoundingCoordinate>
+          <eastBoundingCoordinate>-161.74212</eastBoundingCoordinate>
+          <northBoundingCoordinate>60.81037</northBoundingCoordinate>
+          <southBoundingCoordinate>60.76374</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>1967</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2004</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Cryology">https://purl.dataone.org/odo/ADCAD_00080</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <contact id="6656622828052579">
+      <individualName>
+        <givenName>Phillip</givenName>
+        <surName>Wilson</surName>
+      </individualName>
+      <electronicMailAddress>prwilson@alaska.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0009-0002-7255-1840</userId>
+    </contact>
+    <contact id="1226403824155982">
+      <individualName>
+        <givenName>Benjamin</givenName>
+        <surName>Jones</surName>
+      </individualName>
+      <electronicMailAddress>bmjones3@alaska.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-1517-4711</userId>
+    </contact>
+    <publisher id="9040711441603568">
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="unknown">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>We coordinated with Alaska Department of Transportation to acquire the reports, as well as local and tribal bodies during the study.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Digital scans of these reports were processed using Adobe Acrobat Pro 2020, specifically utilizing the Scan &amp;amp;amp; OCR tool to make the text searchable.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Relevant data including depth to permafrost, permafrost presence, presence of visible ice, presence of massive ice, and borehole depths, were manually extracted and compiled into Excel spreadsheets.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Borehole locations were derived from the report maps, which were georeferenced to a basemap image in ArcGIS Pro 3.4.</para>
+        </description>
+      </methodStep>
+      <sampling>
+        <studyExtent>
+          <description>
+            <para>Borehole data was retrieved from historic geotechnical reports from the bethel area.</para>
+          </description>
+        </studyExtent>
+        <samplingDescription>
+          <para>No sampling description provided.</para>
+        </samplingDescription>
+      </sampling>
+    </methods>
+    <project>
+      <title>NNA Research: Permafrost Grown: Cultivating convergence between farmers and researchers to foster sustainability for intensifying permafrost-agroecosystems</title>
+      <personnel>
+        <individualName>
+          <givenName>Mikhail</givenName>
+          <surName>Z Kanevskiy</surName>
+        </individualName>
+        <role>coPrincipalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Tobias</givenName>
+          <surName>Schwoerer</surName>
+        </individualName>
+        <role>coPrincipalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Benjamin</givenName>
+          <surName>M Jones</surName>
+        </individualName>
+        <role>coPrincipalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Glenna</givenName>
+          <surName>M Gannon</surName>
+        </individualName>
+        <role>coPrincipalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Melissa</givenName>
+          <surName>K Ward Jones</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2126965</awardNumber>
+        <title>NNA Research: Permafrost Grown: Cultivating convergence between farmers and researchers to foster sustainability for intensifying permafrost-agroecosystems</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2126965</awardUrl>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-e8bc9fd6-73b3-4d89-a4e3-574d99ca811e" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Bethel_Geotechnical_Reports_Boreholes.csv</entityName>
+      <entityDescription>CSV file with all borehole data extracted from Bethel reports.</entityDescription>
+      <physical>
+        <objectName>Bethel_Geotechnical_Reports_Boreholes.csv</objectName>
+        <size unit="bytes">105419</size>
+        <authentication method="MD5">3f883755c4d5c1f16d25dde091497c44</authentication>
+        <dataFormat>
+          <textFormat>
+            <numHeaderLines>1</numHeaderLines>
+            <recordDelimiter>
+</recordDelimiter>
+            <attributeOrientation>column</attributeOrientation>
+            <simpleDelimited>
+              <fieldDelimiter>,</fieldDelimiter>
+            </simpleDelimited>
+          </textFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:e8bc9fd6-73b3-4d89-a4e3-574d99ca811e</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="e6ce11e0-9e7f-4445-8d22-84fbe88c7e75">
+          <attributeName>Site_ID</attributeName>
+          <attributeLabel>Site Identification</attributeLabel>
+          <attributeDefinition>Unique Name for each borehole.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Identity">http://purl.dataone.org/odo/ECSO_00001157</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="6aad766d-3bf1-47bb-8550-f5f750a1b8d0">
+          <attributeName>Latitude</attributeName>
+          <attributeLabel>Latitude</attributeLabel>
+          <attributeDefinition>Latitude coordinate of the given borehole in decimal degrees.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="latitude coordinate">http://purl.dataone.org/odo/ECSO_00002130</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="f53f4536-42df-423c-87fe-5ffdd5c725a7">
+          <attributeName>Longitude</attributeName>
+          <attributeLabel>Longitude</attributeLabel>
+          <attributeDefinition>Longitude coordinate for the given borehole in decimal degrees.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>degree</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="longitude coordinate">http://purl.dataone.org/odo/ECSO_00002132</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="6f052ac2-7109-4752-8458-5e81d0d2f2cd">
+          <attributeName>Agency</attributeName>
+          <attributeLabel>Reporting Agency</attributeLabel>
+          <attributeDefinition>Name of the agency which published the geotechnical report.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Name">http://purl.dataone.org/odo/ECSO_00001193</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="8a56f99e-c846-4617-aa5e-edf30fe7d40a">
+          <attributeName>Report_Nam</attributeName>
+          <attributeLabel>Report Name</attributeLabel>
+          <attributeDefinition>Name of the original geotechnical report</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Name">http://purl.dataone.org/odo/ECSO_00001193</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="02b22edd-5e0a-4060-895e-c0bc9392a872">
+          <attributeName>Report_Yea</attributeName>
+          <attributeLabel>Report Year</attributeLabel>
+          <attributeDefinition>Year the report was published.</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY</formatString>
+            </dateTime>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="year of measurement">http://purl.dataone.org/odo/ECSO_00002050</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="fce6af76-2fe0-4e35-beef-f309b7b57cd3">
+          <attributeName>Project_No</attributeName>
+          <attributeLabel>Project Number</attributeLabel>
+          <attributeDefinition>Project number for each report.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>0</code>
+            <codeExplanation>No project number given.</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Identity">http://purl.dataone.org/odo/ECSO_00001157</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="f9d6c678-db2e-4819-87c2-f84353b55c23">
+          <attributeName>Drilling_D</attributeName>
+          <attributeLabel>Drilling Date</attributeLabel>
+          <attributeDefinition>Date each borehole was drilled.</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>MM/DD/YYYY</formatString>
+            </dateTime>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="year and day of measurement">http://purl.dataone.org/odo/ECSO_00002072</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="287bb126-9728-4efb-aaf1-c22f65124f1b">
+          <attributeName>Borehole_I</attributeName>
+          <attributeLabel>Borehole Identification</attributeLabel>
+          <attributeDefinition>Original name given to each borehole in a report.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <textDomain>
+                  <definition>Any text</definition>
+                  <pattern>*</pattern>
+                </textDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Identity">http://purl.dataone.org/odo/ECSO_00001157</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="75edabcb-6117-4fbe-b500-034098d2e339">
+          <attributeName>Permafrost_Presence</attributeName>
+          <attributeLabel>Presence of permafrost</attributeLabel>
+          <attributeDefinition>Presence or absence of permafrost.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Permafrost reported</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>0</code>
+                    <definition>No permafrost reported</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>999</code>
+            <codeExplanation>No info on permafrost presence.</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="2445ee3b-e395-4bd9-b129-2922474eff25">
+          <attributeName>Talik_Presence</attributeName>
+          <attributeLabel>Talik Presence</attributeLabel>
+          <attributeDefinition>Presence or absence of a Talik.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Presence of a Talik</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>0</code>
+                    <definition>No presence of a Talik</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>999</code>
+            <codeExplanation>No info on Talik presence.</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="e5366880-5d28-4b28-bb93-9c1cf3a9df99">
+          <attributeName>Visible_Ice_Presence</attributeName>
+          <attributeLabel>Presence of Visible Ice</attributeLabel>
+          <attributeDefinition>Visible ice observed in the borehole.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Visible ice</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>0</code>
+                    <definition>No visible ice</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="989e6211-ccde-4e6e-a378-d61fe3d7adc2">
+          <attributeName>Massive_Ice_Presence</attributeName>
+          <attributeLabel>Presence of Massive Ice</attributeLabel>
+          <attributeDefinition>Presence of massive ice in the borehole.</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Massive ice</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>0</code>
+                    <definition>No massive ice</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="categorical data measurement type">http://purl.obolibrary.org/obo/ENVO_04000000</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="b7b9be5b-b830-46cb-81a3-fd6c160bfb20">
+          <attributeName>Borehole_Depth_m</attributeName>
+          <attributeLabel>Borehole Depth</attributeLabel>
+          <attributeDefinition>Total depth of the borehole in meters.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Depth">http://purl.dataone.org/odo/ECSO_00001250</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="f4f1f2fe-4bdf-45f6-95e6-b3528c5f78f4">
+          <attributeName>Frozen_Ground_Depth_Top</attributeName>
+          <attributeLabel>Depth to top of frozen ground.</attributeLabel>
+          <attributeDefinition>Depth to frozen ground in meters.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="permafrost frozen section top depth">http://purl.dataone.org/odo/ECSO_00002231</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="26d39d42-a213-4356-95bd-f20c211e50e3">
+          <attributeName>Frozen_Ground_Depth_Bottom</attributeName>
+          <attributeLabel>Depth to bottom of frozen ground.</attributeLabel>
+          <attributeDefinition>Depth to bottom of frozen ground in meters.</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>meter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>999</code>
+            <codeExplanation>Bottom of frozen ground not reported in borehole.</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="permafrost frozen section bottom depth">http://purl.dataone.org/odo/ECSO_00001866</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <otherEntity id="urn-uuid-626c8633-a971-475c-9e6f-31c447e56845" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BASELINE_INVESTIGATION_RUNWAY_18_36__STATION_57_TO_67_BUMPS_BETHEL_AIRPORT.pdf</entityName>
+      <entityDescription>2005 Final Geotechnical Report on Baseline Investigations at the Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>BASELINE_INVESTIGATION_RUNWAY_18_36__STATION_57_TO_67_BUMPS_BETHEL_AIRPORT.pdf</objectName>
+        <size unit="bytes">1205227</size>
+        <authentication method="MD5">debe404fca4dff9c45e1b98d71d2ad5c</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:626c8633-a971-475c-9e6f-31c447e56845</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-9b7ea367-6ca0-48cb-9542-42a2c22b7c23" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_AIRPORT_HEAVY_APRON_EXPANSION_AND_RECONSTRUCTION.pdf</entityName>
+      <entityDescription>2000 Geotechnical Report on the Heavy Apron Expansion at the Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_AIRPORT_HEAVY_APRON_EXPANSION_AND_RECONSTRUCTION.pdf</objectName>
+        <size unit="bytes">3205936</size>
+        <authentication method="MD5">ebfb49c40b9735233823f7f816578767</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:9b7ea367-6ca0-48cb-9542-42a2c22b7c23</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-50cda37e-3171-4a93-84e8-61288d9b7318" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_AIRPORT_IMPROVEMENT.pdf</entityName>
+      <entityDescription>1987 Engineering Geology and Soils Report for the Bethel Airport Improvements, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_AIRPORT_IMPROVEMENT.pdf</objectName>
+        <size unit="bytes">3925174</size>
+        <authentication method="MD5">6fa1d5e0ee1fdff8e9f6c5feb5a60e3f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:50cda37e-3171-4a93-84e8-61288d9b7318</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-cd5d39d9-f99a-47e7-ad15-ce0500763ec4" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_AIRPORT_RUNWAY_STABILIZATION.pdf</entityName>
+      <entityDescription>1994 Geotechnical Report on the Bethel Airport Runway Stabilization, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_AIRPORT_RUNWAY_STABILIZATION.pdf</objectName>
+        <size unit="bytes">2439168</size>
+        <authentication method="MD5">de4a9c3bd680d652d8c61c6ac9f05447</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:cd5d39d9-f99a-47e7-ad15-ce0500763ec4</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-05209882-cd34-4166-b9ea-c6b3f5310d9d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_AIRPORT_TAXIWAY_G_AND_BORROW_SITE.pdf</entityName>
+      <entityDescription>1994 Geotechnical Report Taxiway G Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_AIRPORT_TAXIWAY_G_AND_BORROW_SITE.pdf</objectName>
+        <size unit="bytes">1029936</size>
+        <authentication method="MD5">ba9b5b521464a07eb4d4d4a4c5a5d56d</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:05209882-cd34-4166-b9ea-c6b3f5310d9d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-eb51c5e4-095f-49d5-9c03-470fbcd2bb86" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_ARFF_BUILDING_AND_SECURITY_FENCE.pdf</entityName>
+      <entityDescription>1990 State of Alaska Memorandum ARFF Building Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_ARFF_BUILDING_AND_SECURITY_FENCE.pdf</objectName>
+        <size unit="bytes">552999</size>
+        <authentication method="MD5">c7654a549765199185c80309e03fd7f2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:eb51c5e4-095f-49d5-9c03-470fbcd2bb86</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-c9e73464-24e8-4c0c-8ae0-ddae0a483970" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL_MATERIALS_INVESTIGATION.pdf</entityName>
+      <entityDescription>1980 Engineering Geology and Soils Report Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL_MATERIALS_INVESTIGATION.pdf</objectName>
+        <size unit="bytes">2495737</size>
+        <authentication method="MD5">9b89ae70eef29db9d95a252136bdbf02</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c9e73464-24e8-4c0c-8ae0-ddae0a483970</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-cbab38b2-22b9-4ca8-a3e1-91fbb10920cf" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BETHEL__ALASKA_CROSS_WIND_RUNWAY_AND_PARKING_APRON_INVESTIGATION.pdf</entityName>
+      <entityDescription>1975 State of Alaska Memorandum on Subsurface Soil Investigations of Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>BETHEL__ALASKA_CROSS_WIND_RUNWAY_AND_PARKING_APRON_INVESTIGATION.pdf</objectName>
+        <size unit="bytes">5548274</size>
+        <authentication method="MD5">1dd54b7a3e961d891f4b47592ddc8d20</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:cbab38b2-22b9-4ca8-a3e1-91fbb10920cf</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-b907befc-e2d2-4d21-88bd-70b2a5c14453" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BOREHOLE_DIAGRAM_FIELDBOOK_SCANS.pdf</entityName>
+      <entityDescription>1974 Geotechnical Fieldbook Scans Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>BOREHOLE_DIAGRAM_FIELDBOOK_SCANS.pdf</objectName>
+        <size unit="bytes">1743814</size>
+        <authentication method="MD5">44216d18e38411e41aa861798898ba3f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:b907befc-e2d2-4d21-88bd-70b2a5c14453</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-f15fc35d-fd96-48e5-9c7f-caefef38c640" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>BROWN_S_SLOUGH_BRIDGE_REPLACEMENT_BRIDGE_NO__265.pdf</entityName>
+      <entityDescription>1993 Foundation Report for Brown's Slough Bridge Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>BROWN_S_SLOUGH_BRIDGE_REPLACEMENT_BRIDGE_NO__265.pdf</objectName>
+        <size unit="bytes">1280773</size>
+        <authentication method="MD5">dd63fdd43b1cdafdf67f8d550de1b960</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:f15fc35d-fd96-48e5-9c7f-caefef38c640</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-37232350-77b2-4f69-883f-f8a4ca024fd7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>DESIGN_INVESTIGATION_PARALLEL_RUNWAY_1R_19L_BETHEL_AIRPORT.pdf</entityName>
+      <entityDescription>2005 Design Investigation for the Parallel Runway at the Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>DESIGN_INVESTIGATION_PARALLEL_RUNWAY_1R_19L_BETHEL_AIRPORT.pdf</objectName>
+        <size unit="bytes">2966275</size>
+        <authentication method="MD5">5eab0f909a5d19fd6fa4be3382090cc0</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:37232350-77b2-4f69-883f-f8a4ca024fd7</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-fc00d6ce-2c3c-43e3-9cf5-af43e61de745" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>GEOLOGY_DATA_REPORT_BETHEL_CHIEF_EDDIE_HOFFMAN_HIGHWAY_REHABILITATION_AND_SEPARATED_PATHWAY.pdf</entityName>
+      <entityDescription>2005 Data Report on the Chief Eddie Hoffman Highway and Pathway Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>GEOLOGY_DATA_REPORT_BETHEL_CHIEF_EDDIE_HOFFMAN_HIGHWAY_REHABILITATION_AND_SEPARATED_PATHWAY.pdf</objectName>
+        <size unit="bytes">16504003</size>
+        <authentication method="MD5">6e1fb2e372508905876aff51a67f8a77</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:fc00d6ce-2c3c-43e3-9cf5-af43e61de745</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-4cb0aee2-cb06-48fd-b2c9-583bb22fc8f6" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>GEOLOGY_DATA_REPORT_BETHEL_PTARMIGAN_STREET_REHABILITATION__GARVEE_.pdf</entityName>
+      <entityDescription>2005 Geology Data Report for Ptarmigan Street Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>GEOLOGY_DATA_REPORT_BETHEL_PTARMIGAN_STREET_REHABILITATION__GARVEE_.pdf</objectName>
+        <size unit="bytes">7189452</size>
+        <authentication method="MD5">6f3981238a2107b655bcfd6c9ae25c64</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:4cb0aee2-cb06-48fd-b2c9-583bb22fc8f6</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-85474db9-d82f-491d-8dfc-6799d33fa19a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>GEOLOGY_DATA_REPORT_BETHEL_TUNDRA_RIDGE_ROAD_REHABILITATION.pdf</entityName>
+      <entityDescription>2005 Geology Data Report on the Tundra Ridge Road Rehabilitation Project Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>GEOLOGY_DATA_REPORT_BETHEL_TUNDRA_RIDGE_ROAD_REHABILITATION.pdf</objectName>
+        <size unit="bytes">2480327</size>
+        <authentication method="MD5">780c81642c42ce35610ec619b5132d37</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:85474db9-d82f-491d-8dfc-6799d33fa19a</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-3087dc91-ffca-4d9c-a8b3-db9f38de8896" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>GEOTECHNICAL_REPORT_BETHEL_HIGHWAY.pdf</entityName>
+      <entityDescription>1989 Geotechnical Report on the Bethel Highway, Alaska.</entityDescription>
+      <physical>
+        <objectName>GEOTECHNICAL_REPORT_BETHEL_HIGHWAY.pdf</objectName>
+        <size unit="bytes">4461990</size>
+        <authentication method="MD5">fc559ec132d54fb457fba95405cf4da2</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:3087dc91-ffca-4d9c-a8b3-db9f38de8896</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-7a24fa85-d79c-4065-b41f-f985da66972f" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>GEOTECHNICAL_REPORT_RIDGECREST_DRIVE___BETHEL.pdf</entityName>
+      <entityDescription>1996 Geotechnical Report on Ridgecrest Drive Bethel, Alaska.</entityDescription>
+      <physical>
+        <objectName>GEOTECHNICAL_REPORT_RIDGECREST_DRIVE___BETHEL.pdf</objectName>
+        <size unit="bytes">1340234</size>
+        <authentication method="MD5">71c97f99cec98f9989912c08fd292dcc</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:7a24fa85-d79c-4065-b41f-f985da66972f</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-14060075-1e01-4ba5-9d0b-1143b6dc0d18" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>MATERIAL_SITE_INVESTIGATION_SOUTHEAST_AND_SOUTHWEST_PROPERTY_BETHEL_AIRPORT.pdf</entityName>
+      <entityDescription>2005 Geotechnical Report for the Southeast and Southwest Material Sites, Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>MATERIAL_SITE_INVESTIGATION_SOUTHEAST_AND_SOUTHWEST_PROPERTY_BETHEL_AIRPORT.pdf</objectName>
+        <size unit="bytes">1786325</size>
+        <authentication method="MD5">15fa337b231c5b661937793ef3074c6b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:14060075-1e01-4ba5-9d0b-1143b6dc0d18</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+    <otherEntity id="urn-uuid-58236d00-3f60-494d-be46-d97e7e29bc9d" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>PRELIMINARY_INVESTIGATION_NEW_CROSSWIND_RUNWAY_BETHEL_AIRPORT.pdf</entityName>
+      <entityDescription>2005 Geotechnical Report for the New Crosswind Runway Bethel Airport, Alaska.</entityDescription>
+      <physical>
+        <objectName>PRELIMINARY_INVESTIGATION_NEW_CROSSWIND_RUNWAY_BETHEL_AIRPORT.pdf</objectName>
+        <size unit="bytes">1469103</size>
+        <authentication method="MD5">a5ed558693e794885b0c39b563b5a6db</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>application/pdf</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:58236d00-3f60-494d-be46-d97e7e29bc9d</url>
+          </online>
+        </distribution>
+      </physical>
+      <entityType>application/pdf</entityType>
+    </otherEntity>
+  </dataset>
+</eml:eml>

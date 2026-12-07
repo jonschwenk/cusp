@@ -188,7 +188,27 @@
         "Amec_2018_Inuvik",
         "Stantec_2023_Iqaluit",
         "DOWL_2009_Haines",
-        "Loranty_2018"
+        "Loranty_2018",
+        "Arendt_2022_Oxyanion",
+        "Boyd_2026_FuelTreatments",
+        "Curtis_2025_Tram",
+        "Dillard_2024_Teller27",
+        "Hollister_2022_ITEX",
+        "IngemanNielsen_2026_Kangerlussuaq",
+        "Koch_2020_Ponds",
+        "Liang_2023_Indigirka",
+        "PetitBon_2025_Chevak",
+        "Rogers_2024_Warming",
+        "Santos_2026_Respiration",
+        "Sloan_2014_BEO",
+        "Stantec_2023_Arctic_Bay",
+        "Stantec_2023_Gjoa_Haven",
+        "Thomas_2024_Rainfall",
+        "Vaughn_2018_Radiocarbon",
+        "Wales_2020_Bromide",
+        "Welch_2025_CiPEHR",
+        "Wendt_2024_Adventdalen",
+        "Wilson_2024_Bethel"
       ]
     },
     "method": {

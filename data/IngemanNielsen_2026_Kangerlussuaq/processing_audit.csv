@@ -1,0 +1,161 @@
+site_id,frost_from_m,frost_to_plotting_m,frost_code,frost_notes,date,easting,northing,decision
+R-71,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-18 00:00:00,513310.39,7433211.7,no_positive_frozen_detection
+R-70,2.7432000000000003,2.74,Exact,Frost Line at 9'; 1942 Bit Concr,1955-11-10 00:00:00,513295.63,7433130.72,retained
+R-69,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-09 00:00:00,512993.54,7432965.57,no_positive_frozen_detection
+R-72,2.49936,2.5,Exact,Frost line at 8.2'; 1942 Bit Concr,1955-11-14 00:00:00,512878.76,7432972.27,retained
+R-68,2.1336,2.29,Exact,Frost line at 7'; 1942 Bit Concr,1955-11-07 00:00:00,512760.96,7432838.42,retained
+R-67,2.286,2.5,Exact,Frost line at 7.5'; 1942 Bit Concr,1955-11-07 00:00:00,512380,7432630.15,retained
+R-124,1.8288000000000002,9.14,Exact,Frost line at 6'; 1942 Bit Concr,1956-08-24 00:00:00,512237.15,7432621.51,retained
+R-73,2.4384,2.59,Exact,Frost line at 8'; 1942 Bit Concr,1955-11-14 00:00:00,512231.07,7432619.92,retained
+R-66,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-06 00:00:00,512167.47,7432513.96,no_positive_frozen_detection
+R-129,2.7432000000000003,2.9,Exact,Frost Line at 9',1956-08-30 00:00:00,512140.82,7432534.12,retained
+R-128,2.62128,9.14,Exact,Frost line at 8.6'; No frost at 24'?,1956-08-28 00:00:00,512116.85,7432555.74,retained
+R-127,3.048,3.05,Exact,Frost Line at 10',1956-08-27 00:00:00,512024.53,7432470.55,retained
+R-148,2.286,9.14,Not Exact,"Frost at 7.5'; No frost below 24,5'?",1956-08-31 00:00:00,512006.76,7432490.35,retained
+R-81,,,No frost indicated,,1955-11-19 00:00:00,512013.84,7432464.7,no_positive_frozen_detection
+R-193,1.0668,7.92,Exact,"Frost Line at 3,5'; No frost below 22'?",1956-10-04 00:00:00,511972.19,7432432.9,retained
+R-169,2.7432000000000003,15.24,Exact,"Frost Line at 9'; No frost below 22,5'?",1956-09-20 00:00:00,511930.96,7432419.39,retained
+R-168,1.6764000000000001,15.24,Exact,"Frost Line at 5,5'",1956-09-17 00:00:00,511797.29,7432346.32,retained
+R-167,3.7490400000000004,15.24,Exact,"Frost Line at12,3'",1956-09-14 00:00:00,511690.36,7432287.86,retained
+R-154,13.716000000000001,15.24,Not Exact,Frost at 45'; Frost info doubtful?,1956-09-05 00:00:00,511583.42,7432229.4,uncertain_frozen_detection
+R-99,0.6096,15.24,Not Exact,Frost at 2'; No frost below 5'?,1956-06-29 00:00:00,511476.49,7432170.94,retained
+R-185,0.9144000000000001,12.65,Not Exact,Frost at 3',1956-09-29 00:00:00,511480.87,7432162.92,retained
+FD-92,,,No frost indicated,No frost indicated,1956-06-09 00:00:00,511410.9,7432100.36,no_positive_frozen_detection
+FD-93,4.8768,10.67,Exact,Frost line at 16',1956-06-10 00:00:00,511374.37,7432167.19,retained
+FD-91,0.762,10.67,Exact,Frost line at 2.5',1956-06-07 00:00:00,511319.83,7431981.13,retained
+R-89,0.6096,19.51,Exact,Frost line at 2',1956-05-20 00:00:00,511265.29,7432055.48,retained
+R-183,2.5908,12.34,Exact,Frost line at 8.5',1956-09-23 00:00:00,511259.95,7432052.56,retained
+R-94,0.6096,10.67,Exact,Frost line at 2',1956-06-11 00:00:00,511169.05,7432002.87,retained
+R-273,1.24968,24.54,Exact,Frost Line at 4.1',1957-08-13 00:00:00,511048.75,7431937.1,retained
+R-274A,1.524,15.24,Exact,Frost Line at 5',1957-09-03 00:00:00,510981.92,7431900.56,retained
+R-275,0.9144000000000001,22.86,Not Exact,Frost at 3',1957-09-10 00:00:00,510941.81,7431878.64,retained
+R-276,2.4384,15.54,Exact,Frost Line at 7.8',1957-09-14 00:00:00,510874.98,7431842.1,retained
+R-277,3.6576000000000004,15.24,Exact,Frost Line at 12',1957-09-24 00:00:00,510754.68,7431776.33,retained
+R-278,0.9144000000000001,15.54,Not Exact,Frost at 3',1957-09-26 00:00:00,510621.01,7431703.26,retained
+R-279,0.9144000000000001,15.54,Not Exact,Frost line at 3',1957-09-29 00:00:00,510514.08,7431644.8,retained
+R-280,0,9.6,Exact,Frost line at 0',1957-10-03 00:00:00,511036.81,7431704.87,no_positive_frozen_detection
+R-281,0.9144000000000001,9.14,Exact,Frost Line at 3',1957-10-07 00:00:00,510895.84,7431645.16,retained
+R-282,1.2192,9.14,Exact,Frost Line 4',1957-10-08 00:00:00,510732.94,7431625.55,retained
+R-283,,,No frost indicated,,1957-07-31 00:00:00,510948.94,7432056.15,no_positive_frozen_detection
+R-284,1.2192,6.1,Exact,Frost Line 4.1',1957-08-01 00:00:00,510849.31,7431984.33,retained
+R-285,1.524,7.62,Not Exact,Frost at 5',1957-08-01 00:00:00,510756.99,7431899.13,retained
+R-286,1.2192,12.19,Exact,Frost line at 4.1',1957-08-02 00:00:00,510650.06,7431840.67,retained
+R-287,0.9144000000000001,9.14,Not Exact,Frost at 3',1957-08-03 00:00:00,510535.82,7431795.58,retained
+R-288,1.3716000000000002,9.14,Exact,Frost line 4.7',1957-10-02 00:00:00,510428.88,7431737.12,retained
+R-245,2.10312,2.1,Exact,Frost line at 6.9',1957-05-24 00:00:00,513599.59,7433244.81,retained
+R-246,1.8288000000000002,1.83,Exact,Frost line at 6',1957-05-24 00:00:00,513648.04,7433318.17,retained
+R-257,1.61544,9.14,Exact,Frost line at 5.3',1957-07-01 00:00:00,513606.47,7433276.69,retained
+TP#2,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513583.11,7433322.6,no_positive_frozen_detection
+TP#3,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513390.36,7433243.27,no_positive_frozen_detection
+TP#4,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513278.61,7433130.09,no_positive_frozen_detection
+TP#5,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513133.98,7433077.07,no_positive_frozen_detection
+TP#6,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512989.35,7433024.04,no_positive_frozen_detection
+TP#7,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512877.6,7432910.87,no_positive_frozen_detection
+TP#8,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512732.97,7432857.84,no_positive_frozen_detection
+TP#9,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512588.34,7432804.82,no_positive_frozen_detection
+TP#10,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512476.6,7432691.64,no_positive_frozen_detection
+TP#11,2.01168,2.01,Not Exact,"""Surcharge plate freezing to ground below almost instantly""",1952-10-20 00:00:00,512331.97,7432638.62,retained
+TP#12,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512187.34,7432585.59,no_positive_frozen_detection
+TP#1,,,No indication of frost,Test pit; Did not reach frost,1952-10-20 00:00:00,513473.04,7433133.44,retained
+TP#14,2.04216,2.04,Exact,Test pit,1952-10-20 00:00:00,513518.23,7433184.08,retained
+TP#15,1.9812,1.98,Exact,Test pit,1952-10-20 00:00:00,513369.56,7432920.68,retained
+TP#16,1.7983200000000001,1.8,Exact,Test pit,1952-10-20 00:00:00,512637.05,7432477.27,retained
+TP#17,1.34112,1.34,Exact,Test pit,1952-10-20 00:00:00,512563.62,7432341.64,retained
+TP#18,1.88976,1.89,Exact,Test pit,1952-10-20 00:00:00,513037.32,7432697.83,retained
+R-118,2.1336,2.13,Exact,"Test pit, Water table @ 6.3'",1956-08-21 00:00:00,513209.37,7432687.37,retained
+R-119,1.524,1.52,Exact,Test pit,1956-08-22 00:00:00,513163.32,7432682.68,retained
+R-120,1.5849600000000001,1.58,Exact,"Test pit, Water table @ 3.8'",1956-08-23 00:00:00,513139.92,7432710.86,retained
+R-121,1.7983200000000001,1.8,Exact,"Test pit, Water table @ 5.3'",1956-08-24 00:00:00,513178.12,7432736.26,retained
+R-123,2.0726400000000003,2.07,Exact,"Test pit, Water table @ 6.2'",1956-08-25 00:00:00,513245.12,7432727.4,retained
+R-230,0.6400800000000001,1.37,Exact,Frost line at 2.1',1957-05-22 00:00:00,512130.31,7432415.52,retained
+R-222,1.2192,9.14,Not Exact,,1957-06-06 00:00:00,512159.54,7432362.06,retained
+R-231,0.88392,1.37,Exact,Frost line at 2.9',1957-05-22 00:00:00,512188.77,7432308.59,retained
+R-232,1.3716000000000002,1.37,Exact,Frost line at 4.5',1957-05-22 00:00:00,512264.96,7432272.11,retained
+R-224,0.9144000000000001,9.14,Not Exact,,1957-06-09 00:00:00,512185.56,7432150.58,retained
+R-223,1.43256,9.14,Exact,Frost line at 4.7',1957-06-08 00:00:00,512297.85,7432211.96,retained
+R-233,1.524,1.07,Exact,Frost line at 5',1957-05-22 00:00:00,512337.31,7432139.78,retained
+R-235,1.15824,1.83,Exact,Frost line at 3.8',1957-05-22 00:00:00,512846.89,7432611.08,retained
+R-236,1.5849600000000001,1.58,Exact,Frost line at 5.2,1957-05-22 00:00:00,512857.42,7432658.51,retained
+R-226,1.2192,9.14,Exact,Frost line at 4.0',1957-06-20 00:00:00,512916.24,7432690.66,retained
+R-237,1.8288000000000002,1.83,Exact,Frost line at 6.0',1957-05-22 00:00:00,512940.92,7432686.8,retained
+R-238,1.92024,1.92,Exact,Frost line at 6.3',1957-05-23 00:00:00,513034.63,7432715.46,retained
+R-227,1.43256,9.14,Exact,Frost line at 4.7',1957-06-22 00:00:00,513056.75,7432725.81,retained
+R-239,1.7373600000000002,1.77,Exact,Frost line at 5.7',1957-05-23 00:00:00,513063.27,7432771.05,retained
+R-240,1.8288000000000002,1.83,Exact,Frost line at 6.0',1957-05-23 00:00:00,513115.56,7432757.96,retained
+R-228,1.09728,9.14,Exact,Frost line at 3.6',1957-06-25 00:00:00,513151.49,7432819.27,retained
+R-241,2.01168,2.01,Exact,Frost line at 6.6',1957-05-24 00:00:00,513195.76,7432801.81,retained
+R-234,1.524,1.92,Exact,Frost line at 5.0',1957-05-22 00:00:00,512787.47,7432576.86,retained
+R-225,2.31648,9.14,Exact,Frost line at 7.6,1957-06-19 00:00:00,512826.23,7432598.05,retained
+R-229,1.0668,9.14,Exact,Frost line at 3.5',1957-06-12 00:00:00,513239.27,7432823.86,retained
+R-242,1.09728,1.92,Exact,Frost line at 3.6' ,1957-05-30 00:00:00,513222.34,7432858,retained
+R-243,1.524,1.52,Exact,Frost line at 5.0,1957-05-30 00:00:00,513280.71,7432846.51,retained
+R-255,1.09728,9.14,Exact,Frost line at 3.6',1957-06-27 00:00:00,513344.3,7432922.88,retained
+R-244,2.10312,2.1,Exact,Frost line at 6.9',1957-05-31 00:00:00,513361.51,7432932.68,retained
+R-254,1.2192,1.22,Exact,Frost line at 4.0',1957-05-31 00:00:00,512825.49,7432488.27,retained
+R-261,1.34112,9.14,Exact,Frost line at 4.4',1957-07-05 00:00:00,512845.54,7432499.23,retained
+R-253,1.15824,1.37,Exact,Frost line at 3.8',1957-05-23 00:00:00,512851.56,7432558.08,retained
+R-260,1.5544799999999999,9.14,Exact,Frost line at 5.1',1957-07-05 00:00:00,512868.94,7432567.58,retained
+R-252,1.40208,1.4,Exact,Frost line at 4.6',1957-05-31 00:00:00,512922.94,7432545.02,retained
+R-251,,,None,ur = Unreadable,None,512959.94,7432606.91,measurement_date_missing
+R-250,1.524,1.52,Exact,Frost line at 5.0',1957-05-23 00:00:00,513032.57,7432585.85,retained
+R-259,0.88392,9.14,Exact,Frost line at 2.9',1957-07-04 00:00:00,513041.37,7432661.85,retained
+R-249,1.92024,1.92,Exact,Frost line at 6.3',1957-05-23 00:00:00,513050.73,7432666.96,retained
+R-258,1.2192,9.14,Exact,Frost line at 4.0',1957-07-03 00:00:00,513118.84,7432631.28,retained
+R-248,1.8288000000000002,1.83,Exact,Frost line at 6.0',1957-05-23 00:00:00,513139.02,7432638.84,retained
+R-247,2.16408,1.68,Exact,Frost line at 7.1',1957-05-24 00:00:00,513427.46,7432900.92,retained
+R-256,1.524,9.14,Exact,Frost line at 5.0',1957-06-29 00:00:00,513408.19,7432915.83,retained
+TP#74-01,,,,,1974-08-12 00:00:00,512209.879,7432355.122,no_positive_frozen_detection
+TP#74-02,,,,,1974-08-12 00:00:00,512343.978,7432319.47,no_positive_frozen_detection
+TP#74-03,,,,,1974-08-12 00:00:00,512527.822,7432348.595,no_positive_frozen_detection
+TP#74-04,,,,,1974-08-12 00:00:00,512942.083,7432781.621,no_positive_frozen_detection
+TP#74-05,,,,,1974-08-12 00:00:00,513022.609,7432660.978,no_positive_frozen_detection
+TP#74-06,,,,,1974-08-12 00:00:00,513354.736,7432932.734,no_positive_frozen_detection
+TP#74-07,,,,,1974-08-12 00:00:00,513532.501,7433165.817,no_positive_frozen_detection
+TP#74-08,,,,,1974-08-12 00:00:00,513496.881,7433286.098,no_positive_frozen_detection
+TP#74-09,,,,,1974-08-12 00:00:00,512753.878,7432869.743,no_positive_frozen_detection
+TP#74-10,,,,,1974-08-12 00:00:00,512016.948,7432469.23,no_positive_frozen_detection
+TP#74-11,,,,,1974-08-12 00:00:00,511437.235,7432168.403,no_positive_frozen_detection
+TP#74-12,,,,,1974-08-12 00:00:00,513086.078,7432761.55,no_positive_frozen_detection
+C-6101,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6102,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6103,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6104,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6107,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6108,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-B,,,nd,,1967-08-01 00:00:00,513090,7433520,no_positive_frozen_detection
+C-H,2,15,Exact,,1967-08-01 00:00:00,513124,7433452,retained
+C-69501,2.4,5.8,Exact,Relative height,1969-08-29 00:00:00,513241.76,7433465.76,retained
+C-69502,2.2,3.6,Exact,Relative height,1969-09-01 00:00:00,513257.83,7433435.384,retained
+C-69503,2.7,5.8,Exact,Relative height,1969-09-01 00:00:00,513275.376,7433404.057,retained
+C-69504,2,2.7,Exact,Relative height,1969-09-01 00:00:00,513319.679,7433428.277,retained
+C-69504a,1.8,2.4,Exact,Relative height,1969-09-01 00:00:00,513319.679,7433428.277,retained
+C-69505,2.2,5.7,Exact,Relative height,1969-09-01 00:00:00,513379.341,7433458.823,retained
+C-69506,2,2.9,Exact,,1969-09-01 00:00:00,513393.146,7433508.452,retained
+C-69507,3.5,5.85,Exact,Relative height,1969-09-01 00:00:00,513270.8,7433475.576,retained
+C-69508,,,nd,,1969-09-01 00:00:00,513361.023,7433525.194,no_positive_frozen_detection
+C-69509,,,nd,,1969-09-01 00:00:00,513353.281,7433466.431,no_positive_frozen_detection
+C-77001,,,nd,,1977-07-26 00:00:00,513286.154,7433560.582,no_positive_frozen_detection
+C-77002,,,nd,,1977-07-26 00:00:00,513302.733,7433570.906,no_positive_frozen_detection
+C-77003,,,nd,,1977-03-01 00:00:00,513294.571,7433542.432,no_positive_frozen_detection
+C-77004,2.5,3.75,Exact,,1977-07-26 00:00:00,513312.325,7433552.305,retained
+C-77005,0.8,6.05,Exact,,1977-07-25 00:00:00,513100.841,7433545.097,retained
+C-77006,0.9,1.3,Exact,,1977-07-26 00:00:00,513096.193,7433557.85,retained
+C-77007,0.8,1.1,Exact,,1977-07-26 00:00:00,513104.58,7433534.655,retained
+C-77008,2,4.3,Exact,,1977-08-03 00:00:00,513644.309,7433753.474,retained
+C-77009,,,nd,,1977-07-27 00:00:00,513671.64,7433759.878,no_positive_frozen_detection
+C-77010,,,nd,,1977-07-27 00:00:00,513697.596,7433767.333,no_positive_frozen_detection
+C-77011,3.1,5,Exact,,1977-07-27 00:00:00,513664.234,7433746.849,retained
+C-77012,2.5,2.6,Exact,,1977-07-27 00:00:00,513673.61,7433750.583,retained
+C-77013,,,nd,,1977-07-26 00:00:00,513699.922,7433760.17,no_positive_frozen_detection
+DT-B1,0.9144000000000001,9.14,Not Exact,"Cored Boulder to 3', no sample from 3'-4',Cored from 4'-5'",1959-07-21 00:00:00,512015,7433386,retained
+DT-PS,0.6096,7.62,Not Exact,"0-2' No sample recovered, sampled 2'-5'",1959-07-21 00:00:00,512010,7433350,retained
+KAN2005-01,1.4,9.75,Exact,,2005-07-26 00:00:00,512949,7432082,retained
+KAN2005-02,2.7,15.25,Exact,,2005-07-30 00:00:00,512373,7432172,retained
+KAN2005-03,2.75,20.75,Exact,,2005-08-04 00:00:00,512312,7432897,retained
+KAN2005-04,1.7,5,Exact,,2005-08-09 00:00:00,509882,7431711,retained
+KAN2016-01,4,4,Not Exact,"Drilling stopped on hard surface, indications of ice…",2016-08-24 00:00:00,511167,7432053,uncertain_frozen_detection
+KAN2016-02,5.8,5.8,Not Exact,"Drilling stopped on hard surface, indications of ice…",2016-08-26 00:00:00,511221,7432085,retained
+KAN2016-03,3.4,3.4,Not Exact,"Drilling stopped on hard surface, indications of ice…",2016-08-27 00:00:00,511155,7432099,retained
+KAN2011-01,3.4000000000000004,5,Not Exact,Coarse depostits above may have been frozen but poorly bonded/no ice,2011-08-27 00:00:00,513406.8,7433362.7,retained
+KAN2011-02,2.8000000000000003,4.5,Not Exact,Coarse depostits above may have been frozen but poorly bonded/no ice,2011-08-28 00:00:00,513384.3,7433350.3,retained
+KAN2009-08,,,nd,,None,517560,7433759,measurement_date_missing

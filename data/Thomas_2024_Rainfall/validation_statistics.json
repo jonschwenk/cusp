@@ -1,0 +1,19 @@
+{
+  "observations": 3,
+  "coordinate_pairs": 3,
+  "date_min": "2022-09-30",
+  "date_max": "2022-10-03",
+  "dates": [
+    "2022-09-30",
+    "2022-10-01",
+    "2022-10-03"
+  ],
+  "thaw_min_cm": 56.0,
+  "thaw_median_cm": 58.6,
+  "thaw_max_cm": 92.4,
+  "audit_rows": 29,
+  "decisions": {
+    "contributes_to_local_plot_mean": 15,
+    "held_unlocated_nearby_july_probes": 14
+  }
+}

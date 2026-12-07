@@ -1,0 +1,20 @@
+{
+  "source": "Hollister_2022_ITEX",
+  "raw_rows": 9312,
+  "eligible_observations": 0,
+  "held_observations": 9284,
+  "eligible_coordinate_pairs": 0,
+  "decisions": {
+    "held_unlocated_plot": 9196,
+    "held_zero_endpoint_ambiguity_and_unlocated_plot": 88,
+    "excluded_negative_missing_sentinel": 28
+  },
+  "duplicate_rows_removed": 0,
+  "source_date_min": "1995-06-14",
+  "source_date_max": "2024-08-23",
+  "date_metadata_discrepancies": 0,
+  "zero_values": 88,
+  "negative_sentinels": 28,
+  "positive_above130cm": 88,
+  "individual_plot_ids": 192
+}

@@ -1,0 +1,350 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<metadata>
+  <idinfo>
+    <citation>
+      <citeinfo>
+        <origin>Koch, Joshua C. (ORCID: 0000-0001-7180-6982)</origin>
+        <pubdate>20200810</pubdate>
+        <title>Descriptions, Depth to Refusal, and Field-Saturated Hydraulic Conductivity of Soils on the Arctic Coastal Plain of Alaska, 2012-2016</title>
+        <geoform>tabular digital data</geoform>
+        <pubinfo>
+          <pubplace>Anchorage, Alaska</pubplace>
+          <publish>U.S. Geological Survey, Alaska Science Center</publish>
+        </pubinfo>
+        <othercit>Suggested Citation:  Koch, J.C., 2020, Descriptions, depth to refusal, and field-saturated hydraulic conductivity of soils on the Arctic Coastal Plain of Alaska, 2012-2016: U.S. Geological Survey data release, https://doi.org/10.5066/P9US8C5X</othercit>
+        <onlink>https://doi.org/10.5066/P9US8C5X</onlink>
+      </citeinfo>
+    </citation>
+    <descript>
+      <abstract>This dataset includes soil data collected from various landscapes adjacent to thaw ponds on the North Slope of Alaska between 2012 and 2018. The landscapes include ice-rich  polygonal ground found on basin uplands, as well as bluffs and lake edges. At each site a visual description of soil type and texture was performed, and a permafrost probe was used to determine a 'depth to refusal'. Given that the soils are mostly fine-grained and there were no obvious rock strikes, we believe that 'depth to refusal' indicates the thaw depth. Field-saturated hydraulic conductivity was determined in most locations using a Guelph Permeameter.</abstract>
+      <purpose>These data were collected as part of a larger field effort aimed at understanding the relationship between physical and chemical conditions and fish in thaw lakes on the North Slope of Alaska</purpose>
+    </descript>
+    <timeperd>
+      <timeinfo>
+        <rngdates>
+          <begdate>20120716</begdate>
+          <enddate>20160804</enddate>
+        </rngdates>
+      </timeinfo>
+      <current>observed</current>
+    </timeperd>
+    <status>
+      <progress>Complete</progress>
+      <update>None planned</update>
+    </status>
+    <spdom>
+      <bounding>
+        <westbc>-156.981</westbc>
+        <eastbc>-155.309</eastbc>
+        <northbc>70.692</northbc>
+        <southbc>69.9961</southbc>
+      </bounding>
+    </spdom>
+    <keywords>
+      <theme>
+        <themekt>USGS Metadata Identifier</themekt>
+        <themekey>USGS:ASC288</themekey>
+      </theme>
+
+      <theme>
+        <themekt>ISO 19115 Topic Category</themekt>
+        <themekey>Environment</themekey>
+        <themekey>GeoScientificInformation</themekey>
+      </theme>
+      <theme>
+        <themekt>NASA GCMD Earth Science Keyword Thesaurus</themekt>
+        <themekey>Terrestrial Hydrosphere</themekey>
+        <themekey>Lakes/Reservoirs</themekey>
+        <themekey>Watershed Characteristics</themekey>
+        <themekey>Freshwater ecosystems</themekey>
+        <themekey>Lake/pond</themekey>
+        <themekey>Cryosphere</themekey>
+        <themekey>Frozen ground</themekey>
+      </theme>
+      <theme>
+        <themekt>USGS Thesaurus</themekt>
+        <themekey>Hydrology</themekey>
+        <themekey>Soil sciences</themekey>
+        <themekey>Permeability</themekey>
+      </theme>
+      <place>
+        <placekt>USGS Geographic Names Information System (GNIS)</placekt>
+        <placekey>Alaska</placekey>
+        <placekey>North Slope</placekey>
+        <placekey>Chipp River</placekey>
+        <placekey>Meade River</placekey>
+      </place>
+    </keywords>
+    <accconst>No access constraints.</accconst>
+    <useconst>No use constraints. These data are marked with a Creative Common CC0 1.0 Universal License and are in the public domain. It is requested that this USGS data release be cited for any subsequent publications that reference or utilize these data. Users are advised to read the dataset's metadata thoroughly to understand appropriate use and data limitations.</useconst>
+    <ptcontac>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>U.S. Geological Survey, Alaska Science Center</cntorg>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>Mailing and Physical</addrtype>
+          <address>4210 University Drive</address>
+          <city>Anchorage</city>
+          <state>Alaska</state>
+          <postal>99508</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>907-786-7000</cntvoice>
+        <cntemail>gs-ak_asc_datamanagers@usgs.gov</cntemail>
+      </cntinfo>
+    </ptcontac>
+    <datacred>Arctic Landscape Conservation Cooperative, U.S. Fish and Wildlife Service</datacred>
+  </idinfo>
+  <dataqual>
+    <attracc>
+      <attraccr>Accuracy was not directly assessed. Depth to refusal can vary spatially, but was accurate to within a few centimeters for each measurement. Hydraulic conductivity may vary depending on which region of the head/time curve is selected, as well as by assumptions of soil structure. Uncertainty may reasonably be on the scale of two-fold, which is small relative to the range of hydraulic conductivity found across soil types (orders of magnitude).</attraccr>
+    </attracc>
+    <logic>All data fall within the expected ranges, all measurements that were made are reported. Null values exist in some instances when a measurement was not made, further details are provided in the entity attribute section.</logic>
+    <complete>The dataset is complete, no data were omitted.</complete>
+    <posacc>
+      <horizpa>
+        <horizpar>Latitudes and longitudes were determined at CALON sites with a recreation-grade GPS and are accurate on the scale of meters. Locations at the Chipp River were not recorded, the reported lat/long indicates the center of a 250m (north-south) by 500m (east-west) region in which the samples were collected.</horizpar>
+      </horizpa>
+    </posacc>
+    <lineage>
+      <procstep>
+        <procdesc>METHODS:
+
+        At each site a visual description of soil type and texture was performed, and a permafrost probe was used to determine a 'depth to refusal'. Given that the soils are mostly fine-grained and there were no obvious rock strikes, we believe that 'depth to refusal' indicates the thaw depth. Field-saturated hydraulic conductivity was determined in most locations using a Guelph Permeameter. Guelph Permeameter measurements were made by boring a hole with a hollow auger, and brushing if necessary to remove smearing of grains along the hole walls. A measurement was made at a single head, and water level and time were recorded. A calculation sheet available at producer's website, soilmoisture.com was used to calculate hydraulic conductivity.</procdesc>
+        <procdate>Unknown</procdate>
+      </procstep>
+    </lineage>
+  </dataqual>
+  <spdoinfo>
+    <direct>Point</direct>
+  </spdoinfo>
+  <spref>
+    <horizsys>
+      <geograph>
+        <latres>0.0001</latres>
+        <longres>0.001</longres>
+        <geogunit>Decimal degrees</geogunit>
+      </geograph>
+      <geodetic>
+        <horizdn>World Geodetic System of 1984 (WGS84)</horizdn>
+        <ellips>World Geodetic System of 1984 (WGS84)</ellips>
+        <semiaxis>6378137</semiaxis>
+        <denflat>298.257223563</denflat>
+      </geodetic>
+    </horizsys>
+  </spref>
+  <eainfo>
+    <detailed>
+      <enttyp>
+        <enttypl>soils_thawPonds_ACP_2012-2016_koch.csv</enttypl>
+        <enttypd>Table with soil descriptions, depth to refusal, and field-saturated hydraulic conductivity for soils on the banks of lakes in mutliple regions of the North Slope of Alaska. Presented in a Comma Separated Value (CSV) formatted table.</enttypd>
+        <enttypds>Author defined</enttypds>
+      </enttyp>
+      <attr>
+        <attrlabl>Site</attrlabl>
+        <attrdef>A region of the North Slope in Alaska, where ATQ and RDC indicate the Atqasuk and Reindeer Camp nodes of the completed National Science Foundation study, "Toward a Circumarctic Lakes Observation Network (CALON)" https://permafrost.gi.alaska.edu/project/toward-circumarctic-lakes-observation-network-calon-multiscale-observations-lacustrine-syste</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <edom>
+            <edomv>Chipp North - Camp Lake</edomv>
+            <edomvd>A lake at the Chipp North Camp.</edomvd>
+            <edomvds>Author defined</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>ATQ206</edomv>
+            <edomvd>Lake 206 in CALON's Atqasuk node</edomvd>
+            <edomvds>CALON</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>ATQ201</edomv>
+            <edomvd>Lake 201 in CALON's Atqasuk node</edomvd>
+            <edomvds>CALON</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>ATQ200</edomv>
+            <edomvd>Lake 200 in CALON's Atqasuk node</edomvd>
+            <edomvds>CALON</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>RDC311</edomv>
+            <edomvd>Lake 311 in CALON's Reindeer Camp node</edomvd>
+            <edomvds>CALON</edomvds>
+          </edom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>RDC309</edomv>
+            <edomvd>Lake 309 in CALON's Reindeer Camp node</edomvd>
+            <edomvds>CALON</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Latitude</attrlabl>
+        <attrdef>The latitude of the lake center.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>69.9961</rdommin>
+            <rdommax>70.692</rdommax>
+            <attrunit>decimal degrees</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Longitude</attrlabl>
+        <attrdef>The longitude of the lake center.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>-156.981</rdommin>
+            <rdommax>-155.309</rdommax>
+            <attrunit>decimal degrees</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Landscape</attrlabl>
+        <attrdef>A description of the landscape or polygonal ground feature at which the soils were assessed.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <udom>A description of the landscape or polygonal ground feature at which the soils were assessed.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Description</attrlabl>
+        <attrdef>A description of the soils at a measurement location.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <udom>A description of the soils at a measurement location.</udom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Date</attrlabl>
+        <attrdef>The date on which the soils were analyzed.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>7/16/2012</rdommin>
+            <rdommax>8/4/2016</rdommax>
+            <attrunit>Date (mm/dd/yyyy)</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Test Depth</attrlabl>
+        <attrdef>The depth of the well screen for a permeameter measurement. Blank cells indicate that the depth is unknown because it was not recorded.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>15</rdommin>
+            <rdommax>65</rdommax>
+            <attrunit>centimeters</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Depth to Refusal</attrlabl>
+        <attrdef>The depth to which a metal rod could be inserted into the ground, until encountering resistance, most likely indicative of the frozen boundary. Blank cell indicate that the test was either not performed, or the value was not recorded.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>28</rdommin>
+            <rdommax>120</rdommax>
+            <attrunit>centimeters</attrunit>
+          </rdom>
+        </attrdomv>
+        <attrdomv>
+          <edom>
+            <edomv>&gt;120</edomv>
+            <edomvd>No refusal was detected when the probe was inserted to its maximum length of 120 cm.</edomvd>
+            <edomvds>Author defined</edomvds>
+          </edom>
+        </attrdomv>
+      </attr>
+      <attr>
+        <attrlabl>Field_Saturated_ Hydraulic_Conductivity</attrlabl>
+        <attrdef>The hydraulic conductivity of the soil determined using a Guelph Permeameter. Blank cells indicate no data.</attrdef>
+        <attrdefs>Author defined</attrdefs>
+        <attrdomv>
+          <rdom>
+            <rdommin>0.0016</rdommin>
+            <rdommax>0.46</rdommax>
+            <attrunit>meters per hour</attrunit>
+          </rdom>
+        </attrdomv>
+      </attr>
+    </detailed>
+  </eainfo>
+  <distinfo>
+    <distrib>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>U.S. Geological Survey</cntorg>
+          <cntper>USGS ScienceBase Team</cntper>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>Mailing and Physical</addrtype>
+          <address>Denver Federal Center, Building 810, Mail Stop 302</address>
+          <city>Denver</city>
+          <state>Colorado</state>
+          <postal>80225</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>1-888-275-8747</cntvoice>
+        <cntemail>sciencebase@usgs.gov</cntemail>
+      </cntinfo>
+    </distrib>
+    <resdesc>The U.S. Geological Survey, Alaska Science Center is the authoritative source of these data, distributed by ScienceBase (a USGS Trusted Digital Repository).</resdesc>
+    <distliab>Unless otherwise stated, all data, metadata and related materials are considered to satisfy the quality standards relative to the purpose for which the data were collected. Although these data and associated metadata have been reviewed for accuracy and completeness and approved for release by the U.S. Geological Survey, no warranty expressed or implied is made regarding the display or utility of the data for other purposes or on all computer systems, nor shall the act of distribution constitute any such warranty. Any use of trade, firm, or product names is for descriptive purposes only and does not imply endorsement by the U.S. Government.</distliab>
+    <stdorder>
+      <digform>
+        <digtinfo>
+          <formname>CSV</formname>
+          <formcont>Tabular data in CSV format; FGDC metadata in XML and HTML formats.</formcont>
+        </digtinfo>
+        <digtopt>
+          <onlinopt>
+            <computer>
+              <networka>
+                <networkr>https://doi.org/10.5066/P9US8C5X</networkr>
+              </networka>
+            </computer>
+          </onlinopt>
+        </digtopt>
+      </digform>
+      <fees>None</fees>
+    </stdorder>
+  </distinfo>
+  <metainfo>
+    <metd>20250510</metd>
+    <metc>
+      <cntinfo>
+        <cntorgp>
+          <cntorg>U.S. Geological Survey, Alaska Science Center</cntorg>
+        </cntorgp>
+        <cntaddr>
+          <addrtype>Mailing and Physical</addrtype>
+          <address>4210 University Drive</address>
+          <city>Anchorage</city>
+          <state>Alaska</state>
+          <postal>99508</postal>
+          <country>USA</country>
+        </cntaddr>
+        <cntvoice>907-786-7000</cntvoice>
+        <cntemail>gs-ak_asc_datamanagers@usgs.gov</cntemail>
+      </cntinfo>
+    </metc>
+    <metstdn>FGDC Content Standard for Digital Geospatial Metadata (CSDGM)</metstdn>
+    <metstdv>FGDC-STD-001-1998</metstdv>
+  </metainfo>
+</metadata>

@@ -1,0 +1,31 @@
+﻿Position_Name_Orig,Position_Name,Max_PDOP,Max_HDOP,Corr_Type,Rcvr_Type,GPS_Date,GPS_Time_Local,GPSTime_UTC,Feat_Name,Unfilt_Pos,Filt_Pos,Vert_Prec_m,Horz_Prec_m,Std_Dev,Latitude_DD,Longitude_DD,HAE_GEOID99_Alaska,Height_MSL
+ZPW1-NW,Chamber_11_NW,2.2,1,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:52:47pm,06/17/18 10:53:23pm,Point_generic,40,40,0.1,0.1,0.037228,71.27546796,-156.6401856,4.98,7.224
+ZPW1-NE,Chamber_11_NE,2.2,1,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:53:55pm,06/17/18 10:54:32pm,Point_generic,41,41,0.1,0.1,0.028481,71.27546055,-156.6401164,4.915,7.16
+ZPW1-SE,Chamber_11_SE,1.9,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:55:30pm,06/17/18 10:56:06pm,Point_generic,40,40,0.1,0.1,0.020869,71.27543885,-156.6401386,4.943,7.188
+ZPW1-SW,Chamber_11_SW,1.9,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:56:45pm,06/17/18 10:57:16pm,Point_generic,30,30,0.1,0.1,0.028025,71.27544622,-156.6402076,4.899,7.144
+ZPW1-AMB_MAST,Ambient_Plot_11_Amb_Mast,1.9,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:58:03pm,06/17/18 10:58:35pm,Point_generic,32,32,0.1,0.1,0.035906,71.27548065,-156.6402588,4.636,6.88
+ZPW1-Ambient,Ambient_Plot_11,1.9,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,02:59:15pm,06/17/18 10:59:41pm,Point_generic,20,20,0.1,0.1,0.049256,71.27550422,-156.6402687,4.94,7.185
+ZPW2-NW,Chamber_12_NW,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:00:29pm,06/17/18 11:01:00pm,Point_generic,30,30,0.1,0.1,0.053026,71.27545032,-156.6393042,4.638,6.883
+ZPW2-NE,Chamber_12_NE,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:01:25pm,06/17/18 11:01:57pm,Point_generic,31,31,0.1,0.1,0.036888,71.27544786,-156.639233,4.617,6.862
+ZPW2-SE,Chamber_12_SE,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:02:21pm,06/17/18 11:02:55pm,Point_generic,35,35,0.1,0.1,0.033405,71.27542533,-156.639241,4.602,6.847
+ZPW2-SW,Chamber_12_SW,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:03:20pm,06/17/18 11:03:52pm,Point_generic,31,31,0.1,0.1,0.019144,71.27542833,-156.6393127,4.701,6.946
+ZPW2-AMB MAST,Ambient_Plot_12_Amb_Mast,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:04:32pm,06/17/18 11:05:06pm,Point_generic,35,35,0.1,0.1,0.029181,71.27541374,-156.6391775,4.619,6.864
+ZPW2-AMBIENT,Ambient_Plot_12,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:05:40pm,06/17/18 11:06:14pm,Point_generic,35,35,0.1,0.1,0.033925,71.27539342,-156.6392199,4.928,7.173
+ZPW3-NW,Chamber_13_NW,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:06:54pm,06/17/18 11:07:28pm,Point_generic,35,35,0.1,0.1,0.023143,71.27529808,-156.6393761,4.676,6.921
+ZPW3-NE,Chamber_13_NE,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:07:53pm,06/17/18 11:08:27pm,Point_generic,36,36,0.1,0.1,0.023136,71.27529494,-156.6393061,4.835,7.08
+ZPW3-SE,Chamber_13_SE,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:08:50pm,06/17/18 11:09:32pm,Point_generic,51,51,0.1,0.1,0.031074,71.27527253,-156.6393145,5.025,7.269
+ZPW3-SW,Chamber_13_SW,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:10:42pm,06/17/18 11:11:20pm,Point_generic,44,44,0.1,0.1,0.009029,71.27527494,-156.6393837,4.821,7.066
+ZPW3-AMB MAST,Ambient_Plot_13_Amb_Mast,2,0.9,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:12:10pm,06/17/18 11:12:44pm,Point_generic,35,35,0.1,0.1,0.013227,71.2752784,-156.639097,4.56,6.805
+ZPW3-AMB,Ambient_Plot_13,1.2,0.6,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:13:06pm,06/17/18 11:13:36pm,Point_generic,28,28,0.1,0.1,0.027171,71.2752913,-156.6390294,4.894,7.139
+ZPW4-NW,Chamber_14_NW,1.2,0.6,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:14:37pm,06/17/18 11:15:08pm,Point_generic,30,30,0.1,0.1,0.017299,71.27496505,-156.6396968,5.057,7.301
+ZPW4-NE,Chamber_14_NE,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:15:32pm,06/17/18 11:16:03pm,Point_generic,30,30,0.1,0.1,0.014207,71.27496039,-156.6396267,4.826,7.07
+ZPW4-SE,Chamber_14_SE,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:16:19pm,06/17/18 11:16:50pm,Point_generic,30,30,0.1,0.1,0.010394,71.27493853,-156.6396406,4.885,7.13
+ZPW4-SW,Chamber_14_SW,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:17:06pm,06/17/18 11:17:39pm,Point_generic,33,33,0.1,0.1,0.01412,71.27494316,-156.6397107,4.83,7.075
+ZPW4-AMB MAST,Ambient_Plot_14_Amb_Mast,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:18:09pm,06/17/18 11:18:42pm,Point_generic,33,33,0.1,0.1,0.007998,71.27492446,-156.6394959,4.784,7.028
+ZPW4-AMB,Ambient_Plot_14,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:18:59pm,06/17/18 11:19:33pm,Point_generic,35,35,0.1,0.1,0.022523,71.2749446,-156.6395155,5.014,7.258
+ZPW5-NW,Chamber_15_NW,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:20:00pm,06/17/18 11:20:32pm,Point_generic,32,32,0.1,0.1,0.016196,71.27486354,-156.6393653,4.954,7.198
+ZPW5-NE,Chamber_15_NE,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:20:52pm,06/17/18 11:21:25pm,Point_generic,33,33,0.1,0.1,0.033989,71.27485618,-156.6392994,4.969,7.213
+ZPW5-SE,Chamber_15_SE,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:21:59pm,06/17/18 11:22:36pm,Point_generic,41,41,0.1,0.1,0.006267,71.27483391,-156.6393258,4.908,7.153
+ZPW5-SW,Chamber_15_SW,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:23:02pm,06/17/18 11:23:41pm,Point_generic,46,46,0.1,0.1,0.00913,71.27484245,-156.639391,4.946,7.191
+ZPW5-AMB MAST,Ambient_Plot_15_Amb_Mast,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:24:19pm,06/17/18 11:24:56pm,Point_generic,42,42,0.1,0.1,0.022701,71.2748493,-156.6392198,4.772,7.017
+ZPW5-AMBIENT,Ambient_Plot_15,1,0.5,Postprocessed Carrier Float,Geo 7X (H-Star),6/17/18,03:25:38pm,06/17/18 11:26:10pm,Point_generic,31,31,0.1,0.1,0.029965,71.27487426,-156.6392484,4.993,7.238

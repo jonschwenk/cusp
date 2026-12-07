@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2" xmlns:gx="http://www.google.com/kml/ext/2.2" xmlns:kml="http://www.opengis.net/kml/2.2" xmlns:atom="http://www.w3.org/2005/Atom">
+<Document>
+	<name>KG Fire Site Data Collection Locations</name>
+	<gx:CascadingStyle kml:id="__managed_style_259A79A8783028A9A7F2">
+		<Style>
+			<IconStyle>
+				<scale>1.2</scale>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>6</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<gx:CascadingStyle kml:id="__managed_style_17B1EDC1673028A9A7F2">
+		<Style>
+			<IconStyle>
+				<Icon>
+					<href>https://earth.google.com/earth/rpc/cc/icon?color=1976d2&amp;id=2000&amp;scale=4</href>
+				</Icon>
+				<hotSpot x="64" y="128" xunits="pixels" yunits="insetPixels"/>
+			</IconStyle>
+			<LabelStyle>
+			</LabelStyle>
+			<LineStyle>
+				<color>ff2dc0fb</color>
+				<width>4</width>
+			</LineStyle>
+			<PolyStyle>
+				<color>40ffffff</color>
+			</PolyStyle>
+			<BalloonStyle>
+				<displayMode>hide</displayMode>
+			</BalloonStyle>
+		</Style>
+	</gx:CascadingStyle>
+	<StyleMap id="__managed_style_036C3372E03028A9A7F2">
+		<Pair>
+			<key>normal</key>
+			<styleUrl>#__managed_style_17B1EDC1673028A9A7F2</styleUrl>
+		</Pair>
+		<Pair>
+			<key>highlight</key>
+			<styleUrl>#__managed_style_259A79A8783028A9A7F2</styleUrl>
+		</Pair>
+	</StyleMap>
+	<Placemark id="08512F062F3028A9A7F1">
+		<name>Rainfall Simulation Plot 1</name>
+		<styleUrl>#__managed_style_036C3372E03028A9A7F2</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>-164.664582,65.44133599999999,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="0094ADB9443028AA2235">
+		<name>Rainfall Simulation Plot 2</name>
+		<styleUrl>#__managed_style_036C3372E03028A9A7F2</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>-164.665015,65.441323,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="07922FE9FD3028ABA00A">
+		<name>Burn Site</name>
+		<styleUrl>#__managed_style_036C3372E03028A9A7F2</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>-164.664785,65.441408,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="03771532813028ABF3FD">
+		<name>Unburned Site</name>
+		<styleUrl>#__managed_style_036C3372E03028A9A7F2</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>-164.668147,65.441729,0</coordinates>
+		</Point>
+	</Placemark>
+	<Placemark id="09E02630E53028AFA6FC">
+		<name>Rainfall Simulation Plot 3</name>
+		<styleUrl>#__managed_style_036C3372E03028A9A7F2</styleUrl>
+		<Point>
+			<extrude>1</extrude>
+			<coordinates>-164.664785,65.441408,0</coordinates>
+		</Point>
+	</Placemark>
+</Document>
+</kml>

@@ -1,0 +1,798 @@
+{
+  "baseline_rows": 84711,
+  "baseline_sha256": "bb1da06df3f8ed050b7f0ce0cc8ec25bfdcad4b23536ab2dcf3594646d6e05fc",
+  "baseline_includes": {
+    "Ely_2024": 58,
+    "Moore_et_al_2025": 20278
+  },
+  "same_date_within10m": [],
+  "same_year_within10m": [
+    {
+      "source_row": 30,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 15.2,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 31,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 10.1,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 32,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 14.6,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 33,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 15.6,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 34,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 10.9,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 35,
+      "candidate_date": "2013-06-20",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 14.9,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 78,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 27.2,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 79,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 15.4,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 80,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 28.5,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 81,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 24.8,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 82,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 13.3,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 83,
+      "candidate_date": "2013-07-01",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 20.3,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 126,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 36.2,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 127,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 19.3,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 128,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 33.3,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 129,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 32.9,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 130,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 23.8,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 131,
+      "candidate_date": "2013-07-09",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 23.5,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 174,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 36.2,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 175,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 21.1,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 176,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 33.5,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 177,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 35.5,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 178,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 24.7,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 179,
+      "candidate_date": "2013-07-15",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 24.5,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 222,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 42.8,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 223,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 26.4,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 224,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 38.5,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 225,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 37.6,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 226,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 28.0,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 227,
+      "candidate_date": "2013-07-22",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 26.6,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 270,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 46.3,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 271,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 34.7,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 272,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 36.0,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 273,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 42.8,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 274,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 34.1,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 275,
+      "candidate_date": "2013-07-30",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 28.0,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 318,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 46.3,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 319,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 36.1,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 320,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 41.0,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 321,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 45.9,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 322,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 34.8,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 323,
+      "candidate_date": "2013-08-07",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 29.8,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 366,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 47.4,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 367,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 35.2,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 368,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 40.8,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 369,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 43.6,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 370,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 35.0,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 371,
+      "candidate_date": "2013-08-12",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 29.0,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 414,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 49.0,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 415,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 37.1,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 416,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 40.9,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 417,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 44.6,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 418,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 37.1,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 419,
+      "candidate_date": "2013-08-19",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 31.9,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 462,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 51.3,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 463,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 36.4,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 464,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 38.8,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 465,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 45.6,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 466,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 34.9,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 467,
+      "candidate_date": "2013-08-26",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 31.9,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 510,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 48.7,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 511,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 38.3,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 512,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 37.5,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 513,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 42.7,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 514,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 34.8,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 515,
+      "candidate_date": "2013-09-02",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 29.8,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    },
+    {
+      "source_row": 558,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 50.1,
+      "baseline_depth": 21.25,
+      "distance_m": 1.5322484665274467
+    },
+    {
+      "source_row": 559,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 37.9,
+      "baseline_depth": 21.25,
+      "distance_m": 5.134143341861381
+    },
+    {
+      "source_row": 560,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 45.6,
+      "baseline_depth": 21.25,
+      "distance_m": 7.590996834660112
+    },
+    {
+      "source_row": 561,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 43.4,
+      "baseline_depth": 22.0,
+      "distance_m": 1.8581767927569512
+    },
+    {
+      "source_row": 562,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 35.9,
+      "baseline_depth": 22.0,
+      "distance_m": 4.780081189293339
+    },
+    {
+      "source_row": 563,
+      "candidate_date": "2013-09-13",
+      "baseline_source": "Moore_et_al_2025",
+      "baseline_date": "2013-08-11",
+      "baseline_site": "BW_SAR_FC_NGEE",
+      "candidate_depth": 32.6,
+      "baseline_depth": 22.0,
+      "distance_m": 7.174115395555614
+    }
+  ],
+  "native_source_proximity_diagnostics": {
+    "Natali_2023": {
+      "canonical_count": 2865,
+      "nearest_distance_m": 348834.5220446271,
+      "nearest_site_id": "Natali_2023_AKB_T2_L30",
+      "nearest_baseline_date": "2018-07-11",
+      "candidate_nearest_site_id": "C4T"
+    },
+    "ViPER_2018": {
+      "canonical_count": 4820,
+      "nearest_distance_m": 310303.1127539736,
+      "nearest_site_id": "ViPER_2015_S13_T1_L20",
+      "nearest_baseline_date": "2015-07-16",
+      "candidate_nearest_site_id": "C4T"
+    },
+    "Moore_et_al_2025": {
+      "canonical_count": 20278,
+      "nearest_distance_m": 0.8004215953370469,
+      "nearest_site_id": "North_Slope_NGEE",
+      "nearest_baseline_date": "2017-09-15",
+      "candidate_nearest_site_id": "C3C"
+    },
+    "Ely_2024": {
+      "canonical_count": 58,
+      "nearest_distance_m": 757451.3503433573,
+      "nearest_site_id": "BNL14324",
+      "nearest_baseline_date": "2023-07-19",
+      "candidate_nearest_site_id": "B1E"
+    },
+    "Hanston_etal_2024": {
+      "canonical_count": 546,
+      "nearest_distance_m": 731264.7095026076,
+      "nearest_site_id": "Kougarok_MM82",
+      "nearest_baseline_date": "2022-07-23",
+      "candidate_nearest_site_id": "B1E"
+    },
+    "CALM": {
+      "canonical_count": 3697,
+      "nearest_distance_m": 3841.1275260452157,
+      "nearest_site_id": "CALM_U1",
+      "nearest_baseline_date": "2021-09-01",
+      "candidate_nearest_site_id": "D3C"
+    },
+    "Barrow_CALM_U1": {
+      "canonical_count": 1353,
+      "nearest_distance_m": 6395.674858063716,
+      "nearest_site_id": "U1_P1",
+      "nearest_baseline_date": "1962-08-01",
+      "candidate_nearest_site_id": "A4T"
+    },
+    "Pastick": {
+      "canonical_count": 7928,
+      "nearest_distance_m": 377084.61394167243,
+      "nearest_site_id": "GAAR_T98_19_2008",
+      "nearest_baseline_date": "2008-08-06",
+      "candidate_nearest_site_id": "B1T"
+    },
+    "Seward": {
+      "canonical_count": 870,
+      "nearest_distance_m": 757414.2385506323,
+      "nearest_site_id": "KG",
+      "nearest_baseline_date": "2019-08-15",
+      "candidate_nearest_site_id": "B1E"
+    }
+  },
+  "removed_proven_republished_copies": 0,
+  "rule": "Proximity alone is never a deletion rule. Same-date10m comparison is a diagnostic; physical site/plot/transect identities and source visit dates determine identity. No proven republished event found."
+}

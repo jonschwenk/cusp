@@ -1,0 +1,23 @@
+{
+  "source": "Boyd_2026_FuelTreatments",
+  "raw_rows": 966,
+  "eligible_observations": 0,
+  "held_observations": 966,
+  "eligible_coordinate_pairs": 0,
+  "decisions": {
+    "held_unlocated_transect_point": 772,
+    "held_unlocated_transect_point_and_conflicting_date": 194
+  },
+  "duplicate_rows_removed": 0,
+  "clear2018_rows": 522,
+  "early_campaign_rows": 444,
+  "date_conflicts": 194,
+  "source_date_min": "2007-09-12",
+  "source_date_max": "2018-09-08",
+  "numeric200_rows": 66,
+  "proposed_interpretations": {
+    "reported_numeric_thaw": 949,
+    "reported_lower_bound": 14,
+    "ambiguous_obstruction_or_water_endpoint": 3
+  }
+}

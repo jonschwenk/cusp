@@ -1,0 +1,58 @@
+[
+  {
+    "file": "1364062__flux_CO2_CH4_Barrow_2012_2014.csv",
+    "sha256": "47523a96003f6cba1afd267ab15731e587dc5b1e96c1098462d7c1b6ebd926b3",
+    "bytes": 6794,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-204d2f236df2c85-20240514T151131810840",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1364062__radiocarbon_ecosystem_respiration_and_soil_pore_space_user_guide_20190403.pdf",
+    "sha256": "46106dadef923aa54d68352b34f23c6dc8955223d1b9adba49871e3f1052123e",
+    "bytes": 823966,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-e12fa5cf8b09952-20240514T151138181831",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1364062__radiocarbon_ecosystem_respiration_and_soil_pore_space_user_guide_20190403.txt",
+    "sha256": "a3a1c3d908af05834b9501e8680d944109fe4c141222d41d6968b24fb180223f",
+    "bytes": 13499,
+    "url": "https://data.ess-dive.lbl.gov/view/doi:10.5440/1364062",
+    "retrieved": "2026-12-02",
+    "note": "Original benchmark cache; txt files are source PDF extraction companions."
+  },
+  {
+    "file": "1364062__radiocarbon_field_Barrow_2012_2013_2014_v2.csv",
+    "sha256": "2bff7f95b3a3393b2a044654693b4c7c4847dd13c5bf5750e0f6ee40f13d45b2",
+    "bytes": 13960,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-6195a41c3468c81-20240514T151132893188",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1364062__soilmoisture_Barrow_2014.csv",
+    "sha256": "92e6651131d4db49b097f7d5d084d9d4af86c44fba3e097a79eccf30b5b2d8d4",
+    "bytes": 3965,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8dec743838d0044-20240514T151134957262",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1364062__soiltemp_Barrow_2013_2014.csv",
+    "sha256": "ab89c76ccb11bbfaf21de172c46006433a625b5b70c5de92516b0a8d12d0e021",
+    "bytes": 11671,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0b4d14b33b75faf-20240514T151135958530",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "package_1364062.json",
+    "sha256": "6a50d675e6f26a4720149f41b5b1944c91b14e693e6a203f60db6a3e73575523",
+    "bytes": 8528,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-87827588fb7fb27-20240514T151413714",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

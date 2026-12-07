@@ -1,0 +1,5 @@
+File_Name,File_Description,Standard,UTC_Offset,File_Version,Contact,Date_Start,Date_End,Latitude,Longitude,Missing_Value_Codes,Data_Orientation,Notes
+ZPW_thaw_depth_2021.csv,Thaw depth measurements during vegetation warming experiment. n =520,ESS-DIVE CSV v1,N/A,1,"Kim Ely, kely@bnl.gov",2021-06-19,2021-09-19,71.275,-156.641,-9999,horizontal,
+ZPW_thaw_dd.csv,data dictionary for thaw depth,ESS-DIVE FLMD v1,N/A,1,"Kim Ely, kely@bnl.gov",N/A,N/A,N/A,N/A,-9999,horizontal,
+ZPW_dGPS_2021.csv,dGPS locations of warming chambers and ambient plots,ESS-DIVE CSV v1,-8,1,"Shawn Serbin, sserbin@bnl.gov",2021-06-21,2021-06-22,71.275,-156.641,-9999,horizontal,
+ZPW_dGPS_dd.csv,data dictionary for GPS,ESS-DIVE FLMD v1,N/A,1,"Shawn Serbin, sserbin@bnl.gov",N/A,N/A,N/A,N/A,-9999,horizontal,

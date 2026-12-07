@@ -1,0 +1,288 @@
+[
+  {
+    "file": "provider_metadata.xml",
+    "sha256": "c8341ddeec281d7fb4458f71cbbe804de95a98dea4d980b27737473528bba360",
+    "bytes": 1260766,
+    "url": "https://arcticdata.io/metacat/d1/mn/v2/object/doi%3A10.18739%2FA22J68580",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "2022_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "ebef03899cde223797aa478a1371bd0d1b4684f099aff01a5b0a9e71e8fdcea0",
+    "bytes": 7704,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:79a1c545-ffbf-41f6-86cb-c1d8e93fddee",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "83fc33372b523b6f8b20b8b9b1aa6ea7"
+  },
+  {
+    "file": "1995_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "e5c60f7899d8417be851cb14de9fcc2a2a965e41c62d0cf356bd6c98f5661b98",
+    "bytes": 79882,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:608601ef-31e4-424c-be42-d66ceb833416",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "daeb441b2eb291030836068a1f4c77f7"
+  },
+  {
+    "file": "1996_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "bc02e5e02eba11ffe64eef8a5186bd61e9bc0e9492da7017f028cf781b164e36",
+    "bytes": 76316,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:0503c60b-e3af-4952-a037-31eed0378142",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "8ebc0d783e4dc5d5365fcebe25ab54c8"
+  },
+  {
+    "file": "1997_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "54b0a97cf14bb133060ff117a75ed10b1886e36d55a0e26ff87289935f7304a8",
+    "bytes": 22652,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:2cd50dd2-13ff-411a-ac66-c90e56521d81",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "25f633d97656b41c1878534a089068ae"
+  },
+  {
+    "file": "1999_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "7f75d739378540f4f30faff1cc561485cf0bdaf32a211f11649d79341c382833",
+    "bytes": 11204,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:a86f5264-5262-4125-890a-1c85d1f38f81",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "b1ebfc32b5b5c0afb73b1ca21968dace"
+  },
+  {
+    "file": "2000_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "b70e5f6da2ee80509344cbf766674984931dd567a0445cb8d6b29531318fc7a4",
+    "bytes": 7445,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:3ad0ff4e-8ec3-4ae2-a784-32f370800522",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "cdaebc627a937c254f41a1538ba3079e"
+  },
+  {
+    "file": "2001_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "df07fe9e90a7fdc6d003b7fecf008570066b483a1956306aaf5a16b8bfea167d",
+    "bytes": 7481,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:6ff89a77-4b6d-4794-9a3f-474dab8083c9",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "c36c845b89eb604ac1370fe3b8c51a18"
+  },
+  {
+    "file": "2002_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "54af6f2cf5508c18a87744f5f4a2aac9219a316e204f6c3e2512d29ca06d9a3b",
+    "bytes": 7492,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:993079ee-bc66-4e14-86b8-24f771491015",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "20d90aacdf11c17ecf3b5cbb5809aa81"
+  },
+  {
+    "file": "2003_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "2b7e062984f2934130ea6da98f2b91190cdd537246857ee3b96ebc75815f3af9",
+    "bytes": 7494,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:d8fba572-c1e3-4cb1-8e78-6c918f221403",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "edae13f427fb591d72fe502a79c65153"
+  },
+  {
+    "file": "2006_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "37b2cd15cdc2b1fb7f78eb1494d42fa9ab5117a4933638b1747cd5ec3439a95c",
+    "bytes": 7520,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:a3c235c6-39e0-4eb0-ade2-f46bcc1ee260",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "8045640102dd95124c321a769923ad04"
+  },
+  {
+    "file": "2007_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "0db50a7c9d90cebd34eb133382ab38d731e684658db644031582d2674e10af66",
+    "bytes": 7557,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:7001980c-2d52-4ee8-ba5c-efc4aac9888f",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "e900ea23a5444fd59510ab94c6b8cb08"
+  },
+  {
+    "file": "2008_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "27304ef3a87348e9ad7258f728c84155542c8cbfdeeba7b0fa7ea8a618174112",
+    "bytes": 7504,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:8824e9f8-52d6-43cb-8411-4fac87abf455",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "f445e541a59d6d2e281a3631b109b254"
+  },
+  {
+    "file": "2009_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "28ab0f381b4c04b7d8089290603737a4e85ffdaeffaa01ff8a0756bbababcb47",
+    "bytes": 7540,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:0700c1f4-23f4-4f96-bd95-2d1cec8a253b",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "686a546e2209c728541649161b555c22"
+  },
+  {
+    "file": "2010_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "247c8a5cd3de71a6e04a2bc4faa1ef7096ac0ba516be9cd81ceed08d9daa5774",
+    "bytes": 7522,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:a3bc37e4-abb7-417c-878e-1c701faa00b0",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "c5ab991fd57543b3f609cf28062f557c"
+  },
+  {
+    "file": "2011_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "72b3e954f8a13179333e2e232a43031e94f70307db85a410a35545e68625ed91",
+    "bytes": 7747,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:0f67b0e6-1778-4b14-a187-4f2b2c527b34",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "dfe0d15569e2ef95a6f2bd083496b79c"
+  },
+  {
+    "file": "2012_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "351121f81675303ef6bd1a49d7c421c1f8378cec758c903cd487657d20aa72b8",
+    "bytes": 7515,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:25ff71b9-08b9-4d58-9e39-63e7b10efedc",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "b4defbc281acfd86c456e65ce2659fe6"
+  },
+  {
+    "file": "2013_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "9d199a557b936fd024e31a6aa90947d6fd4edb28b92c6bd1fab5ff4969434ecf",
+    "bytes": 7730,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:4853809d-6a32-4b38-843f-0f67c666a381",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "f7bee2c728da84ded4abd17adb1774a1"
+  },
+  {
+    "file": "2014_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "492a188808b9709e9742d37d837a5603042fc19fdbed74a0290bf92fbff479d5",
+    "bytes": 7814,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:5ee5c050-104e-46f2-905b-2d2f35c779a3",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "b9b488716dd722e3b90ae82fd436b95c"
+  },
+  {
+    "file": "2015_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "98047fcddf2c5d29baf6179907103a8dba4a547928479b8d2902d1cf702d8550",
+    "bytes": 7844,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:0d94fe48-7b4a-4565-8609-3497fa67e913",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "590a1d8b04bed5ef29b289f41c43155e"
+  },
+  {
+    "file": "2016_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "a9eca7d4ebeba1a69a2863bd1a94953a7c452125fb70a3441a41f2d35ea4937d",
+    "bytes": 7439,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:6b531e27-d996-48d8-8c2b-134c9567f037",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "09b3a8cb252027c013771b30c3f6181d"
+  },
+  {
+    "file": "2017_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "d9708810290ac479200ff703baf0b0f2c50167dc263871bcf223c647485336dc",
+    "bytes": 7500,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:ced15b6b-19e6-4bc6-b738-dfb7bdb7a658",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "32f83cf0550e6be5033876b08aac898b"
+  },
+  {
+    "file": "2018_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "c406a71d0fd790827d470c2ed49d61749438341bf9049943f149fddabb7475b6",
+    "bytes": 7514,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:ca2cfc97-14f1-4b9c-97ce-7168ff7561a2",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "3b641e69fb4e7b4f461c822723a7664d"
+  },
+  {
+    "file": "2019_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "e270ac54854ca058cda26529faf3866980b0ad21c390e2660e2f960ee1ac1cf5",
+    "bytes": 7660,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:f5f4ac2c-99a3-42ef-bbba-81f72eb70690",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "59be312c32f2971983b05e90a4765b46"
+  },
+  {
+    "file": "2020_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "b4651c268c85f06cbe99f15cb3244a0420d3f06bdced3fb849b1b3ce4cbf27b4",
+    "bytes": 7509,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:cbf94510-5031-4fcb-a710-0b66f194a23a",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "75abb6836fffb6fa0281d1f4ad8050fa"
+  },
+  {
+    "file": "2021_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "500dcec353dfb6f6379bbe44f8eea940101eba22f4a810e59c051b6a60c8a8f5",
+    "bytes": 7413,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:8c82b735-d4c5-4110-b3aa-53b0e18e9fc3",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "dac415edc4843463508adf576770d2cc"
+  },
+  {
+    "file": "2023_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "649c5c0f8983827aaecd6b5ab5bbb2eba3fc94740388ef8c8303799a6a4ec103",
+    "bytes": 7703,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:99279943-b33c-4196-b14d-87ca03d19e71",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "c02c6ae56f3d605f4588b4649258f1f2"
+  },
+  {
+    "file": "2024_Barrow_Atqasuk_ITEX_Thaw_v1.csv",
+    "sha256": "7b1d82e36602f7eb3b38f6ccded29df5e68e71b861078c4c4a1cef112da72a91",
+    "bytes": 7660,
+    "url": "https://cn.dataone.org/cn/v2/resolve/urn:uuid:b28c8507-40a0-4c24-bcfe-f560cdac7e9f",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "2f62020b404c9f72890347aef87e6cd4"
+  },
+  {
+    "file": "ITEX_community_metadata.pdf",
+    "sha256": "e94a7af33561446dffc5f0a2a59d62895cea6cf2f21c7b43007d3152bfff4550",
+    "bytes": 537818,
+    "url": "https://arcticdata.io/catalog/view/urn:uuid:695012ae-5c65-442f-8fa3-598d635c5123",
+    "retrieval_date": "2026-12-07",
+    "preservation": "original bytes"
+  }
+]

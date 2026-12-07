@@ -1,0 +1,22 @@
+Column_or_Row_Name,Unit,Definition,Column_or_Row_Long_Name,Data_Type
+region,N/A,Values: North Slope,Region,text
+locale,N/A,Values: Barrow,Locale,text
+administrative_area,N/A,Values: Barrow Environmental Observatory (BEO),Administrative area,text
+site,N/A,Values: Intensive Site 1. Missing values = ‘not_determined’,Site,text
+area,N/A,"Values: A,B,C,D. Missing values = ‘not_determined’",Area,text
+polygon_ID,N/A,"Values: 1, 2, 3, 4. Vegetation plots are located on four separate polygons within each larger area.",Polygon ID,numeric
+polygon_sub_unit,N/A,"Values: center, edge, trough. Three vegetation plots are located in each polygon. One plot is located in each of three ‘sub-units’ or micro-topographic positions.",Polygon subunit,text
+plot_ID,N/A,"A unique plot code formed by concatenation of area, polygon_ID, and polygon_sub_unit.
+For example, plot A1C is in area A, polygon 1, and is specifically located in the Center of the polygon.",Plot ID,text
+plot_type,N/A,Values: vegetation,Plot type,text
+polygon_type,N/A,"Values: high-centered, low-centered, transitional. Type of polygon characteristic of respective area.",Polygon type,text
+northing,m,"Coordinates of four corners of 1 x 1 m vegetation plots, recorded using differential GPS.
+Survey was carried out by UMIAQ on September 29th, 2012.
+Coordinate system is Universal Transverse Mercator (UTM). Details: UTM Zone 4, horizontal datum is NAD83, vertical datum is NAVD88 using GEOID09. UNAVCO CORS
+Station SG27 was held fixed to generate coordinates, and station BASC used as a check.",Northing,numeric
+easting,m,"Coordinates of four corners of 1 x 1 m vegetation plots, recorded using differential GPS.
+Survey was carried out by UMIAQ on September 29th, 2012.
+Coordinate system is Universal Transverse Mercator (UTM). Details: UTM Zone 4, horizontal datum is NAD83, vertical datum is NAVD88 using GEOID09. UNAVCO CORS
+Station SG27 was held fixed to generate coordinates, and station BASC used as a check.",Easting,numeric
+,,,,
+,,,,

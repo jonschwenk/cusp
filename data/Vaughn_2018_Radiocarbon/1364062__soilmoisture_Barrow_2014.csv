@@ -1,0 +1,34 @@
+Filename :,soilmoisture_Barrow_2014,,,,,,,,,,,,,
+Contact:,Lydia Vaughn,,,,,,,,,,,,,
+NGEE Arctic dataset DOI:,10.5440/1364062,,,,,,,,,,,,,
+Data citation:,"Vaughn, L.S., Torn, M.S., Porras, R.C., Curtis, J.B., Chafe, O. 2018. Radiocarbon in Ecosystem Respiration and Soil Pore-Space CO2 with Surface Gas Flux, Air Temperature, and Soil Temperature and Moisture, Barrow, Alaska, 2012-2014. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [date] at http://dx.doi.org/10.5440/1364062.",,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,observation_date,depth,VWC,Ka
+,,,,,,,,,m,m,yyyy-mm-dd,cm,%,
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,10,87.4,68.7
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,20,75.1,53.4
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,30,72.3,50.1
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,10,99.9,85.5
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,20,78,56.9
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,30,75,53.3
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,10,54.8,34.9
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,20,48.3,30.9
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,30,35.8,21.9
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,10,70.6,48.1
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,20,34.9,21.2
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,30,30.6,17.9
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,10,61.6,39.3
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,20,28.9,16.5
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,30,28.5,16.1
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,10,27.9,15.5
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,20,35.8,22
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,30,16,8.3
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,10,57.3,36.3
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,20,65.7,43.3
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,30,35.1,21.4
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,10,99.9,81.2
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,20,71.7,49.3
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,30,76.4,54.9
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,10,23.9,12.2
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,20,21.5,10.9
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,30,25.9,13.6

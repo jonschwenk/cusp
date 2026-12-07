@@ -1,0 +1,27 @@
+Position_Name,Max_PDOP,Max_HDOP,Corr_Type,Rcvr_Type,GPS_Date,GPS_Time,Feat_Name,Datafile,Filt_Pos,GNSS_Height_m_HAE,Vert_Prec_m,Horz_Prec_m,Latitude_DD,Longitude_DD
+Chamber1_NE,4.5,2.2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,6:15:11,Point_generic,R091813A-BARROW.cor,209,5.875,1.4,0.8,71.27567586,-156.64101
+Chamber1_NW,6,2.5,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,6:20:10,Point_generic,R091813A-BARROW.cor,289,4.794,1.5,0.7,71.27567595,-156.6410961
+Chamber1_SW,4.8,3.6,Postprocessed Code,Geo 7X (H-Star),9/18/17,6:26:26,Point_generic,R091813A-BARROW.cor,204,4.185,1.4,0.8,71.27564828,-156.6410843
+Chamber1_SE,3.7,2.2,Postprocessed Code,Geo 7X (H-Star),9/18/17,6:31:45,Point_generic,R091813A-BARROW.cor,216,4.719,1.3,0.8,71.27565041,-156.6410055
+Chamber2_NW,5.9,1.5,Postprocessed Code,Geo 7X (H-Star),9/18/17,7:24:09,Point_generic,R091813A-BARROW.cor,256,4.239,1.4,0.6,71.27533703,-156.6394797
+Chamber2_NE,4.2,1.4,Postprocessed Code,Geo 7X (H-Star),9/18/17,7:33:06,Point_generic,R091813A-BARROW.cor,200,4.891,1.5,0.6,71.27532939,-156.6394205
+Chamber2_SE,3.2,2.2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,7:38:29,Point_generic,R091813A-BARROW.cor,365,5.213,1.2,0.8,71.27531249,-156.6394122
+Chamber2_SW,2.9,1.5,Postprocessed Code,Geo 7X (H-Star),9/18/17,7:48:43,Point_generic,R091813A-BARROW.cor,202,6.54,0.8,1,71.2753194,-156.6394857
+Chamber3_SW,3.9,1.5,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,10:26:23,Point_generic,R091813A-BARROW.cor,426,5.576,1.1,0.6,71.27526767,-156.6382071
+Chamber3_NW,3.8,1.5,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,10:37:51,Point_generic,R091813A-BARROW.cor,349,4.994,1.2,0.6,71.27528999,-156.6382087
+Chamber3_NE,5,2.2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,10:44:34,Point_generic,R091813A-BARROW.cor,80,4.746,1.4,0.6,71.27528565,-156.6381364
+Chamber3_SE,2.9,1.1,Postprocessed Code,Geo 7X (H-Star),9/18/17,10:53:11,Point_generic,R091813A-BARROW.cor,111,4.396,1.4,0.7,71.27525785,-156.6381412
+Chamber4_NE,3.5,1.2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,10:58:33,Point_generic,R091813A-BARROW.cor,411,6.227,1.3,0.6,71.27492037,-156.6396099
+Chamber4_NW,5.1,2.3,Postprocessed Code,Geo 7X (H-Star),9/18/17,11:05:49,Point_generic,R091813A-BARROW.cor,263,4.933,1.4,0.7,71.27492392,-156.6396808
+Chamber4_SW,3.2,1.8,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:11:38,Point_generic,R091813A-BARROW.cor,237,5.331,1.4,0.7,71.27489731,-156.6396727
+Chamber4_SE,6.2,3,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:16:57,Point_generic,R091813A-BARROW.cor,202,7.243,1.7,0.7,71.27489837,-156.6396091
+Chamber4_AmbientPlot,4.9,1.6,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:22:20,Point_generic,R091813A-BARROW.cor,75,5.749,1.6,0.7,71.27489654,-156.6393814
+Chamber5_NW,5.4,2.3,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:27:52,Point_generic,R091813A-BARROW.cor,133,4.989,1.5,0.7,71.27475729,-156.6390625
+Chamber5_SW,7,1.9,Postprocessed Code,Geo 7X (H-Star),9/18/17,11:31:03,Point_generic,R091813A-BARROW.cor,208,4.95,1.7,0.8,71.27473252,-156.6390681
+Chamber5_SE,5.4,2.1,Postprocessed Code,Geo 7X (H-Star),9/18/17,11:36:21,Point_generic,R091813A-BARROW.cor,125,5.148,1.7,0.7,71.27473341,-156.6390045
+Chamber5_NE,3,1.4,Postprocessed Code,Geo 7X (H-Star),9/18/17,11:40:11,Point_generic,R091813A-BARROW.cor,46,6.401,0.8,1,71.27475688,-156.6389924
+Chamber5_AmbientPlot,3.3,1.4,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:48:19,Point_generic,R091813A-BARROW.cor,80,5.208,1.5,0.7,71.27475876,-156.6388182
+Chamber3_AmbientPlot,2.5,1.4,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:51:37,Point_generic,R091813A-BARROW.cor,78,4.911,1.4,0.8,71.27532736,-156.6378838
+Chamber2_AmbientPlot,4.3,1.8,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:54:07,Point_generic,R091813A-BARROW.cor,135,5.383,1.5,0.8,71.27525786,-156.6393799
+Met_Station,3.6,2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,11:57:02,Point_generic,R091813A-BARROW.cor,109,5.25,1.5,0.8,71.27533188,-156.640097
+Chamber1_AmbientPlot,4.2,2,Postprocessed Carrier Float,Geo 7X (H-Star),9/18/17,12:00:48,Point_generic,R091813A-BARROW.cor,353,4.484,1.4,0.7,71.27562117,-156.6410655

@@ -1,0 +1,305 @@
+
+PDF PAGE 1
+April 3, 2019 
+1 
+ 
+Radiocarbon in Ecosystem Respiration and Soil Pore-Space 
+CO2 with Surface Gas Flux, Air Temperature, and Soil 
+Temperature and Moisture, Barrow, Alaska, 2012-2014 
+ 
+Record_id: NGA148 
+ 
+Review and follow the current NGEE Data and Fair-Use Policies prior 
+to using these data (http://ngee-arctic.ornl.gov/content/ngee-arctic-
+data-management-policies-and-plans). 
+ 
+Summary: 
+Dataset includes ∆14C measurements made from CO2 that was collected and purified in 2012-
+2014 from surface soil chambers, soil pore space, and background atmosphere.  In addition to 
+∆14CO2 data, dataset includes co-located measurements of CO2 and CH4 flux, soil and air 
+temperature, and soil moisture.  Measurements and field samples were taken from intensive 
+study site 1 areas A, B, and C, and the site 0 and AB transects, from specified positions in high-
+centered, flat-centered, and low centered polygons. 
+ 
+Please use this citation to reference the data. 
+Vaughn, L.S., Torn, M.S., Porras, R.C., Curtis, J.B., Chafe, O. 2017. Radiocarbon in Ecosystem 
+Respiration and Soil Pore-Space CO2 with Surface Gas Flux, Air Temperature, and Soil 
+Temperature and Moisture, Barrow, Alaska, 2012-2014. Next Generation Ecosystem 
+Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of 
+Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [date] at 
+http://dx.doi.org/10.5440/1364062.   
+ 
+Associated Publication 
+Vaughn, L.J.S., and M. S. Torn (2018). Radiocarbon measurements of ecosystem respiration and 
+soil pore-space CO2 in Utqiaġvik (Barrow), Alaska.  Earth Systems Science Data.  10: 1943-
+1957. https://doi.org/10.5194/essd-10-1943-2018 
+ 
+ 
+Data Characteristics 
+• Measurements from 2012-2014 sampling campaigns of ∆14CO2 from the soil surface, soil 
+pore space, and local atmosphere; surface trace gas flux; and depth-resolved soil 
+temperature and soil moisture.    
+• There are 4 comma-delimited data files (.csv) within this dataset. 
+• Not measured, not applicable, and missing values are represented by “NA”.  
+• The column "sample_size" was added to 
+"radiocarbon_field_Barrow_2012_2013_2014.csv" September 2018 with no changes to 
+other data. 
+ 
+  
+
+
+PDF PAGE 2
+April 3, 2019 
+2 
+ 
+Data Dictionary  
+ 
+Data Files:   
+radiocarbon_field_Barrow_2012_2013_2014_v2.csv 
+flux_CO2_CH4_ Barrow_2012_2014.csv 
+soiltemp_Barrow_2013_2014.csv 
+soilmoisture_Barrow_2014.csv 
+ 
+The leading columns in the table below are the same in all four data files. The remaining 
+columns are broken out according to the respective data file. 
+ 
+Column_name Units/format Description 
+region  North Slope 
+locale  Barrow 
+administrative_area  BEO 
+site  Intensive site 1, Site 0 transect 
+plot_type  Biogeochemistry 
+polygon  individual polygon within specified area 
+position  center, edge, or trough of polygon 
+type  polygon type (low, flat, or high---centered) 
+plot_id  The name of the profile or plot from which the 
+sample was collected 
+easting m location in UTM coordinates, zone 4 
+northing m location in UTM coordinates, zone 4 
+observation_date yyyy---mm---dd The date at which the measurement was made, or 
+sample was collected from the field. 
+ 
+radiocarbon_field_Barrow_2012_2013_2014_v2.csv 
+ 
+Column_name Units/format Description 
+sample_name  A unique name for an individual sample to which Δ14C measurement corresponds 
+sample_type  Type of material analyzed.  (bulk soil or CO2) 
+material  Description of the analyzed material 
+rc_lab 
+ 
+Laboratory code for radiocarbon laboratory.  
+Complete list of past and present laboratory codes 
+is published in Radiocarbon in November 2011 
+(http://www.radiocarbon.org/Info/labcodes.html). 
+depth 
+cm 
+Depth in the soil from which sample was collected 
+or measurement was made, measured from the top 
+of the moss layer.  If standing water present, 
+measurement is from the water surface. 
+sample_size mg C Quantity of carbon used in Δ14C measurement  
+13C ‰ δ13C of the sample relative to Pee Dee Belemnite. 
+
+PDF PAGE 3
+April 3, 2019 
+3 
+ 
+14C ‰ Δ14C of the sample relative to NBS Oxalic Acid standard. 
+14C_sigma ‰  Δ14C analytical error 
+fraction_modern   
+Deviation of the sample from modern.  Modern is 
+defined as 95% of the radiocarbon concentration (in 
+AD 1950) of NBS Oxalic Acid standard, 13C-
+corrected. 
+fraction_modern_sigma   Fraction modern analytical error  
+rc_year yyyy Year in which radiocarbon analysis was performed on the sample. 
+14C_age BP 
+Uncalibrated radiocarbon age of the sample, as 
+calculated from corrected fraction modern, using 
+the Libby half-life value of 5568 years 
+14C_age_sigma BP Error estimate for the uncalibrated radiocarbon age 
+ 
+flux_CO2_CH4_ Barrow_2012_2014.csv 
+ 
+Column_name Units/format Description 
+chamber_type Opq/Trns 
+whether the static chamber used to make the 
+trace gas flux measurement was opaque or 
+transparent (Opq = opaque; Trns = transparent) 
+flux_CO2 umol m-2 s-1 CO2 flux, calculated from the linear portion of the CO2 concentration vs. time regression 
+flux_CO2_se umol m-2 s-1 standard error of the CO2 flux regression slope 
+flux_CO2_Pvalue   p-value of the CO2 flux regression.  If p < 0.05, flux is significantly different from 0 umol m-2 s-1 
+flux_CO2_Rsquared   adjusted R squared value of the CO2 flux regression 
+flux_CH4 nmol m-2 s-1 CH4 flux, calculated from the linear portion of the CH4 concentration vs. time regression 
+flux_CH4_se nmol m-2 s-1 standard error of the CH4 flux regression slope 
+CH4_Pvalue   p-value of the CH4 flux regression.  If p < 0.05, flux is significantly different from 0 nmol m-2 s-1 
+CH4_Rsquared   adjusted R squared value of the CH4 flux regression 
+T_air C air temperature 
+T_air_n   number of averaged air temperature measurements 
+T_air_sd C standard deviation of air temperature measurements 
+thaw_depth 
+cm depth of thawed soil, measured from the top of 
+the moss layer.  If standing water present, 
+measurement is from the water surface. 
+ 
+ 
+  
+
+PDF PAGE 4
+April 3, 2019 
+4 
+ 
+soiltemp_Barrow_2013_2014.csv 
+ 
+Column_name Units/format Description 
+T_instrument   instrument used to make temperature measurement 
+T_time HH:MM Local time of the temperature measurement - AKT 
+depth 
+cm Depth in the soil from which sample was collected 
+or measurement was made, measured from the 
+top of the moss layer.  If standing water present, 
+measurement is from the water surface. 
+T_soil C soil temperature 
+T_soil_n   number of averaged soil temperature measurements  
+T_ soil_sd C standard deviation of soil temperature measurements  
+ 
+ 
+soilmoisture_Barrow_2014.csv 
+ 
+Column_name Units/format Description 
+depth 
+cm 
+Depth in the soil from which sample was collected or 
+measurement was made, measured from the top of 
+the moss layer.  If standing water present, 
+measurement is from the water surface. 
+VWC % 
+volumetric water content, measured on a 
+Soilmoisture Minitrase TDR and calculated using 
+the instrument’s internal calibration 
+Ka   apparent dielectric constant, measured with a Soilmoisture Minitrase TDR 
+ 
+ 
+Example Data Records: 
+ 
+Radiocarbon_field_Barrow_2012_2013_2014.csv 
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,o
+bservation_date,sample_name,sample_type,material,rc_lab,depth,sample_size,13C,14C,14C_sig
+ma,fraction_modern,fraction_modern_sigma,rc_year,14C_age,14C_age_sigma 
+,,,,,,,,,m,m,yyyy-mm-dd,,,,,cm,mg C,permil,permil,permil,,,yyyy,BP,BP 
+North Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,10/6/12,A1C-0 
+10/6/12,CO2,surface emissions,CAMS,NA,0.26,-20.59,-119.2,2.5,0.8875,0.0025,2013,960,25 
+North Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,8/10/12,A1C-0 
+8/10/12,CO2,surface emissions,UCI,NA,0.48,-26.42,25.9,1.8,1.0341,0.0018,2017,>Modern,NA 
+ 
+  
+
+PDF PAGE 5
+April 3, 2019 
+5 
+ 
+flux_CO2_CH4_ Barrow_2012_2014.csv 
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,o
+bservation_date,chamber_type,flux_CO2,flux_CO2_se,flux_CO2_Pvalue,flux_CO2_Rsquared,fl
+ux_CH4,flux_CH4_se,CH4_Pvalue,CH4_Rsquared,T_air,T_air_n,T_air_sd,thaw_depth 
+,,,,,,,,,m,m,yyyy-mm-dd,,umol m-2 s-1,umol m-2 s-1,,,nmol m-2 s-1,nmol m-2 s-1,,,C,,,cm North 
+Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-
+10,opaque,0.607,0.00317,2.00E-16,0.9989,86.749,0.715,2.00E-16,0.9974,8.2,NA,NA,NA North 
+Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-07-
+10,opaque,0.674,0.00211,2.00E-16,0.9994,42.02,0.6663,2.00E-16,0.9839,8.2,NA,NA,NA 
+North Slope,Barrow,BEO,Site 0 
+transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2013-07-
+11,opaque,1.086,0.01174,2.00E-16,0.9957,-0.45,0.0069,2.00E-16,0.9914,10,NA,NA,NA North 
+Slope,Barrow,BEO,Site 0 
+ 
+soiltemp_Barrow_2013_2014.csv 
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,o
+bservation_date,T_instrument,T_time,depth,T_soil,T_soil_n,T_soil_sd ,,,,,,,,,m,m,yyyy-mm-
+dd,,HH:MM,cm,C,,C North Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-
+10,Thermistor,15:40,5,12.9,2,0.04 North Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-
+10,Thermistor,15:40,10,8.8,2,0.23 
+ 
+soilmoisture_Barrow_2014.csv 
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,o
+bservation_date,depth,VWC,Ka ,,,,,,,,,m,m,yyyy-mm-dd,cm,%, North 
+Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,10,87.4,68.7 
+North Slope,Barrow,BEO,Intensive site 
+1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,20,75.1,53.4 
+ 
+ 
+Data Acquisition Materials and Methods 
+ 
+CO2 for ∆14C measurements was purified from gas samples collected in the field from either 
+surface soil chambers or soil pore space. Soil chambers were scrubbed of CO2 using a soda lime 
+trap, then allowed to accumulate soil-emitted CO2.  Gas within the chamber was then collected in 
+evacuated stainless steel sampling canisters or glass vials.  Soil pore space samples were 
+collected through ¼” stainless steel tubes, directly into evacuated stainless steel sampling 
+canisters or glass vials.  For all ∆14CO2 measurements, CO2 was cryogenically purified and 
+reduced to graphite prior to ∆14C analysis with accelerator mass spectrometry (AMS). ∆13C 
+analyses for use in ∆14C calculations were performed at the UC Davis Stable Isotope Laboratory. 
+ 
+
+PDF PAGE 6
+April 3, 2019 
+6 
+ 
+Fluxes of CO2 and CH4 were measured using opaque or transparent static chambers (25 cm 
+diameter, 15-20 cm height). Chambers were tall enough to enclose vegetation and were vented 
+according to Xu et al., (2006) to minimize pressure excursions due to the Venturi effect.  In 
+inundated plots, a floating chamber was used whose base extended 4 cm below the water surface.  
+In all other plots, chambers were seated on PVC bases extending ~15 cm below the soil surface. 
+To minimize disturbance, bases were installed at the beginning of the sampling season and left in 
+place throughout the remainder of the season.  For each flux measurement, the chamber was 
+seated in a 3 cm-deep, water-filled channel in the base’s top rim to create an airtight seal.  A Los 
+Gatos Research, Inc. (LGR) portable Greenhouse Gas Analyzer was used to record CO2 and CH4 
+concentrations within the chamber over 4-8 minutes, and the flux rate of each gas was calculated 
+from the slope of the linear portion of the concentration vs. time curve.  
+Soil temperature was measured with a thermistor or thermocouple probe, as indicated. 
+Volumetric water content was measured with a MiniTrase TDR (Soilmoisture Equipment Corp). 
+As vegetation and inundation status varied between plots, depths of moisture and temperature 
+measurements were determined from the top of the moss layer, bare soil, or water surface. 
+Sampling setup 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+PDF PAGE 7
+April 3, 2019 
+7 
+ 
+References 
+ 
+Xu L, Furtaw MD, Madsen RA, Garcia RL, Anderson DJ, McDermitt DK (2006) On 
+maintaining pressure equilibrium between a soil CO 2 flux chamber and the ambient air. 
+Journal of Geophysical Research, 111. 
+ 
+ 
+Data Access: 
+ 
+Disclaimer of Liability  
+Data and documents available from the NGEE Arctic web site (http://ngee.ornl.gov/) were 
+prepared as an account of work sponsored by an agency of the U.S. Government. Neither the 
+U.S. Government nor any agency thereof, or any of their employees, makes any warranty, 
+express or implied, or assumes any legal liability or responsibility for the accuracy, 
+completeness, or usefulness of any information, apparatus, product, or process disclosed, or 
+represents that its use would not infringe privately owned rights. Further, Oak Ridge National 
+Laboratory is not responsible for the contents of any off-site pages referenced.  
+  
+The complete ORNL disclaimer can be viewed at 
+http://www.ornl.gov/ornlhome/disclaimers.shtml. 
+ 
+ 
+Data Center Contact: 
+support@ngee-arctic.ornl.gov 
+ 

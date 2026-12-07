@@ -1,0 +1,50 @@
+[
+  {
+    "file": "3377026__soilresp_ngeaa_fsantos_terminology.csv",
+    "sha256": "4154f3e1f8398c9b1227c6943bfd8d8a83d7a25409f5fd5e9ef28f2c9a349cc5",
+    "bytes": 66978,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8288ffa13560271-20260709T220533299",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "3377026__soilresp_ngeea_fsantos_data.csv",
+    "sha256": "e24eef692b1b394bd208bd9ac19af389b2674d09c69c5c53fc0614613a00e850",
+    "bytes": 7067,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3fec94560a87447-20260518T125031081",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "3377026__soilresp_ngeea_fsantos_dd.csv",
+    "sha256": "ca404777727f2cf2a6b0c061e49844765e0a17460020ea7fce1d47270051466b",
+    "bytes": 99581,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-0e5619595ad5f69-20260518T125031087",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "3377026__soilresp_ngeea_fsantos_flmd.csv",
+    "sha256": "701e6bd77f135b8d5fef5854f4ad173b40f3d157a01e92ec7b8f4dc280859b30",
+    "bytes": 9747,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-41beb8fae098e5f-20260703T141039957",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "3377026__soilresp_ngeea_fsantos_method.csv",
+    "sha256": "4790b4a19fad612c9b3e6ca4329be3b4afd2c152f3ad3513a100de6247414702",
+    "bytes": 83124,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-241e9d298c2d38b-20260518T142951976",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "package_3377026.json",
+    "sha256": "324cca003e9bf858f981eb6397ffbc5d638591de2fc8d32e544e2febb1d8e025",
+    "bytes": 10501,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-4a548946672e11e-20260709T220537479",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

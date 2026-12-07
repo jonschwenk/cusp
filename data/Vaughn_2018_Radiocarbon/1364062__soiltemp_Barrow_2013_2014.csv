@@ -1,0 +1,86 @@
+Filename :,soiltemp_Barrow_2013_2014,,,,,,,,,,,,,,,,
+Contact:,Lydia Vaughn,,,,,,,,,,,,,,,,
+NGEE Arctic dataset DOI:,10.5440/1364062,,,,,,,,,,,,,,,,
+Data citation:,"Vaughn, L.S., Torn, M.S., Porras, R.C., Curtis, J.B., Chafe, O. 2018. Radiocarbon in Ecosystem Respiration and Soil Pore-Space CO2 with Surface Gas Flux, Air Temperature, and Soil Temperature and Moisture, Barrow, Alaska, 2012-2014. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [date] at http://dx.doi.org/10.5440/1364062.",,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,observation_date,T_instrument,T_time,depth,T_soil,T_soil_n,T_soil_sd
+,,,,,,,,,m,m,yyyy-mm-dd,,HH:MM,cm,C,,C
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-10,Thermistor,15:40,5,12.9,2,0.04
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-10,Thermistor,15:40,10,8.8,2,0.23
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-07-10,Thermistor,15:40,20,3.5,2,0.17
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-07-10,Thermistor,15:40,5,10.6,2,0.38
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-07-10,Thermistor,15:40,10,6.6,2,0.08
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-07-10,Thermistor,15:40,20,2.3,2,0.1
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2013-07-11,NA,NA,NA,NA,NA,NA
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2013-07-11,NA,NA,NA,NA,NA,NA
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2013-07-11,NA,NA,NA,NA,NA,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-07-12,Thermistor,12:30,5,3.3,3,0.11
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-07-12,Thermistor,12:30,10,2.3,3,0.22
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-07-12,Thermistor,12:30,20,0.55,3,0.09
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2013-09-04,Thermistor,NA,5,1.7,3,0.11
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2013-09-04,Thermistor,NA,10,0.9,3,0.02
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2013-09-04,Thermistor,NA,20,0.7,3,0.01
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2013-09-04,Thermistor,NA,30,0.56,3,0.04
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-09-04,Thermistor,NA,5,0.3,3,0.04
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-09-04,Thermistor,NA,10,2.9,2,0.18
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-09-04,Thermistor,NA,20,2.9,3,0.37
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2013-09-04,Thermistor,NA,30,1.55,3,0.36
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2013-09-05,Thermistor,15:30,5,1.3,6,0.2
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2013-09-05,Thermistor,15:30,10,3.9,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2013-09-05,Thermistor,15:30,20,3.1,4,0.04
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2013-09-05,Thermistor,15:30,30,2.08,6,0.16
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2013-09-05,Thermistor,15:30,5,1.4,6,0.12
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2013-09-05,Thermistor,15:30,10,2.8,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2013-09-05,Thermistor,15:30,20,3,4,0.02
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2013-09-05,Thermistor,15:30,30,2.68,6,0.3
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-09-05,Thermistor,16:00,5,1.7,6,0.15
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-09-05,Thermistor,16:00,10,2.5,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-09-05,Thermistor,16:00,20,2.9,4,0.36
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2013-09-05,Thermistor,16:00,30,2.54,6,0.01
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-09-05,Thermistor,16:00,5,1,6,0.12
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-09-05,Thermistor,16:00,10,2.7,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-09-05,Thermistor,16:00,20,2,4,0.03
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2013-09-05,Thermistor,16:00,30,2.32,6,0.16
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2013-09-05,Thermistor,NA,5,0.9,2,0.07
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2013-09-05,Thermistor,NA,10,0.7,3,0.16
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2013-09-05,Thermistor,NA,20,0.58,3,0.03
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2013-09-05,Thermistor,NA,30,0.43,3,0.03
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2013-09-07,Thermistor,11:30,10,2.1,3,0.03
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2013-09-07,Thermistor,11:30,20,1.4,3,0.01
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2013-09-07,Thermistor,11:30,30,0.44,3,0.12
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Trough,Flat,Z210T,585491,7910143,2013-09-07,Thermistor,11:30,10,4.4,3,0.58
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Trough,Flat,Z210T,585491,7910143,2013-09-07,Thermistor,11:30,20,2.6,3,0.31
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Trough,Flat,Z210T,585491,7910143,2013-09-07,Thermistor,11:30,30,1.62,3,0.1
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2013-09-07,Thermistor,12:00,10,2.6,3,0.22
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2013-09-07,Thermistor,12:00,20,1.2,3,0.29
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2013-09-07,Thermistor,12:00,5,2,3,0.1
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2013-09-07,Thermistor,12:00,10,6,1,NA
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2013-09-07,Thermistor,12:00,20,5.5,1,NA
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2013-09-07,Thermistor,12:00,30,3.09,3,0.16
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,Thermocouple,15:32,5,5.2,2,0.07
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,Thermocouple,15:32,10,4.3,2,0.14
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2014-08-31,Thermocouple,15:32,15,3.8,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,Thermocouple,14:49,5,5.1,2,0.14
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,Thermocouple,14:49,10,4.3,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2014-08-31,Thermocouple,14:49,15,3.3,2,0
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,Thermocouple,16:36,5,4.3,2,0.57
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,Thermocouple,16:36,10,3.3,2,0.49
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2014-08-31,Thermocouple,16:36,15,2.9,2,0.42
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,Thermocouple,16:57,5,4.3,2,1.48
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,Thermocouple,16:57,10,2.9,2,0.07
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2014-08-31,Thermocouple,16:57,15,2.8,2,0
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,Thermocouple,16:08,5,3.5,2,0.21
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,Thermocouple,16:08,10,2.8,2,0.14
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2014-08-31,Thermocouple,16:08,15,2.7,2,0.07
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,Thermocouple,11:38,5,3.4,2,0.07
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,Thermocouple,11:38,10,2.3,2,0.21
+North Slope,Barrow,BEO,AB transect,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2014-09-05,Thermocouple,11:38,15,2,2,0.07
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,Thermocouple,14:35,5,2.4,2,0.85
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,Thermocouple,14:35,10,1.8,2,0.71
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2014-09-05,Thermocouple,14:35,15,1.7,2,0.64
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,Thermocouple,16:01,5,7.1,2,0.28
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,Thermocouple,16:01,10,6.1,2,0.92
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2014-09-05,Thermocouple,16:01,15,4.1,2,0.07
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,Thermocouple,11:47,5,2.8,2,0.21
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,Thermocouple,11:47,10,2.4,2,0.42
+North Slope,Barrow,BEO,Site 0 transect,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2014-09-05,Thermocouple,11:47,15,2.1,2,0.35

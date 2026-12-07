@@ -1,0 +1,28 @@
+Site,Latitude,Longitude,Landscape,Description,Date,Test Depth,Depth to Refusal,Field_Saturated_ Hydraulic_Conductivity,raw_row,decision
+Chipp North - Camp Lake,70.68,-155.3,High-Centered Polygon_shallow,"Mostly silt, with more oganics near surface",7/16/2012,15,,0.046,1,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,High-Centered Polygon,Silt with some very fine sand,7/16/2012,31,,0.026,2,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Sandy Trough,silt and sand,7/16/2012,30,,0.068,3,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Low-Centered Polygon,limnic organics with minor silt,7/16/2012,30,,0.081,4,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Sandy Uplands,sand,7/16/2012,25,>120,0.114,5,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,High-Centered Polygon,silt and very fine sand,7/17/2012,28,55,0.02,6,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,High-Centered Polygon,"5cm of organics, then mottled silt with organics",7/17/2012,30,37,0.041,7,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Wet Trough,silt and sand,7/17/2012,30,,0.015,8,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Wet Trough,silt and organics,7/17/2012,34,50,0.027,9,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Drier trough,silt and organics,7/17/2012,32,38,0.028,10,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Trough,Fine silt,7/18/2012,30,50,0.0016,11,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Trough,Fine silt,7/18/2012,45,50,0.0022,12,individual_coordinates_not_recorded
+Chipp North - Camp Lake,70.68,-155.3,Trough,Fine silt,7/18/2012,45,40,0.004,13,individual_coordinates_not_recorded
+ATQ206,70.423314,-156.999416,Sandy Bluff,Sand & silt,8/2/2016,31,85,0.038,14,retained
+ATQ206,70.423314,-156.999416,Sandy Bluff,Purer sand,8/2/2016,65,85,0.46,15,repeated_probe_result_at_different_permeameter_screen_depth
+ATQ206,70.423363,-156.999865,High-Centered Polygon near bluff,Fine organics with sand,8/2/2016,30,46,0.013,16,retained
+ATQ206,70.423062,-156.99941,Lake edge marsh,Moss/grass and organics,8/2/2016,17,30,0.35,17,retained
+ATQ201,70.333352,-156.82,Sandy Bluff,Sand,8/2/2016,29,66,0.19,18,retained
+ATQ201,70.333089,-156.819748,Tussock Slope,"Dark silt to fine sand, some organics",8/2/2016,31,,0.053,19,refusal_depth_missing
+ATQ200,70.459995,-156.933753,High-Centered Polygon,"Dark, organic soil, a bit of vf sand",8/4/2016,,34,0.039,20,retained
+ATQ200,70.460294,-156.935003,Sand bluff slope,"vf orange sand, bit of silt",8/4/2016,29,>120,0.06,21,retained
+ATQ200,70.460234,-156.934796,Lower on bluff slope,"vf sand, little silt, high moisture content",8/4/2016,21,47,0.054,22,retained
+ATQ200,70.459837,-156.933507,High-Centered Polygon,"Fine, dark mixture of mineral and organics",8/4/2016,18,28,,23,retained
+RDC311,69.99179,-156.696433,Lake edge marsh towards slope,silt to very fine sand,8/3/2016,,51,0.0083,24,retained
+RDC311,69.991677,-156.697874,Grassy trough on slope,silt to very fine sand,8/3/2016,30,42,,25,retained
+RDC311,69.991461,-156.701277,Slope HCP near yedoma bluffs,Organics and mineral,8/3/2016,35,,0.0038,26,refusal_depth_missing
+RDC309,70.025,-156.55,Bluff on E. side of lake,Fine grained mineral,8/3/2016,23,31,0.0026,27,retained

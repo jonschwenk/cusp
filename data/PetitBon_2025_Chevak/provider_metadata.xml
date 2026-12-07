@@ -1,0 +1,2058 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<eml:eml xmlns:eml="https://eml.ecoinformatics.org/eml-2.2.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:stmml="http://www.xml-cml.org/schema/stmml-1.2" packageId="urn:uuid:28f6250e-0626-4e9d-85c0-346a57adc1de" xsi:schemaLocation="https://eml.ecoinformatics.org/eml-2.2.0 https://eml.ecoinformatics.org/eml-2.2.0/eml.xsd" system="knb">
+  <dataset id="urn-uuid-a73c42ae-9a48-4682-aedb-49e64b50b919">
+    <title>Coastal tundra heath responses to experimental flooding and warming, Yukon-Kuskokwim Delta (western Alaska, United States), 2022-2024</title>
+    <creator id="1836349488537126">
+      <individualName>
+        <givenName>Matteo</givenName>
+        <surName>Petit Bon</surName>
+      </individualName>
+      <organizationName>Utah State University</organizationName>
+      <positionName>Postdoctoral researcher</positionName>
+      <electronicMailAddress>matteo.petitbon@gmail.com</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0001-9829-8324</userId>
+    </creator>
+    <creator id="3838131863967101">
+      <individualName>
+        <givenName>Karen</givenName>
+        <surName>Beard</surName>
+      </individualName>
+      <organizationName>Utah State University</organizationName>
+      <positionName>Full professor</positionName>
+      <electronicMailAddress>karen.beard@usu.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0003-4997-2495</userId>
+    </creator>
+    <creator id="3359345097010455">
+      <individualName>
+        <givenName>A. Joshua</givenName>
+        <surName>Leffler</surName>
+      </individualName>
+      <organizationName>South Dakota State University</organizationName>
+      <positionName>Associate professor</positionName>
+      <electronicMailAddress>Alan.Leffler@sdstate.edu</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-3389-2493</userId>
+    </creator>
+    <creator id="2721260576474883">
+      <individualName>
+        <givenName>Katharine</givenName>
+        <surName>Kelsey</surName>
+      </individualName>
+      <organizationName>University of Colorado Denver</organizationName>
+      <positionName>Assistant professor</positionName>
+      <electronicMailAddress>KATHARINE.KELSEY@UCDENVER.EDU</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0002-4631-8538</userId>
+    </creator>
+    <pubDate>2025</pubDate>
+    <abstract>
+      <para>While the Arctic warms rapidly, several coastal tundra regions face increasing threats from altered flooding regimes. Yet, how flooding shapes coastal tundra ecosystems remains largely unknown. We experimentally examined how increased tidal flooding, under both ambient and elevated temperatures, influences key drivers of ecosystem functioning: micro-environment, vegetation, and organic matter decomposition. Data were collected across three summers (2022-2024) in a low-Arctic coastal tundra heath of the Yukon-Kuskokwim Delta (Alaska) – one of the largest high-latitude riverine deltas in North America. In May 2022, soon after snowmelt, we selected seven blocks within the focal tundra heath. Each block contained six plots, for a total of 42 plots. Plots within blocks were randomly assigned to a factorial combination of experimental monthly tidal floods (three levels: no-flooding, low-severity flooding, and high-severity flooding) and experimental warming (two levels: ambient and higher temperatures). We focused on three response categories: (1) micro-environmental changes, including air and soil temperatures, soil active layer thickness, redox potential, salinity, potential of hydrogen (pH), and chemistry; (2) vegetation responses, such as aboveground community composition and biomass, plant height, and root production; and (3) responses of organic matter decomposition (mass loss, decomposition rate, and stabilization factor).</para>
+    </abstract>
+    <keywordSet>
+      <keyword>Decomposition</keyword>
+      <keyword>Ecosystem shift</keyword>
+      <keyword>Micro-environment</keyword>
+      <keyword>Permafrost thaw</keyword>
+      <keyword>Soil</keyword>
+      <keyword>Tea bag index (TBI)</keyword>
+      <keyword>Tidal flooding</keyword>
+      <keyword>Transient plant community</keyword>
+      <keyword>Vegetation</keyword>
+      <keyword>Warming</keyword>
+      <keyword>Yukon-Kuskokwim Delta (Alaska)</keyword>
+      <keywordThesaurus>None</keywordThesaurus>
+    </keywordSet>
+    <intellectualRights>
+      <para>This work is dedicated to the public domain under the Creative Commons Universal 1.0 Public Domain Dedication. To view a copy of this dedication, visit https://creativecommons.org/publicdomain/zero/1.0/.</para>
+    </intellectualRights>
+    <coverage>
+      <geographicCoverage>
+        <geographicDescription>Old Chevak, Alaska. Central coastal region of the Yukon Delta National Wildlife Refuge in western Alaska. The study site is located 19 kilometers (km) inland from the Bering Sea and 45 river-km upstream of the mouth of the Kashunuk River (~3.3 meters (m) above sea level (a.s.l.).</geographicDescription>
+        <boundingCoordinates>
+          <westBoundingCoordinate>-165.446697</westBoundingCoordinate>
+          <eastBoundingCoordinate>-165.442966</eastBoundingCoordinate>
+          <northBoundingCoordinate>61.438581</northBoundingCoordinate>
+          <southBoundingCoordinate>61.436885</southBoundingCoordinate>
+        </boundingCoordinates>
+      </geographicCoverage>
+      <temporalCoverage>
+        <rangeOfDates>
+          <beginDate>
+            <calendarDate>2022</calendarDate>
+          </beginDate>
+          <endDate>
+            <calendarDate>2024</calendarDate>
+          </endDate>
+        </rangeOfDates>
+      </temporalCoverage>
+    </coverage>
+    <annotation>
+      <propertyURI label="Data Sensitivity Category">http://purl.dataone.org/odo/SENSO_00000005</propertyURI>
+      <valueURI label="Non-sensitive data">http://purl.dataone.org/odo/SENSO_00000002</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Geochemistry">https://purl.dataone.org/odo/ADCAD_00044</valueURI>
+    </annotation>
+    <annotation>
+      <propertyURI label="theme">http://www.w3.org/ns/dcat#theme</propertyURI>
+      <valueURI label="Soil Science">https://purl.dataone.org/odo/ADCAD_00031</valueURI>
+    </annotation>
+    <contact id="2839129867748291">
+      <individualName>
+        <givenName>Matteo</givenName>
+        <surName>Petit Bon</surName>
+      </individualName>
+      <electronicMailAddress>matteo.petitbon@gmail.com</electronicMailAddress>
+      <userId directory="https://orcid.org">https://orcid.org/0000-0001-9829-8324</userId>
+    </contact>
+    <publisher id="4195768751370959">
+      <organizationName>NSF Arctic Data Center</organizationName>
+      <electronicMailAddress>support@arcticdata.io</electronicMailAddress>
+      <onlineUrl>http://arcticdata.io</onlineUrl>
+      <userId directory="unknown">Q77285095</userId>
+    </publisher>
+    <methods>
+      <methodStep>
+        <description>
+          <section>
+            <title>Ethical Research Practices</title>
+            <para>We acknowledge that our work took place on the traditional and current territories of the Cup’ik and Yup’ik Peoples. We thank them to allow us work on their lands, to help us establish our research camp, and for sharing with us their valuable knowledge. Permits obtained for this research include United States (U.S.) Fish and Wildlife Service Research Special Use Permit 22-02; Institutional Animal Care and Use Committee (IACUC) 12478; Fish Habitat Permit FH22-II-0024; and Temporary Water Use Authorization Permit TWUA A2022-09. Research was determined to not be injurious under Cultural Resources Review 106, Army Corp of Engineer project POA-2022-0003 or under Section 7. The Chevak Traditional Council gave permit to conduct this research.</para>
+          </section>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>In summer 2024, an intense sampling campaign (07-June to 12-August) was carried out to examine how coastal tundra heaths respond to flooding and warming (3-year responses). Some of these responses were also recorded in the summers of 2022 and 2023 (1-to-2-year responses). For variables measured in all three years, data collection protocols were identical.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Micro-environment: To assess the impact of flooding and warming on temperature, we recorded air (+10 centimeters (cm)) and soil (−5 cm) temperatures from the bottom part of the lichen layer in all plots every 90 minutes during the summer using temperature loggers. In addition, we measured soil active layer thickness in each plot weekly. We also measured soil redox potential before and after the second and third flood event, as well as midway between these events. Finally, soil samples were collected in the ambient plots before and after each of the three flood events. In the field, soil was analyzed for total dissolved salts (TDS) and pH. In the lab, soil was analyzed for NH4+ (ammonium), NO3- (nitrate), soluble reactive phosphorus, and K+ (potassium) levels.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Vegetation: To measure changes in aboveground vascular-plant community composition, we used the non-destructive point-intercept frequency method (PIM). To account for some of the variability in aboveground vascular plant-community composition within plots, and hence obtain more precise estimates of biomass responses to treatments, and to determine changes in lichen biomass, we complemented PIM measurements by harvesting a vegetation turf in each plot. As an index for belowground plant productivity, we determined summer fine root productivity in each plot using in-growth root cores. Finally, vegetative plant height of the most abundant vascular plant species was recorded at the end of the growing season in each plot.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>Organic matter decomposition: As a proxy of organic matter turnover and dynamics, we measured belowground organic matter decomposition using the standardized Tea Bag Index (TBI). The TBI employs easily degradable Lipton® green tea and more recalcitrant Lipton® rooibos tea to assess the role of substrate quality in early-stage organic matter mass loss and estimate two organic matter breakdown parameters. Specifically, the mass loss of rooibos tea is used to quantify the initial decomposition rate (k), which reflects the speed at which the labile fraction of organic matter decomposes. Complementarily, the mass loss of green tea is used to determine the stabilization factor (S), which represents the part of the labile organic matter fraction that remains undecomposed, accumulates in the soil, and ultimately contributes to longer-term soil organic matter formation.</para>
+        </description>
+      </methodStep>
+      <methodStep>
+        <description>
+          <para>All the data were processed in R ver. 4.4.2 (https://www.r-project.org/) in order to obtain the final data frames presented here.</para>
+        </description>
+      </methodStep>
+    </methods>
+    <project>
+      <title>Collaborative Research: Climate-induced sea-level rise, warming and herbivory effects on vegetation and greenhouse gas emission in coastal western Alaska</title>
+      <personnel>
+        <individualName>
+          <givenName>Karen</givenName>
+          <surName>H Beard</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>Katharine</givenName>
+          <surName>C Kelsey</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <personnel>
+        <individualName>
+          <givenName>A</givenName>
+          <surName>Joshua Leffler</surName>
+        </individualName>
+        <role>principalInvestigator</role>
+      </personnel>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2113641</awardNumber>
+        <title>Collaborative Research: Climate-induced sea-level rise, warming and herbivory effects on vegetation and greenhouse gas emission in coastal western Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2113641</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2113750</awardNumber>
+        <title>Collaborative Research: Climate-induced sea-level rise, warming and herbivory effects on vegetation and greenhouse gas emission in coastal western Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2113750</awardUrl>
+      </award>
+      <award>
+        <funderName>National Science Foundation</funderName>
+        <funderIdentifier>https://doi.org/10.13039/100000001</funderIdentifier>
+        <awardNumber>2113692</awardNumber>
+        <title>Collaborative Research: Climate-induced sea-level rise, warming and herbivory effects on vegetation and greenhouse gas emission in coastal western Alaska</title>
+        <awardUrl>https://www.nsf.gov/awardsearch/showAward?AWD_ID=2113692</awardUrl>
+      </award>
+    </project>
+    <dataTable id="urn-uuid-58dc4e91-0bd2-4204-b0e5-069157202f2c" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>VegetationDecomposition.txt</entityName>
+      <entityDescription>Vegetation (aboveground plant biomass, root productivity, and plant height) and decomposition (litter mass loss, decomposition rate) registered within the experiment.</entityDescription>
+      <physical>
+        <objectName>VegetationDecomposition.txt</objectName>
+        <size unit="bytes">17849</size>
+        <authentication method="MD5">a8818fede21f373441ca75dde31bee8b</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>text/plain</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:58dc4e91-0bd2-4204-b0e5-069157202f2c</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="tfkM6hBEFA5T58WlnG7m2y8VFSxG5q">
+          <attributeName>Block</attributeName>
+          <attributeLabel>Experimental block in which measurements were taken</attributeLabel>
+          <attributeDefinition>Categorical variable with seven levels (from 1 to 7)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Block 1</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Block 2</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Block 3</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Block 4</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>5</code>
+                    <definition>Block 5</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>6</code>
+                    <definition>Block 6</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>7</code>
+                    <definition>Block 7</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="block identifier">http://purl.dataone.org/odo/ECSO_00002601</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ATdC5IV762h6hdawktI3J8vkGNN9vn">
+          <attributeName>Trt_temp</attributeName>
+          <attributeLabel>Warming treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with two levels (A: ambient temperatures/controls vs W: warming)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>A</code>
+                    <definition>Ambient temperatures</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>Warming</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="8zd27tUk1zDacIpD8qMgJATsccX6d2">
+          <attributeName>Trt_flood</attributeName>
+          <attributeLabel>Flooding treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (F0: no flooding/controls vs F1: low-severity flooding vs F2: high-severity flooding)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>F0</code>
+                    <definition>No flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F1</code>
+                    <definition>Low-severity flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F2</code>
+                    <definition>High-severity flooding</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="0TlqXPlO09W6bioqix7CoG8qSkp5Hy">
+          <attributeName>Date_pim</attributeName>
+          <attributeLabel>Date of vegetation data collection using the point intercept method (_pim)</attributeLabel>
+          <attributeDefinition>Date of vegetation data collection using the point intercept method (as YYYY-MM-DD). This refers to all the variables in this data frame that end with "_pim"</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+            </dateTime>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="1ReTb2tFJiXRvQidSrfemKbsKdm6xM">
+          <attributeName>BetNan_pim</attributeName>
+          <attributeLabel>Betula nana biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Betula nana at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramsPerSquareMeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="6RdKL5ewpto77TZVSLyN3iZ69Q9Z07">
+          <attributeName>ArcAlp_pim</attributeName>
+          <attributeLabel>Arctous alpina biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Arctous alpina at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="W9CqW7UUKfHeIRsN2QkExPDSZssdL7">
+          <attributeName>EmpNig_pim</attributeName>
+          <attributeLabel>Empetrum nigrum biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Empetrum nigrum at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="9y4wI9hNt45p4QATXLNZtlpXMIzGkV">
+          <attributeName>LedPal_pim</attributeName>
+          <attributeLabel>Ledum palustre biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Ledum palustre at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="R3Of5tPvZtbTpRWVofH85hFPiTxUCp">
+          <attributeName>VacVit_pim</attributeName>
+          <attributeLabel>Vaccinium vitis-idaea biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Vaccinium vitis-idaea at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Ehghh2ibQVEutD888bbKusROquC441">
+          <attributeName>VacOxy_pim</attributeName>
+          <attributeLabel>Vaccinium oxycoccos biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Vaccinium oxycoccos at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="MNTvCXx0VAGLOO0VNpQ74MtBRQLPu1">
+          <attributeName>RubCha_pim</attributeName>
+          <attributeLabel>Rubus chamaemorus biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Rubus chamaemorus at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="JxC8zW60P9pTayhcsIBy9AvhGcIMI1">
+          <attributeName>CarAqu_pim</attributeName>
+          <attributeLabel>Carex aquatilis biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Carex aquatilis at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="9tqnkb80PdunKNLK1TZudHKH6eSu6I">
+          <attributeName>CarRar_pim</attributeName>
+          <attributeLabel>Carex rariflora biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Carex rariflora at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="dKKZ7fWKoC8B9pS5q6ITBDLb5TBpzv">
+          <attributeName>EriVag_pim</attributeName>
+          <attributeLabel>Eriophorum vaginatum biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Eriophorum vaginatum at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="hUg0CxNLslLOUkS4RDsEezkIPofSQA">
+          <attributeName>EriAng_pim</attributeName>
+          <attributeLabel>Eriophorum angustifolium biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Eriophorum angustifolium at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ia13bHFyNGNTeT2kG4N6r2TUTMdMF5">
+          <attributeName>DeadPlant_pim</attributeName>
+          <attributeLabel>Standing dead biomass data obtained through point intercept method (pim)</attributeLabel>
+          <attributeDefinition>Aboveground standing dead biomass of sedges at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Wml81Js9UaxNmOk4sgfGFs12A6gWld">
+          <attributeName>Date_har</attributeName>
+          <attributeLabel>Date of vegetation data collection through harvesting (_har)</attributeLabel>
+          <attributeDefinition>Date of vegetation data collection through harvesting (as YYYY-MM-DD). This refers to all the variables in this data frame that end with "_har"</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+            </dateTime>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="BOWvTAJeCxtZvUKbkasd0sQEgzERJV">
+          <attributeName>BetNan_har</attributeName>
+          <attributeLabel>Betula nana biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Betula nana at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="gUz4kxiP1iegHfl8XmRpStdIlC6B3T">
+          <attributeName>ArcAlp_har</attributeName>
+          <attributeLabel>Arctous alpina biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Arctous alpina at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="MqRNbHiKn94CFi8319LMR26Ua7VCDi">
+          <attributeName>EmpNig_har</attributeName>
+          <attributeLabel>Empetrum nigrum biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Empetrum nigrum at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="9lXguxqwrV5xMUMDmELTLUyiqtT1p0">
+          <attributeName>LedPal_har</attributeName>
+          <attributeLabel>Ledum palustre biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Ledum palustre at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="BdhRb5X93RyF84H9yXGF5y4pusA96l">
+          <attributeName>VacVit_har</attributeName>
+          <attributeLabel>Vaccinium vitis-idaea biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Vaccinium vitis-idaea at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="wnuvqL096imGS8Th6IDchwZ2kaAt94">
+          <attributeName>VacOxy_har</attributeName>
+          <attributeLabel>Vaccinium oxycoccos biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Vaccinium oxycoccos at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ZcuQ2LlDQ3TZvTuSqTnhx2hWxfJkWn">
+          <attributeName>RubCha_har</attributeName>
+          <attributeLabel>Rubus chamaemorus biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Rubus chamaemorus at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="wN9Ko41tXDaXaEqAFt94BoWT2K2514">
+          <attributeName>CarAqu_har</attributeName>
+          <attributeLabel>Carex aquatilis biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Carex aquatilis at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="ogIBJkvxu2XBEO0o7LiMR6io3FinFJ">
+          <attributeName>CarRar_har</attributeName>
+          <attributeLabel>Carex rariflora biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Carex rariflora at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="1ZuSB74FrU8afLKApRAG61Nv8W2BPs">
+          <attributeName>EriVag_har</attributeName>
+          <attributeLabel>Eriophorum vaginatum biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Eriophorum vaginatum at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="7Vd7XFq1EdD3v4uTmCfM778SDDGEll">
+          <attributeName>EriAng_har</attributeName>
+          <attributeLabel>Eriophorum angustifolium biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground biomass of Eriophorum angustifolium at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="qFPzNCde9TkIet1HnViIx6413Zp44P">
+          <attributeName>DeadPlant_har</attributeName>
+          <attributeLabel>Standing dead biomass data obtained through harvesting</attributeLabel>
+          <attributeDefinition>Aboveground standing dead biomass of sedges at each plot (as g/m2)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquared</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Aboveground Biomass">http://purl.dataone.org/odo/ECSO_00001135</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="lQZFch1GiuNipk8K0TItIN7lHvXkx6">
+          <attributeName>PercLoss.G</attributeName>
+          <attributeLabel>Percentage mass loss of green tea (labile substrate)</attributeLabel>
+          <attributeDefinition>Percentage mass loss of green tea (labile substrate) during the summer incubation period in each plot (as %)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="litter mass percentage">http://purl.dataone.org/odo/ECSO_00003018</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="7ULmpb3MTkgoFvUWHX97FpkefBDgcq">
+          <attributeName>PercLoss.R</attributeName>
+          <attributeLabel>Percentage mass loss of rooibos tea (recalcitrant substrate)</attributeLabel>
+          <attributeDefinition>Percentage mass loss of rooibos tea (recalcitrant substrate) during the summer incubation period in each plot (as %)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="litter mass percentage">http://purl.dataone.org/odo/ECSO_00003018</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="5R7CpeVWHhU6ZGe7dqnWpGMdbhbLTW">
+          <attributeName>k</attributeName>
+          <attributeLabel>Decomposition rate</attributeLabel>
+          <attributeDefinition>Decomposition rate of labile compounds during the summer incubation period in each plot (as mg/g/day)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <customUnit>milligramPerGramPerDay</customUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Temporal Rate Measurement Type">http://purl.dataone.org/odo/ECSO_00000519</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="KIyECzencbotNbS5EVqv9QLL4VJkKW">
+          <attributeName>S</attributeName>
+          <attributeLabel>Stabilization factor</attributeLabel>
+          <attributeDefinition>Stabilization factor of labile compounds during the summer incubation period in each plot (as g/g)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramsPerGram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+        </attribute>
+        <attribute id="4JwiTF2O87Sd4zZ3t6ga8US9XCefCO">
+          <attributeName>BetNan_H</attributeName>
+          <attributeLabel>Betula nana vegetative height data</attributeLabel>
+          <attributeDefinition>Vegetative height of Betula nana at each plot (in cm)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Plant Material Height">http://purl.dataone.org/odo/ECSO_00001222</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="3F5CGGWELXxgniyHcaE1DdBRdhbsLx">
+          <attributeName>LedPal_H</attributeName>
+          <attributeLabel>Ledum palustre vegetative height data</attributeLabel>
+          <attributeDefinition>Vegetative height of Ledum palustre at each plot (in cm)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Plant Material Height">http://purl.dataone.org/odo/ECSO_00001222</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="4oBOoTCPDmTlqfGnBbqOkDOckpHxhW">
+          <attributeName>CarAqu_H</attributeName>
+          <attributeLabel>Carex aquatilis vegetative height data</attributeLabel>
+          <attributeDefinition>Vegetative height of Carex aquatilis at each plot (in cm)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Plant Material Height">http://purl.dataone.org/odo/ECSO_00001222</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="w8pGnkvuqu2x87Dh4yJprO2Lk5LtRT">
+          <attributeName>RubCha_H</attributeName>
+          <attributeLabel>Rubus chamaemorus vegetative height data</attributeLabel>
+          <attributeDefinition>Vegetative height of Rubus chamaemorus at each plot (in cm)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Plant Material Height">http://purl.dataone.org/odo/ECSO_00001222</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="cBzTnIweSlf1W0BuIH99K6uiTqwFwN">
+          <attributeName>Root</attributeName>
+          <attributeLabel>Summer root productivity</attributeLabel>
+          <attributeDefinition>Summer root productivity at each plot (as g/m2/summer)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerMeterSquaredPerYear</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="root biomass">http://purl.dataone.org/odo/ECSO_00002878</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-a86d40f1-136e-472a-8c49-49372f2531b7" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>Temperatures.txt</entityName>
+      <entityDescription>Plot-level temperatures registered within the experiment.</entityDescription>
+      <physical>
+        <objectName>Temperatures.txt</objectName>
+        <size unit="bytes">31657</size>
+        <authentication method="MD5">f0b12a27f9d526461ec4acf7da17fdc8</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>text/plain</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:a86d40f1-136e-472a-8c49-49372f2531b7</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="nT7CpFZoVhQJ9WBLiqoOokRTmCQtcD">
+          <attributeName>Year</attributeName>
+          <attributeLabel>Summer of data collection</attributeLabel>
+          <attributeDefinition>Summer of data collection: 2022, 2023, or 2024</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>2022</code>
+                    <definition>Summer 2022</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2023</code>
+                    <definition>Summer 2023</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2024</code>
+                    <definition>Summer 2024</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="year of measurement">http://purl.dataone.org/odo/ECSO_00002050</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="c7dDt5HZTWR3gGhPs2HMBwf1pto9eT">
+          <attributeName>Block</attributeName>
+          <attributeLabel>Experimental block in which measurements were taken</attributeLabel>
+          <attributeDefinition>Categorical variable with seven levels (from 1 to 7)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Block 1</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Block 2</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Block 3</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Block 4</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>5</code>
+                    <definition>Block 5</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>6</code>
+                    <definition>Block 6</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>7</code>
+                    <definition>Block 7</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="block identifier">http://purl.dataone.org/odo/ECSO_00002601</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="VcBt0Tbc1e79lzyueV0Mk9cO03ZOk5">
+          <attributeName>Trt_temp</attributeName>
+          <attributeLabel>Warming treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with two levels (A: ambient temperatures/controls vs W: warming)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>A</code>
+                    <definition>Ambient temperature</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>Warming</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="LyRkw7y6vX9FXNCQlAacm9gmgF1J0t">
+          <attributeName>Trt_flood</attributeName>
+          <attributeLabel>Flooding treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (F0: no flooding/controls vs F1: low-severity flooding vs F2: high-severity flooding)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>F0</code>
+                    <definition>No flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F1</code>
+                    <definition>Low-severity flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F2</code>
+                    <definition>High-severity flooding</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="wsqzMeMCV3PhIFusABEx7mdyGbkPB6">
+          <attributeName>Position</attributeName>
+          <attributeLabel>Position of the temperature logger in the plot</attributeLabel>
+          <attributeDefinition>Position of the temperature logger in the plot</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>Air</code>
+                    <definition>Air temperature logger</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>Soil</code>
+                    <definition>Soil temperature logger</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="logger position code">http://purl.dataone.org/odo/ECSO_00002649</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="UqaVr64tbp45dbkWq0GBZzItZ8DhBx">
+          <attributeName>TempType</attributeName>
+          <attributeLabel>Temperature type</attributeLabel>
+          <attributeDefinition>This is the type of temperature: JulyMax, JulyMin, SummerDaily, SummerMean</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>JulyMax</code>
+                    <definition>Average maximum temperature in July</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>JulyMin</code>
+                    <definition>Average minimum temperature in July</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>SummerDaily</code>
+                    <definition>Average daily (9am-6pm) temperature in summer</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>SummerMean</code>
+                    <definition>Average temperature in summer</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Measurement Type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#MeasurementType</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="NnwH48rUhyTuPzifMV9agvEeyztKfN">
+          <attributeName>Temperature</attributeName>
+          <attributeLabel>Temperature (in degrees Celsius)</attributeLabel>
+          <attributeDefinition>Temperature (in degrees Celsius)</attributeDefinition>
+          <measurementScale>
+            <interval>
+              <unit>
+                <standardUnit>celsius</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </interval>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Temperature Measurement Type">http://purl.dataone.org/odo/ECSO_00001104</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-c1c35eb7-d89d-4cb6-b809-377fee55c3de" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>ThawDepth.txt</entityName>
+      <entityDescription>Active layer thickness registered within the experiment.</entityDescription>
+      <physical>
+        <objectName>ThawDepth.txt</objectName>
+        <size unit="bytes">19183</size>
+        <authentication method="MD5">2626d8d5d7b8371bd0b75c1ee2284557</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>text/plain</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:c1c35eb7-d89d-4cb6-b809-377fee55c3de</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="zONxgVUwfKd1EoydxVSOm53bxk8nJr">
+          <attributeName>Date</attributeName>
+          <attributeLabel>Date of data collection</attributeLabel>
+          <attributeDefinition>Date of data collection (YYYY-MM-DD)</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+            </dateTime>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="rkM2gukkrTC3NnfG36bM7vp2nZIDXO">
+          <attributeName>Block</attributeName>
+          <attributeLabel>Experimental block in which measurements were taken</attributeLabel>
+          <attributeDefinition>Categorical variable with seven levels (from 1 to 7)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Block 1</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Block 2</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Block 3</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Block 4</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>5</code>
+                    <definition>Block 5</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>6</code>
+                    <definition>Block 6</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>7</code>
+                    <definition>Block 7</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="block identifier">http://purl.dataone.org/odo/ECSO_00002601</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="Gqp0TATUkpDCTevm4JVXkx10EsLbqk">
+          <attributeName>Trt_temp</attributeName>
+          <attributeLabel>Warming treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with two levels (A: ambient temperatures/controls vs W: warming)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>A</code>
+                    <definition>Ambient temperature</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>Warming</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="fmnCkHUpR0FsmFJFSyvLqUGbqt953n">
+          <attributeName>Trt_flood</attributeName>
+          <attributeLabel>Flooding treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (F0: no flooding/controls vs F1: low-severity flooding vs F2: high-severity flooding)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>F0</code>
+                    <definition>No flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F1</code>
+                    <definition>Low-severity flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F2</code>
+                    <definition>High-severity flooding</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="aQfXSuhOSSEtMo7x0HhTUyZXMmR946">
+          <attributeName>ThawDepth</attributeName>
+          <attributeLabel>Thaw depth (active layer thickness)</attributeLabel>
+          <attributeDefinition>Soil active layer in the plots (measured in cm)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>centimeter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="Soil Active Layer Depth">http://purl.dataone.org/odo/ECSO_00001210</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-8857a8b5-0195-48f3-b61c-4c7fb65f1dba" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>SoilRedox.txt</entityName>
+      <entityDescription>Soil redox potential registered within the experiment.</entityDescription>
+      <physical>
+        <objectName>SoilRedox.txt</objectName>
+        <size unit="bytes">6753</size>
+        <authentication method="MD5">85387fbd11ebaddf72d9eef0ab8e100f</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>text/plain</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:8857a8b5-0195-48f3-b61c-4c7fb65f1dba</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="nRUnRiXmiXtO11ehhieGmITQQkIbBn">
+          <attributeName>Date</attributeName>
+          <attributeLabel>Date of data collection</attributeLabel>
+          <attributeDefinition>Date of data collection (YYYY-MM-DD)</attributeDefinition>
+          <measurementScale>
+            <dateTime>
+              <formatString>YYYY-MM-DD</formatString>
+            </dateTime>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="date">http://purl.dataone.org/odo/ECSO_00002051</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="JRfoWmudC8L23gJbGhtFgbsE149B59">
+          <attributeName>Period</attributeName>
+          <attributeLabel>Measurement period</attributeLabel>
+          <attributeDefinition>Measurement period relative to each flood event</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>PreFlood</code>
+                    <definition>Measurements taken just before a flood event</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>PostFlood</code>
+                    <definition>Measurements taken just after a flood event</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>Midway</code>
+                    <definition>Measurements taken between two flood events</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="sample measurement period">http://purl.dataone.org/odo/ECSO_00002953</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="KHSubMhK1Ai6lGXhxy0chvctxNVwzD">
+          <attributeName>Block</attributeName>
+          <attributeLabel>Experimental block in which measurements were taken</attributeLabel>
+          <attributeDefinition>Categorical variable with seven levels (from 1 to 7)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Block 1</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Block 2</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Block 3</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Block 4</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>5</code>
+                    <definition>Block 5</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>6</code>
+                    <definition>Block 6</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>7</code>
+                    <definition>Block 7</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="block identifier">http://purl.dataone.org/odo/ECSO_00002601</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="hNgWZeUpXWyth0Ow8efcicWphC1mPo">
+          <attributeName>Trt_temp</attributeName>
+          <attributeLabel>Warming treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with two levels (A: ambient temperatures/controls vs W: warming)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>A</code>
+                    <definition>Ambient temperature</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>W</code>
+                    <definition>Warming</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="A9OFtIKvTbDJBlKXwuyFAS758bIQwM">
+          <attributeName>Trt_flood</attributeName>
+          <attributeLabel>Flooding treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (F0: no flooding/controls vs F1: low-severity flooding vs F2: high-severity flooding)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>F0</code>
+                    <definition>No flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F1</code>
+                    <definition>Low-severity flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F2</code>
+                    <definition>High-severity flooding</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="INucMqEVtnsG8G3TVXBoR7NMXfPhXD">
+          <attributeName>RedoxPotential</attributeName>
+          <attributeLabel>Soil redox potential</attributeLabel>
+          <attributeDefinition>Soil redox potential in each plot (measured as millivolt)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>millivolt</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+        </attribute>
+      </attributeList>
+    </dataTable>
+    <dataTable id="urn-uuid-336b8626-86f6-4e39-9747-7d55607ef09a" system="https://tools.ietf.org/html/rfc4122">
+      <entityName>SoilCharacteristics.txt</entityName>
+      <entityDescription>Soil characteristics (pH, total dissolved salts, nitrate, ammonium, potassium, soluble reactive phosphorus) registered within the experiment.</entityDescription>
+      <physical>
+        <objectName>SoilCharacteristics.txt</objectName>
+        <size unit="bytes">5956</size>
+        <authentication method="MD5">a51b2c15bd82bb0d1eb93519d00a27d4</authentication>
+        <dataFormat>
+          <externallyDefinedFormat>
+            <formatName>text/plain</formatName>
+          </externallyDefinedFormat>
+        </dataFormat>
+        <distribution>
+          <online>
+            <url function="download">https://cn.dataone.org/cn/v2/resolve/urn:uuid:336b8626-86f6-4e39-9747-7d55607ef09a</url>
+          </online>
+        </distribution>
+      </physical>
+      <attributeList>
+        <attribute id="DCnPG22kR854RaVk2H39w43KLDomU1">
+          <attributeName>Block</attributeName>
+          <attributeLabel>Experimental block in which measurements were taken</attributeLabel>
+          <attributeDefinition>Categorical variable with seven levels (from 1 to 7)</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>Block 1</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Block 2</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Block 3</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>4</code>
+                    <definition>Block 4</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>5</code>
+                    <definition>Block 5</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>6</code>
+                    <definition>Block 6</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>7</code>
+                    <definition>Block 7</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="block identifier">http://purl.dataone.org/odo/ECSO_00002601</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="WEgG8HdcinW2qpcTiCaO1rVpAdwT4G">
+          <attributeName>Trt_flood</attributeName>
+          <attributeLabel>Flooding treatment</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (F0: no flooding/controls vs F1: low-severity flooding vs F2: high-severity flooding)</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>F0</code>
+                    <definition>No flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F1</code>
+                    <definition>Low-severity flooding</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>F2</code>
+                    <definition>High-severity flooding</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="treatment measurement type">http://purl.dataone.org/odo/ECSO_00002426</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="AyWASkGi5fkdmt4TS5yblk0i5m2liP">
+          <attributeName>Flooding_N</attributeName>
+          <attributeLabel>Flooding event</attributeLabel>
+          <attributeDefinition>Categorical variable with three levels (from 1 to 3), representing the three flood events throughout the summer</attributeDefinition>
+          <measurementScale>
+            <ordinal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>1</code>
+                    <definition>First flood event</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>2</code>
+                    <definition>Second flood event</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>3</code>
+                    <definition>Third flood event</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </ordinal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="sample measurement period">http://purl.dataone.org/odo/ECSO_00002953</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="eIVpPwgJTE90hQqLD6NudR61r9CHbi">
+          <attributeName>Period</attributeName>
+          <attributeLabel>Measurement period</attributeLabel>
+          <attributeDefinition>Measurement period relative to each flood event</attributeDefinition>
+          <measurementScale>
+            <nominal>
+              <nonNumericDomain>
+                <enumeratedDomain>
+                  <codeDefinition>
+                    <code>PreFlood</code>
+                    <definition>Measurements taken just before each flood event</definition>
+                  </codeDefinition>
+                  <codeDefinition>
+                    <code>PostFlood</code>
+                    <definition>Measurements taken just after each flood event</definition>
+                  </codeDefinition>
+                </enumeratedDomain>
+              </nonNumericDomain>
+            </nominal>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="sample measurement period">http://purl.dataone.org/odo/ECSO_00002953</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="iqW1u35xWyZNTZhh3KM4u7bTNISIod">
+          <attributeName>pH</attributeName>
+          <attributeLabel>Soil pH</attributeLabel>
+          <attributeDefinition>Soil pH measured in each plot</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>dimensionless</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="pH">http://purl.dataone.org/odo/ECSO_00001645</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="7SgocgD0WbdOJ2JcfcyRTaHCpBudhC">
+          <attributeName>TDS</attributeName>
+          <attributeLabel>Total dissolved salts</attributeLabel>
+          <attributeDefinition>Total dissolved salts (or total dissolved solids) in the soil (measured as g/L)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>gramPerLiter</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+        </attribute>
+        <attribute id="8SMubDet0ANiaryg0vUvt3V5DTLcB0">
+          <attributeName>NO3</attributeName>
+          <attributeLabel>Soil nitrate</attributeLabel>
+          <attributeDefinition>Soil nitrate in each plot (measured as microgram/g)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>microgramPerGram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="nitrate concentration in soil">http://purl.dataone.org/odo/ECSO_00001820</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="VL2gymaQ9KETMdqZEtam1whQ9BRo4B">
+          <attributeName>NH4</attributeName>
+          <attributeLabel>Soil ammonium</attributeLabel>
+          <attributeDefinition>Soil ammonium in each plot (measured as microgram/g)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>microgramPerGram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="ammonium concentration in soil">http://purl.dataone.org/odo/ECSO_00001759</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="M21Xmcn0LgqFzDnQmhZaiWGITybhrz">
+          <attributeName>K</attributeName>
+          <attributeLabel>Soil potassium</attributeLabel>
+          <attributeDefinition>Soil potassium in each plot (measured as %)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>percent</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="potassium concentration in soil">http://purl.dataone.org/odo/ECSO_00002340</valueURI>
+          </annotation>
+        </attribute>
+        <attribute id="RV8oTfCwaqP8WTHgbQBl4ivUmZndqn">
+          <attributeName>SRP</attributeName>
+          <attributeLabel>Soil soluble reactive phosphorus</attributeLabel>
+          <attributeDefinition>Soil soluble reactive phosphorus in each plot (measured as milligram/kg)</attributeDefinition>
+          <measurementScale>
+            <ratio>
+              <unit>
+                <standardUnit>milligramPerKilogram</standardUnit>
+              </unit>
+              <numericDomain>
+                <numberType>real</numberType>
+              </numericDomain>
+            </ratio>
+          </measurementScale>
+          <missingValueCode>
+            <code>NA</code>
+            <codeExplanation>record not available</codeExplanation>
+          </missingValueCode>
+          <annotation>
+            <propertyURI label="contains measurements of type">http://ecoinformatics.org/oboe/oboe.1.2/oboe-core.owl#containsMeasurementsOfType</propertyURI>
+            <valueURI label="phosphorus concentration in soil">http://purl.dataone.org/odo/ECSO_00001869</valueURI>
+          </annotation>
+        </attribute>
+      </attributeList>
+    </dataTable>
+  </dataset>
+  <additionalMetadata>
+    <metadata>
+      <unitList>
+        <metadata>
+          <unitList>
+            <unit id="milligramPerGramPerDay" abbreviation="mg/g/day" name="milligramPerGramPerDay" parentSI="kilogramPerKilogramPerSecond" unitType="rate">
+              <description>milligram per gram per day</description>
+            </unit>
+          </unitList>
+        </metadata>
+      </unitList>
+    </metadata>
+  </additionalMetadata>
+</eml:eml>

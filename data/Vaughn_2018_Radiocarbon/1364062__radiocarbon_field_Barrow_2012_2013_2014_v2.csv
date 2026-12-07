@@ -1,0 +1,71 @@
+Filename :,radiocarbon_field_Barrow_2012_2013_2014,,,,,,,,,,,,,,,,,,,,,,,,
+Contact:,Lydia Vaughn,,,,,,,,,,,,,,,,,,,,,,,,
+NGEE Arctic dataset DOI:,10.5440/1364062,,,,,,,,,,,,,,,,,,,,,,,,
+Data citation:,"Vaughn, L.S., Torn, M.S., Porras, R.C., Curtis, J.B., Chafe, O. 2018. Radiocarbon in Ecosystem Respiration and Soil Pore-Space CO2 with Surface Gas Flux, Air Temperature, and Soil Temperature and Moisture, Barrow, Alaska, 2012-2014. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [date] at http://dx.doi.org/10.5440/1364062.",,,,,,,,,,,,,,,,,,,,,,,,
+Notes:,"The column ""sample_size"" was added to ""radiocarbon_field_Barrow_2012_2013_2014.csv"" September 2018 with no changes to other data.",,,,,,,,,,,,,,,,,,,,,,,,
+,,,,,,,,,,,,,,,,,,,,,,,,,
+region,locale,administrative_area,site,plot_type,polygon,position,type,plot_ID,easting,northing,observation_date,sample_name,sample_type,material,rc_lab,depth,sample_size,13C,14C,14C_sigma,fraction_modern,fraction_modern_sigma,rc_year,14C_age,14C_age_sigma
+,,,,,,,,,m,m,yyyy-mm-dd,,,,,cm,mg C,permil,permil,permil,,,yyyy,BP,BP
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2010-06-12,A1C-0 10/6/12,CO2,surface emissions,CAMS,NA,0.26,-20.59,-119.2,2.5,0.8875,0.0025,2013,960,25
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2008-10-12,A1C-0 8/10/12,CO2,surface emissions,UCI,NA,0.48,-26.42,25.9,1.8,1.0341,0.0018,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Center,Low,A1C,585530.849,7910413.488,2009-07-13,A1C-0 9/7/13,CO2,surface emissions,CAMS,NA,0.61,-23.3,-4.5,4,1.0031,0.004,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Edge,Low,A1E,585531.847,7910409.429,2010-06-12,A1E-0 10/6/12,CO2,surface emissions,CAMS,NA,0.18,-17.45,32.6,3.1,1.0405,0.0031,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2010-06-12,A1T-0 10/6/12,CO2,surface emissions,CAMS,NA,0.31,-16.72,13.7,3.1,1.0215,0.0031,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2008-10-12,A1T-0 8/10/12,CO2,surface emissions,UCI,NA,1.08,-24.07,36.8,2,1.0452,0.002,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A1,Trough,Low,A1T,585535.482,7910412.771,2009-07-13,A1T-0 9/7/13,CO2,surface emissions,CAMS,NA,0.45,-24.3,30.5,3.8,1.0384,0.0038,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A3,Center,Low,A3C,585575.5655,7910498.491,2009-02-14,A3C-0-b 9/2/14,CO2,surface emissions,CAMS,NA,0.47,-22.61,12.4,3.2,1.0205,0.0032,2016,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2010-06-12,A4C-0 10/6/12,CO2,surface emissions,CAMS,NA,0.36,-22.41,19.6,2.5,1.0274,0.0025,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2007-12-13,A4C-0 7/12/13,CO2,surface emissions,CAMS,NA,0.88,-24.5,25.6,2.9,1.0334,0.0029,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2009-07-13,A4C-0 9/7/13,CO2,surface emissions,CAMS,NA,0.31,-26.1,33.5,3.8,1.0414,0.0038,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Center,Low,A4C,585531.746,7910490.629,2009-02-14,A4C-0-b 9/2/14,CO2,surface emissions,CAMS,NA,0.69,-23.8,8.2,3.5,1.0163,0.0035,2016,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Edge,Low,A4E,585528.975,7910489.112,2010-06-12,A4E-0 10/6/12,CO2,surface emissions,CAMS,NA,0.29,NA,36.5,4.2,1.0444,0.0042,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2010-06-12,A4T-0 10/6/12,CO2,surface emissions,CAMS,NA,0.18,-17.06,32.4,4.5,1.0403,0.0045,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2007-12-13,A4T-0 7/12/13,CO2,surface emissions,CAMS,NA,1,-24.26,35.8,2.9,1.0437,0.0029,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2009-07-13,A4T-0 9/7/13,CO2,surface emissions,CAMS,NA,0.52,-25.6,29,3.7,1.0369,0.0037,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2007-11-13,A4T-10 7/11/13,CO2,soil pore gas,CAMS,10,0.72,-24.7,-7.1,3.9,1.0005,0.0039,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,A4,Trough,Low,A4T,585525.428,7910490.601,2007-12-13,A4T-20 7/12/13,CO2,soil pore gas,CAMS,20,0.16,NA,-131.2,3.7,0.8755,0.0037,2013,1070,35
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,NA,NA,NA,NA,585840,7910290,7/13/13,air 7/13/13,CO2,background atmosphere,CAMS,NA,0.29,-8.7,19.3,2.9,1.0271,0.0029,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,NA,NA,NA,NA,585600,7910500,2008-12-12,air 8/12/12,CO2,background atmosphere,CAMS,NA,0.23,-8.86,22.2,3.3,1.03,0.0033,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,NA,NA,NA,NA,585530,7910490,2009-02-14,air 9/2/14,CO2,background atmosphere,UCI,NA,0.42,-8.36,18.9,1.4,1.0272,0.0014,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,NA,NA,NA,NA,585620,7910050,2009-07-14,air 9/7/14,CO2,background atmosphere,UCI,NA,0.37,-8.72,16.6,1.4,1.0249,0.0014,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2008-09-12,B3C-0 8/9/12,CO2,surface emissions,UCI,NA,0.23,-19.12,-34.4,2.1,0.9734,0.0021,2017,215,20
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2009-02-14,B3C-0-b 9/2/14,CO2,surface emissions,CAMS,NA,0.33,-26.61,-118.2,2.9,0.8888,0.0029,2016,947,35
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2009-06-13,B3C-20 9/6/13,CO2,soil pore gas,CAMS,20,0.94,-23.7,-278.6,2.6,0.727,0.0026,2013,2560,30
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Center,High,B3C,585839.4754,7910293.239,2008-09-12,B3C-31 8/9/12,CO2,soil pore gas,CAMS,31,0.044,NA,-259.2,7.5,0.7464,0.0075,2013,2350,90
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Edge,High,B3E,585842.491,7910295.087,2010-06-12,B3E-0 10/6/12,CO2,surface emissions,CAMS,NA,0.81,-23.8,19.1,3.1,1.0269,0.0031,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2010-06-12,B3T-0 10/6/12,CO2,surface emissions,CAMS,NA,0.73,-26.24,-14,3,0.9935,0.003,2013,50,25
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2008-11-12,B3T-0 8/11/12,CO2,surface emissions,UCI,NA,0.41,-25.22,39.3,1.9,1.0477,0.0019,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2008-08-12,B3T-0 8/8/12,CO2,surface emissions,UCI,NA,0.68,-25.71,32.7,1.9,1.0409,0.0019,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,B3,Trough,High,B3T,585843.417,7910298.059,2009-06-13,B3T-0 9/6/13,CO2,surface emissions,CAMS,NA,0.82,-28.6,21.8,3.7,1.0296,0.0037,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C1,Center,Flat,C1C,585955.904,7910369.982,2009-02-14,C1C-0-b 9/2/14,CO2,surface emissions,CAMS,NA,0.57,-28.01,-4,3.1,1.004,0.0031,2016,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2010-06-12,C3C-0 10/6/12,CO2,surface emissions,CAMS,NA,0.78,-25,25.5,3,1.0333,0.003,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2008-11-12,C3C-0 8/11/12,CO2,surface emissions,CAMS,NA,0.27,NA,46.4,4.1,1.0544,0.0041,2013,> Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,2009-06-13,C3C-0 9/6/13,CO2,surface emissions,CAMS,NA,0.31,-13,25.8,3.8,1.0337,0.0038,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,8/13/12,C3C-10 8/13/12,CO2,soil pore gas,CAMS,10,1.44,-24.79,-56.3,2.8,0.9509,0.0028,2013,405,25
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Center,Flat,C3C,585955.904,7910369.982,8/13/12,C3C-20 8/13/12,CO2,soil pore gas,CAMS,20,1.35,-24.92,-34.5,2.9,0.9729,0.0029,2013,220,25
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Edge,Flat,C3E,585950.088,7910372.304,2010-06-12,C3E-0 10/6/12,CO2,surface emissions,CAMS,NA,0.42,-25.11,27.4,2.4,1.0352,0.0024,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Edge,Flat,C3E,585950.088,7910372.304,2008-12-12,C3E-0 8/12/12,CO2,surface emissions,UCI,NA,0.6,-22.98,21,1.4,1.0293,0.0014,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,7/14/13,C3T-0 7/14/13,CO2,surface emissions,CAMS,NA,1.1,-28,31.6,3.3,1.0395,0.0033,2013,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2008-11-12,C3T-0 8/11/12,CO2,surface emissions,UCI,NA,0.74,-27.14,35.5,2.4,1.0438,0.0024,2017,>Modern,NA
+North Slope,Barrow,BEO,Intensive site 1,Biogeochemistry,C3,Trough,Flat,C3T,585947.409,7910372.107,2009-06-13,C3T-0 9/6/13,CO2,surface emissions,CAMS,NA,0.76,-26.8,9.5,3.6,1.0173,0.0036,2013,>Modern,NA
+North Slope,Barrow,AB transect,Intensive site 1,Biogeochemistry,H3,Center,High,H3C,585623,7910052,2009-07-14,H3C-0-b 9/7/14,CO2,surface emissions,CAMS,NA,0.66,-26.09,-30.1,4.2,0.9777,0.0042,2016,181,40
+North Slope,Barrow,AB transect,Intensive site 1,Biogeochemistry,T,Center,Flat,TC,585716,7910327,2009-02-14,TC-0-b 9/2/14,CO2,surface emissions,CAMS,NA,0.8,-24.92,8.5,3.2,1.0166,0.0032,2016,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2007-12-13,Z210C-0 7/12/13,CO2,surface emissions,CAMS,NA,0.28,-11.3,32,2.9,1.0399,0.0029,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2009-05-13,Z210C-0 9/5/13,CO2,surface emissions,CAMS,NA,0.31,-12.2,30.8,3.8,1.0387,0.0038,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2009-07-14,Z210C-0-b 9/7/14,CO2,surface emissions,CAMS,NA,0.74,-26.84,34.1,3.4,1.0424,0.0034,2016,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z210,Center,Flat,Z210C,585488,7910146,2007-11-13,Z210C-20 7/11/13,CO2,soil pore gas,CAMS,20,0.99,-24.8,-202.7,2.1,0.8034,0.0021,2013,1760,25
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z210,Trough,Flat,Z210T,585491,7910143,2009-05-13,Z210T-0 9/5/13,CO2,surface emissions,CAMS,NA,0.93,-25.9,8.3,3.7,1.016,0.0037,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z415,Center,Low,Z415C,585385,7910332,2009-07-14,Z415C-0-b 9/7/14,CO2,surface emissions,CAMS,NA,0.88,-22.7,-4.2,3.3,1.0039,0.0033,2016,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2007-12-13,Z53C-0 7/12/13,CO2,surface emissions,CAMS,NA,0.24,-10.2,27.9,4.2,1.0358,0.0042,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,8/13/12,Z53C-0 8/13/12,CO2,surface emissions,CAMS,NA,0.17,-23.41,27.8,3.7,1.0356,0.0037,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2009-05-13,Z53C-0 9/5/13,CO2,surface emissions,CAMS,NA,0.19,-9.6,38.7,4.2,1.0467,0.0042,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2009-07-14,Z53C-0 9/7/14,CO2,surface emissions,UCI,NA,0.23,-21.66,-6.4,1.3,1.0016,0.0013,2017,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2007-11-13,Z53C-10 7/11/13,CO2,soil pore gas,CAMS,10,0.12,NA,-103.1,4.4,0.9037,0.0044,2013,815,40
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,8/13/12,Z53C-10 8/13/12,CO2,soil pore gas,CAMS,10,0.29,-20.14,-59.9,3,0.9473,0.003,2013,435,30
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,2007-11-13,Z53C-20 7/11/13,CO2,soil pore gas,CAMS,20,0.14,NA,-267.4,2.6,0.7382,0.0026,2013,2440,30
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,8/13/12,Z53C-20 8/13/12,CO2,soil pore gas,CAMS,20,0.37,NA,-120.3,3.2,0.8864,0.0032,2013,970,30
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Center,High,Z53C,585571,7910007,8/13/12,Z53C-29 8/13/12,CO2,soil pore gas,CAMS,29,0.46,-21.74,-112.4,2.7,0.8944,0.0027,2013,895,25
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2007-12-13,Z53T-0 7/12/13,CO2,surface emissions,CAMS,NA,0.24,-20.97,31.2,3.3,1.0391,0.0033,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2009-06-13,Z53T-0 9/6/13,CO2,surface emissions,CAMS,NA,0.98,-26.9,13.8,3.7,1.0215,0.0037,2013,>Modern,NA
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2007-11-13,Z53T-10 7/11/13,CO2,soil pore gas,CAMS,10,0.19,NA,-216.2,3.3,0.7898,0.0033,2013,1895,35
+North Slope,Barrow,Site 0 transect,Intensive site 1,Biogeochemistry,Z53,Trough,High,Z53T,585572,7910007,2007-11-13,Z53T-20 7/11/13,CO2,soil pore gas,CAMS,20,0.83,-23.7,-161.7,2.4,0.8447,0.0024,2013,1355,25

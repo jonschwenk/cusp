@@ -1,0 +1,21 @@
+{
+  "observations": 65,
+  "coordinate_pairs": 41,
+  "date_min": "2016-09-05",
+  "date_max": "2017-07-13",
+  "dates": [
+    "2016-09-05",
+    "2017-07-11",
+    "2017-07-12",
+    "2017-07-13"
+  ],
+  "thaw_min_cm": 6.3,
+  "thaw_median_cm": 24.8,
+  "thaw_max_cm": 55.5,
+  "audit_rows": 71,
+  "decisions": {
+    "retained_point": 65,
+    "missing_depth": 5,
+    "held_missing_individual_coordinate": 1
+  }
+}

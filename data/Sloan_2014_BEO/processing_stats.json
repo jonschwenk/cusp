@@ -1,0 +1,19 @@
+{
+  "source": "Sloan_2014_BEO",
+  "raw_rows": 1152,
+  "eligible_observations": 1090,
+  "held_observations": 0,
+  "eligible_coordinate_pairs": 48,
+  "decisions": {
+    "eligible_located_plot_five_probe_mean": 1090,
+    "excluded_negative_missing_sentinel": 62
+  },
+  "duplicate_rows_removed": 0,
+  "date_min": "2012-06-16",
+  "date_max": "2013-09-13",
+  "distinct_dates": 23,
+  "presence_count": 1090,
+  "bounded_nondetection_count": 0,
+  "thaw_depth_min_cm": 3.7,
+  "thaw_depth_max_cm": 53.4
+}

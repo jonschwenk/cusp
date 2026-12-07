@@ -1,0 +1,18 @@
+Column_or_Row_Name,Unit,Definition,Data_Type
+Site,N/A,Identifier of the study site where samples are collected,text
+Point_Name,N/A,Transect or plot identifier,text
+Max PDOP,N/A,Maximum position (3D) dilution of precision,numeric
+Max HDOP,N/A,Maximum horizontal dilution of precision,numeric
+Corr Type,N/A,Correction type during processing,text
+GPS Date,YYYY-mm-dd   ,"Collection date, local time",date
+GPS Time,HH:mm:ss,"Collection time, local time UTC-8",time
+Unfilt Pos,N/A,Number of data points recorded,integer
+Filt Pos,N/A,Final number of filtered data points (those passing the QC checks) used to define the dGPS location,integer
+Vert Prec,meter,"Vertical precision, meters",numeric
+Horz Prec,meter,"Horizontal precision, meters",numeric
+Std Dev,meter,"Standard deviation, meters",numeric
+GPSTime,YYYY-mm-dd HH:mm:ss,UTC collection date and time in POSIX format (YYYY-mm-dd HH:mm:ss),datetime
+Latitude,decimal degrees,Latitude,numeric
+Longitude,decimal degrees,Longitude,numeric
+HAE,meter,"Height above ellipsoid, meters using geoid model GEOID99, Alaska region. ",numeric
+MSL,meter,"Elevation, meters above sea level using geoid model GEOID99, Alaska region. ",numeric

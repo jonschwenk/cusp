@@ -1,0 +1,237 @@
+/* DATA DESCRIPTION:
+Citation:	Liang, Maochang; Sugimoto, Atsuko; Tei, Shunsuke; Takano, Shinya; Morozumi, Tomoki; Shingubara, Ryo; Murase, Jun; Maximov, Trofim C (2023): Thaw depth of tree mounds from northeastern Siberia (S4) [dataset]. PANGAEA, https://doi.org/10.1594/PANGAEA.961876, 
+	In: Liang, M et al. (2021): Raw data for larch eco-physiological parameters, ecosystem, and climatic, environmental factors in July of the years in northeastern Siberia [dataset bundled publication]. PANGAEA, https://doi.org/10.1594/PANGAEA.926686
+Keyword(s):	Carbon; Larch; NDVI; Nitrogen; north-eastern Siberia; Photosynthesis; Solar radiation; Stable isotope; Temperature
+Related to:	Liang, Maochang; Sugimoto, Atsuko; Tei, Shunsuke; Takano, Shinya; Morozumi, Tomoki; Shingubara, Ryo; Murase, Jun; Maximov, Trofim C (2023): Arctic Plant Responses to Summer Climates and Flooding Events: A Study of Carbon and Nitrogen-Related Larch Growth and Ecosystem Parameters in Northeastern Siberia. Journal of Geophysical Research: Biogeosciences, 128(10), e2022JG007135, https://doi.org/10.1029/2022JG007135
+Coverage:	MEDIAN LATITUDE: 70.544782 * MEDIAN LONGITUDE: 148.173534 * SOUTH-BOUND LATITUDE: 70.251900 * WEST-BOUND LONGITUDE: 147.304200 * NORTH-BOUND LATITUDE: 70.637430 * EAST-BOUND LONGITUDE: 148.264200
+	DATE/TIME START: 2010-07-14T00:00:00 * DATE/TIME END: 2013-08-02T00:00:00
+Event(s):	NE_Siberia * LATITUDE START: 60.000000 * LONGITUDE START: -178.000000 * LATITUDE END: 78.000000 * LONGITUDE END: 180.000000 * LOCATION: Siberia * METHOD/DEVICE: Sampling/measurement on land (LAND)
+	NE_Siberia_Tree * LATITUDE: 70.381490 * LONGITUDE: 148.092060 * LOCATION: northeastern Siberia
+Parameter(s):	Location (Location) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	LATITUDE (Latitude) * GEOCODE * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	LONGITUDE (Longitude) * GEOCODE * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Year of observation [a AD] (Year obs) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	DATE/TIME (Date/Time) * GEOCODE * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Date/time end (Date/time end) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Site (Site) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Thaw depth of active layer [cm] (Thaw depth) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Sample method (Sample method) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Tree ID (Tree ID) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+	Comment (Comment) * PI: Liang, Maochang (https://orcid.org/0000-0002-2529-7619, liangmaochang@yangtzeu.edu.cn)
+License:	Creative Commons Attribution 4.0 International (CC-BY-4.0) (URI: https://creativecommons.org/licenses/by/4.0/)
+Status:	Curation Level: Enhanced curation (URI: https://wiki.pangaea.de/wiki/Curation_levels)
+Size:	1114 data points
+*/
+Location	Latitude	Longitude	Year obs [a AD]	Date/Time	Date/time end	Site	Thaw depth [cm]	Sample method	Tree ID	Comment
+northeastern siberia	70.63743	148.15483	2010	2010-07-14		B	17.5	Leveling measurement		
+northeastern siberia	70.63743	148.15483	2010	2010-07-14		B	20.0	Leveling measurement		
+northeastern siberia	70.63743	148.15483	2010	2010-07-14		B	20.0	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2010	2010-07-16	2010-07-24	V	22.5	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2010	2010-07-16	2010-07-24	V	22.5	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2010	2010-07-16	2010-07-24	V	22.0	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2010	2010-07-16	2010-07-24	V	20.0	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2010	2010-07-16	2010-07-24	V	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree mound	31.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	42.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2010	2010-07-17		K tree wet	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2011	2011-07-15	2011-07-17	K tree mound	32.5	Soil sampling	K1	
+northeastern siberia	70.56327	148.26420	2011	2011-07-15	2011-07-17	K tree mound	43.0	Soil sampling	K3	
+northeastern siberia	70.56327	148.26420	2011	2011-07-15	2011-07-17	K tree mound	30.0	Soil sampling	K7	
+northeastern siberia	70.56327	148.26420	2011	2011-07-17	2011-07-20	K tree wet	25.0	Soil sampling	K4	
+northeastern siberia	70.56327	148.26420	2011	2011-07-17	2011-07-20	K tree wet	25.0	Soil sampling	K5	
+northeastern siberia	70.56327	148.26420	2011	2011-07-17	2011-07-20	K tree wet	35.0	Soil sampling	K6	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	26.0	Soil sampling	A1	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	23.0	Soil sampling	A2	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	25.0	Soil sampling	A3	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	50.0	Soil sampling	A4	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	30.0	Soil sampling	A5	
+northeastern siberia	70.51542	147.30420	2011	2011-07-25		A	45.0	Soil sampling	A6	
+northeastern siberia	70.25190	147.46887	2011	2011-07-26	2011-07-28	V	27.0	Soil sampling		
+northeastern siberia	70.63743	148.15483	2011	2011-07-26		B	30.0	Soil sampling		
+northeastern siberia	70.63743	148.15483	2011	2011-07-26		B	28.0	Soil sampling		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	35.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	42.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	34.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree wet	49.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree wet	43.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree wet	48.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2012	2012-08-02		K tree wet	42.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	27.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	27.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	32.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	32.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	27.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	34.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	14.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	24.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	39.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	31.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	14.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	27.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	30.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	13.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	36.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	29.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	27.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	41.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	26.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	20.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	36.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	16.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	15.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	21.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	25.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	28.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	22.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	29.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	18.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	23.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	17.0	Leveling measurement		
+northeastern siberia	70.56327	148.26420	2013	2013-07-14		K tree mound	19.0	Leveling measurement		
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	24.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	21.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	25.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	24.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	29.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2012	2012-08-07		V	29.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	21.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	22.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	24.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	18.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	20.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2012	2012-08-09		B	22.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2013	2013-07-16		B	17.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2013	2013-07-16		B	18.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.63743	148.15483	2013	2013-07-16		B	18.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	41.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	43.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	44.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	44.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	45.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.56327	148.26420	2013	2013-07-25	2013-07-31	K tree wet	48.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2013	2013-08-02		V	20.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2013	2013-08-02		V	25.0	Published data		Shingubara et al. (2019)
+northeastern siberia	70.25190	147.46887	2013	2013-08-02		V	25.0	Published data		Shingubara et al. (2019)

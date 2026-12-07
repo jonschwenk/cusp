@@ -1,0 +1,5 @@
+The provider publishes one coordinate pair for every moisture sensor and a matching KML. Thaw readings are local replicates around that instrument, so the sensor position supports the local mean without pretending that every probe was surveyed. The 20 means reproduce the arithmetic means of the original lists. Nineteen lists contain five values; SM4D contains six (101 probe readings in total). This resolves the guide's five versus dictionary's seven by preserving the actual lists rather than assuming a universal replicate count.
+
+The rock-related notes are retained. SM1B says “large near surface cobbles” but reports a positive thaw-probe mean 22.6 cm; it does not say the probe stopped on cobbles. “Hit bedrock with corer” refers to the soil corer, not a thaw-probe refusal. These notes receive the obstruction caution flag without changing a reported thaw value into absence.
+
+[Original package](https://data.ess-dive.lbl.gov/view/doi:10.15485/2425965). The local files contain the source table, dictionary, guide and KML with exact retrieval URLs and SHA 256 checksums in input_manifest.json. No required named file remains inaccessible.

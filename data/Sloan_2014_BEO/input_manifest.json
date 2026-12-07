@@ -1,0 +1,66 @@
+[
+  {
+    "file": "provider_metadata.json",
+    "sha256": "2af7f3fd09133b5d0c00deaaa31191a55e289803fb878656854c5caf76804c02",
+    "bytes": 24478,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-2b96c166c484e6b-20240927T115806255",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_properties_user_file.pdf",
+    "sha256": "f121c17a3cc0221a231e855ac6d3a6ef07d5692aeab26bf8c450a3c8822c0bc3",
+    "bytes": 883500,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-8ece8018b40bfc9-20240830T154642786",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_properties_user_file.txt",
+    "sha256": "82eb25f558d0f2b294edb293fb85290fa071e18c36c0acd8023b34061a2a09f1",
+    "bytes": 20009,
+    "url": "Derived plain text from provider PDF",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original data or documented provider-PDF text extraction"
+  },
+  {
+    "file": "BEO_soil_properties_vegetation_plot_locations.csv",
+    "sha256": "141beb707b209cd933674813b9d94f68b7bd2bd295b0fc8dcffab8f700360744",
+    "bytes": 19826,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-3c6e704b6593d49-20240830T154642794",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_properties_vegetation_plot_locations_dd.csv",
+    "sha256": "561e05ebb93c44c249d4c55bc116bfdeb0694aeb416e616fc36bf5c17f13a08c",
+    "bytes": 2024,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-fa11d8af012d10b-20240830T154642802",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_temperature_moisture_thaw_depth_dd.csv",
+    "sha256": "b3d2f46245504d15bf78de1b13c3e7eb8845f1980aad4fb0433848b687ac941c",
+    "bytes": 4891,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-1dbec573b27fd79-20240830T154642814",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_temperature_moisture_thaw_depth_weekly_2012.csv",
+    "sha256": "e1ec03910b4ccd6521d61c6f3da30cc1d6fa1387fb6f0e2bf723d5f55fcae70e",
+    "bytes": 92110,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-2cea1ae3466790b-20240927T115757890",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "BEO_soil_temperature_moisture_thaw_depth_weekly_2013.csv",
+    "sha256": "d22ff3d84cf18e164a64c5e2e6dd18a22fefc8eb2d4fdcb030e03a2163e2f169",
+    "bytes": 93460,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-33b8fa7b8362d74-20240927T115757896",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  }
+]

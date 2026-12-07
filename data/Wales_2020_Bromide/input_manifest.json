@@ -1,0 +1,34 @@
+[
+  {
+    "file": "1342954__Frost_Table_Depth_Ice-wedge_Polygons_Barrow_2015-2016_20190807.csv",
+    "sha256": "be86b2d8e9795f44d0a60132f6ab02d861632ae7067da6e981b9f2e50de4420a",
+    "bytes": 37487,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-570be8a70a94b3a-20210727T174435822789",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1342954__wales_bromide_tracer_barrow_user_guide_20200429.pdf",
+    "sha256": "4cd9ee0f7a6233939177145d4ed6202dc8b6cd31c13f844b784c684c8eec5a55",
+    "bytes": 901038,
+    "url": "https://data.ess-dive.lbl.gov/catalog/d1/mn/v2/object/ess-dive-5c40b7c9528cdd9-20210727T174446722484",
+    "retrieved": "2026-12-02",
+    "note": "Original provider bytes copied without modification."
+  },
+  {
+    "file": "1342954__wales_bromide_tracer_barrow_user_guide_20200429.txt",
+    "sha256": "670917d9fcf33981e6ab787bce7e81d0de90f5c806baba7fc0924a95ec98ed14",
+    "bytes": 18007,
+    "url": "https://data.ess-dive.lbl.gov/view/doi:10.5440/1342954",
+    "retrieved": "2026-12-02",
+    "note": "Original benchmark cache; txt files are source PDF extraction companions."
+  },
+  {
+    "file": "package_1342954.json",
+    "sha256": "0d570f4ac1426f015c7a0c74d0a6f8489af177eeb1a1a31587a7a122c3562dfa",
+    "bytes": 12779,
+    "url": "https://api.ess-dive.lbl.gov/packages/ess-dive-ba430929e14d5c6-20230407T142402515616",
+    "retrieved": "2026-12-02",
+    "note": "Original provider package metadata cached during discovery; pins citation, license, distribution object identifiers."
+  }
+]

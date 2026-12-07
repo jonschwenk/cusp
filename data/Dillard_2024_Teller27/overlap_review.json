@@ -1,0 +1,88 @@
+{
+  "baseline_rows": 84711,
+  "baseline_sha256": "bb1da06df3f8ed050b7f0ce0cc8ec25bfdcad4b23536ab2dcf3594646d6e05fc",
+  "baseline_includes": {
+    "Ely_2024": 58,
+    "Moore_et_al_2025": 20278
+  },
+  "same_date_within10m": [],
+  "same_year_within10m": [
+    {
+      "source_row": 19,
+      "candidate_date": "2022-07-04",
+      "baseline_source": "Hanston_etal_2024",
+      "baseline_date": "2022-07-21",
+      "baseline_site": "Teller_MM27",
+      "candidate_depth": 11.1,
+      "baseline_depth": 100.0,
+      "distance_m": 8.347767740918028
+    }
+  ],
+  "native_source_proximity_diagnostics": {
+    "Natali_2023": {
+      "canonical_count": 2865,
+      "nearest_distance_m": 408312.9306484051,
+      "nearest_site_id": "Natali_2023_YKDU_T1_L25",
+      "nearest_baseline_date": "2017-09-24",
+      "candidate_nearest_site_id": "SM3E"
+    },
+    "ViPER_2018": {
+      "canonical_count": 4820,
+      "nearest_distance_m": 39901.08620862842,
+      "nearest_site_id": "ViPER_2015_S18_T1_L20",
+      "nearest_baseline_date": "2015-07-28",
+      "candidate_nearest_site_id": "SM3E"
+    },
+    "Moore_et_al_2025": {
+      "canonical_count": 20278,
+      "nearest_distance_m": 55.41634914169101,
+      "nearest_site_id": "Seward Peninsula_NGEE",
+      "nearest_baseline_date": "2022-08-19",
+      "candidate_nearest_site_id": "SM4C"
+    },
+    "Ely_2024": {
+      "canonical_count": 58,
+      "nearest_distance_m": 400.19837537377987,
+      "nearest_site_id": "BNL21885",
+      "nearest_baseline_date": "2023-07-24",
+      "candidate_nearest_site_id": "SM4C"
+    },
+    "Hanston_etal_2024": {
+      "canonical_count": 546,
+      "nearest_distance_m": 8.347767740918028,
+      "nearest_site_id": "Teller_MM27",
+      "nearest_baseline_date": "2022-07-21",
+      "candidate_nearest_site_id": "SM3E"
+    },
+    "CALM": {
+      "canonical_count": 3697,
+      "nearest_distance_m": 101226.47475134105,
+      "nearest_site_id": "CALM_U28",
+      "nearest_baseline_date": "2010-09-01",
+      "candidate_nearest_site_id": "SM2A"
+    },
+    "Barrow_CALM_U1": {
+      "canonical_count": 1353,
+      "nearest_distance_m": 820154.6280825215,
+      "nearest_site_id": "U1_P1",
+      "nearest_baseline_date": "1962-08-01",
+      "candidate_nearest_site_id": "SM2A"
+    },
+    "Pastick": {
+      "canonical_count": 7928,
+      "nearest_distance_m": 14933.955101917752,
+      "nearest_site_id": "232648",
+      "nearest_baseline_date": "2012-08-30",
+      "candidate_nearest_site_id": "SM4D"
+    },
+    "Seward": {
+      "canonical_count": 870,
+      "nearest_distance_m": 1.579805305389818,
+      "nearest_site_id": "T27",
+      "nearest_baseline_date": "2018-08-15",
+      "candidate_nearest_site_id": "SM4C"
+    }
+  },
+  "removed_proven_republished_copies": 0,
+  "rule": "Proximity alone is never a deletion rule. Same-date10m comparison is a diagnostic; physical site/plot/transect identities and source visit dates determine identity. No proven republished event found."
+}

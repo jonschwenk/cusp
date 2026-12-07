@@ -1,0 +1,282 @@
+
+PDF PAGE 1
+1 
+August 18, 2020 
+ 
+Thaw Depth, Oxyanion Concentrations, and Soil 
+Moisture from Elevated Microtopographic 
+Polygonal Features, Utqiagvik (Barrow), Alaska, 
+2016 and 2017 
+ 
+NGEE Arctic Record ID: NGA192 
+ 
+Review and follow the current NGEE Data and Fair-Use Policies prior 
+to using these data https://ngee-arctic.ornl.gov/data-policies).  
+ 
+Summary: 
+ 
+Data included are thaw depth, soil moisture, and soil pore-water oxyanion concentrations 
+collected from elevated microtopographic polygonal features on the Barrow Environmental 
+Observatory and the broader Barrow Peninsula near Utqiagvik (Barrow), Alaska during 
+September 2016 and July 2017.  
+ 
+Thaw depth measurements, soil samples, and pore-water samples were collected from the top 
+20 cm of elevated polygonal tundra microtopographic features.  Sampled polygonal features 
+included high-centered polygon centers, flat-centered polygon centers, low-centered polygon 
+rims, the outer edges of drain-thaw lake basins (DTLB), and high centered polygons that 
+underwent accelerated drying due to anthropogenic disturbance (ACC-HCP).  
+ 
+This dataset has been analyzed and reported on in Arendt, et.al.  
+ 
+Please use this citation to reference the data. 
+Carli Arendt, Brent Newman, Jeff Heikoop, Cathy Wilson, Nathan Wales, Rachael McCaully, 
+George Perkins, Stan Wullschleger. 2022. Thaw Depth, Oxyanion Concentrations, and Soil 
+Moisture from Elevated Microtopographic Polygonal Features, Utqiagvik (Barrow), Alaska, 
+2016 and 2017. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge 
+National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset 
+accessed on [INSERT_DATE] at https://doi.org/10.5440/1544779. 
+ 
+Related publication 
+Arendt, C.A.; Heikoop, J.M.; Newman, B.D.;Wilson, C.J.; Wainwright, H.; Kumar, J.; Andersen, 
+C.G.;Wales, N.A.; Dafflon, B.; Cherry, J.; et al. Increased Arctic NO3 Availability as a 
+Hydrogeomorphic Consequence of Permafrost Degradation and Landscape Drying. Nitrogen 
+2022, 3, 314–332. https://doi.org/10.3390/nitrogen3020021  
+ 
+Project Summary 
+ 
+The Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a 10-year research 
+effort (2012-2022) to reduce uncertainty in Earth System Models by developing a predictive 
+
+
+PDF PAGE 2
+2 
+August 18, 2020 
+ 
+understanding of carbon-rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was 
+supported by the Department of Energy’s Office of Biological and Environmental Research. 
+The NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal 
+tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near 
+Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the 
+Seward Peninsula north of Nome, Alaska. 
+ 
+Through observations, experiments, and synthesis with existing datasets, NGEE Arctic provided 
+an enhanced knowledge base for multi-scale modeling and contributed to improved process 
+representation at global pan-Arctic scales within the Department of Energy’s Earth system 
+Model (the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM 
+Land Model component (ELM). 
+ 
+Data Characteristics 
+ 
+The 2016 and 2017 measurements are provided in separate *.csv formatted data files. 
+ 
+Zero values with V1 flag - 2017 
+ 
+Note that for the variables Br, C2O4, NO2, NO2-N, NO3-N, and PO4, zero (0.0) values with a 
+quality flag (*_fl) value of “V1” are below the given detection limit but still valid values. 
+ 
+V7 flag - 2016 
+ 
+In the 2016 data, values below the detection limit have been set equal to the respective variable’s 
+detection limit and appropriately flagged (*_fl) with “V7”.  The two precipitation samples are 
+flagged as the 2017 data.  
+ 
+For example:  
+ 
+PO4 PO4_dl PO4_fl 
+mg/L mg/L NA 
+0.01 0.01 V7 
+ 
+ 
+Missing values: 
+ 
+Missing values are represented as -9999 with a quality flag (*_fl) value of “M1”.  
+ 
+Data Dictionary 
+ 
+Data Files: 
+ 
+Barrow_Oxyanion_Hydrochemistry_Summer_2016.xlsx 
+
+PDF PAGE 3
+3 
+August 18, 2020 
+ 
+Barrow_Oxyanion_Hydrochemistry_Summer_2017.xlsx 
+ 
+Column name Units/format Description 
+Region NA Values: North Slope 
+Locale NA Values: Barrow 
+Administrative_Area NA Values: BWO 
+Site NA Values: Intensive Site 1 
+Area 
+ 
+NA Values: Area A, Area B, Area C, Area D 
+Polygon_Type NA 
+Values: Flat Centered Polygon (FCP) center, Low 
+Centered Polygon (LCP) ridge, High Centered Polygon 
+(HCP) center, Accelerated High Centered Polygon 
+Centers (ACC-HCP), Drain Thaw Lake Basins (DTLB) 
+Location_Description NA Polygonal tundra with continuous permafrost located on the Barrow Peninsula.  
+Method NA Method of water collection: Rhizon, Precip Collector,  
+Collection_Date yyyy-mm-dd Date that samples were collected 
+Sample_ID NA Unique sample identifier 
+Lab_ID NA Laboratory identifier 
+Easting m Location coordinate NAD 83 UTM Zone 4N 
+Northing m Location coordinate NAD 83 UTM Zone 4N 
+Longitude decimal degrees Location coordinate 
+Latitude decimal degrees Location coordinate 
+Elevation m Elevation at the location 
+Frost_Depth  cm Depth from surface to frost  
+Frost_Depth_fl NA Data flag for depth from surface to frost 
+Rhizon_Depth   cm Depth to which rhizon was inserted 
+Rhizon_Depth_fl NA Data flag for depth to which rhizon was inserted 
+Volumeteric_Soil_ 
+Moisture_Content  % Percent of volumetric soil moisture content 
+Volumeteric_Soil_ 
+Moisture_Content_fl 
+NA Data flag for percent of volumetric soil moisture content 
+  Br  mg/L Bromine analysis* 
+
+PDF PAGE 4
+4 
+August 18, 2020 
+ 
+  Br_dl  mg/L Minimum detection limit for bromine analysis 
+ Br_fl   NA Data flag for bromine analysis (see “Data Flag Codes”) 
+  C2O4  mg/L Oxalate concentration* 
+  C2O4_dl  mg/L Minimum detection limit for oxalate analysis 
+  C2O4_fl  NA Data flag for oxalate analysis (see “Data Flag Codes”) 
+  Cl  mg/L Chlorine concentration 
+  Cl_dl  mg/L Minimum detection limit for chlorine analysis 
+  Cl_fl  NA Data flag for chlorine analysis (see “Data Flag Codes”) 
+  F  mg/L Fluorine concentration 
+  F_dl  mg/L Minimum detection limit for fluorine analysis 
+  F_fl  NA Data flag for fluorine analysis (see “Data Flag Codes”) 
+  NO2  mg/L Nitrite concentration* 
+  NO2_dl  mg/L Minimum detection limit concentration of nitrite  
+analysis 
+  NO2_fl  NA Data flag for nitrite analysis  
+(see “Data Flag Codes”) 
+  NO2-N  mg/L Nitrite as nitrogen concentration calculated from nitrite 
+analysis* 
+  NO2-N_fl  NA Data flag for nitrite as nitrogen analysis  
+(see “Data Flag Codes”) 
+  NO3  mg/L Nitrate concentration* 
+  NO3_dl  mg/L Minimum detection limit concentration of nitrate  
+analysis 
+  NO3_fl  NA Data flag for nitrate analysis  
+(see “Data Flag Codes”) 
+  NO3-N  mg/L Nitrate as nitrogen concentration calculated from nitrate 
+analysis* 
+  NO3-N_fl  NA Data flag for nitrate as nitrogen analysis  
+(see “Data Flag Codes”) 
+  PO4  mg/L Phosphate concentration* 
+  PO4_dl  mg/L Minimum detection limit concentration of Phosphate 
+analysis 
+  PO4_fl  NA Data flag for Phosphate analysis  
+(see “Data Flag Codes”) 
+  SO4  mg/L Sulfate concentration 
+  SO4_dl  mg/L Minimum detection limit concentration of Sulfate 
+analysis 
+  SO4_fl  NA Data flag for Sulfate analysis  
+(see “Data Flag Codes”) 
+  TDS  mg/L Total dissolved solids concentration 
+  TDS_dl  NA Minimum detection limit concentration of total dissolved 
+solids analysis 
+   TDS_fl  NA Data flag for total dissolved solids analysis  
+(see “Data Flag Codes”) 
+
+PDF PAGE 5
+5 
+August 18, 2020 
+ 
+*Zero values with a V1 flag, are values that are below detection limit but still valid.  
+Minimum Detection Limits 
+ 
+Analyte 
+Limit of 
+Detection 
+(mg/L) 
+Br 0.01 
+Cl 0.01 
+F 0.01 
+NO3 0.01 
+NO2 0.01 
+PO4 0.01 
+SO4 0.01 
+TDS 0.05 
+ 
+Null Value Codes  
+ 
+Value Meaning  
+-9999 Missing code for numeric fields 
+NA Missing code for character fields 
+ 
+ 
+Data Flag Codes 
+ 
+ 
+ 
+ 
+  
+
+
+PDF PAGE 6
+6 
+August 18, 2020 
+ 
+Data Acquisition Materials and Methods 
+ 
+Soil pore water was collected using rhizons which were installed at 20 cm depths for ground 
+surface and connected to 60 mL syringes. Rhizons were left to collect water overnight.  
+ 
+Soil was collected for soil moisture analysis from 20 cm depths in pre-weighed tins, sealed 
+with parafilm, and frozen for preservation. Pebbles, roots, and leaf litter were removed from 
+the tins upon collection to avoid any mass bias. Gravimetric soil moisture was measured where 
+soil and tins were weighed, dried at 80° C for a minimum of 72 hours, and reweighed. Soil 
+moisture was determined as the difference in mass between wet and dry soil. 
+ 
+Laboratory analyses were performed using EPA and other standard published methods. 
+ 
+Location measurements were taken with a handheld GPS (plus/minus 3m accuracy) 
+using NAD 83 UTM Zone 4N. 
+ 
+The elevations come from a USGS IFSAR-derived 5 m DEM 
+(https://www.sciencebase.gov/catalog/item/5641fe98e4b0831b7d62e758).  
+U.S. Geological Survey, 2017, 5 Meter Alaska Digital Elevation Models (DEMs) - 
+USGS National Map 3DEP Downloadable Data Collection: U.S. Geological Survey. 
+ 
+For additional sampling and analysis details see Arendt, et.al. 
+ 
+ 
+References:  
+ 
+Arendt, C.A.; Heikoop, J.M.; Newman, B.D.;Wilson, C.J.; Wainwright, H.; Kumar, J.; 
+Andersen, C.G.;Wales, N.A.; Dafflon, B.; Cherry, J.; et al. Increased Arctic NO3 Availability 
+as a Hydrogeomorphic Consequence of Permafrost Degradation and Landscape Drying. 
+Nitrogen 2022, 3, 314–332. https://doi.org/10.3390/nitrogen3020021  
+ 
+ 
+Data Access: 
+ 
+Disclaimer of Liability 
+Data and documents available from the NGEE Arctic web site (http://ngee.ornl.gov/) were 
+prepared as an account of work sponsored by an agency of the U.S. Government. Neither the 
+U.S. Government nor any agency thereof, or any of their employees, makes any warranty, 
+express or implied, or assumes any legal liability or responsibility for the accuracy, 
+completeness, or usefulness of any information, apparatus, product, or process disclosed, or 
+represents that its use would not infringe privately owned rights. Further, Oak Ridge National 
+Laboratory is not responsible for the contents of any off-site pages referenced. 
+ 
+The complete ORNL disclaimer can be viewed at 
+
+PDF PAGE 7
+7 
+August 18, 2020 
+ 
+http://www.ornl.gov/ornlhome/disclaimers.shtml. 
+ 
+ 
+Data Center Contact: 
+ 
+support@ngee-arctic.ornl.gov 

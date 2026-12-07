@@ -1,0 +1,147 @@
+
+PDF PAGE 1
+LA-UR-24-23179 Last update: April 18, 2024
+Geochemistry, volumetric water content, and active layer
+depths from rainfall simulations at the Kougarok Fire Site,
+Seward Peninsula, Alaska, 2022
+NGEE Arctic Record_id: NGA525
+Summary:
+Rainfall frequency and intensity is expected to increase in the Arctic, with potential implications
+for permafrost thaw and geochemical fluxes in soils. To conduct controlled rainfall experiments
+at remote field sites in the Arctic, the Next-Generation Ecosystem Experiments Arctic Rainfall
+Simulator (NARS) was developed at Los Alamos National Laboratory as part of the NGEE
+Arctic project. To better understand how rainfall may affect interflow biogeochemistry and
+permafrost thaw, rainfall simulations were performed on the Seward Peninsula of Alaska during
+late September and early October 2022 at the Kougarok Fire Site near mile marker 86 of the
+Nome-Taylor Highway. Water samples were collected before, during, and after rainfall
+simulations until interflow had ceased. Additional data collected included soil pore water
+samples from macrorhizons, active layer depths, and volumetric water content at each of the
+experimental plots. This dataset contains one *.csv file of water sample properties, one *.csv file
+of thaw depths, one *.csv file of soil moisture measurements, and one *.kml file of the locations
+where samples were collected.
+Please use this citation to reference the data.
+Lauren Thomas, Evan Thaler, Caleb Renner, Shannon Dillard, Nathan Conroy, Yu Zhang, Rose
+Harris, Oana Marina. 2024. Geochemistry, volumetric water content, and active layer depths
+from rainfall simulations at the Kougarok Fire Site, Seward Peninsula, Alaska, 2022. Next
+Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory,
+U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [INSERT_DATE]
+at [DOI].
+Related Publication
+Caleb Renner, Nathan Conroy, Evan Thaler, Adam Collins, Lauren Thomas, Shannon Dillard,
+Joel Rowland, Katrina Bennett; The Next-Generation Ecosystem Experiment Arctic Rainfall
+Simulator: a tool to understand the effects of changing rainfall patterns in the Arctic. Hydrology
+Research 1 January 2024; 55 (1): 67–82. doi: https://doi.org/10.2166/nh.2023.146
+Related Datasets
+Caleb Renner, Nathan Conroy. 2023. Milone eTape Liquid Level Sensor Laboratory Calibration
+with a Commercial 12.2 cm HS-Flume and 3D Printed 4 cm Micro-HS-Flumes. Next Generation
+Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S.
+Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [INSERT_DATE] at
+https://doi.org/10.5440/1960549. [Dataset]
+1
+
+
+PDF PAGE 2
+LA-UR-24-23179 Last update: April 18, 2024
+Caleb Renner, Lauren Thomas, Nathan Conroy. 2023. NGEE Arctic Rainfall Simulator
+Validation Data from Los Alamos National Laboratory, New Mexico, Summer 2022. Next
+Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory,
+U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on [INSERT_DATE]
+at https://doi.org/10.5440/1960551. [Dataset]
+NGEE Arctic Project Summary
+The Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a research effort to
+reduce uncertainty in Earth System Models by developing a predictive understanding of
+carbon-rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was supported by the
+Department of Energy’s Office of Biological and Environmental Research.
+The NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal
+tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near
+Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the
+Seward Peninsula north of Nome, Alaska.
+Through observations, experiments, and synthesis with existing datasets, NGEE Arctic provided
+an enhanced knowledge base for multi-scale modeling and contributed to improved process
+representation at global pan-Arctic scales within the Department of Energy’s Earth system Model
+(the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM Land
+Model component (ELM).
+2
+
+PDF PAGE 3
+LA-UR-24-23179 Last update: April 18, 2024
+Data Characteristics
+This dataset contains the following data files:
+1. KG_Fire_Site_Rainfall_Simulation_Water_Sample_Analysis_2022.csv: *.csv of
+anions, cations, DOC, TOC, and inorganic carbon in interflow and macrorhizon water
+samples
+2. KG_Fire_Site_Post_Rainfall_Simulation_VWC_2022.csv: *.csv of volumetric water
+content (%) inside and outside of plots
+3. KG_Fire_Site_Thaw_Depths_2022.csv: *.csv of thaw depths at Kougarok Fire Site
+during fall and summer of 2022
+4. KG_Fire_Site_Data_Collection_Locations.kml: *.kml file of sample collection
+locations
+See the *.flmd file for details on all metadata and file contents.
+Data Acquisition Materials and Methods
+Rainfall simulations were performed at the Kougarok Fire Site at mile marker 86 from
+September 2022 to October 2022, and the data was processed in a laboratory in 2023.
+The rainfall simulator design is detailed in a recent publication, Renner et al., 2024. From an
+onion tank next to a plot, water was pumped through hoses and PVC pipes before being
+delivered to the plot through two controllable solenoids. Two precipitation events were
+simulated: short duration, high intensity (40 min, 80 mm/hr) and long duration, low intensity
+(160 min, 20 mm/hr). Water was collected before, during, and after the simulations to be
+analyzed for major anions, major cations, and dissolved organic carbon (DOC). Onion tank
+composition was also analyzed, as it varies during each experiment due to different water sources
+as detailed below:
+● Sim. 1 (Short duration/high intensity): Kougarok River, rainwater
+● Sim. 2 (Long duration/low intensity): Mauze Gulch
+3
+
+PDF PAGE 4
+LA-UR-24-23179 Last update: April 18, 2024
+Image 1: Labeled image of field setup at Kougarok Fire Site. Water is pumped from an onion
+tank next to the plot using a submersible pump. The water is released from two solenoids at the
+top of the simulator to enable manipulation of rainfall intensities. After water is delivered to the
+experimental plot, interflow discharge is collected at the bottom of the plot through a flume so
+that geochemical transport can be studied.
+4
+
+
+PDF PAGE 5
+LA-UR-24-23179 Last update: April 18, 2024
+Image 2: Photo showing flume at the base of the experimental plot. A large piece of steel was
+inserted into the soil below the organic horizon. As water ran off the plot, it was collected in the
+PVC pipe and funneled out of the flume.
+Interflow Water Samples
+Water samples were collected before, during, and after rainfall simulations until interflow had
+ceased. Interflow was defined as water travelling laterally through the plot after infiltrating the
+soil or being flushed out of the ground by the saturation of the active layer. Samples of the water
+used in each simulation were also collected to understand the initial properties of the input
+waters before they were applied to the experimental plots. These water samples were analyzed
+for dissolved organic carbon (DOC), total organic carbon (TOC), inorganic carbon, anions, and
+major cations in a laboratory setting.
+Macrorhizon Water Samples
+Macrorhizons were used to collect soil pore water samples before and after simulations to
+understand initial and post-simulation conditions. After field work, these water samples were
+analyzed for dissolved organic carbon (DOC), total organic carbon (TOC), inorganic carbon,
+anions, and major cations in a laboratory setting.
+Volumetric Water Content with Hydrosense II probe
+Volumetric water content data were collected using a Hydrosense II soil-water sensor and data
+logger, which collected the GPS location of the moisture samples. The Hydrosense sensor relies
+on soil dielectric properties to estimate volumetric water content (VWC). A total of ten moisture
+measurements were taken inside each plot after a simulation. Measurements were also taken
+outside of each plot for comparison.
+Thaw Depth Measurement
+Thaw depths were collected using a frost probe at least 5 times within each plot. Some
+measurements were also taken at nearby locations earlier in the year during late June or early
+July. These are included in the thaw depth .csv.
+References
+Caleb Renner, Nathan Conroy, Evan Thaler, Adam Collins, Lauren Thomas, Shannon Dillard,
+Joel Rowland, Katrina Bennett; The Next-Generation Ecosystem Experiment Arctic Rainfall
+Simulator: a tool to understand the effects of changing rainfall patterns in the Arctic. Hydrology
+Research 1 January 2024; 55 (1): 67–82. doi: https://doi.org/10.2166/nh.2023.146
+Supplemental Files
+5
+
+PDF PAGE 6
+LA-UR-24-23179 Last update: April 18, 2024
+Figure 1. Location of the rainfall simulations and sample collection at the Kougarok Fire Site at
+mile marker 86. NARS Plots locations indicate experimental plots where rainfall simulations
+occurred and water samples were collected. All thaw depths and VWC measurements were
+collected at the NARS Field Site or at the Unburned Plots across the road.
+6

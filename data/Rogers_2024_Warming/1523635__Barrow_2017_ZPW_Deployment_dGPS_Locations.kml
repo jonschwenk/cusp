@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="Barrow_2017_ZPW_Deployment_dGPS_Locations" id="Barrow_2017_ZPW_Deployment_dGPS_Locations">
+	<SimpleField name="Name" type="string"></SimpleField>
+	<SimpleField name="Description" type="string"></SimpleField>
+</Schema>
+<Folder><name>Barrow_2017_ZPW_Deployment_dGPS_Locations</name>
+  <Placemark>
+      <Point><coordinates>-156.64101,71.27567586</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6410961,71.27567595</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6410843,71.27564828</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6410055,71.27565041</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6394797,71.27533703</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6394205,71.27532939</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6394122,71.27531249</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6394857,71.2753194</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6382071,71.27526767</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6382087,71.27528999</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6381364,71.27528565</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6381412,71.27525785</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6396099,71.27492037</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6396808,71.27492392</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6396727,71.27489731</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6396091,71.27489837</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6393814,71.27489654</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6390625,71.27475729</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6390681,71.27473252</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6390045,71.27473341</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6389924,71.27475688</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6388182,71.27475876</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6378838,71.27532736</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6393799,71.27525786</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.640097,71.27533188</coordinates></Point>
+  </Placemark>
+  <Placemark>
+      <Point><coordinates>-156.6410655,71.27562117</coordinates></Point>
+  </Placemark>
+</Folder>
+</Document></kml>

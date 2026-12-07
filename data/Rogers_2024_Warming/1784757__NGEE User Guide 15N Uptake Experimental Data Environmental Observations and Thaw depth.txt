@@ -1,0 +1,401 @@
+
+PDF PAGE 1
+Last update: May 28, 2021  
+ 
+1  
+  
+Vegetation Warming Experiment: 15N Uptake Experiment 
+Environmental Observations and Thaw Depth, Utqiagvik 
+(Barrow), Alaska, 2018  
+  
+NGEE Arctic Record_id: NGA247 
+  
+Review and follow the current NGEE Data and Fair-Use Policies prior to 
+using these data (https://ngee-arctic.ornl.gov/data-policies).  
+ 
+Summary:  
+ 
+This dataset consists of measured soil thaw depth, soil temperature, soil moisture, and 
+Arctagrostis latifolia height in vegetation warming experiment enclosures and paired control 
+plots. 
+ 
+Vegetation warming chambers (Zero Power) were deployed on the Barrow Environmental 
+Observatory (BEO), Utqiaġvik, Alaska. These chambers (Figure 1) consistently elevated air 
+temperatures by approximately 4°C using a self-venting system described by Lewin et al (2017). 
+Five chambers were deployed from June 17, 2018 to September 24, 2018 on the BEO within a 1 
+km2 area centered on 71.275N, -156.641W. Each chamber was co-located with an ambient plot 
+where temperatures were not manipulated on patches of tundra containing the target species 
+Arctagrostis latifolia. An intensive field campaign in late July investigated the impact of 
+warming had on A. latifolia biomass, chemistry, and uptake of 15N labeled ammonia that was 
+injected into the surface soils for one week. Initial measurements were taken on July 21, 2018. 
+Harvest occurred on July 27, 2018. Water-extractable nutrients in soils were measured in July 
+following harvests of A. latifolia plants and underlying soils. Availability of ammonia, nitrate, 
+and phosphate throughout the growing season was measured by extracting nutrients bound to 
+anion and cation binding resins deployed from July through September. Environmental variables 
+(thaw depth, surface soil temperatures, surface soil moisture) were measured. Leaf traits and root 
+traits of A. latifolia were also measured.  
+
+
+PDF PAGE 2
+Last update: May 28, 2021  
+ 
+2  
+  
+ 
+Figure 1. Zero Power Warming chambers 
+ 
+ 
+Figure 2. Soil Temperature Measurement at Harvest 
+ 
+ 
+ 
+
+
+PDF PAGE 3
+Last update: May 28, 2021  
+ 
+3  
+  
+Please use this citation to reference the data.  
+ 
+Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, Kim Ely, 
+Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake Experiment 
+Environmental Observations and Thaw Depth, Utqiagvik (Barrow), Alaska, 2018. Next 
+Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National Laboratory, 
+U.S. Department of Energy, Oak Ridge, Tennessee, USA. Dataset accessed on 
+[INSERT_DATE] at https://doi.org/10.5440/1784757  
+ 
+ 
+List of 15N Uptake Experiment Datasets: 
+ 
+Here is the complete list of 15N Uptake Experiment datasets containing supplemental 
+information and environmental observations, A.latifolia (ARCLAT) leaf traits, root traits, 15N 
+uptake, soil inorganic N and P, and soil extractable N and P.  
+ 
+[Additional Vegetation Warming Experiment related datasets are listed following References.] 
+ 
+NGA246 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Arctagrostis latifolia Canopy Traits, Utqiagvik (Barrow), 
+Alaska, 2018. Next Generation Ecosystem Experiments Arctic Data Collection, 
+Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, 
+Tennessee, USA. https://doi.org/10.5440/1784759  
+NGA247 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Environmental Observations and Thaw Depth, Utqiagvik 
+(Barrow), Alaska, 2018. Next Generation Ecosystem Experiments Arctic Data 
+Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak 
+Ridge, Tennessee, USA. https://doi.org/10.5440/1784757  
+NGA250 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Arctagrostis latifolia Biomass and Chemistry, Utqiagvik 
+(Barrow), Alaska, 2018. Next Generation Ecosystem Experiments Arctic Data 
+Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak 
+Ridge, Tennessee, USA. https://doi.org/10.5440/1784750  
+NGA257 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Arctagrostis latifolia Root Traits, Utqiagvik (Barrow), Alaska, 
+2018. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge 
+National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. 
+https://doi.org/10.5440/1784749  
+NGA258 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Arctagrostis latifolia 15N Uptake, Utqiagvik (Barrow), Alaska, 
+
+PDF PAGE 4
+Last update: May 28, 2021  
+ 
+4  
+  
+2018. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge 
+National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. 
+https://doi.org/10.5440/1784751  
+NGA259 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Inorganic Nitrogen and Phosphorus on Resins, Utqiagvik 
+(Barrow), Alaska, 2018. Next Generation Ecosystem Experiments Arctic Data 
+Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak 
+Ridge, Tennessee, USA. https://doi.org/10.5440/1784752  
+NGA260 Verity Salmon, Joanne Childs, Colleen Iversen, Breann Spencer, Alistair Rogers, 
+Kim Ely, Shawn Serbin. 2021. Vegetation Warming Experiment: 15N Uptake 
+Experiment Water-Extractable Soil Nutrients, Utqiagvik (Barrow), Alaska, 
+2018. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge 
+National Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. 
+https://doi.org/10.5440/1784755  
+ 
+ 
+ 
+  
+NGEE Arctic Project Overview 
+ 
+The Next-Generation Ecosystem Experiments: Arctic (NGEE Arctic), was a 10-year research 
+effort (2012-2022) to reduce uncertainty in Earth System Models by developing a predictive 
+understanding of carbon-rich Arctic ecosystems and feedbacks to climate. NGEE Arctic was 
+supported by the Department of Energy’s Office of Biological and Environmental Research. 
+ 
+The NGEE Arctic project had two field research sites: 1) located within the Arctic polygonal 
+tundra coastal region on the Barrow Environmental Observatory (BEO) and the North Slope near 
+Utqiagvik (Barrow), Alaska and 2) multiple areas on the discontinuous permafrost region of the 
+Seward Peninsula north of Nome, Alaska. 
+ 
+Through observations, experiments, and synthesis with existing datasets, NGEE Arctic provided 
+an enhanced knowledge base for multi-scale modeling and contributed to improved process 
+representation at global pan-Arctic scales within the Department of Energy’s Earth system 
+Model (the Energy Exascale Earth System Model, or E3SM), and specifically within the E3SM 
+Land Model component (ELM). 
+ 
+ 
+  
+
+PDF PAGE 5
+Last update: May 28, 2021  
+ 
+5  
+  
+Data Characteristics  
+ 
+Location: 
+ 
+Vegetation warming experiment chambers and paired ambient control plots were located within 
+a 1 km2 area centered around this general location (71.275N, -156.641W) on the Barrow 
+Environmental Observatory, Utqiagvik (Barrow), AK, USA. Individual chamber and ambient 
+plot locations and elevations measured by dGPS are provided in Rogers et al. (2019). 
+ 
+Temporal Range: 
+ 
+Thaw depth:  20180725 
+Environmental Observations:  20180720 – 20180727 
+ 
+Data File Descriptions: 
+ 
+This dataset is comprised of two comma-separated (*.csv) data files consisting of measured soil 
+horizon depths, soil temperature, soil moisture, A. latifolia height, thaw depth and one user 
+guidance document (*.pdf).   
+  
+Missing data are filled in with “NA.”  
+ 
+Data Dictionary   
+  
+Data File:   2018_ZPW_ORNL_ThawDepth.csv  
+ 
+column_name  units/format  Description   
+region *     Values: North Slope  
+locale *     Values: Utqiagvik 
+plot  
+Values represent plot ID (11 through 15 in 2018 
+deployment of ZPW chambers) 
+ 
+treatment 
+ 
+Values: 
+AMB = Ambient temperature plot 
+ZPW = Warmed plot 
+REP  Values indicate replicates (A or B) within a plot or 
+absence of replicate (NA) 
+ 
+harvest_type  Values indicate replicate from 15N enriched plot 
+harvest type or paired natural abundance harvest 
+type 
+
+PDF PAGE 6
+Last update: May 28, 2021  
+ 
+6  
+  
+column_name  units/format  Description   
+15N = enriched harvest  
+NAT = natural abundance  
+date yyyymmdd harvest date 
+ThawDepth_Rep1_cm depth, cm Replicate measurement 1, zero is soil surface 
+ThawDepth_Rep2_cm depth, cm Replicate measurement 2, zero is soil surface 
+ThawDepth_Rep3_cm depth, cm Replicate measurement 3, zero is soil surface 
+ThawDepthAvg_cm depth, cm Average of measurements 1-3, zero is soil surface 
+  
+* Values for these location fields have been standardized for NGEE Arctic and are required 
+fields for all data dictionaries.   
+  
+ 
+Example Data Records:  
+ 2018_ZPW_ORNL_ThawDepth.csv  
+ 
+region,locale,plot,treatment,REP,harvest_type,date,ThawDepth_Rep1_cm,ThawDept
+h_Rep1_cm,ThawDepth_Rep1_cm,ThawDepthAvg_cm 
+North Slope,Utqiagvik,11,AMB,A,15N,20180725,39,39,42,40 
+North Slope,Utqiagvik,11,AMB,B,15N,20180725,37,41.5,38,38.8 
+North Slope,Utqiagvik,11,AMB,NA,NAT,20180725,41,42.5,42.5,42 
+ 
+ 
+ 
+Data Files:   2018_ZPW_ORNL_EnvironmentalObservations.csv 
+ 
+column_name units/format  Description   
+region*    Values: North Slope  
+locale*    Values: Utqiagvik 
+Plot    
+ 
+Values represent plot ID (11 through 15 
+in 2018 deployment of ZPW chambers) 
+ 
+Treatment 
+  
+Values:  
+AMB = Ambient temperature plot 
+ZPW = Warmed plot 
+
+PDF PAGE 7
+Last update: May 28, 2021  
+ 
+7  
+  
+column_name units/format  Description   
+REP 
+ Values indicate replicates (A or B) 
+within a plot or absence of replicate 
+(NA) 
+ 
+Harvest_Type 
+ Values indicate replicate from 15N 
+enriched harvested type or paired natural 
+abundance type 
+15N = enriched harvest  
+NAT = paired natural abundance  
+HarvestDate_yyyymmdd yyyymmdd  Sample harvest date 
+HarvestTime_HHMM HH:MM Time of harvest 
+Moss_depth_cm depth, cm  Depth at bottom of moss layer, zero is soil surface 
+Organic_Horizon_Depth_cm depth, cm Depth at bottom of Organic Horizon layer, zero is soil surface 
+Mineral_Horizon_Depth_cm cm Depth at bottom of Mineral horizon layer, zero is soil surface 
+3cm_SoilT_C_rep_1 Degrees C Replicate measurement 1 of Temperature at 3 cm soil depth  
+3cm_SoilT_C_rep_2 Degrees C Replicate measurement 2 of Temperature at 3 cm soil depth  
+3cm_SoilT_C_rep_3 Degrees C Replicate measurement 3 of Temperature at 3 cm soil depth  
+5cm_SoilT_C_rep_1 Degrees C Replicate measurement 1 of Temperature at 5 cm soil depth  
+5cm_SoilT_C_rep_2 Degrees C Replicate measurement 2 of Temperature at 5 cm soil depth   
+5cm_SoilT_C_rep_3 Degrees C Replicate measurement 3 of Temperature at 5 cm soil depth  
+9cm_SoilT_C_rep_1 Degrees C Replicate measurement 1 of Temperature at 9 cm soil depth  
+9cm_SoilT_C_rep_2 Degrees C Replicate measurement 2 of Temperature at 9 cm soil depth  
+9cm_SoilT_C_rep_3 Degrees C Replicate measurement 3 of Temperature at 9 cm soil depth  
+0-5cm_Soil_Moisture_rep_1 % Replicate measurement 1 of Percent soil moisture from 0-5cm soil depth 
+0-5cm_Soil_Moisture_rep_2 % Replicate measurement 2 of Percent soil moisture from 0-5cm soil depth 
+
+PDF PAGE 8
+Last update: May 28, 2021  
+ 
+8  
+  
+column_name units/format  Description   
+0-5cm_Soil_Moisture_rep_3 % Replicate measurement 3 of Percent soil moisture from 0-5cm soil depth 
+Notes  Relevant observations 
+  
+* Values for these location fields have been standardized for NGEE Arctic and are required 
+fields for all data dictionaries.  
+ 
+ 
+ 
+Example Data Records:  
+  2018_ZPW_ORNL_EnvironmentalObservations.csv 
+ 
+region,locale,Plot,Treatment,REP,Harvest_Type,HarvestDate_yyyymmdd,HarvestTim
+e_HHMM,Moss_depth_cm,Organic_Horizon_Depth_cm,Mineral_Horizon_Depth_cm,3cm_So
+ilT_C_rep_1,3cm_SoilT_C_rep_2,3cm_SoilT_C_rep_3,5cm_SoilT_C_rep_1,5cm_SoilT_C
+_rep_2,5cm_SoilT_C_rep_3,9cm_SoilT_C_rep_1,9cm_SoilT_C_rep_2,9cm_SoilT_C_rep_
+3,0-5cm_Soil_Moisture_rep_1,0-5cm_Soil_Moisture_rep_2,0-
+5cm_Soil_Moisture_rep_3,Notes 
+North 
+Slope,Utqiagvik,11,AMB,A,15N,20180727,8:50,1,2.5,3,3.3,NA,NA,3.1,NA,NA,2.7,NA
+,NA,20.2,25.1,10.1, 
+North 
+Slope,Utqiagvik,11,AMB,B,15N,20180727,9:18,1.5,4,5,3.8,3.5,3.7,3.6,3.5,3.3,3.
+1,3.3,3.1,65.4,19.7,79, 
+North 
+Slope,Utqiagvik,11,ZPW,A,15N,20180727,9:52,0.5,5.5,5.5,3,3,3.2,2.7,3,2.9,2.4,
+2.4,2.5,28.8,81.7,19.4, 
+ 
+ 
+ 
+ 
+Data Acquisition Materials and Methods   
+ 
+Warming treatment was implemented in Utqiaġvik, Alaska on the Northern coastal plain using 
+zero power warming chambers that elevate air temperatures by approximately 4°C. Details on 
+design and impact of the warming chambers are documented in Lewin and others (2017). 
+At three locations within each chambered plot and co-located ambient plot, 9 x 9 cm areas of A. 
+latifolia were harvested. Two areas harvested were labeled with 15N-NH4 and one area was not 
+(this was part of the assay for measuring uptake rates of 15N-NH4 but does not impact this 
+dataset).  
+• Prior to all harvests, soil temperature was measured at three spots near each plot at three 
+depths (3 cm, 5 cm and 1cm) using a Fisherbrand Traceable digital thermometer.  
+
+PDF PAGE 9
+Last update: May 28, 2021  
+ 
+9  
+  
+• Soil moisture from 0 – 5 cm depth was measured at three spots near each plot using an SM 
+300 soil moisture sensor, HH2 Moisture Meter, Delta-T (Cambridge, UK).  
+• A metal probe was used to measure depth to the permafrost layer (thaw depth) in three spots 
+near each harvest location on July 25th, 2018. 
+ 
+ 
+ 
+References  
+ 
+Lewin KF, McMahon AM, Ely KS, Serbin SP, Rogers A. 2017. A zero-power warming chamber 
+for investigating plant responses to rising temperature. Biogeosciences 14:4071–83. 
+https://doi.org/10.5194/bg-14-4071-2017  
+ 
+Alistair Rogers, Kim Ely, Shawn Serbin. 2019. Vegetation Warming Experiment: Thaw Depth 
+and dGPS locations, Barrow, Alaska, 2018. Next Generation Ecosystem Experiments Arctic 
+Data Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak Ridge, 
+Tennessee, USA. Dataset accessed on 2021-05-25 at https://doi.org/10.5440/1523844  
+ 
+ 
+ 
+Vegetation Warming Experiment 2018 Related Datasets 
+Five chambers were deployed from June 17, 2018 to September 24, 2018 on the BEO within a 1 
+km2 area centered on 71.275N, -156.641W. Each chamber was co-located with an ambient plot 
+on patches of tundra containing the target species Arctagrostis latifolia. The following 2018 
+datasets are complementary to the co-located 2018 15N Uptake Experiment datasets.  
+1. Shawn Serbin, Andrew McMahon, Alistair Rogers, Keith Lewin, Kim Ely. [PUBDATE]. 
+Vegetation Warming Experiment: Chamber and ambient plot digital camera imagery 
+for vegetation phenology, Utqiagvik (Barrow), Alaska, 2018. Next Generation Ecosystem 
+Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of 
+Energy, Oak Ridge, Tennessee, USA. [DOI]. 
+ 
+2. Alistair Rogers, Kim Ely, Shawn Serbin. [PUBDATE]. Vegetation Warming Experiment: 
+Thaw Depth and dGPS locations, Barrow, Alaska, 2018. Next Generation Ecosystem 
+Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of 
+Energy, Oak Ridge, Tennessee, USA. https://doi.org/10.5440/1523844  
+ 
+3. Shawn Serbin, Andrew McMahon, Alistair Rogers, Keith Lewin, Kim Ely. [PUBDATE]. 
+Vegetation Warming Experiment: Landscape-scale digital camera imagery for 
+vegetation phenology, Utqiagvik (Barrow), Alaska, 2018. Next Generation Ecosystem 
+Experiments Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of 
+Energy, Oak Ridge, Tennessee, USA. [DOI]. 
+ 
+
+PDF PAGE 10
+Last update: May 28, 2021  
+ 
+10  
+  
+4. Alistair Rogers, Kim Ely. [PUBDATE]. Vegetation Warming Experiment: Plant 
+Physiology, Utqiagvik (Barrow), Alaska, 2018. Next Generation Ecosystem Experiments 
+Arctic Data Collection, Oak Ridge National Laboratory, U.S. Department of Energy, Oak 
+Ridge, Tennessee, USA. [DOI]. 
+ 
+5. Alistair Rogers, Kim Ely, Kenneth Davidson. [PUBDATE]. Vegetation Warming 
+Experiment: Leaf Mass Area, Leaf Carbon and Nitrogen Content, Barrow, Alaska, 
+2018. Next Generation Ecosystem Experiments Arctic Data Collection, Oak Ridge National 
+Laboratory, U.S. Department of Energy, Oak Ridge, Tennessee, USA. [DOI]. 
+ 
+  
+Data Center Contact:  
+support@ngee-arctic.ornl.gov  
+Data Access:  
+Disclaimer of Liability   
+Data and documents available from the NGEE Arctic web site (http://ngee.ornl.gov/) were 
+prepared as an account of work sponsored by an agency of the U.S. Government. Neither the  
+U.S. Government nor any agency thereof, or any of their employees, makes any warranty, 
+express or implied, or assumes any legal liability or responsibility for the accuracy, 
+completeness, or usefulness of any information, apparatus, product, or process disclosed, or 
+represents that its use would not infringe privately owned rights. Further, Oak Ridge National 
+Laboratory is not responsible for the contents of any off-site pages referenced.   

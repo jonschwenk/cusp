@@ -1,0 +1,30 @@
+ID,Active_layer_depth,Date,Plot,Latitude,Longitude,Notes,source_file,source_csv_row,decision
+Sim_1_A,88,2022-09-30,Simulation 1,65.441336,-164.664582,Middle of plot in gully,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,2,contributes_to_local_plot_mean
+Sim_1_B,95,2022-09-30,Simulation 1,65.441336,-164.664582,Front NW of plot,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,3,contributes_to_local_plot_mean
+Sim_1_C,100,2022-09-30,Simulation 1,65.441336,-164.664582,"Middle SE, gully but not as incised",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,4,contributes_to_local_plot_mean
+Sim_1_D,89,2022-09-30,Simulation 1,65.441336,-164.664582,"NW, gully",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,5,contributes_to_local_plot_mean
+Sim_1_E,90,2022-09-30,Simulation 1,65.441336,-164.664582,SW gully,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,6,contributes_to_local_plot_mean
+Sim_2_A,61,2022-10-01,Simulation 2,65.441323,-164.665015,"NE corner of plot, in gully",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,7,contributes_to_local_plot_mean
+Sim_2_B,60,2022-10-01,Simulation 2,65.441323,-164.665015,"Center gully, incised",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,8,contributes_to_local_plot_mean
+Sim_2_C,57,2022-10-01,Simulation 2,65.441323,-164.665015,"NW corner, gully",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,9,contributes_to_local_plot_mean
+Sim_2_D,58,2022-10-01,Simulation 2,65.441323,-164.665015,"SW corner, in gully",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,10,contributes_to_local_plot_mean
+Sim_2_E,57,2022-10-01,Simulation 2,65.441323,-164.665015,"SE corner, in gully",2341582__KG_Fire_Site_Thaw_Depths_2022.csv,11,contributes_to_local_plot_mean
+Sim_3_A,68,2022-10-03,Simulation 3,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,12,contributes_to_local_plot_mean
+Sim_3_B,54,2022-10-03,Simulation 3,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,13,contributes_to_local_plot_mean
+Sim_3_C,57,2022-10-03,Simulation 3,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,14,contributes_to_local_plot_mean
+Sim_3_D,50,2022-10-03,Simulation 3,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,15,contributes_to_local_plot_mean
+Sim_3_E,51,2022-10-03,Simulation 3,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,16,contributes_to_local_plot_mean
+Ub_1,13,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,17,held_unlocated_nearby_july_probes
+Ub_2,21,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,18,held_unlocated_nearby_july_probes
+Ub_3,10,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,19,held_unlocated_nearby_july_probes
+Ub_4,14,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,20,held_unlocated_nearby_july_probes
+Ub_5,15,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,21,held_unlocated_nearby_july_probes
+Ub_6,14,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,22,held_unlocated_nearby_july_probes
+Ub_7,19,2022-07-02,Unburned Site 1,65.441729,-164.668147,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,23,held_unlocated_nearby_july_probes
+Bs_1,20,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,24,held_unlocated_nearby_july_probes
+Bs_2,29,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,25,held_unlocated_nearby_july_probes
+Bs_3,22,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,26,held_unlocated_nearby_july_probes
+Bs_4,27,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,27,held_unlocated_nearby_july_probes
+Bs_5,21,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,28,held_unlocated_nearby_july_probes
+Bs_6,22,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,29,held_unlocated_nearby_july_probes
+Bs_7,20,2022-07-02,Burn Site,65.441408,-164.664785,-9999,2341582__KG_Fire_Site_Thaw_Depths_2022.csv,30,held_unlocated_nearby_july_probes

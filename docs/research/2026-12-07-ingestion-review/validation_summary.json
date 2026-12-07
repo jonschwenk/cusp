@@ -1,0 +1,62 @@
+{
+  "date": "2026-12-07",
+  "issues_reviewed": [
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93
+  ],
+  "new_staged_observations": 19717,
+  "new_staged_source_families": 16,
+  "whole_source_coordinate_holds": [
+    83,
+    84,
+    85,
+    86
+  ],
+  "working_canonical_observations": 104428,
+  "working_active_sources": 94,
+  "aggregate_rows": 38829,
+  "process_metadata_records": 104,
+  "process_metadata_errors": 0,
+  "release_clearance": "needs_review for every newly staged source; deferred for four wholly unlocated sources",
+  "checks": {
+    "pytest_passed": 267,
+    "pytest_skipped": 2,
+    "subtests_passed": 230,
+    "canonical_validation": "passed",
+    "aggregate_validation": "passed",
+    "metadata_strict": "passed",
+    "readme_tracker": "passed",
+    "mkdocs_strict": "passed",
+    "staged_input_sha256_checks": 128,
+    "cross_new_source_same_date_pairs_within10m": 0,
+    "protected_published_observations": 82549,
+    "substantive_changes_to_protected_rows": 0,
+    "published_exports_unchanged": true
+  },
+  "scientific_review": {
+    "role": "deep_reviewer",
+    "requested_model": "GPT-6.1-sol",
+    "requested_effort": "high",
+    "runtime_model_confirmation": "not independently inspected",
+    "scope": "Source interpretations, individual coordinates, temporal ranges, bounds, duplication, raw provenance, and targeted report follow-up."
+  },
+  "release_action": "No version, release, Zenodo deposit or new PR created. Review branch only."
+}

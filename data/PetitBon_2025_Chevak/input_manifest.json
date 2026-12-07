@@ -1,0 +1,20 @@
+[
+  {
+    "file": "provider_metadata.xml",
+    "sha256": "d0de4d110c7a44dd596a26319b35a891839b93f5c0bdea6303d72d0b75fb8170",
+    "bytes": 102273,
+    "url": "https://arcticdata.io/metacat/d1/mn/v2/object/doi%3A10.18739%2FA2XW47Z2F",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes"
+  },
+  {
+    "file": "ThawDepth.txt",
+    "sha256": "53231522ac194ebefb8c2eebb54dbbd5d24d29f72ebf80fbd90a98dd2866d37b",
+    "bytes": 19183,
+    "url": "https://arcticdata.io/metacat/d1/mn/v2/object/urn:uuid:c1c35eb7-d89d-4cb6-b809-377fee55c3de",
+    "retrieval_date": "2026-12-02",
+    "preservation": "original bytes",
+    "provider_checksum_algorithm": "md5",
+    "provider_checksum": "2626d8d5d7b8371bd0b75c1ee2284557"
+  }
+]

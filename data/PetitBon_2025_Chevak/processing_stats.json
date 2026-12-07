@@ -1,0 +1,18 @@
+{
+  "source": "PetitBon_2025_Chevak",
+  "raw_rows": 798,
+  "eligible_observations": 0,
+  "held_observations": 798,
+  "eligible_coordinate_pairs": 0,
+  "decisions": {
+    "held_missing_individual_plot_position": 798
+  },
+  "duplicate_rows_removed": 0,
+  "source_date_min": "2022-06-06",
+  "source_date_max": "2024-07-31",
+  "dates_by_year": {
+    "2022": 10,
+    "2024": 9
+  },
+  "plot_treatment_combinations": 42
+}

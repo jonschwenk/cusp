@@ -1,0 +1,49 @@
+site_id,frost_from_m,frost_to_plotting_m,frost_code,frost_notes,date,easting,northing,decision
+R-71,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-18 00:00:00,513310.39,7433211.7,no_positive_frozen_detection
+R-69,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-09 00:00:00,512993.54,7432965.57,no_positive_frozen_detection
+R-66,,,No frost indicated,No frost indicated; 1942 Bit Concr,1955-11-06 00:00:00,512167.47,7432513.96,no_positive_frozen_detection
+R-81,,,No frost indicated,,1955-11-19 00:00:00,512013.84,7432464.7,no_positive_frozen_detection
+R-154,13.716000000000001,15.24,Not Exact,Frost at 45'; Frost info doubtful?,1956-09-05 00:00:00,511583.42,7432229.4,uncertain_frozen_detection
+FD-92,,,No frost indicated,No frost indicated,1956-06-09 00:00:00,511410.9,7432100.36,no_positive_frozen_detection
+R-280,0,9.6,Exact,Frost line at 0',1957-10-03 00:00:00,511036.81,7431704.87,no_positive_frozen_detection
+R-283,,,No frost indicated,,1957-07-31 00:00:00,510948.94,7432056.15,no_positive_frozen_detection
+TP#2,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513583.11,7433322.6,no_positive_frozen_detection
+TP#3,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513390.36,7433243.27,no_positive_frozen_detection
+TP#4,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513278.61,7433130.09,no_positive_frozen_detection
+TP#5,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,513133.98,7433077.07,no_positive_frozen_detection
+TP#6,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512989.35,7433024.04,no_positive_frozen_detection
+TP#7,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512877.6,7432910.87,no_positive_frozen_detection
+TP#8,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512732.97,7432857.84,no_positive_frozen_detection
+TP#9,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512588.34,7432804.82,no_positive_frozen_detection
+TP#10,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512476.6,7432691.64,no_positive_frozen_detection
+TP#12,,,No indication of frost,No indication of frost,1952-10-20 00:00:00,512187.34,7432585.59,no_positive_frozen_detection
+R-251,,,None,ur = Unreadable,None,512959.94,7432606.91,measurement_date_missing
+TP#74-01,,,,,1974-08-12 00:00:00,512209.879,7432355.122,no_positive_frozen_detection
+TP#74-02,,,,,1974-08-12 00:00:00,512343.978,7432319.47,no_positive_frozen_detection
+TP#74-03,,,,,1974-08-12 00:00:00,512527.822,7432348.595,no_positive_frozen_detection
+TP#74-04,,,,,1974-08-12 00:00:00,512942.083,7432781.621,no_positive_frozen_detection
+TP#74-05,,,,,1974-08-12 00:00:00,513022.609,7432660.978,no_positive_frozen_detection
+TP#74-06,,,,,1974-08-12 00:00:00,513354.736,7432932.734,no_positive_frozen_detection
+TP#74-07,,,,,1974-08-12 00:00:00,513532.501,7433165.817,no_positive_frozen_detection
+TP#74-08,,,,,1974-08-12 00:00:00,513496.881,7433286.098,no_positive_frozen_detection
+TP#74-09,,,,,1974-08-12 00:00:00,512753.878,7432869.743,no_positive_frozen_detection
+TP#74-10,,,,,1974-08-12 00:00:00,512016.948,7432469.23,no_positive_frozen_detection
+TP#74-11,,,,,1974-08-12 00:00:00,511437.235,7432168.403,no_positive_frozen_detection
+TP#74-12,,,,,1974-08-12 00:00:00,513086.078,7432761.55,no_positive_frozen_detection
+C-6101,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6102,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6103,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6104,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6107,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-6108,,,nd,,1961-09-01 00:00:00,,,individual_coordinate_missing
+C-B,,,nd,,1967-08-01 00:00:00,513090,7433520,no_positive_frozen_detection
+C-69508,,,nd,,1969-09-01 00:00:00,513361.023,7433525.194,no_positive_frozen_detection
+C-69509,,,nd,,1969-09-01 00:00:00,513353.281,7433466.431,no_positive_frozen_detection
+C-77001,,,nd,,1977-07-26 00:00:00,513286.154,7433560.582,no_positive_frozen_detection
+C-77002,,,nd,,1977-07-26 00:00:00,513302.733,7433570.906,no_positive_frozen_detection
+C-77003,,,nd,,1977-03-01 00:00:00,513294.571,7433542.432,no_positive_frozen_detection
+C-77009,,,nd,,1977-07-27 00:00:00,513671.64,7433759.878,no_positive_frozen_detection
+C-77010,,,nd,,1977-07-27 00:00:00,513697.596,7433767.333,no_positive_frozen_detection
+C-77013,,,nd,,1977-07-26 00:00:00,513699.922,7433760.17,no_positive_frozen_detection
+KAN2016-01,4,4,Not Exact,"Drilling stopped on hard surface, indications of ice…",2016-08-24 00:00:00,511167,7432053,uncertain_frozen_detection
+KAN2009-08,,,nd,,None,517560,7433759,measurement_date_missing

@@ -1,0 +1,6 @@
+Column_or_Row_Name,Unit,Definition,Data_Type
+Date,YYYYMMDD,Thaw depth measurement date,date
+Chamber_ID,N/A,Chamber or plot number,integer
+Position,N/A,"Measurement position relative to chamber. chamber interior = inside the ZPW chamber; chamber margin = measured outside the chamber; around the edge, about 0.5 m from the chamber wall; ambient = measured in the ambient plot and locations used for gas exchange outside the chamber.",text
+Depth_cm,cm,"Depth measured with soil temperature probe, marked with 1 cm increments. Measurements were taken at the ground surface, including in locations submerged under water.",numeric
+Operator,N/A,Initials of measurer. ,text

@@ -1,0 +1,14 @@
+﻿Column_or_Row_Name,Unit,Definition,Column_or_Row_Long_Name,Data_Type
+Date,YYYY-MM-DD,Day of year,Date,Date
+Instrument,N/A,Instrument Name,Instrument,String
+Type,N/A,Type of instrument,Type,String
+Serial_Num,N/A,Serial number of instrument,Serial_Num,String
+Latitude,Decimal degrees,Latitude,Latitude,Float
+Longitude,Decimal degrees,Longitude,Longitude,Float
+O_Horizon_Depths,cm,Depth of O horizon,O_Horizon_Depths,Float
+Avg_O_Horizon_Depth,cm,Average depths of 5 O horizon measurements,Avg_O_Horizon_Depth,Float
+Veg_Type,N/A,Vegetation codes defined in User Guide,Veg_Type,String
+Max_Veg_Height,cm,Maximum height of vegetation,Max_Veg_Height,Integer
+Thaw_Depth,cm,Thaw depth,Thaw_Depth,Float
+Avg_Thaw_Depth,cm,Average thaw depth of 7 measurements,Avg_Thaw_Depth,Float
+Notes,N/A,Notes on site conditions,Notes,String
