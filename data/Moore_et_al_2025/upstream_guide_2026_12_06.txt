@@ -52,7 +52,7 @@ majority of field probed measurements were collected in coordination with UAVSAR
 of soil moisture and active layer thickness (Miller et al., 2024). This dataset contains measurements collected at study sites in or near Barrow, Seward
 Peninsula, the North Slope, Fairbanks, Coldfoot, Noatak River, the Yukon-Kuskokwim (YK) Delta in southwestern Alaska, near Delta Junction,  Alaska,
 US, and the Mackenzie River Delta and near Great Slave Lake in the Northwest Territories in Canada. A significant portion of these data observations
-were coincident in space and time with NASA ABoVE airborne campaign UAVSAR flights. 
+were coincident in space and time with NASA ABoVE airborne campaign UAVSAR flights.
 Project:  ABoVE
 The Arctic-Boreal Vulnerability Experiment (ABoVE) is a NASA Terrestrial Ecology Program field campaign being conducted in Alaska and western
 Canada, for 8 to 10 years, starting in 2015. Research for ABoVE links field-based, process-level studies with geospatial data products derived from
@@ -175,7 +175,7 @@ referred to as the bulk VWC.
 Additional information is available in Bourgeau-Chavez (2024) and Clayton et al. (2021).
 6.  References
 Bourgeau-Chavez, L.L. 2024. ABoVE: Soil Moisture and ALT Field Collection Protocols and Probe Calibration. ORNL DAAC, Oak Ridge, Tennessee,
-USA. https://doi.org/10.3334/ORNLDAAC/2373 
+USA. https://doi.org/10.3334/ORNLDAAC/2373
 Bourgeau-Chavez, L.L., G.C. Garwood, K. Riordan, B.W. Koziol, and J. Slawski. 2010. Development of calibration algorithms for selected water
 content reflectometry probes for burned and non-burned organic soils of Alaska. International Journal of Wildland Fire 19:961975.
 http://doi.org/10.1071/WF07175
@@ -206,6 +206,6 @@ Version
 Number
 Publication
 Date Description
-2 2025-05-25 Additional data through 2024 were added to the dataset. 
+2 2025-05-25 Additional data through 2024 were added to the dataset.
 2 2025-06-05 Version 2 data released. This updated dataset includes new observations spanning over 2005-2022. The data were collected according to an updated ABoVE field collections  protocol https://doi.org/10.3334/ORNLDAAC/2373
 1 2021-10-29 Version 1 of this dataset https://doi.org/10.3334/ORNLDAAC/1903
